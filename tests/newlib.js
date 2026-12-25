@@ -12,6 +12,6 @@ async function as(role,hash){const p=await ctx.newPage();p.on('pageerror',e=>err
 await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s},seed);
 const o=await as({id:'mom',owner:true,sample:true},'#destination');await o.waitForTimeout(500);
 console.log('postcards on place cards',await o.$$eval('#places .pic.pc img',l=>l.map(i=>i.getAttribute('src')+' '+(i.naturalWidth>0))));
-await o.locator('#places .card',{hasText:'Paris'}).locator('[data-choose]').click();await o.waitForTimeout(300);
+await o.locator('#places .card',{hasText:'Paris'}).locator('[data-popen]').first().click();await o.waitForTimeout(200);await o.locator('#places .card',{hasText:'Paris'}).locator('[data-choose]').click();await o.waitForTimeout(300);
 for(const [v,b,s] of [['stay','suggestStays','#stays'],['food','suggestEats','#eats'],['activities','suggestActs','#acts']]){await o.evaluate(v=>location.hash=v,v);await o.waitForTimeout(300);await o.click('#'+b);await o.waitForTimeout(1200);console.log(v,await o.$$eval(s+' article h3',l=>l.slice(0,3).map(h=>h.textContent.trim())))}
 console.log('errs',errs);await b.close()})();

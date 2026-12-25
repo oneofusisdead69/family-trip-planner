@@ -134,13 +134,13 @@ def main():
     for name in ('firestore.rules', 'storage.rules'):
         write(os.path.join(BUILD, name), read(os.path.join(HOSTED, name)).replace('__OWNER_EMAIL__', owner))
     write(os.path.join(HOSTED, 'functions', '.env'),
-          f'# Written by tools/buildhosted.py from hosted/config.js\nOWNER_EMAIL={owner}\nDAILY_CAP={int(cfg.get("dailyClaudeCap", 40))}\n')
+          f'# Written by tools/buildhosted.py from hosted/config.js\nOWNER_EMAIL={owner}\nDAILY_CAP={int(cfg.get("dailyClaudeCap", 15))}\n')
     write(os.path.join(HOSTED, '.firebaserc'), json.dumps({'projects': {'default': project}}, indent=2) + '\n')
 
     print(f'built {os.path.relpath(DIST, ROOT)}: index.html ({n_blob} photo refs rewritten), '
           f'{n_lib} lib docs, {n_libx} libx docs, {len(os.listdir(os.path.join(DIST, "pc")))} postcards')
     print(f'rules for owner {owner}; firebase project {project or "(none)"}')
-    if placeholder and cfg.get('untilReadyUrl'):
+    if placeholder and cfg.get('untilReadyUrl') and not os.environ.get('FVP_NO_REDIRECT'):
         # Not set up yet: send visitors (and the printed QR code) to the current planner instead.
         shutil.copyfile(os.path.join(DIST, 'index.html'), os.path.join(DIST, 'app-preview.html'))
         write(os.path.join(DIST, 'index.html'), REDIRECT.replace('__URL__', html_escape(cfg['untilReadyUrl'])))

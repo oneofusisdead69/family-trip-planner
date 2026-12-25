@@ -87,10 +87,14 @@ jobs:
         env:
           KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: printf '%s' "$KEY" | npx --yes firebase-tools@16 functions:secrets:set ANTHROPIC_API_KEY --data-file=- --project "${{ steps.cfg.outputs.project }}" --non-interactive --force
-      - name: Deploy rules and functions
+      - name: Deploy database and storage rules
         if: env.HAS_SA == 'true'
         working-directory: hosted
-        run: npx --yes firebase-tools@16 deploy --only firestore:rules,storage,functions --project "${{ steps.cfg.outputs.project }}" --non-interactive --force
+        run: npx --yes firebase-tools@16 deploy --only firestore:rules,storage --project "${{ steps.cfg.outputs.project }}" --non-interactive --force
+      - name: Deploy the Claude function (needs ANTHROPIC_API_KEY)
+        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true'
+        working-directory: hosted
+        run: npx --yes firebase-tools@16 deploy --only functions --project "${{ steps.cfg.outputs.project }}" --non-interactive --force
       - name: Remove credentials
         if: always() && env.HAS_SA == 'true'
         run: rm -f "$RUNNER_TEMP/sa.json"

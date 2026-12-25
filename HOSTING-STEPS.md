@@ -25,6 +25,7 @@ About 20 minutes in total.
 
 ## 3. Keys for automatic deploys (5 min). Never paste these into chat
 1. **Firebase key:** in Firebase, go to **Project settings → Service accounts → Generate new private key**. That downloads a JSON file.
+   - That key's account needs a few more permissions: at https://console.cloud.google.com/iam-admin/iam (your Firebase project), edit the `firebase-adminsdk` account and add **Cloud Functions Admin**, **Service Account User**, **Secret Manager Admin** and **Firebase Rules Admin**.
 2. **Save it in GitHub:** in the repository, go to **Settings → Secrets and variables → Actions → New repository secret**.
    - Name: `FIREBASE_SERVICE_ACCOUNT`
    - Value: the whole JSON file's contents.

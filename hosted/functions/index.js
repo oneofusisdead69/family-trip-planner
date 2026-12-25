@@ -21,7 +21,9 @@ const ANTHROPIC_API_KEY = defineSecret('ANTHROPIC_API_KEY');
 const MODEL = 'claude-sonnet-5-6';
 // OWNER_EMAIL and DAILY_CAP come from functions/.env, written by tools/buildhosted.py from hosted/config.js.
 const OWNER_EMAIL = String(process.env.OWNER_EMAIL || '').trim().toLowerCase();
-const DAILY_CAP = Number(process.env.DAILY_CAP) || 40;
+const DAILY_CAP = Number(process.env.DAILY_CAP) || 15;
+// Whole family, per day: a backstop on Anthropic spend.
+const FAMILY_CAP = Number(process.env.FAMILY_CAP) || 100;
 const MAX_PROMPT = 20000;
 
 const lc = s => String(s || '').trim().toLowerCase();
@@ -43,12 +45,24 @@ async function checkMember(auth) {
 async function countCall(uid, email) {
   const day = new Date().toISOString().slice(0, 10);
   const ref = db.doc(`usage/${uid}_${day}`);
+  const fam = db.doc(`usage/_family_${day}`);
   await db.runTransaction(async tx => {
-    const s = await tx.get(ref);
+    const [s, f] = await Promise.all([tx.get(ref), tx.get(fam)]);
     const n = s.exists ? Number(s.data().n) || 0 : 0;
+    const fn = f.exists ? Number(f.data().n) || 0 : 0;
     if (n >= DAILY_CAP) throw new HttpsError('resource-exhausted', `Daily limit of ${DAILY_CAP} Claude searches reached. Try again tomorrow.`);
+    if (fn >= FAMILY_CAP) throw new HttpsError('resource-exhausted', `The family's daily limit of ${FAMILY_CAP} Claude searches is reached. Try again tomorrow.`);
     tx.set(ref, { n: n + 1, email, day, at: Date.now() }, { merge: true });
+    tx.set(fam, { n: fn + 1, day, at: Date.now() }, { merge: true });
   });
+  return { ref, fam };
+}
+
+// A call that failed before Claude answered should not use up the day's allowance.
+async function refundCall(refs) {
+  if (!refs) return;
+  const { FieldValue } = require('firebase-admin/firestore');
+  await Promise.all([refs.ref, refs.fam].map(r => r.update({ n: FieldValue.increment(-1) }).catch(() => {})));
 }
 
 const SYSTEM_JSON = 'You research family vacations: destinations, places to stay, activities, restaurants and costs. '
@@ -109,12 +123,13 @@ exports.claude = onCall(
     const { prompt, json = false, webSearch = false } = req.data || {};
     if (typeof prompt !== 'string' || !prompt.trim()) throw new HttpsError('invalid-argument', 'Missing prompt.');
     if (prompt.length > MAX_PROMPT) throw new HttpsError('invalid-argument', 'Prompt is too long.');
-    await countCall(req.auth.uid, email);
+    const refs = await countCall(req.auth.uid, email);
 
     let text;
     try {
       text = await askClaude(prompt, { json: !!json, webSearch: !!webSearch });
     } catch (e) {
+      await refundCall(refs);
       if (e instanceof HttpsError) throw e;
       if (e instanceof Anthropic.RateLimitError) throw new HttpsError('resource-exhausted', 'Claude is busy. Try again in a minute.');
       if (e instanceof Anthropic.APIError) {

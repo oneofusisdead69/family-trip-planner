@@ -1,5 +1,5 @@
 // Browser test for the self-hosted build (hosted/dist) with a fake, in-memory Firebase.
-// Run from the repo root:  python3 tools/buildhosted.py && node tests/hosted.js
+// Run from the repo root:  FVP_NO_REDIRECT=1 python3 tools/buildhosted.py && node tests/hosted.js
 //
 // The gstatic Firebase SDK URLs are routed to small stub modules (below). The stubs call back into this
 // Node process through page.exposeBinding('__fake'), where one shared store plays the Firestore, Storage,

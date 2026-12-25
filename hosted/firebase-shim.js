@@ -148,7 +148,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
       }
       const again = new Promise(resolve => showCard(
         h('h2', {}, 'Check your email'),
-        h('p', {}, 'We sent a sign-in link to ', h('b', {}, email), '. Open it on this device. It can take a minute to arrive; check spam too.'),
+        h('p', {}, 'We sent a sign-in link to ', h('b', {}, email), '. Open it on this phone or computer. It can take a minute to arrive; check spam too. If the link opens inside your email app, tap the browser icon (or Open in Safari) to finish signing in there.'),
         h('div', { class: 'row' }, h('button', { type: 'button', class: 'ghost', onclick: () => resolve(true) }, 'Use a different email'))));
       if (await Promise.race([again, signedInElsewhere.then(() => null)]) === null) return;
       error = null;
@@ -358,7 +358,8 @@ img[src^="data:,_blob/"]{visibility:hidden}
     }
     const sample = async (prompt, opts) => ({ text: String((await run(prompt, opts, false)).text || '') });
     sample.json = async (prompt, opts) => (await run(prompt, opts, true)).json;
-    sample.limits = async () => ({ webSearch: true, perDay: CFG.dailyClaudeCap || 40 });
+    sample.limits = async () => ({ webSearch: true, perDay: CFG.dailyClaudeCap || 15 });
+    sample.direct = true; // hosted: every member calls Claude through the function (no owner queue)
     return sample;
   }
 

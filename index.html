@@ -765,7 +765,7 @@ function todos(v){if(v==='itinerary')return[];const t=trip(),me=S.me,a=myAvail()
   if(v==='destination'){const[x,n]=votedAll('places','pv');return[{t:"Pick themes you'd enjoy",d:(S.themes[me]?.picks||[]).length>0},{t:'Vote on the destination ideas',d:n>0&&x===n,x:n?`${x} of ${n}`:'none yet'},{t:'Choose the destination',d:!!t.dest,fam:1}]}
   if(v==='stay'){const[x,n]=votedAll('stays','sv');return[{t:'Rate the places to stay',d:n>0&&x===n,x:n?`${x} of ${n}`:'none yet'},{t:"Pick where you'll stay",d:!!t.stay,fam:1}]}
   if(v==='food'){const[x,n]=votedAll('eats','ev'),pr=S.profiles[me]||{};return[{t:'Add your food needs',d:(pr.diet||[]).length>0,opt:1},{t:'Rate the restaurant ideas',d:n>0&&x===n,x:n?`${x} of ${n}`:'none yet'},{t:'Add favorites to the plan',d:Object.values(S.eats).some(e=>e.picked),fam:1}]}
-  if(v==='budget')return[{t:"Check who's going",d:!!t.going,fam:1},{t:'Add the costs you know',d:Object.keys(S.costs).length>0,fam:1},{t:'Add your airline preferences',d:(S.profiles[me]?.airlines||[]).length>0,opt:1}];
+  if(v==='budget')return[{t:"Check who's going",d:!!(t.going||t.out),fam:1},{t:'Add the costs you know',d:Object.keys(S.costs).length>0,fam:1},{t:'Add your airline preferences',d:(S.profiles[me]?.airlines||[]).length>0,opt:1}];
   if(v==='review')return[{t:'Add the costs you know',d:Object.keys(S.costs).length>0,fam:1},{t:'Look over the plan and sign off',d:!!S.ok[me]?.ok,x:t.status==='review'?'':'when review starts'},{t:'Planner locks the trip',d:t.status==='locked',fam:1,x:'planner'}];
   const[x,n]=votedAll('acts','av'),m=S.act[me]||{};return[{t:'Choose your pace',d:Number.isFinite(m.pace)},{t:'Rank the activity types',d:!!m.rank},{t:'Rate the activity ideas',d:n>0&&x===n,x:n?`${x} of ${n}`:'none yet'}]}
 function renderBand(){const v=S.view,m=VM[v],t=trip();document.body.style.setProperty('--c',m.c);document.body.style.setProperty('--cink',m.ink);
@@ -901,10 +901,10 @@ function renderDest(){
   const mine=new Set(S.themes[S.me]?.picks||[]),tl=Object.fromEntries(themeTally());
   $('#thSum').textContent=mine.size?'· yours: '+[...mine].map(themeName).join(', '):'· pick a few';
   if(!S.thInit&&S.profLoaded){S.thInit=1;$('#thPanel').open=!mine.size}
-  {const t0=trip();$('#bSum').textContent='· '+[t0.adults??2,' adults',(+t0.kids?`, ${t0.kids} kids`:''),t0.home?' · from '+t0.home:'',t0.budget?' · '+t0.budget:'',t0.reach?' · '+t0.reach:''].join('')}
+  {const t0=trip();$('#bSum').textContent='· '+[adultsN(),' adults',(+t0.kids?`, ${t0.kids} kids`:''),t0.home?' · from '+t0.home:'',t0.budget?' · '+t0.budget:'',t0.reach?' · '+t0.reach:''].join('')}
   $('#themes').innerHTML=THEMES.map(([id,l])=>`<button class="chip" data-theme="${id}" aria-pressed="${mine.has(id)}">${l}${tl[id]?`<span class="n">${tl[id].length}</span>`:''}</button>`).join('');
   const t=trip();
-  [['tripName',tripName(S.tid)],['home',t.home||''],['adults',t.adults??2],['kids',t.kids??0],['budget',t.budget||''],['reach',t.reach||'']].forEach(([k,v])=>{const el=$('#'+k);if(document.activeElement!==el)el.value=v});
+  [['tripName',tripName(S.tid)],['home',t.home||''],['adults',adultsN()],['kids',t.kids??0],['budget',t.budget||''],['reach',t.reach||'']].forEach(([k,v])=>{const el=$('#'+k);if(document.activeElement!==el)el.value=v});
   const list=byScore('places','pv');
   $('#pHint').hidden=!list.length;
   $('#places').innerHTML=list.length?list.map(({id,d})=>{const ch=t.dest?.id===id;
@@ -924,7 +924,7 @@ $('#placeForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('
 function renderStay(){
   const t=trip();$('#stayGate').innerHTML=t.dest?'':`<p class="empty">Choose a destination first. <a href="#destination">Go to Destination</a></p>`;
   $('#stayBody').hidden=!t.dest;if(!t.dest)return;
-  const q=encodeURIComponent(t.dest.name+(t.dest.region?', '+t.dest.region:'')),a=+t.adults||2,k=+t.kids||0,ci=t.dates?.start,co=t.dates?.end;
+  const q=encodeURIComponent(t.dest.name+(t.dest.region?', '+t.dest.region:'')),a=adultsN(),k=+t.kids||0,ci=t.dates?.start,co=t.dates?.end;
   const links=[['Airbnb',`https://www.airbnb.com/s/${q}/homes?adults=${a}&children=${k}${ci?`&checkin=${ci}&checkout=${co}`:''}`],
     ['Vrbo',`https://www.vrbo.com/search?destination=${q}&adults=${a}${ci?`&startDate=${ci}&endDate=${co}`:''}`],
     ['Booking.com',`https://www.booking.com/searchresults.html?ss=${q}&group_adults=${a}&group_children=${k}${ci?`&checkin=${ci}&checkout=${co}`:''}`],
@@ -1001,7 +1001,7 @@ const SPEC={};
 // within one batch each item gets a slightly earlier time, so the first (best) suggestion shows first
 let _sq=0,_sl=0,_sb=0;const stamp=()=>{const t=Date.now();if(t-_sl>2000){_sq=0;_sb=t}_sl=t;return _sb-(_sq++)};
 function datesText(){const t=trip();if(t.dates)return`${fmt(t.dates.start,{month:'long',day:'numeric',year:'numeric'})} to ${fmt(t.dates.end,{month:'long',day:'numeric',year:'numeric'})}`;const w=windows()[0];return w?`probably around ${fmt(w.s,{month:'long',year:'numeric'})}`:'not decided yet'}
-const group=()=>{const t=trip();return`${t.adults??2} adults and ${t.kids??0} kids`};
+const group=()=>{const t=trip();return`${adultsN()} adults`+(+t.kids?` and ${t.kids} kids`:'')};
 SPEC.places=o=>{
   const t=trip(),tt=themeTally();
   const prompt=`You are helping a family choose a vacation destination. Suggest 6 distinct destinations that fit them well, varied across their favorite themes.
@@ -1042,7 +1042,9 @@ const CCATS=[['flights','Flights','#2f6fdb'],['lodging','Lodging','#1f9e8f'],['t
 const ccat=id=>CCATS.find(c=>c[0]===id)||CCATS[5];
 const money=v=>new Intl.NumberFormat(undefined,{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v||0);
 const tripDays=()=>{const t=trip();return t.dates?Math.round((parse(t.dates.end)-parse(t.dates.start))/864e5)+1:nights()+1};
-const going=()=>{const g=trip().going;const ms=members();return(g&&g.length?g:ms)};
+const going=()=>{const t=trip(),ms=members();if(Array.isArray(t.out)){const o=new Set(t.out);const g=ms.filter(u=>!o.has(u));return g.length?g:ms}const g=t.going;return(g&&g.length?g:ms)};
+const famN=()=>Object.values(CFG().fam).reduce((n,a)=>n+(Array.isArray(a)?a.length:0),0);
+const adultsN=()=>{const t=trip();return +t.adults||Math.max(going().length,famN())||2};
 
 // ---------- restaurants ----------
 function renderFood(){
@@ -1077,12 +1079,12 @@ For google/yelp give the star rating and review count you found, or null if you 
 
 // ---------- budget ----------
 function budget(){
-  const g=going(),share={},paid={},byCat={},pc={};let total=0;g.forEach(u=>{share[u]=0;pc[u]={}});
+  const g=going(),share={},paid={},pshare={},byCat={},pc={};let total=0,unpaid=0;g.forEach(u=>{share[u]=0;pshare[u]=0;pc[u]={}});
   for(const c of Object.values(S.costs)){const a=Math.max(0,+c.amount||0);let ppl=c.split==='some'?(c.who||[]).filter(u=>u in share):g;if(!ppl.length)ppl=g;
     const tot=c.split==='each'?a*ppl.length:a,each=tot/ppl.length;total+=tot;byCat[c.cat]=(byCat[c.cat]||0)+tot;
-    ppl.forEach(u=>{share[u]+=each;pc[u][c.cat]=(pc[u][c.cat]||0)+each});if(c.paidBy)paid[c.paidBy]=(paid[c.paidBy]||0)+tot}
-  return{going:g,share,paid,byCat,pc,total}}
-function settleUp(b){const net=[];const ids=new Set([...Object.keys(b.share),...Object.keys(b.paid)]);ids.forEach(u=>{const n=(b.paid[u]||0)-(b.share[u]||0);if(Math.abs(n)>=1)net.push([u,n])});
+    ppl.forEach(u=>{share[u]+=each;pc[u][c.cat]=(pc[u][c.cat]||0)+each;if(c.paidBy)pshare[u]+=each});if(c.paidBy)paid[c.paidBy]=(paid[c.paidBy]||0)+tot;else unpaid+=tot}
+  return{going:g,share,paid,pshare,byCat,pc,total,unpaid}}
+function settleUp(b){const net=[];const ids=new Set([...Object.keys(b.pshare),...Object.keys(b.paid)]);ids.forEach(u=>{const n=(b.paid[u]||0)-(b.pshare[u]||0);if(Math.abs(n)>=1)net.push([u,n])});
   const cr=net.filter(x=>x[1]>0).sort((a,c)=>c[1]-a[1]),dr=net.filter(x=>x[1]<0).map(x=>[x[0],-x[1]]).sort((a,c)=>c[1]-a[1]),out=[];
   while(cr.length&&dr.length){const a=Math.min(cr[0][1],dr[0][1]);out.push([dr[0][0],cr[0][0],a]);cr[0][1]-=a;dr[0][1]-=a;if(cr[0][1]<1)cr.shift();if(dr[0][1]<1)dr.shift()}return out}
 function renderBudget(){
@@ -1126,7 +1128,7 @@ const DEF_GUIDE={
   eats:'This group likes casual breakfast and lunch ($ to $$) and fancier, more expensive dinners ($$$ to $$$$). Only suggest well-reviewed places: 4.5 stars or higher on Google and 4.0 or higher on Yelp, with plenty of reviews (100 or more). Give each rating with its review count.',
   costs:'Estimate for three households (six adults) traveling together and splitting shared costs.'};
 const DEF_PRICE={breakfast:['$','$$'],lunch:['$','$$'],dinner:['$$$','$$$$'],treats:[]};
-const DEF_HH=[{id:'h1',name:'Los Angeles',air:'LAX'},{id:'h2',name:'Seattle',air:'SEA'}];
+const DEF_HH=[{id:'h1',name:'Los Angeles',air:'LAX'},{id:'h2',name:'Palos Verdes Estates',air:'LAX'},{id:'h3',name:'Seattle',air:'SEA'}];
 const OLD_GUIDE=['Suggest destinations that work for two households of adults flying from Los Angeles (LAX) and Seattle (SEA). Favor places with easy nonstop flights from both and great luxury resorts, and mix their favorite themes.','This group of adults prefers resorts and high-end hotels with great pools, spas, service and amenities. Adults-only resorts are fine. Rooms should fit two households: suites, connecting rooms or resort villas.','Estimate for two households traveling together and splitting shared costs.','Mix big outings with easy downtime. Favor things kids and adults both enjoy.','Prefer places that fit two families together: suites, multi-bedroom condos or houses, pools and kitchens.','Suggest destinations that work for two households flying from Los Angeles (LAX) and Seattle (SEA). Favor places with easy nonstop flights from both, and mix their favorite themes.',"This group prefers resorts and high-end hotels with great pools, service and amenities. Rooms should fit two families: suites, connecting rooms or resort villas.",'This family is not big on the outdoors: at most one easy hike or nature outing per trip. Favor high-end experiences (private tours, VIP or skip-the-line access, boat charters, great shows, spa time) plus sightseeing, museums, theme parks, water fun and animals. Mix big outings with easy resort downtime.'];
 const ownGuide=g=>Object.fromEntries(Object.entries(g||{}).filter(([k,v])=>v&&!OLD_GUIDE.includes(v.trim())&&v.trim()!==DEF_GUIDE[k]));
 function CFG(){const c=S.cfg.main||{};return{guide:{...DEF_GUIDE,...ownGuide(c.guide)},style:c.style||'lux',maxOut:c.maxOut??1,minG:c.minG??c.minRating??4.5,minY:c.minY??4,minN:c.minN??100,price:{...DEF_PRICE,...(c.price||{})},hh:Array.isArray(c.hh)&&c.hh.length?c.hh:DEF_HH,gift:str(c.gift,600),sign:str(c.sign,80),fam:c.fam&&typeof c.fam==='object'?c.fam:{}}}
@@ -1138,7 +1140,7 @@ function outLeft(){const m=CFG().maxOut;if(m<0)return 99;return Math.max(0,m-Obj
 const pnum=x=>{const m=String(x||'').replace(/,/g,'').match(/\d+/);return m?+m[0]:0};
 const LUXRX=/resort|four seasons|ritz|montage|waldorf|fairmont|st\.? regis|aman|rosewood|peninsula|mandarin|park hyatt|auberge|grand hyatt|villa/i;
 const PREMRX=/private|vip|luxury|helicopter|yacht|charter|skip.the.line|behind.the.scenes|premium|exclusive|spa|sunset cruise|tasting|first.class|club level/i;
-function rateOk(x){const c=CFG(),g=typeof x.google==='number',y=typeof x.yelp==='number';if(!c.minG&&!c.minY&&!c.minN)return true;if(!g&&!y)return false;if(g&&x.google<c.minG)return false;if(y&&x.yelp<c.minY)return false;if(c.minN&&!((g&&(x.googleN||0)>=c.minN)||(y&&(x.yelpN||0)>=c.minN)))return false;return true}
+function rateOk(x){const c=CFG(),g=typeof x.google==='number'&&(!c.minN||(x.googleN||0)>=c.minN),y=typeof x.yelp==='number'&&(!c.minN||(x.yelpN||0)>=c.minN);if(!c.minG&&!c.minY&&!c.minN)return true;if(g)return x.google>=c.minG;if(y)return x.yelp>=c.minY;return false}
 function priceLv(p){const m=String(p||'').match(/\${1,4}/g);if(!m)return[];const a=Math.min(...m.map(x=>x.length)),z=Math.max(...m.map(x=>x.length));return['$','$$','$$$','$$$$'].slice(a-1,z)}
 function priceOk(x){const al=CFG().price[x.meal]||[],lv=priceLv(x.price);return!al.length||!lv.length||lv.some(v=>al.includes(v))}
 function mealOf(v,asked){v=lc(String(v||'')).trim();if(v==='brunch')v='breakfast';if(v==='treat'||v==='dessert'||v==='snack')v='treats';return MEALS.some(m=>m[0]===v&&v!=='any')?v:(asked&&asked!=='any'?asked:'')}
@@ -1268,7 +1270,7 @@ async function runKind(kind,o={},cacheOnly){
   return n}
 const stale=q=>q.status==='running'&&Date.now()-(q.run||q.at||0)>6e5;
 async function request(kind,o,btn){
-  if(S.isOwner||!db){btn&&(btn.disabled=true);try{await runKind(kind,o)}finally{btn&&(btn.disabled=false);render()}return}
+  if(S.isOwner||!db||sample?.direct){btn&&(btn.disabled=true);try{await runKind(kind,o)}finally{btn&&(btn.disabled=false);render()}return}
   if(!o.fresh){const n=await runKind(kind,o,true);if(n!==-1&&n!==null)return}
   const ex=Object.entries(S.req).filter(([,q])=>q.kind===kind);
   if(ex.some(([,q])=>q.status!=='failed'&&!stale(q)))return toast(`Already asked. ${ownerName()} will run it next time they open this trip.`);
@@ -1381,7 +1383,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
   if(ds.meal){S.meal=ds.meal;renderFood()}
   else if(ds.eatview){S.eatView=ds.eatview;renderFood()}
   else if(ds.pick){const d=S.eats[ds.pick];if(d)put('eats',ds.pick,{...d,picked:!d.picked})}
-  else if(ds.going){const g=new Set(going());if(g.has(ds.going)){if(g.size<2)return toast('At least one person has to go.');g.delete(ds.going)}else g.add(ds.going);setTrip({going:[...g]})}
+  else if(ds.going){const g=new Set(going());if(g.has(ds.going)&&g.size<2)return toast('At least one person has to go.');const out=new Set(members().filter(u=>!g.has(u)));out.has(ds.going)?out.delete(ds.going):out.add(ds.going);setTrip({out:[...out],going:null})}
   else if(ds.confirm){if(!isPlanner())return;const t=trip();setTrip({confirm:{...(t.confirm||{}),[ds.confirm]:!t.confirm?.[ds.confirm]}})}
   else if(ds.rv){const t=trip(),a=ds.rv;
     if(a==='ok')return put('ok',S.me,{ok:!S.ok[S.me]?.ok,at:Date.now()});

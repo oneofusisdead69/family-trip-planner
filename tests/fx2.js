@@ -11,7 +11,7 @@ const seed=require('fs').readFileSync('tests/seed.json','utf8');
 async function as(role,hash){const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push('console: '+m.text())});await p.addInitScript(mock(role));await p.addInitScript(()=>localStorage.setItem('fvp-welcome','1'));await p.goto('file://'+require('path').resolve('index.html')+hash);await p.waitForTimeout(900);return p}
 await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s},seed);
 const o=await as({id:'mom',owner:true,sample:true},'#destination');
-await o.click('text=Make this our destination');await o.waitForTimeout(300);
+await o.$$eval('[data-popen][aria-expanded=false]',l=>l.forEach(b=>b.click()));await o.waitForTimeout(200);await o.click('text=Make this our destination');await o.waitForTimeout(300);
 const k=await as({id:'kid',owner:false,sample:false},'#review');
 // freeze kid's view of the trip: stop it hearing new trip snapshots
 await k.evaluate(()=>{window.__freeze=true});

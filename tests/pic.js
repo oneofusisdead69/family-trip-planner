@@ -15,7 +15,7 @@ console.log('place pics',await o.$$eval('#places .pic.pc img',l=>l.map(i=>i.getA
 await o.click('#browse summary');await o.waitForTimeout(300);
 console.log('browse thumbs',await o.$$eval('#bList .bth',l=>l.length),'loaded',await o.$$eval('#bList .bth',l=>l.filter(i=>i.complete&&i.naturalWidth>0).length));
 await o.screenshot({path:'tests/out/pics-dest.png'});
-await o.click('text=Make this our destination');await o.waitForTimeout(300);
+await o.$$eval('[data-popen][aria-expanded=false]',l=>l.forEach(b=>b.click()));await o.waitForTimeout(200);await o.click('text=Make this our destination');await o.waitForTimeout(300);
 await o.evaluate(()=>location.hash='stay');await o.waitForTimeout(300);await o.click('#suggestStays');await o.waitForTimeout(1200);
 const btns=await o.$$eval('#stays [data-photo]',l=>l.map(b=>b.textContent));console.log('stay photo buttons',btns.length,btns[0]);
 // make a test JPEG via canvas and upload it

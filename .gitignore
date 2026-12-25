@@ -1,5 +1,5 @@
 tests/out/
 __pycache__/
 *.pyc
-backups/
 flyer/
+backups/
