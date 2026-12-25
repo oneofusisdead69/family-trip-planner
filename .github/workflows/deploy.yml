@@ -1,8 +1,9 @@
-# Builds the hosted planner and deploys it:
-#   - hosted/dist            -> GitHub Pages
-#   - Firestore/Storage rules and the `claude` Cloud Function -> Firebase (only if FIREBASE_SERVICE_ACCOUNT is set)
-# Repo secrets: FIREBASE_SERVICE_ACCOUNT (service-account JSON), ANTHROPIC_API_KEY (optional; stored as a
-# Cloud Functions secret when present). Settings > Pages > Source must be "GitHub Actions".
+# Builds the hosted planner and deploys it.
+#   firebase: (only with the FIREBASE_SERVICE_ACCOUNT secret) sets up the Firebase project the first time
+#             (tools/firebase_setup.sh), then deploys database/storage rules and the `claude` function.
+#   build:    builds hosted/dist with the project's web settings; pages: publishes it to GitHub Pages.
+# Repo secrets: FIREBASE_SERVICE_ACCOUNT (service-account JSON with the Owner role), OWNER_EMAIL,
+# ANTHROPIC_API_KEY. Settings > Pages > Source must be "GitHub Actions".
 name: Deploy hosted planner
 
 on:
@@ -20,42 +21,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Build hosted/dist
-        env:
-          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
-        run: python3 tools/buildhosted.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: hosted/dist
-
-  pages:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-
   firebase:
-    needs: build
     runs-on: ubuntu-latest
+    outputs:
+      web: ${{ steps.setup.outputs.web }}
     env:
       HAS_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' }}
       HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      HAS_OWNER: ${{ secrets.OWNER_EMAIL != '' }}
     steps:
       - name: Skip (no FIREBASE_SERVICE_ACCOUNT secret)
         if: env.HAS_SA != 'true'
-        run: echo "FIREBASE_SERVICE_ACCOUNT is not set, so rules and functions were not deployed."
+        run: echo "FIREBASE_SERVICE_ACCOUNT is not set, so Firebase was not set up or deployed."
       - uses: actions/checkout@v4
         if: env.HAS_SA == 'true'
       - uses: actions/setup-python@v5
@@ -66,18 +43,6 @@ jobs:
         if: env.HAS_SA == 'true'
         with:
           node-version: '22'
-      - name: Build rules and function settings
-        if: env.HAS_SA == 'true'
-        id: cfg
-        env:
-          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
-        run: |
-          python3 tools/buildhosted.py
-          echo "project=$(python3 -c "import json;s=open('hosted/config.js').read();print(json.loads(s[s.index('{'):s.rindex('}')+1])['firebase']['projectId'])")" >> "$GITHUB_OUTPUT"
-      - name: Install function dependencies
-        if: env.HAS_SA == 'true'
-        working-directory: hosted/functions
-        run: npm ci
       - name: Service account credentials
         if: env.HAS_SA == 'true'
         env:
@@ -85,20 +50,77 @@ jobs:
         run: |
           printf '%s' "$SA" > "$RUNNER_TEMP/sa.json"
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/sa.json" >> "$GITHUB_ENV"
+          echo "PROJECT=$(python3 -c "import json;print(json.load(open('$RUNNER_TEMP/sa.json'))['project_id'])")" >> "$GITHUB_ENV"
+      - name: Set up the Firebase project (safe to re-run)
+        if: env.HAS_SA == 'true'
+        id: setup
+        env:
+          SA_FILE: ${{ runner.temp }}/sa.json
+          PAGES_DOMAIN: ${{ github.repository_owner }}.github.io
+          OUT_WEB_CONFIG: ${{ runner.temp }}/web.json
+        run: |
+          bash tools/firebase_setup.sh
+          echo "web=$(cat "$RUNNER_TEMP/web.json")" >> "$GITHUB_OUTPUT"
+      - name: Build rules and function settings
+        if: env.HAS_SA == 'true' && env.HAS_OWNER == 'true'
+        env:
+          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
+          FIREBASE_WEB_CONFIG: ${{ steps.setup.outputs.web }}
+          FVP_NO_REDIRECT: '1'
+        run: python3 tools/buildhosted.py
+      - name: Deploy database rules
+        if: env.HAS_SA == 'true' && env.HAS_OWNER == 'true'
+        working-directory: hosted
+        run: npx --yes firebase-tools@16 deploy --only firestore:rules --project "$PROJECT" --non-interactive --force
+      - name: Deploy storage rules (photos)
+        if: env.HAS_SA == 'true' && env.HAS_OWNER == 'true'
+        continue-on-error: true
+        working-directory: hosted
+        run: npx --yes firebase-tools@16 deploy --only storage --project "$PROJECT" --non-interactive --force
+      - name: Install function dependencies
+        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true'
+        working-directory: hosted/functions
+        run: npm ci
       - name: Store ANTHROPIC_API_KEY as a function secret
-        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true'
+        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true'
         working-directory: hosted
         env:
           KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: printf '%s' "$KEY" | npx --yes firebase-tools@16 functions:secrets:set ANTHROPIC_API_KEY --data-file=- --project "${{ steps.cfg.outputs.project }}" --non-interactive --force
-      - name: Deploy database and storage rules
-        if: env.HAS_SA == 'true'
+        run: printf '%s' "$KEY" | npx --yes firebase-tools@16 functions:secrets:set ANTHROPIC_API_KEY --data-file=- --project "$PROJECT" --non-interactive --force
+      - name: Deploy the Claude function
+        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true'
         working-directory: hosted
-        run: npx --yes firebase-tools@16 deploy --only firestore:rules,storage --project "${{ steps.cfg.outputs.project }}" --non-interactive --force
-      - name: Deploy the Claude function (needs ANTHROPIC_API_KEY)
-        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true'
-        working-directory: hosted
-        run: npx --yes firebase-tools@16 deploy --only functions --project "${{ steps.cfg.outputs.project }}" --non-interactive --force
+        run: npx --yes firebase-tools@16 deploy --only functions --project "$PROJECT" --non-interactive --force
       - name: Remove credentials
         if: always() && env.HAS_SA == 'true'
         run: rm -f "$RUNNER_TEMP/sa.json"
+
+  build:
+    needs: firebase
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build hosted/dist
+        env:
+          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
+          FIREBASE_WEB_CONFIG: ${{ needs.firebase.outputs.web }}
+        run: python3 tools/buildhosted.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: hosted/dist
+
+  pages:
+    needs: build
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

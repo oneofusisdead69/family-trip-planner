@@ -43,6 +43,11 @@ def load_config():
     src = read(os.path.join(HOSTED, 'config.js'))
     a, z = src.index('{'), src.rindex('}')
     cfg = json.loads(src[a:z + 1])
+    # CI fills in the Firebase web-app settings it read from the project (tools/firebase_setup.sh).
+    web = os.environ.get('FIREBASE_WEB_CONFIG', '').strip()
+    if web:
+        w = json.loads(web)
+        cfg['firebase'] = {k: w[k] for k in ('apiKey', 'authDomain', 'projectId', 'storageBucket', 'messagingSenderId', 'appId') if w.get(k)}
     for k in ('ownerEmail', 'firebase'):
         if k not in cfg:
             sys.exit(f'hosted/config.js: missing "{k}"')
