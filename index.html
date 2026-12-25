@@ -226,6 +226,7 @@ main.wrap{padding-top:28px;padding-bottom:60px}
 dialog{border:0;border-radius:22px;padding:24px;max-width:440px;width:calc(100% - 32px);background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(5,25,40,.6)}
 dialog h2{font-family:Shrikhand,Outfit,serif;font-weight:400;font-size:30px}
+.gift{background:#fff6c9;border-radius:6px;padding:16px 18px 12px;margin:0 0 16px;box-shadow:0 2px 6px rgba(0,0,0,.08);transform:rotate(-1deg);position:relative}.gift p{margin:0;white-space:pre-line;font-size:1.05rem;line-height:1.45}.gift .sig{margin-top:8px;text-align:right;font-family:Caveat,cursive;font-size:1.6rem}
 .wsteps{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:14px}
 .wsteps li{display:flex;gap:14px;align-items:center}
 .wsteps .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
@@ -563,6 +564,7 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
 <dialog id="profDlg" aria-labelledby="pTitle"><form id="profForm" class="dform">
   <h2 id="pTitle">Your profile</h2>
   <p class="meta">The family sees this. The days you mark on the calendar count for every trip. Airline and food preferences help with flights and restaurant picks.</p>
+  <div id="pWhoW" hidden><p class="meta" style="margin:0 0 6px">Tap your name</p><div class="chips" id="pWho"></div></div>
   <label class="f">Name to show<input type="text" id="pNick" maxlength="40" autocomplete="nickname" placeholder="e.g. Mom, Grandpa Joe"></label>
   <label class="f">Household<select id="pHh"></select></label>
   <label class="f">Home city<input type="text" id="pHome" maxlength="80" placeholder="e.g. Boston, MA"></label>
@@ -588,6 +590,9 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
   <h2 id="cTitle">Planner settings</h2>
   <p class="meta">Only you can change these. They apply to the researched library and to every new Claude search, for the whole family.</p>
   <fieldset class="pf"><legend>Households</legend><p class="meta" id="cfgHhSum"></p><button type="button" class="btn ghost" id="cfgHhBtn">Manage households</button></fieldset>
+  <fieldset class="pf"><legend>Family &amp; welcome note</legend><p class="meta">Names let each person tap their name the first time they open the planner. The note shows on the welcome screen.</p><div id="cfgFam"></div>
+    <label class="f">Welcome note<textarea id="cfgGift" rows="3" maxlength="600" placeholder="e.g. Merry Christmas! One place to plan our next trip together."></textarea></label>
+    <label class="f">Signed<input type="text" id="cfgSign" maxlength="80" placeholder="e.g. Love, Sam &amp; Alex"></label></fieldset>
   <fieldset class="pf"><legend>Restaurants</legend>
     <div class="fields"><label class="f">Google minimum<select id="cfgMinG"><option value="0">Any</option><option value="4">4.0+</option><option value="4.3">4.3+</option><option value="4.5">4.5+</option></select></label>
     <label class="f">Yelp minimum<select id="cfgMinY"><option value="0">Any</option><option value="3.5">3.5+</option><option value="4">4.0+</option><option value="4.5">4.5+</option></select></label>
@@ -606,6 +611,7 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
   <div class="row"><button class="btn sun" value="save">Start trip</button><button class="btn ghost" value="cancel" formnovalidate>Cancel</button></div>
 </form></dialog>
 <dialog id="welcome" aria-labelledby="wTitle">
+  <div class="gift" id="wGift" hidden><p id="wGiftT"></p><p class="sig" id="wGiftS"></p></div>
   <h2 id="wTitle">Let's plan a trip together</h2>
   <p>Everyone in the family adds their own picks. The planner combines them as you go.</p>
   <ol class="wsteps" id="wsteps"></ol>
@@ -774,21 +780,23 @@ function renderBand(){const v=S.view,m=VM[v],t=trip();document.body.style.setPro
   $('#mineProg').innerHTML=`<span>Your part: ${dn} of ${all.length} done</span><div class="bar"><i style="width:${Math.round(dn/all.length*100)}%"></i></div><button class="link" id="help">How it works</button><button class="link" id="profBtn">${S.profiles[S.me]?.nick||S.profiles[S.me]?.home?'Your profile':'Set up your profile'}</button><button class="link" id="hhBtn">Households</button>${S.isOwner&&db?'<button class="link" id="cfgBtn">Planner settings</button>':''}`;renderTrips()}
 const WS=[['dates','Pick your dates',"Mark days that work and days that don't"],['destination','Choose a place','Vote on themes and destinations'],['stay','Find a stay','Rate hotels and rentals'],['activities','Plan the fun','Set your pace and rank activities'],['food','Pick restaurants','Suited to everyone\'s food needs'],['review','Review and split costs','See each share, then the planner locks it in']];
 $('#wsteps').innerHTML=WS.map(([v,b,sp])=>`<li><span class="ic" style="background:${VM[v].c};color:${VM[v].ink}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[v]}</svg></span><span><b>${b}</b><span>${sp}</span></span></li>`).join('');
-const W=$('#welcome');const seen=()=>{try{localStorage.setItem('fvp-welcome','1')}catch{}};
+const W=$("#welcome");const openW=()=>{renderGift();W.showModal?.();document.activeElement?.blur?.();W.scrollTop=0;requestAnimationFrame(()=>{W.scrollTop=0})};const seen=()=>{try{localStorage.setItem('fvp-welcome','1')}catch{}};
 $('#wGo').onclick=()=>{W.close();seen()};W.addEventListener('close',()=>{seen();askName()});
 let nameAsked=false;function askName(){if(nameAsked||!db||!canWrite||!S.profLoaded||(S.profiles[S.me]?.nick&&S.profiles[S.me]?.hh)||W.open)return;nameAsked=true;setTimeout(()=>openProfile(true),250)}
-document.addEventListener('click',e=>{if(e.target.id==='help')W.showModal?.();const po=e.target.closest('[data-popen]');if(po){const id=po.dataset.popen;S.pOpen.has(id)?S.pOpen.delete(id):S.pOpen.add(id);renderDest()}
+document.addEventListener('click',e=>{if(e.target.id==="help")openW();const po=e.target.closest('[data-popen]');if(po){const id=po.dataset.popen;S.pOpen.has(id)?S.pOpen.delete(id):S.pOpen.add(id);renderDest()}
   if(e.target.id==='itinEd'){S.itinEdit=!S.itinEdit;renderItin()}
   if(e.target.id==='copyItin'){navigator.clipboard?.writeText(itinText()).then(()=>toast('Itinerary copied'),()=>toast('Copying is not available here'))}});
 try{new IntersectionObserver(es=>es.forEach(x=>$('#fab').classList.toggle('off',x.isIntersecting))).observe($('#next'))}catch{}
 document.addEventListener('change',e=>{const k=e.target.dataset?.mv;if(!k)return;const v=e.target.value;if(!v)return;if(tripLocked())return toast('This trip is locked. The planner can reopen it in Review.');const plan={...(trip().plan||{})};if(v==='auto')delete plan[k];else plan[k]=v==='x'?'x':+v;setTrip({plan});toast(v==='x'?'Taken off the schedule':v==='auto'?'Back on the schedule':'Moved')});
-try{if(!localStorage.getItem('fvp-welcome'))setTimeout(()=>W.showModal?.(),300)}catch{}
+try{if(!localStorage.getItem("fvp-welcome"))setTimeout(openW,300)}catch{}
 
 
 function renderTrips(){
   $('#trips').innerHTML=tripList().map(id=>{const t=S.trip[id]||{},wq=Object.values(S.raw.req).filter(q=>(q.trip||'main')===id&&q.status==='waiting').length,sub=[wq&&id!==S.tid?`${wq} request${wq>1?'s':''} waiting`:'',t.dest?.name,t.dates?`${fmt(t.dates.start)} – ${fmt(t.dates.end)}`:''].filter(Boolean).join(' · ')||'Planning';return`<button class="tripb" data-trip="${esc(id)}" aria-pressed="${id===S.tid}"><b>${esc(tripName(id))}</b><span>${esc(sub)}</span></button>`}).join('')+`<button class="tripb add edit" id="newTrip"><b>+ New trip</b><span>Start planning another</span></button>`}
 const PD=$('#profDlg'),TD=$('#tripDlg');
-function openProfile(first){const p=S.profiles[S.me]||{};$('#pTitle').textContent=first?'Welcome! Who are you?':'Your profile';$('#pHh').innerHTML='<option value="">Choose your household</option>'+CFG().hh.map(h=>`<option value="${esc(h.id)}">${esc(h.name)}${h.air?' ('+esc(h.air)+')':''}</option>`).join('');$('#pHh').value=p.hh||'';$('#pNick').value=p.nick||'';$('#pHome').value=p.home||'';$('#pAir').value=p.airport||'';$('#pSeat').value=p.seat||'';$('#pCabin').value=p.cabin||'';$('#pFood').value=p.food||'';S.pd=new Set(p.diet||[]);S.pa=new Set(p.airlines||[]);drawProfChips();PD.showModal?.()}
+function openProfile(first){const p=S.profiles[S.me]||{};$('#pTitle').textContent=first?'Welcome! Who are you?':'Your profile';$('#pHh').innerHTML='<option value="">Choose your household</option>'+CFG().hh.map(h=>`<option value="${esc(h.id)}">${esc(h.name)}${h.air?' ('+esc(h.air)+')':''}</option>`).join('');$('#pHh').value=p.hh||'';$('#pNick').value=p.nick||'';$('#pHome').value=p.home||'';$('#pAir').value=p.airport||'';$('#pSeat').value=p.seat||'';$('#pCabin').value=p.cabin||'';$('#pFood').value=p.food||'';S.pd=new Set(p.diet||[]);S.pa=new Set(p.airlines||[]);drawProfChips();
+  const taken=new Set(Object.entries(S.profiles).filter(([u])=>u!==S.me).map(([,q])=>String(q.nick||'').trim().toLowerCase()));S.who=[];Object.entries(CFG().fam).forEach(([h,ns])=>(Array.isArray(ns)?ns:[]).forEach(n=>{n=str(n,40);if(n&&!taken.has(n.toLowerCase())&&CFG().hh.some(x=>x.id===h))S.who.push({n,h})}));
+  $('#pWhoW').hidden=!S.who.length||!!p.nick;$('#pWho').innerHTML=S.who.map((w,i)=>`<button type="button" class="chip" data-pwho="${i}">${esc(w.n)}</button>`).join('');PD.showModal?.()}
 function drawProfChips(){$('#pDiet').innerHTML=DIETS.map(x=>`<button type="button" class="chip" data-pdiet="${esc(x)}" aria-pressed="${S.pd.has(x)}">${esc(x)}</button>`).join('');$('#pAirl').innerHTML=AIRLINES.map(x=>`<button type="button" class="chip" data-pair="${esc(x)}" aria-pressed="${S.pa.has(x)}">${esc(x)}</button>`).join('')}
 $('#pHh').addEventListener('change',e=>{const h=CFG().hh.find(x=>x.id===e.target.value);if(!h)return;if(!$('#pHome').value)$('#pHome').value=h.city||h.name;if(!$('#pAir').value&&h.air)$('#pAir').value=h.air});
 $('#profForm').addEventListener('submit',e=>{e.preventDefault();if(e.submitter?.value==='save'){put('profiles',S.me,{been:S.profiles[S.me]?.been||[],hh:$('#pHh').value,nick:str($('#pNick').value,40),home:str($('#pHome').value,80),airport:str($('#pAir').value,40).toUpperCase(),airlines:[...S.pa],seat:$('#pSeat').value,cabin:$('#pCabin').value,diet:[...S.pd],food:str($('#pFood').value,120),...(S.isOwner&&db?{owner:true}:{}),at:Date.now()});toast('Profile saved')}PD.close()});
@@ -796,6 +804,7 @@ $('#tripForm').addEventListener('submit',e=>{e.preventDefault();if(e.submitter?.
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.id==='profBtn'||'prof' in b.dataset)openProfile();
   else if(b.dataset.pdiet){const x=b.dataset.pdiet;if(S.pd.has(x))S.pd.delete(x);else{if(x==='No restrictions')S.pd.clear();else S.pd.delete('No restrictions');S.pd.add(x)}drawProfChips()}
+  else if(b.dataset.pwho){const w=S.who[+b.dataset.pwho];if(w){$('#pNick').value=w.n;$('#pHh').value=w.h;$('#pHome').value='';$('#pAir').value='';$('#pHh').dispatchEvent(new Event('change'));document.querySelectorAll('#pWho .chip').forEach(c=>c.setAttribute('aria-pressed',c===b))}}
   else if(b.dataset.pair){const x=b.dataset.pair;S.pa.has(x)?S.pa.delete(x):S.pa.add(x);drawProfChips()}
   else if(b.id==='newTrip'){if(!canWrite)return toast('You can view but not edit this plan.');$('#tName').value='';TD.showModal?.()}
   else if(b.dataset.trip&&b.dataset.trip!==S.tid)pickTrip(b.dataset.trip);
@@ -1007,7 +1016,7 @@ SPEC.stays=o=>{
   const t=trip();if(!t.dest)return;const h=o.h!==false,r=o.r!==false;
   const prompt=`Find 6 real places for a family to stay in ${t.dest.name}${t.dest.region?', '+t.dest.region:''}. Dates: ${datesText()}. Group: ${group()}. Budget: ${t.budget||'moderate'}.
 Include ${h&&r?'a mix of hotels or resorts and vacation rentals':h?'only hotels and resorts':'only vacation rentals'}. ${r?'For vacation rentals, name specific Airbnb or Vrbo listings if you can find them; otherwise name the best neighborhood for a rental and describe the kind of home to look for.':''}
-Prefer places with suites, connecting rooms or villas that fit two households, great pools and service, and a good location. ${STYLE[CFG().style]} Already on their list, do not repeat: ${Object.values(S.stays).map(p=>p.name).join('; ')||'none'}.
+Prefer places with suites, connecting rooms or villas that fit the households traveling, great pools and service, and a good location. ${STYLE[CFG().style]} Already on their list, do not repeat: ${Object.values(S.stays).map(p=>p.name).join('; ')||'none'}.
 Return only JSON: {"items":[{"name":"property or rental","kind":"hotel or rental","area":"neighborhood","price":"rough price per night in USD","why":"one or two sentences on why it suits this family","goodFor":"short phrase","url":"official https link, or empty string if unsure"}]}`;
   return{prompt,status:'#sStatus',search:true,col:'stays',max:8,key:['stays',t.dest.name,t.dest.region,h,r,t.budget,CFG().style],have:Object.values(S.stays).map(x=>x.name||x.label),add:items=>items.forEach(it=>{const n=str(it?.name,100);if(n)put('stays',newId(),{...Object.fromEntries(['google','ta'].filter(k=>typeof it[k]==='number'&&it[k]>0&&it[k]<=5).flatMap(k=>[[k,it[k]],[k+'N',Number.isFinite(it[k+'N'])?it[k+'N']:null]])),...(it.rvv==='watch'?{rvv:'watch',rvw:str(it.rvw,200)}:{}),name:n,kind:it.kind==='rental'?'rental':'hotel',area:str(it.area,100),price:str(it.price,60),why:str(it.why,400),goodFor:str(it.goodFor,100),url:safeUrl(str(it.url,500)),by:S.me,src:it._lib?2:1,asof:/^\d{4}-\d\d-\d\d$/.test(it.asof||'')?it.asof:today,at:stamp()})})}};
 SPEC.acts=o=>{
@@ -1111,16 +1120,16 @@ Return only JSON: {"items":[{"label":"short name","cat":"one of: flights, lodgin
 
 // ---------- planner settings (owner only) ----------
 const DEF_GUIDE={
-  places:'Suggest destinations that work for two households of adults flying from Los Angeles (LAX) and Seattle (SEA). Favor places with easy nonstop flights from both and great luxury resorts, and mix their favorite themes.',
-  stays:'This group of adults prefers resorts and high-end hotels with great pools, spas, service and amenities. Adults-only resorts are fine. Rooms should fit two households: suites, connecting rooms or resort villas.',
+  places:'Suggest destinations for six adults in three households: two in the Los Angeles area (flying from LAX) and one in Seattle (flying from SEA). Favor places with easy nonstop flights from both airports and great luxury resorts, and mix their favorite themes.',
+  stays:'This group of adults prefers resorts and high-end hotels with great pools, spas, service and amenities. Adults-only resorts are fine. Rooms should fit three couples: suites, connecting rooms or resort villas.',
   acts:'This group of adults is not big on the outdoors: at most one easy hike or nature outing per trip. Kid-friendliness does not matter. Favor high-end experiences (private tours, VIP or skip-the-line access, yacht charters, great shows with premium seats, wine and cocktail tastings, chef experiences, spa time) plus sightseeing, museums and water fun. Mix big outings with easy resort downtime.',
   eats:'This group likes casual breakfast and lunch ($ to $$) and fancier, more expensive dinners ($$$ to $$$$). Only suggest well-reviewed places: 4.5 stars or higher on Google and 4.0 or higher on Yelp, with plenty of reviews (100 or more). Give each rating with its review count.',
-  costs:'Estimate for two households traveling together and splitting shared costs.'};
+  costs:'Estimate for three households (six adults) traveling together and splitting shared costs.'};
 const DEF_PRICE={breakfast:['$','$$'],lunch:['$','$$'],dinner:['$$$','$$$$'],treats:[]};
 const DEF_HH=[{id:'h1',name:'Los Angeles',air:'LAX'},{id:'h2',name:'Seattle',air:'SEA'}];
-const OLD_GUIDE=['Mix big outings with easy downtime. Favor things kids and adults both enjoy.','Prefer places that fit two families together: suites, multi-bedroom condos or houses, pools and kitchens.','Suggest destinations that work for two households flying from Los Angeles (LAX) and Seattle (SEA). Favor places with easy nonstop flights from both, and mix their favorite themes.',"This group prefers resorts and high-end hotels with great pools, service and amenities. Rooms should fit two families: suites, connecting rooms or resort villas.",'This family is not big on the outdoors: at most one easy hike or nature outing per trip. Favor high-end experiences (private tours, VIP or skip-the-line access, boat charters, great shows, spa time) plus sightseeing, museums, theme parks, water fun and animals. Mix big outings with easy resort downtime.'];
+const OLD_GUIDE=['Suggest destinations that work for two households of adults flying from Los Angeles (LAX) and Seattle (SEA). Favor places with easy nonstop flights from both and great luxury resorts, and mix their favorite themes.','This group of adults prefers resorts and high-end hotels with great pools, spas, service and amenities. Adults-only resorts are fine. Rooms should fit two households: suites, connecting rooms or resort villas.','Estimate for two households traveling together and splitting shared costs.','Mix big outings with easy downtime. Favor things kids and adults both enjoy.','Prefer places that fit two families together: suites, multi-bedroom condos or houses, pools and kitchens.','Suggest destinations that work for two households flying from Los Angeles (LAX) and Seattle (SEA). Favor places with easy nonstop flights from both, and mix their favorite themes.',"This group prefers resorts and high-end hotels with great pools, service and amenities. Rooms should fit two families: suites, connecting rooms or resort villas.",'This family is not big on the outdoors: at most one easy hike or nature outing per trip. Favor high-end experiences (private tours, VIP or skip-the-line access, boat charters, great shows, spa time) plus sightseeing, museums, theme parks, water fun and animals. Mix big outings with easy resort downtime.'];
 const ownGuide=g=>Object.fromEntries(Object.entries(g||{}).filter(([k,v])=>v&&!OLD_GUIDE.includes(v.trim())&&v.trim()!==DEF_GUIDE[k]));
-function CFG(){const c=S.cfg.main||{};return{guide:{...DEF_GUIDE,...ownGuide(c.guide)},style:c.style||'lux',maxOut:c.maxOut??1,minG:c.minG??c.minRating??4.5,minY:c.minY??4,minN:c.minN??100,price:{...DEF_PRICE,...(c.price||{})},hh:Array.isArray(c.hh)&&c.hh.length?c.hh:DEF_HH}}
+function CFG(){const c=S.cfg.main||{};return{guide:{...DEF_GUIDE,...ownGuide(c.guide)},style:c.style||'lux',maxOut:c.maxOut??1,minG:c.minG??c.minRating??4.5,minY:c.minY??4,minN:c.minN??100,price:{...DEF_PRICE,...(c.price||{})},hh:Array.isArray(c.hh)&&c.hh.length?c.hh:DEF_HH,gift:str(c.gift,600),sign:str(c.sign,80),fam:c.fam&&typeof c.fam==='object'?c.fam:{}}}
 const hhOf=u=>{const h=S.profiles[u]?.hh;return CFG().hh.find(x=>x.id===h)||null};
 const guideFor=k=>str(CFG().guide[k]||'',1500);
 const withGuide=(k,p)=>{const g=guideFor(k);return g?`Planner's instructions (follow these first):\n${g}\n\n${p}`:p};
@@ -1171,12 +1180,13 @@ const CD=$('#cfgDlg');
 function openCfg(){if(!S.isOwner)return;const c=CFG();
   $('#cfgHhSum').textContent=c.hh.map(h=>h.name+(h.air?' ('+h.air+')':'')).join(', ');const sel=(q,v)=>{const el=$(q);v=String(v);if(![...el.options].some(o=>o.value===v))el.add(new Option(v,v));el.value=v};sel('#cfgStyle',c.style);sel('#cfgOut',c.maxOut);sel('#cfgMinG',c.minG);sel('#cfgMinY',c.minY);sel('#cfgMinN',c.minN);
   S.cp=JSON.parse(JSON.stringify(c.price));drawCfgPrice();
+  $('#cfgFam').innerHTML=c.hh.map(h=>`<label class="f">Names in ${esc(h.name)} (comma separated)<input type="text" data-famhh="${esc(h.id)}" maxlength="200" value="${esc((Array.isArray(c.fam[h.id])?c.fam[h.id]:[]).join(', '))}"></label>`).join('');$('#cfgGift').value=c.gift;$('#cfgSign').value=c.sign;
   $('#cfgGuide').innerHTML=Object.keys(DEF_GUIDE).map(k=>`<div class="gk"><h4>${esc({places:'Destinations',stays:'Places to stay',acts:'Activities',eats:'Restaurants',costs:'Cost estimates'}[k])}</h4><textarea id="g-${k}" rows="4" maxlength="1500">${esc(c.guide[k])}</textarea><div class="row"><button type="button" class="link" data-greset="${k}">Reset to default</button><button type="button" class="link" data-gprev="${k}">See the full prompt</button></div><pre id="gp-${k}" hidden></pre></div>`).join('');
   CD.showModal?.()}
 function drawCfgPrice(){$('#cfgPrice').innerHTML=['breakfast','lunch','dinner','treats'].map(m=>`<div class="mp"><b>${mealName(m)}</b>${['$','$$','$$$','$$$$'].map(p=>`<button type="button" class="chip" data-cprice="${m}|${p}" aria-pressed="${S.cp[m].includes(p)}">${p}</button>`).join('')}<span class="meta">${S.cp[m].length?'':'any price'}</span></div>`).join('')}
 $('#cfgForm').addEventListener('submit',e=>{e.preventDefault();if(e.submitter?.value!=='save'){CD.close();return}
   const guide={};Object.keys(DEF_GUIDE).forEach(k=>{const v=str($('#g-'+k).value,1500).trim();if(v&&v!==DEF_GUIDE[k])guide[k]=v});
-  put('cfg','main',{...(S.cfg.main||{}),hh:CFG().hh,style:$('#cfgStyle').value,maxOut:+$('#cfgOut').value,minG:+$('#cfgMinG').value||0,minY:+$('#cfgMinY').value||0,minN:+$('#cfgMinN').value||0,price:S.cp,guide,at:Date.now()});toast('Settings saved');CD.close()});
+  put('cfg','main',{...(S.cfg.main||{}),hh:CFG().hh,style:$('#cfgStyle').value,maxOut:+$('#cfgOut').value,minG:+$('#cfgMinG').value||0,minY:+$('#cfgMinY').value||0,minN:+$('#cfgMinN').value||0,price:S.cp,guide,gift:str($('#cfgGift').value,600),sign:str($('#cfgSign').value,80),fam:Object.fromEntries([...document.querySelectorAll('[data-famhh]')].map(i=>[i.dataset.famhh,i.value.split(',').map(x=>str(x,40)).filter(Boolean).slice(0,12)])),at:Date.now()});toast('Settings saved');CD.close()});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.id==='cfgBtn')openCfg();
   else if(b.dataset.cprice){const[m,p]=b.dataset.cprice.split('|'),a=S.cp[m];a.includes(p)?a.splice(a.indexOf(p),1):a.push(p);drawCfgPrice()}
@@ -1322,6 +1332,7 @@ function itinRows(d,N,t){const R=[],fl=flightsFor(),airs=[...new Set(fl.map(f=>f
   add('Dinner',d.meals.dinner);add('Evening',d.ev);
   if(last)R.push({tm:'Travel',name:airs.length?`Fly home to ${airs.join(', ')}`:'Travel home',kind:'travel'});
   return R}
+function renderGift(){const c=CFG(),g=document.getElementById('wGift');if(!g)return;g.hidden=!c.gift;document.getElementById('wGiftT').textContent=c.gift;document.getElementById('wGiftS').textContent=c.sign}
 function renderItin(){const el=$('#itin');if(!el)return;const t=trip(),I=buildItin(),ed=canWrite&&!tripLocked();
   const st=t.stay&&(S.stays[t.stay.id]||t.stay),g=going(),fl=flightsFor(),airs=[...new Set(fl.map(f=>f.air).filter(Boolean))];
   const gf=a=>`https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${a} to ${t.dest?.name||''}${t.dates?` on ${t.dates.start} through ${t.dates.end}`:''}`)}`;
@@ -1387,7 +1398,7 @@ function route(){const h=location.hash.slice(1),mh=h==='budget'||h==='money';S.v
 addEventListener('hashchange',()=>{route();if(!/^#(budget|money)$/.test(location.hash))scrollTo({top:0})});
 document.addEventListener('click',e=>{if(e.target.closest('[data-tomoney]'))$('#moneyBox').scrollIntoView({behavior:'smooth',block:'start'})});
 document.addEventListener('visibilitychange',()=>{const t=ymd(new Date());if(!document.hidden&&t!==today){today=t;render()}});
-function render(){renderItin();renderHH();renderSteps();renderBand();renderCal();renderWins();renderDest();renderStay();renderActs();renderFood();renderBudget();renderReview();renderBrowse();renderReqs();['places','stays','acts','eats'].forEach(libHint);resolveNames();setTimeout(processQueue,0)}
+function render(){renderGift();renderItin();renderHH();renderSteps();renderBand();renderCal();renderWins();renderDest();renderStay();renderActs();renderFood();renderBudget();renderReview();renderBrowse();renderReqs();['places','stays','acts','eats'].forEach(libHint);resolveNames();setTimeout(processQueue,0)}
 function applyRO(){document.body.classList.toggle('ro',!canWrite)}
 route();render();
 

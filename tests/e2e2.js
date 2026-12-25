@@ -11,7 +11,7 @@ const seed=require('fs').readFileSync('tests/seed.json','utf8');
 async function as(role,hash){const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push('console: '+m.text())});await p.addInitScript(mock(role));await p.addInitScript(()=>localStorage.setItem('fvp-welcome','1'));await p.goto('file://'+require('path').resolve('index.html')+hash);await p.waitForTimeout(900);return p}
 await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s},seed);
 const p=await as({id:'mom',owner:true,sample:true},'#destination');
-await p.click('text=Make this our destination');await p.waitForTimeout(600);
+await p.$$eval('[data-popen][aria-expanded=false]',l=>l.forEach(b=>b.click()));await p.waitForTimeout(200);await p.click('text=Make this our destination');await p.waitForTimeout(600);
 const run=async(v,btn,sel)=>{await p.evaluate(v=>location.hash=v,v);await p.waitForTimeout(500);await p.click('#'+btn);await p.waitForTimeout(1500);
   const n=await p.$$eval(sel+' article',l=>l.length);const st=await p.$eval(btn==='suggestStays'?'#sStatus':btn==='suggestActs'?'#aStatus':'#eStatus',e=>e.textContent).catch(()=>'');
   console.log(v,'cards',n,'|',st.slice(0,140));const first=await p.$$eval(sel+' article',l=>l.slice(0,3).map(a=>a.innerText.replace(/\n+/g,' / ').slice(0,260)));first.forEach(f=>console.log('  ',f));

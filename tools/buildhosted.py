@@ -96,6 +96,20 @@ var s=location.pathname.split('/').filter(Boolean);if(location.hostname.endsWith
 """
 
 
+REDIRECT = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family vacation planner</title><meta http-equiv="refresh" content="0;url=__URL__">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#efe3c8;font:18px/1.5 system-ui,sans-serif;color:#2c2620;text-align:center;padding:24px}a{color:#c23b6b;font-weight:700}</style>
+</head><body><p>Opening the family vacation planner&hellip;<br><a href="__URL__">Tap here if it doesn't open</a></p>
+<script>location.replace(document.querySelector('a').href)</script></body></html>
+"""
+
+
+def html_escape(v):
+    import html
+    return html.escape(v, quote=True)
+
+
 def main():
     cfg = load_config()
     owner = cfg['ownerEmail'].strip().lower()
@@ -126,7 +140,12 @@ def main():
     print(f'built {os.path.relpath(DIST, ROOT)}: index.html ({n_blob} photo refs rewritten), '
           f'{n_lib} lib docs, {n_libx} libx docs, {len(os.listdir(os.path.join(DIST, "pc")))} postcards')
     print(f'rules for owner {owner}; firebase project {project or "(none)"}')
-    if placeholder:
+    if placeholder and cfg.get('untilReadyUrl'):
+        # Not set up yet: send visitors (and the printed QR code) to the current planner instead.
+        shutil.copyfile(os.path.join(DIST, 'index.html'), os.path.join(DIST, 'app-preview.html'))
+        write(os.path.join(DIST, 'index.html'), REDIRECT.replace('__URL__', html_escape(cfg['untilReadyUrl'])))
+        print(f'note: config has placeholders, so index.html forwards to {cfg["untilReadyUrl"]} (full build at app-preview.html)')
+    elif placeholder:
         print('note: hosted/config.js still has FILL_ME placeholders; the site will show "Almost there" until they are filled in')
 
 

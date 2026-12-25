@@ -1,0 +1,23 @@
+// Gift welcome note + "tap your name". node tests/gift.js
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
+const seed=JSON.parse(fs.readFileSync('tests/seed.json','utf8'));
+seed.cfg={main:{hh:[{id:'h1',name:'Los Angeles',air:'LAX'},{id:'h2',name:'Palos Verdes Estates',air:'LAX'},{id:'h3',name:'Seattle',air:'SEA'}],gift:'Merry Christmas!\nOne place for all six of us to plan the next trip.',sign:'Love, A & B',fam:{h1:['Alex','Bea'],h2:['Cam','Dee'],h3:['Eli','Fay']}}};
+seed.profiles={own:{nick:'Alex',hh:'h1'}};
+const src=fs.readFileSync('tests/stress.js','utf8');const m=src.match(/const mock=\(role\)=>`([\s\S]*?)`;\n/);
+const mock=new Function('role','OWNC','OWNERC','return `'+m[1]+'`');
+(async()=>{const b=await chromium.launch();const errs=[];
+const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2});
+await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s},JSON.stringify(seed));
+const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));
+await p.addInitScript(mock({id:'kid',level:'interact',names:{own:'Alex',kid:'Someone'}},['avail','themes','pv','sv','act','av','profiles','ev','ok'],['libx','lib','cfg']));
+await p.goto('file://'+path.resolve('index.html'));await p.waitForTimeout(1500);
+console.log('gift shown:',await p.$eval('#wGift',e=>!e.hidden&&e.innerText));
+await p.screenshot({path:'tests/out/gift-welcome.png'});
+await p.click('#wGo');await p.waitForTimeout(900);
+console.log('name chips:',await p.$$eval('#pWho .chip',l=>l.map(x=>x.textContent)));
+await p.click('#pWho .chip:has-text("Eli")');await p.waitForTimeout(200);
+console.log('filled:',await p.evaluate(()=>[pNick.value,pHh.value,pHome.value,pAir.value].join(' | ')));
+await p.screenshot({path:'tests/out/gift-name.png'});
+await p.click('#profForm button[value=save]');await p.waitForTimeout(500);
+console.log('saved:',await p.evaluate(()=>JSON.stringify(JSON.parse(localStorage.mockdb).profiles.kid)));
+console.log('errs',errs);await b.close()})();
