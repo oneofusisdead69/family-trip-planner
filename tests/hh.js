@@ -8,7 +8,7 @@ const sample=ROLE.sample?Object.assign(async()=>({text:''}),{limits:async()=>({w
 self.claude={use:async n=>n==='db'?db:n==='user'?user:n==='sample'?sample:null}})()`;
 (async()=>{const b=await chromium.launch();const errs=[];const ctx=await b.newContext({viewport:{width:390,height:844}});
 async function as(role,hash){const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));await p.addInitScript(mock(role));await p.addInitScript(()=>localStorage.setItem('fvp-welcome','1'));await p.goto('file://'+require('path').resolve('index.html')+hash);await p.waitForTimeout(600);return p}
-await ctx.addInitScript(()=>{if(!localStorage.mockdb)localStorage.mockdb=JSON.stringify({profiles:{mom:{owner:true,nick:'Mom',hh:'h1'},kid:{nick:'Sam',hh:'h3'}},cfg:{main:{guide:{costs:'Mine'},minY:4,hh:[{air:'LAX',id:'h1',name:'Los Angeles'},{air:'LAX',id:'h2',name:'Palos Verdes Estates'},{air:'SEA',id:'h3',name:'Seattle'}]}}})});
+await ctx.addInitScript(()=>{if(!localStorage.mockdb)localStorage.mockdb=JSON.stringify({profiles:{mom:{owner:true,nick:'Mom',hh:'h1'},kid:{nick:'Sam',hh:'h3'}},cfg:{main:{guide:{costs:'Mine'},minY:4,hh:[{air:'LAX',id:'h1',name:'Los Angeles'},{air:'LAX',id:'h2',name:'South Bay'},{air:'SEA',id:'h3',name:'Seattle'}]}}})});
 const p=await as({id:'mom',owner:true,sample:true},'#dates');await p.waitForTimeout(900);
 await p.click('#hhBtn');await p.waitForTimeout(200);
 const cards=async()=>p.$$eval('#hhCards .hhc h3',l=>l.map(x=>x.textContent));
@@ -17,7 +17,7 @@ await p.click('#hhNew');await p.fill('#hhName','The Parkers');await p.fill('#hhC
 console.log('after add',await cards());
 await p.selectOption('[data-hhset="kid"]',{label:'The Parkers'});await p.waitForTimeout(300);
 console.log('parkers members',await p.$$eval('#hhCards .hhc',l=>l.filter(c=>c.querySelector('h3').textContent==='The Parkers').map(c=>c.querySelector('.mem').textContent)));
-await p.click('[data-hhedit]');await p.fill('#hhCity','Rancho Palos Verdes');await p.click('#hhSave');await p.waitForTimeout(300);
+await p.click('[data-hhedit]');await p.fill('#hhCity','Pasadena');await p.click('#hhSave');await p.waitForTimeout(300);
 const del=await p.$$('[data-hhdel]');await del[1].click();await p.waitForTimeout(100);console.log('confirm text',await del[1].textContent().catch(()=>''), await p.$$eval('[data-hhdel]',l=>l[1].textContent));
 await (await p.$$('[data-hhdel]'))[1].click();await p.waitForTimeout(300);
 console.log('after remove',await cards());

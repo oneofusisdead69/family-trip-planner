@@ -1,7 +1,7 @@
 // Gift welcome note + "tap your name". node tests/gift.js
 const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
 const seed=JSON.parse(fs.readFileSync('tests/seed.json','utf8'));
-seed.cfg={main:{hh:[{id:'h1',name:'Los Angeles',air:'LAX'},{id:'h2',name:'Palos Verdes Estates',air:'LAX'},{id:'h3',name:'Seattle',air:'SEA'}],gift:'Merry Christmas!\nOne place for all six of us to plan the next trip.',sign:'Love, A & B',fam:{h1:['Alex','Bea'],h2:['Cam','Dee'],h3:['Eli','Fay']}}};
+seed.cfg={main:{hh:[{id:'h1',name:'Los Angeles',air:'LAX'},{id:'h2',name:'South Bay',air:'LAX'},{id:'h3',name:'Seattle',air:'SEA'}],gift:'Merry Christmas!\nOne place for all six of us to plan the next trip.',sign:'Love, A & B',fam:{h1:['Alex','Bea'],h2:['Cam','Dee'],h3:['Eli','Fay']}}};
 seed.profiles={own:{nick:'Alex',hh:'h1'}};
 const src=fs.readFileSync('tests/stress.js','utf8');const m=src.match(/const mock=\(role\)=>`([\s\S]*?)`;\n/);
 const mock=new Function('role','OWNC','OWNERC','return `'+m[1]+'`');

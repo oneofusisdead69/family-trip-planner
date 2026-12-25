@@ -307,6 +307,53 @@ async function tapDay(p) {
     check('profiles() prefers the nickname', kidName === 'Sam', kidName);
 
     // 10. Signed in but not on the list
+
+    // 6b. Profiles persist between sessions: save on one device, sign in again by email link on a new one
+    store.meta.config.members.push('aunt@example.com');
+    store.cfg = store.cfg || {};
+    store.cfg.main = { ...(store.cfg.main || {}), fam: { h1: ['Aunt Bea'] } };
+    {
+      const c1 = await newContext(b, { uid: 'u-aunt', email: 'aunt@example.com', emailVerified: true });
+      const a = await newPage(c1, 'aunt-1');
+      await a.goto(BASE);
+      await gone(a);
+      await a.waitForTimeout(1200);
+      check('persist: new member is asked who they are', await a.$eval('#profDlg', d => d.open));
+      await a.click('#pWho .chip:has-text("Aunt Bea")');
+      await a.selectOption('#pSeat', 'Aisle');
+      await a.fill('#pFood', 'Tacos');
+      await a.click('#profForm button[value=save]');
+      await a.waitForTimeout(600);
+      const pr = (store.profiles || {})['u-aunt'] || {};
+      check('persist: profile saved to Firestore', pr.nick === 'Aunt Bea' && pr.seat === 'Aisle' && pr.food === 'Tacos', JSON.stringify(pr));
+      await c1.close();
+    }
+    {
+      const c2 = await newContext(b); // a new phone: nothing stored, not signed in
+      const a = await newPage(c2, 'aunt-2');
+      await a.goto(BASE);
+      await a.waitForSelector('#fvpGate input[type=email]', { timeout: 5000 });
+      await a.fill('#fvpGate input[type=email]', 'aunt@example.com');
+      await a.click('#fvpGate button[type=submit]');
+      await a.waitForSelector('text=Check your email', { timeout: 3000 });
+      const L = links[links.length - 1];
+      await a.goto(`${L.url}?apiKey=fake-key&oobCode=${L.code}&mode=signIn&lang=en`);
+      check('persist: signs in again on a new device', await gone(a));
+      await a.waitForTimeout(800);
+      if (await a.$eval('#welcome', d => d.open)) await a.click('#wGo');
+      await a.waitForTimeout(1000);
+      check('persist: not asked for their name again', !(await a.$eval('#profDlg', d => d.open)));
+      await a.click('#profBtn');
+      await a.waitForTimeout(300);
+      const f = await a.evaluate(() => ({ nick: pNick.value, hh: pHh.value, seat: pSeat.value, food: pFood.value }));
+      check('persist: profile restored after signing in again', f.nick === 'Aunt Bea' && f.hh === 'h1' && f.seat === 'Aisle' && f.food === 'Tacos', JSON.stringify(f));
+      await a.selectOption('#pSeat', 'Window');
+      await a.click('#profForm button[value=save]');
+      await a.waitForTimeout(500);
+      check('persist: edits on the new device are saved', store.profiles['u-aunt'].seat === 'Window');
+      await c2.close();
+    }
+
     const strangerCtx = await newContext(b, { uid: 'u-x', email: 'stranger@example.com', emailVerified: true });
     const s = await newPage(strangerCtx, 'stranger');
     await s.goto(BASE);
