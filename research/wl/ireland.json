@@ -1,0 +1,179 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "brother hubbard north": {
+   "google": 4.3,
+   "googleN": 4187,
+   "one": 181,
+   "wl": "Brother Hubbard (North)",
+   "addr": "153 Capel St, North City, Dublin, D01 V9V0, Ireland",
+   "status": "open"
+  },
+  "stage door café": {
+   "google": 4.7,
+   "googleN": 1851,
+   "one": 63,
+   "wl": "The Stage Door Cafe",
+   "addr": "Apartment 3, Apartment 3, 11 Essex St E, Temple Bar, Dublin ",
+   "status": "open"
+  },
+  "ard bia at nimmos": {
+   "google": 4.7,
+   "googleN": 1989,
+   "one": 34,
+   "wl": "Ard Bia at Nimmos",
+   "addr": "Spanish Arch, The Long Walk, Galway, H91 E9XA, Ireland",
+   "status": "open"
+  },
+  "the old mill restaurant": {
+   "google": 4.5,
+   "googleN": 6992,
+   "one": 209,
+   "wl": "Old Mill Restaurant",
+   "addr": "14, Temple Bar, Dublin, D02 V970, Ireland",
+   "status": "open"
+  },
+  "kai café + restaurant": {
+   "google": 4.6,
+   "googleN": 1555,
+   "one": 45,
+   "wl": "Kai Restaurant",
+   "addr": "22 Sea Rd, Galway, H91 DX47, Ireland",
+   "status": "open"
+  },
+  "the dough bros": {
+   "google": 4.7,
+   "googleN": 5995,
+   "one": 64,
+   "wl": "The Dough Bros",
+   "addr": "Cathedral Buildings, 1 Middle St, Galway, H91 ERD1, Ireland",
+   "status": "open"
+  },
+  "mcdonagh's": {
+   "google": 4.3,
+   "googleN": 5213,
+   "one": 210,
+   "wl": "McDonagh's",
+   "addr": "22 Quay St, Galway, H91 N902, Ireland",
+   "status": "open"
+  },
+  "moran's oyster cottage": {
+   "google": 4.8,
+   "googleN": 3257,
+   "one": 31,
+   "wl": "Moran's Oyster Cottage",
+   "addr": "The Weir House, Rahaneena, Kilcolgan, Co. Galway, Ireland",
+   "status": "open"
+  },
+  "restaurant patrick guilbaud": {
+   "google": 4.6,
+   "googleN": 710,
+   "one": 25,
+   "wl": "Restaurant Patrick Guilbaud",
+   "addr": "21 Merrion St Upper, Dublin 2, D02 KF79, Ireland",
+   "status": "open"
+  },
+  "variety jones": {
+   "google": 4.7,
+   "googleN": 626,
+   "one": 17,
+   "wl": "Variety Jones",
+   "addr": "79 Thomas St, The Liberties, Dublin, D08 F2RN, Ireland",
+   "status": "open"
+  },
+  "forest avenue": {
+   "google": 4.7,
+   "googleN": 364,
+   "one": 5,
+   "wl": "Forest Avenue Restaurant",
+   "addr": "8 Sussex Terrace, Sussex Rd, Dublin 4, D04 C7F4, Ireland",
+   "status": "open"
+  },
+  "sole seafood & grill": {
+   "google": 4.5,
+   "googleN": 2843,
+   "one": 94,
+   "wl": "SOLE Seafood & Grill - Seafood Restaurant Dublin",
+   "addr": "47 Drury St, Dublin 2, D02 K753, Ireland",
+   "status": "open"
+  },
+  "aniar": {
+   "google": 4.6,
+   "googleN": 452,
+   "one": 23,
+   "wl": "Aniar",
+   "addr": "53 Dominick St Lower, Galway, H91 XH52, Ireland",
+   "status": "open"
+  },
+  "cava bodega": {
+   "google": 4.6,
+   "googleN": 1700,
+   "one": 47,
+   "wl": "Cava Bodega",
+   "addr": "1 Middle St, Galway, H91 AF89, Ireland",
+   "status": "open"
+  },
+  "bread 41": {
+   "google": 4.5,
+   "googleN": 3797,
+   "one": 114,
+   "wl": "Bread 41",
+   "addr": "41 Pearse St, Dublin 2, D02 H308, Ireland",
+   "status": "open"
+  },
+  "murphy's ice cream": {
+   "google": 4.7,
+   "googleN": 3236,
+   "one": 33,
+   "wl": "Murphy's Ice Cream",
+   "addr": "27 Wicklow St, Dublin 2, D02 WN51, Ireland",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Teeling Whiskey Distillery",
+   "cuisine": "Visitor center",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Dublin",
+   "why": "Teeling Whiskey Distillery, the first whiskey distillery in Dublin for 125 years, opened its doors in 2015 and offers captivating tours.",
+   "diet": "",
+   "kids": false,
+   "url": "https://teelingdistillery.com/",
+   "google": 4.8,
+   "googleN": 4640,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 4640.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Handsome Burger",
+   "cuisine": "Hamburger",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Galway",
+   "why": "In Galway's trendy West-end, Handsome Burger stands out as a top burger joint, having been voted the Best Burger in 2019 by a public vote of 20,000 people.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 2482,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 2482.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

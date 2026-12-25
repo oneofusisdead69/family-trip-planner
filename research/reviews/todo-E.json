@@ -1,0 +1,354 @@
+[
+{
+"slug": "washington-dc",
+"name": "Unconventional Diner",
+"area": "Shaw",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 3600
+},
+{
+"slug": "washington-dc",
+"name": "Founding Farmers DC",
+"area": "Foggy Bottom",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 18700
+},
+{
+"slug": "washington-dc",
+"name": "I Egg You",
+"area": "Eastern Market, Capitol Hill",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 282
+},
+{
+"slug": "washington-dc",
+"name": "Cracked Eggery",
+"area": "Shaw",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 177
+},
+{
+"slug": "washington-dc",
+"name": "Tatte Bakery & Cafe",
+"area": "CityCenterDC",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 484
+},
+{
+"slug": "washington-dc",
+"name": "Federalist Pig",
+"area": "Adams Morgan",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 975
+},
+{
+"slug": "washington-dc",
+"name": "Stachowski's Market",
+"area": "Georgetown",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 662
+},
+{
+"slug": "washington-dc",
+"name": "Taqueria Habanero",
+"area": "Petworth / 14th St",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 1100
+},
+{
+"slug": "washington-dc",
+"name": "Tiki Taco",
+"area": "Dupont Circle",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 457
+},
+{
+"slug": "washington-dc",
+"name": "Le Diplomate",
+"area": "Logan Circle",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 5800
+},
+{
+"slug": "washington-dc",
+"name": "Old Ebbitt Grill",
+"area": "Downtown near the White House",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 11900
+},
+{
+"slug": "washington-dc",
+"name": "Rasika",
+"area": "Penn Quarter",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 4100
+},
+{
+"slug": "washington-dc",
+"name": "Joe's Seafood, Prime Steak & Stone Crab",
+"area": "Downtown near the White House",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 2200
+},
+{
+"slug": "washington-dc",
+"name": "ilili DC",
+"area": "The Wharf",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 764
+},
+{
+"slug": "washington-dc",
+"name": "Baked & Wired",
+"area": "Georgetown",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 5360
+},
+{
+"slug": "london",
+"name": "Where The Pancakes Are",
+"area": "Borough / Southwark",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 124
+},
+{
+"slug": "london",
+"name": "Granger & Co. Notting Hill",
+"area": "Notting Hill",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 218
+},
+{
+"slug": "london",
+"name": "Monmouth Coffee",
+"area": "Borough Market (Park St)",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 336
+},
+{
+"slug": "london",
+"name": "Golden Union Fish Bar",
+"area": "Soho",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 348
+},
+{
+"slug": "london",
+"name": "Mother Mash",
+"area": "Soho",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 625
+},
+{
+"slug": "london",
+"name": "Hawksmoor Seven Dials",
+"area": "Covent Garden",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 456
+},
+{
+"slug": "london",
+"name": "Rules",
+"area": "Covent Garden",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 291
+},
+{
+"slug": "london",
+"name": "Clos Maggiore",
+"area": "Covent Garden",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 163
+},
+{
+"slug": "london",
+"name": "Dinner by Heston Blumenthal",
+"area": "Knightsbridge (Mandarin Oriental)",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 324
+},
+{
+"slug": "london",
+"name": "Duck & Waffle",
+"area": "Bishopsgate, City of London",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 1018
+},
+{
+"slug": "london",
+"name": "Gelupo",
+"area": "Soho",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 227
+},
+{
+"slug": "london",
+"name": "Fortnum & Mason Diamond Jubilee Tea Salon",
+"area": "Piccadilly",
+"meal": "treats",
+"yelp": 4.2,
+"yelpN": 429
+},
+{
+"slug": "london",
+"name": "Candella Tea Room",
+"area": "Kensington",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 140
+},
+{
+"slug": "chicago",
+"name": "Bang Bang Pie & Biscuits",
+"area": "Logan Square",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 1392
+},
+{
+"slug": "chicago",
+"name": "Sweet Maple Cafe",
+"area": "Little Italy (Taylor St)",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 980
+},
+{
+"slug": "chicago",
+"name": "Batter & Berries",
+"area": "Lincoln Park (DePaul)",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 3900
+},
+{
+"slug": "chicago",
+"name": "Lou Malnati's Pizzeria (River North)",
+"area": "River North (Wells St)",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 8000
+},
+{
+"slug": "chicago",
+"name": "Al's Beef (River North)",
+"area": "River North (Ontario St)",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 516
+},
+{
+"slug": "chicago",
+"name": "Shaw's Crab House",
+"area": "River North (Hubbard St)",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 2800
+},
+{
+"slug": "chicago",
+"name": "RPM Steak",
+"area": "River North (Kinzie St)",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 1900
+},
+{
+"slug": "chicago",
+"name": "Margie's Candies",
+"area": "Bucktown (Western Ave)",
+"meal": "treats",
+"yelp": 4.0,
+"yelpN": 1300
+},
+{
+"slug": "vancouver-victoria",
+"name": "Jam Cafe on Beatty",
+"area": "Downtown Vancouver (Beatty St)",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 1600
+},
+{
+"slug": "vancouver-victoria",
+"name": "Medina Cafe",
+"area": "Downtown Vancouver (Richards St)",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 2800
+},
+{
+"slug": "vancouver-victoria",
+"name": "Fable Kitchen",
+"area": "Kitsilano, Vancouver",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 800
+},
+{
+"slug": "vancouver-victoria",
+"name": "Blue Fox Cafe",
+"area": "Downtown Victoria (Fort St)",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 920
+},
+{
+"slug": "vancouver-victoria",
+"name": "Kingyo",
+"area": "West End (Denman St), Vancouver",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 1252
+},
+{
+"slug": "vancouver-victoria",
+"name": "Blue Water Cafe",
+"area": "Yaletown, Vancouver",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 1216
+},
+{
+"slug": "vancouver-victoria",
+"name": "Miku",
+"area": "Coal Harbour waterfront, Vancouver",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 2600
+},
+{
+"slug": "vancouver-victoria",
+"name": "Le Crocodile",
+"area": "Downtown Vancouver (Smithe St)",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 500
+}
+]

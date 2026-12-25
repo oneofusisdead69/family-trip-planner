@@ -1,0 +1,704 @@
+{
+ "name": "Hawaii's Big Island",
+ "region": "Hawaii",
+ "theme": "island",
+ "asof": "2026-12-24",
+ "why": "Live volcanoes, night snorkeling with manta rays, black sand beaches with sea turtles, and stargazing make the Big Island a giant outdoor science lesson for kids. Best April-October for calm Kona seas; December-March adds whales but books up early.",
+ "bestFor": "adventurous families and science-curious kids",
+ "travel": "Fly into Kona (KOA) for the Kohala and Kona coasts, or Hilo (ITO) for the volcano side. Nonstop to KOA ~5h45 from LAX and ~6h from SEA (seasonal); otherwise connect via Honolulu (~7-8h). Kona to the volcano park is ~2h by car; plan a night or two in Hilo or Volcano.",
+ "stays": [
+  {
+   "name": "Hilton Waikoloa Village",
+   "kind": "hotel",
+   "area": "Waikoloa (Kohala Coast)",
+   "price": "$350-600/night",
+   "why": "62-acre mega-resort with a 175-foot waterslide, three pools, a swimmable lagoon, trams, and Dolphin Quest.",
+   "goodFor": "pools and kid energy",
+   "url": "https://www.hiltonwaikoloavillage.com"
+  },
+  {
+   "name": "Waikoloa Beach Marriott Resort & Spa",
+   "kind": "hotel",
+   "area": "Waikoloa (A-Bay)",
+   "price": "$400-600/night plus resort fee",
+   "why": "Mid-priced resort directly on Anaeho'omalu Bay, one of the calmest swimming beaches on the coast.",
+   "goodFor": "beachfront mid-range",
+   "url": ""
+  },
+  {
+   "name": "The Fairmont Orchid",
+   "kind": "hotel",
+   "area": "Mauna Lani (Kohala Coast)",
+   "price": "$500-900/night",
+   "why": "Upscale resort on sheltered Pauoa Bay with a kids' club and turtles often resting on the shore.",
+   "goodFor": "calm-bay luxury",
+   "url": "https://www.fairmont-orchid.com"
+  },
+  {
+   "name": "Mauna Kea Beach Hotel",
+   "kind": "hotel",
+   "area": "Kauna'oa Bay (Kohala Coast)",
+   "price": "$800-1,100/night",
+   "why": "Classic 1965 resort on one of Hawaii's best white sand crescents; manta rays visit the point at night.",
+   "goodFor": "beach and mantas",
+   "url": ""
+  },
+  {
+   "name": "Four Seasons Resort Hualalai",
+   "kind": "hotel",
+   "area": "Ka'upulehu (North Kona)",
+   "price": "$1,200-2,500/night",
+   "why": "Top-tier resort with a snorkel lagoon full of fish, multiple pools, and an excellent kids' program.",
+   "goodFor": "once-in-a-lifetime splurge",
+   "url": "https://www.fourseasons.com/hualalai/"
+  },
+  {
+   "name": "Outrigger Kona Resort & Spa",
+   "kind": "hotel",
+   "area": "Keauhou (Kona)",
+   "price": "$350-650/night",
+   "why": "Oceanfront Keauhou resort famous for manta rays you can watch from the lanai at night; waterslide pool.",
+   "goodFor": "manta viewing",
+   "url": "https://www.outrigger.com"
+  },
+  {
+   "name": "Courtyard King Kamehameha's Kona Beach Hotel",
+   "kind": "hotel",
+   "area": "Kailua-Kona",
+   "price": "$300-540/night",
+   "why": "Walkable to Ali'i Drive restaurants with a tiny calm beach and kayak rentals out front.",
+   "goodFor": "walkable Kona town",
+   "url": ""
+  },
+  {
+   "name": "Royal Kona Resort",
+   "kind": "hotel",
+   "area": "Kailua-Kona",
+   "price": "$220-350/night",
+   "why": "Budget-friendly oceanfront tower on Ali'i Drive with a saltwater lagoon and pool.",
+   "goodFor": "budget oceanfront",
+   "url": ""
+  },
+  {
+   "name": "Grand Naniloa Hotel Hilo, a DoubleTree by Hilton",
+   "kind": "hotel",
+   "area": "Hilo",
+   "price": "$180-300/night",
+   "why": "Bayfront Hilo base with a pool, mini-golf, and easy reach of waterfalls and the volcano.",
+   "goodFor": "Hilo side base",
+   "url": ""
+  },
+  {
+   "name": "Volcano House",
+   "kind": "hotel",
+   "area": "Hawaii Volcanoes National Park",
+   "price": "$250-400/night",
+   "why": "Historic lodge on the Kilauea caldera rim; step outside at night to look for eruption glow. Also has park cabins.",
+   "goodFor": "sleep at the volcano",
+   "url": ""
+  },
+  {
+   "name": "Kilauea Lodge",
+   "kind": "hotel",
+   "area": "Volcano Village",
+   "price": "$200-350/night",
+   "why": "Cozy 1937 lodge with fireplaces and a good restaurant, 5 minutes from the park entrance.",
+   "goodFor": "cool-mountain cozy",
+   "url": ""
+  },
+  {
+   "name": "Hali'i Kai at Waikoloa",
+   "kind": "rental",
+   "area": "Waikoloa Beach Resort",
+   "price": "$500-900/night plus $25/day resort fee",
+   "why": "Gated oceanfront condo community with 2-3 bedroom units that sleep up to 8, pools, and an on-site bar and grill.",
+   "goodFor": "two families oceanfront",
+   "url": ""
+  },
+  {
+   "name": "The Shores at Waikoloa Beach Resort",
+   "kind": "rental",
+   "area": "Waikoloa Beach Resort",
+   "price": "$350-600/night",
+   "why": "Spacious 2-3 bedroom golf-course condos with pools and a short walk to A-Bay and the shops.",
+   "goodFor": "spacious condos",
+   "url": ""
+  },
+  {
+   "name": "Fairway Villas Waikoloa",
+   "kind": "rental",
+   "area": "Waikoloa Beach Resort",
+   "price": "$300-500/night",
+   "why": "Townhome rentals with a family-friendly pool, near Queens' MarketPlace and the beach.",
+   "goodFor": "value at Waikoloa",
+   "url": ""
+  },
+  {
+   "name": "Kanaloa at Kona",
+   "kind": "rental",
+   "area": "Keauhou (Kona)",
+   "price": "$300-550/night",
+   "why": "Oceanfront condo complex with large 2-3 bedroom units, three pools, and tennis near Keauhou Bay.",
+   "goodFor": "Kona-side condo",
+   "url": ""
+  },
+  {
+   "name": "Kona Shores",
+   "kind": "rental",
+   "area": "Ali'i Drive, Kailua-Kona",
+   "price": "$200-350/night",
+   "why": "Older oceanfront condo complex on Ali'i Drive with a pool; walk to town and Kahalu'u-area snorkeling is close.",
+   "goodFor": "budget Kona condo",
+   "url": ""
+  },
+  {
+   "name": "Volcano Village cabins and homes",
+   "kind": "rental",
+   "area": "Volcano Village",
+   "price": "$150-350/night",
+   "why": "Rainforest cabins and homes with hot tubs, 5 minutes from the national park; good for a 1-2 night volcano stop.",
+   "goodFor": "volcano overnight",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Hawaii Volcanoes National Park",
+   "category": "outdoors",
+   "why": "Crater rim drives, steam vents, and lava fields; Kilauea has erupted in episodes since Dec 2024, so check NPS before going.",
+   "duration": "full day",
+   "cost": "$30/vehicle (7 days)",
+   "kids": true,
+   "url": "https://www.nps.gov/havo/"
+  },
+  {
+   "name": "Kilauea night glow viewing",
+   "category": "sights",
+   "why": "When Kilauea is active, the glow from Halema'uma'u is best after dark from Uekahuna or Kilauea Overlook.",
+   "duration": "1-2 hours",
+   "cost": "Included with park entry",
+   "kids": true,
+   "url": "https://www.nps.gov/havo/planyourvisit/eruption-viewing.htm"
+  },
+  {
+   "name": "Nahuku (Thurston Lava Tube)",
+   "category": "outdoors",
+   "why": "Short rainforest walk through a lit lava tube; a hit with young kids.",
+   "duration": "1 hour",
+   "cost": "Included with park entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Manta ray night snorkel",
+   "category": "water",
+   "why": "Float over a lit reef as giant mantas feed below; most boats take kids 7-8+, and non-swimmers hold a float board.",
+   "duration": "2-3 hours",
+   "cost": "~$120-180/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Kahalu'u Beach Park",
+   "category": "water",
+   "why": "Shallow, protected reef with turtles and lots of fish; the easiest snorkel for beginners on the Kona side.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Punalu'u Black Sand Beach",
+   "category": "animals",
+   "why": "Famous black sand beach where green sea turtles bask; keep your distance. On the way to the volcano.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pu'uhonua o Honaunau National Historical Park",
+   "category": "sights",
+   "why": "Restored place of refuge with carved ki'i statues; turtles and snorkeling at Two Step next door.",
+   "duration": "2 hours",
+   "cost": "$20/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/puho/"
+  },
+  {
+   "name": "Kealakekua Bay snorkel cruise",
+   "category": "water",
+   "why": "Catamaran to the Captain Cook Monument, a marine reserve with clear water and spinner dolphins nearby.",
+   "duration": "half day",
+   "cost": "~$120-170/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mauna Kea sunset and stargazing tour",
+   "category": "adventure",
+   "why": "Sunset above the clouds plus telescope stargazing; summit tours require ages 13-16+, weather dependent.",
+   "duration": "evening",
+   "cost": "~$250/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Akaka Falls State Park",
+   "category": "outdoors",
+   "why": "Paved loop through rainforest to a 442-foot waterfall; short and stroller-ish.",
+   "duration": "1 hour",
+   "cost": "$5/person plus $10 parking",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rainbow Falls",
+   "category": "outdoors",
+   "why": "Roadside Hilo waterfall that often shows a rainbow on sunny mornings.",
+   "duration": "30 min",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pana'ewa Rainforest Zoo & Gardens",
+   "category": "animals",
+   "why": "The only tropical rainforest zoo in the US, with a white Bengal tiger and a playground.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "'Imiloa Astronomy Center",
+   "category": "museums",
+   "why": "Planetarium and hands-on exhibits linking Hawaiian voyaging and Mauna Kea astronomy.",
+   "duration": "2 hours",
+   "cost": "~$20/adult, ~$12/child",
+   "kids": true,
+   "url": "https://imiloahawaii.org"
+  },
+  {
+   "name": "Hilo Farmers Market",
+   "category": "shopping",
+   "why": "Over 200 vendors on Wednesdays and Saturdays with tropical fruit, crafts, and snacks.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Dolphin Quest Hawaii",
+   "category": "animals",
+   "why": "Dolphin encounters in the Hilton Waikoloa lagoon; programs for kids as young as 5.",
+   "duration": "1 hour",
+   "cost": "~$250+/person",
+   "kids": true,
+   "url": "https://dolphinquest.com"
+  },
+  {
+   "name": "Greenwell Farms Kona coffee tour",
+   "category": "food",
+   "why": "Free walking tour of a family-run Kona coffee farm with tastings.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://greenwellfarms.com"
+  },
+  {
+   "name": "Legends of Hawaii Luau",
+   "category": "shows",
+   "why": "Oceanfront luau at Hilton Waikoloa Village with Polynesian dance and fire knife show.",
+   "duration": "evening",
+   "cost": "~$150+/adult, kids less",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pololu Valley Lookout and trail",
+   "category": "outdoors",
+   "why": "Dramatic North Kohala valley view; the steep trail to the black sand beach is for sure-footed kids.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Anaeho'omalu Bay (A-Bay)",
+   "category": "relax",
+   "why": "Gentle, protected bay with rentals and ancient fishponds; good for little swimmers.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hapuna Beach State Park",
+   "category": "water",
+   "why": "Long white sand beach with lifeguards; calm in summer, bigger surf in winter.",
+   "duration": "half day",
+   "cost": "$10 parking",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Glass-bottom boat from Kailua Pier",
+   "category": "water",
+   "why": "Short reef cruise for kids who want to see fish and turtles without snorkeling.",
+   "duration": "1 hour",
+   "cost": "~$50/adult, ~$30/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kahua Ranch ATV tour",
+   "category": "adventure",
+   "why": "Ride through upcountry Kohala ranch land with ocean views; age minimums apply.",
+   "duration": "half day",
+   "cost": "~$150/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Kohala zipline canopy tour",
+   "category": "adventure",
+   "why": "Treetop zipline and suspension bridges near Hawi; kids 8+ typically.",
+   "duration": "half day",
+   "cost": "~$200/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Whale-watching cruise",
+   "category": "animals",
+   "why": "Humpbacks visit roughly December through April; boats leave Kona and Kawaihae harbors.",
+   "duration": "2-3 hours",
+   "cost": "~$100-130/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Waipi'o Valley Lookout",
+   "category": "sights",
+   "why": "Sweeping view into the sacred valley; the steep road down is restricted.",
+   "duration": "30 min",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hawaii Tropical Bioreserve & Garden",
+   "category": "outdoors",
+   "why": "Lush Onomea Bay garden walk with waterfalls and parrots, north of Hilo.",
+   "duration": "2 hours",
+   "cost": "~$25/adult, kids less",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hulihe'e Palace",
+   "category": "museums",
+   "why": "Former royal vacation home on Ali'i Drive with Hawaiian artifacts.",
+   "duration": "1 hour",
+   "cost": "~$10/adult",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Queens' MarketPlace & Kings' Shops",
+   "category": "shopping",
+   "why": "Open-air Waikoloa shopping with free hula and food courts.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Stand-up paddle lesson in Kailua Bay",
+   "category": "sports",
+   "why": "Calm bay by the pier where kids can try SUP or kayak with turtles nearby.",
+   "duration": "1-2 hours",
+   "cost": "~$60-100/person",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Island Lava Java",
+   "cuisine": "Cafe and breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Kailua-Kona",
+   "why": "Oceanfront Ali'i Drive patio for Kona coffee, eggs Benedict, and sunset dinners too.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ken's House of Pancakes",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Hilo",
+   "why": "Hilo institution since 1971, open 24 hours with 11 kinds of pancakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hawaiian Style Cafe",
+   "cuisine": "Local diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Waimea and Hilo",
+   "why": "Huge plates and loco moco; good fuel before a Kohala or volcano day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pine Tree Cafe",
+   "cuisine": "Local plate food",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Kona (near airport)",
+   "why": "Local favorite for loco moco and breakfast plates on the way to Kohala.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Da Poke Shack",
+   "cuisine": "Poke",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kailua-Kona",
+   "why": "Grab-and-go poke often called the best on the island; picnic at the beach.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Umeke's",
+   "cuisine": "Poke bowls",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kailua-Kona",
+   "why": "Ultra-fresh local fish bowls in a casual, family-friendly setting.",
+   "diet": "Vegetarian bowls",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe 100",
+   "cuisine": "Plate lunch",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Hilo",
+   "why": "The home of loco moco, with 30-plus versions and big cheap portions.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Big Island Grill",
+   "cuisine": "Local comfort food",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kailua-Kona",
+   "why": "Loco moco, chicken katsu, and plate lunches locals line up for.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ippy's Hawaiian BBQ",
+   "cuisine": "Hawaiian BBQ",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kailua-Kona",
+   "why": "Family-friendly plate lunches with kalbi and garlic chicken.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe Pesto",
+   "cuisine": "Pizza and Pacific Rim",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kawaihae Harbor and Hilo",
+   "why": "Artisan pizzas and salads; Kawaihae location is handy on Kohala days.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ka'aloa's Super J's",
+   "cuisine": "Hawaiian food",
+   "meal": "lunch",
+   "price": "$",
+   "area": "South Kona",
+   "why": "Tiny roadside spot for laulau and lomi salmon; a family guide calls its loco moco excellent.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Huggo's",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kailua-Kona",
+   "why": "Family-owned oceanfront Kona fixture since 1969; pupus and small plates are the move.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Merriman's Waimea",
+   "cuisine": "Farm-to-table Hawaiian",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Waimea",
+   "why": "Peter Merriman's original, a pioneer of Hawaii regional cuisine.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lava Lava Beach Club",
+   "cuisine": "Beach bar and grill",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Anaeho'omalu Bay",
+   "why": "Toes-in-the-sand tables at A-Bay with live music at sunset.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kona Brewing Hawaii",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kailua-Kona",
+   "why": "Big brewpub with pizzas and pupus; easy for groups.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Roy's Waikoloa",
+   "cuisine": "Hawaii regional",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Kings' Shops, Waikoloa",
+   "why": "Roy Yamaguchi's flagship by the lake; a special-night pick.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Brown's Beach House",
+   "cuisine": "Island cuisine",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Fairmont Orchid",
+   "why": "Sunset dining on sandy Pauoa Bay.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Teshima's",
+   "cuisine": "Japanese and local",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Honalo (South Kona)",
+   "why": "Five-generation family restaurant famous for tempura combo plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hilo Bay Cafe",
+   "cuisine": "Contemporary",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Hilo",
+   "why": "Hilo's standout dinner spot with bay views and sushi.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Moon & Turtle",
+   "cuisine": "Contemporary Pacific",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Hilo",
+   "why": "Small, creative Hilo spot praised for fresh fish and pasta.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kilauea Lodge Restaurant",
+   "cuisine": "German-leaning American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Volcano Village",
+   "why": "Fireplace dining in a 1937 lodge after a cool day at the volcano.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Two Ladies Kitchen",
+   "cuisine": "Mochi",
+   "meal": "treats",
+   "price": "$",
+   "area": "Hilo",
+   "why": "Famous strawberry mochi; cash only and worth the line.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Scandinavian Shave Ice",
+   "cuisine": "Shave ice",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kailua-Kona",
+   "why": "Iconic Big Island shave ice with dozens of flavors.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Anuenue Ice Cream & Shave Ice",
+   "cuisine": "Shave ice",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kawaihae",
+   "why": "Lilikoi shave ice stop after Hapuna or Mauna Kea Beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Punalu'u Bake Shop",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Na'alehu (Ka'u)",
+   "why": "Southernmost bakery in the US, famous for sweet bread; perfect volcano-drive stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Private early-access Teotihuacan tour",
+   "category": "sights",
+   "why": "Arrive at opening with a private archaeologist-guide and driver to climb the Pyramid of the Sun before the tour buses.",
+   "duration": "6-8 hours",
+   "cost": "~$400-800 per group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private hot-air balloon over Teotihuacan",
+   "category": "adventure",
+   "why": "Sunrise flight over the pyramids in a private basket, with breakfast after landing.",
+   "duration": "4-5 hours incl. transfer",
+   "cost": "~$300-600/person private basket",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Helicopter flight over Mexico City and the pyramids",
+   "category": "adventure",
+   "why": "A private one-hour flight over the megacity and Teotihuacan.",
+   "duration": "1-2 hours",
+   "cost": "~$3,000 per traveler",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Casa Azul (Frida Kahlo Museum) private early access",
+   "category": "museums",
+   "why": "Before-hours private entry to Frida's house, then a private trajinera in Xochimilco (Scott Dunn-style itinerary).",
+   "duration": "half day",
+   "cost": "~$500-1,000 per group via luxury operator",
+   "kids": true,
+   "url": "https://www.museofridakahlo.org.mx",
+   "lux": true
+  },
+  {
+   "name": "Private trajinera in Xochimilco with mariachi and mezcal",
+   "category": "water",
+   "why": "Your own decorated boat with food, drinks and a hired mariachi band on the canals.",
+   "duration": "3 hours",
+   "cost": "~$300-700 per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private mezcal tasting",
+   "category": "food",
+   "why": "Sommelier-led tasting of small-batch mezcals in a Colonia Juárez tasting room, or the Four Seasons' mezcal experience.",
+   "duration": "1.5-2 hours",
+   "cost": "~$80-200/person",
+   "kids": false,
+   "url": "https://www.fourseasons.com/mexico/experiences",
+   "lux": true
+  },
+  {
+   "name": "Private Mexican cooking class with a chef",
+   "category": "food",
+   "why": "Market visit, tortillas, salsas and moles with a professional chef, ending in a rooftop meal.",
+   "duration": "4 hours",
+   "cost": "~$150-300/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private art and architecture tour",
+   "category": "museums",
+   "why": "Four Seasons-arranged guide through Barragán, modernist and contemporary galleries; book Casa Luis Barragán well ahead.",
+   "duration": "4 hours",
+   "cost": "~$300-600 per group",
+   "kids": false,
+   "url": "https://www.fourseasons.com/mexico/experiences",
+   "lux": true
+  },
+  {
+   "name": "Lucha libre VIP ringside at Arena México",
+   "category": "shows",
+   "why": "Ringside seats, guide, drinks and masks for the loud, theatrical Friday-night wrestling.",
+   "duration": "3-4 hours",
+   "cost": "~$100-180/person VIP",
+   "kids": true,
+   "url": "https://cmll.com",
+   "lux": true
+  },
+  {
+   "name": "Museo Nacional de Antropología with private guide",
+   "category": "museums",
+   "why": "One of the world's great museums (Aztec Sun Stone, Maya halls); a private guide makes it digestible.",
+   "duration": "3 hours",
+   "cost": "~$5 entry; guide ~$150-300",
+   "kids": true,
+   "url": "https://www.mna.inah.gob.mx",
+   "lux": true
+  },
+  {
+   "name": "Roma-Condesa cocktail bar crawl",
+   "category": "food",
+   "why": "Mexico City has World's 50 Best bars (Handshake Speakeasy, Licorería Limantour); book a guide or reservations.",
+   "duration": "3-4 hours",
+   "cost": "~$100-200/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Four Seasons Spa day",
+   "category": "relax",
+   "why": "Treatments with Mexican botanicals, then the pool and courtyard.",
+   "duration": "3 hours",
+   "cost": "~$200-400/person",
+   "kids": false,
+   "url": "https://www.fourseasons.com/mexico/",
+   "lux": true
+  },
+  {
+   "name": "Ballet Folklórico de México at Palacio de Bellas Artes",
+   "category": "shows",
+   "why": "Spectacular folk dance in the Art Nouveau palace with its Tiffany glass curtain; book front orchestra seats.",
+   "duration": "2 hours",
+   "cost": "~$50-90 premium seats",
+   "kids": true,
+   "url": "https://www.balletfolkloricodemexico.com.mx/",
+   "lux": false
+  },
+  {
+   "name": "Chapultepec Castle",
+   "category": "sights",
+   "why": "Hilltop castle with imperial rooms and murals above Chapultepec Park.",
+   "duration": "2-3 hours",
+   "cost": "~$5/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Zócalo, Templo Mayor and Palacio Nacional murals",
+   "category": "sights",
+   "why": "The Aztec temple ruins and Diego Rivera's murals at the heart of the city.",
+   "duration": "3-4 hours",
+   "cost": "~$5",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Museo Soumaya and Museo Jumex",
+   "category": "museums",
+   "why": "Rodin and Old Masters in the shimmering Soumaya; contemporary art next door at Jumex.",
+   "duration": "2-3 hours",
+   "cost": "Soumaya free; Jumex ~$5",
+   "kids": true,
+   "url": "https://www.museosoumaya.org/",
+   "lux": false
+  },
+  {
+   "name": "Coyoacán plaza and market",
+   "category": "sights",
+   "why": "Colonial plazas, churros and crafts after Casa Azul.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private taco and street food tour",
+   "category": "food",
+   "why": "Guide-led tasting of al pastor, suadero and market stalls, including Michelin-recognized taquerias.",
+   "duration": "3-4 hours",
+   "cost": "~$150-250/person private",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Polanco shopping on Presidente Masaryk",
+   "category": "shopping",
+   "why": "Luxury boutiques, Mexican designers and galleries around Polanco.",
+   "duration": "2-3 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Bazar Sábado in San Ángel",
+   "category": "shopping",
+   "why": "Saturday art and crafts market in a colonial mansion with a leafy plaza of painters.",
+   "duration": "2-3 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Liga MX match in a premium box",
+   "category": "sports",
+   "why": "Club América or Pumas with hospitality seats for the full stadium atmosphere.",
+   "duration": "3 hours",
+   "cost": "~$100-300/person premium",
+   "kids": true,
+   "url": "https://www.ligamx.net",
+   "lux": false
+  },
+  {
+   "name": "Basilica of Our Lady of Guadalupe",
+   "category": "sights",
+   "why": "Mexico's most important pilgrimage site, old and new basilicas.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Muévete en Bici Sunday ride on Reforma",
+   "category": "outdoors",
+   "why": "Reforma closes to cars on Sunday mornings; an easy guided bike ride past the monuments.",
+   "duration": "2 hours",
+   "cost": "Free-$5; guided ~$50",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

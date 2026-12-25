@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Ski Deer Valley",
+   "category": "sports",
+   "why": "Skiers-only, famously groomed resort with ski valets and new East Village terrain.",
+   "duration": "full day",
+   "cost": "~$259-349/adult",
+   "kids": true,
+   "url": "https://www.deervalley.com",
+   "lux": false
+  },
+  {
+   "name": "Ski Park City Mountain",
+   "category": "sports",
+   "why": "America's largest ski resort (Park City and Canyons bases), on the Epic Pass.",
+   "duration": "full day",
+   "cost": "Up to ~$369/adult peak day",
+   "kids": true,
+   "url": "https://www.parkcitymountain.com",
+   "lux": false
+  },
+  {
+   "name": "Deer Valley private ski guide",
+   "category": "sports",
+   "why": "All-day private instructor/guide for up to 6 with lift-line priority; the luxury way to ski Deer Valley.",
+   "duration": "full day",
+   "cost": "~$1,000-1,500/day",
+   "kids": true,
+   "url": "https://www.deervalley.com/plan-your-trip/ski-school",
+   "lux": true
+  },
+  {
+   "name": "Park City Mountain private lesson",
+   "category": "sports",
+   "why": "Private instructor for your group at Park City or Canyons, with priority lift access.",
+   "duration": "half or full day",
+   "cost": "~$800-1,300/day",
+   "kids": true,
+   "url": "https://www.parkcitymountain.com",
+   "lux": true
+  },
+  {
+   "name": "Utah Olympic Park bobsled and private athlete experience",
+   "category": "adventure",
+   "why": "Ride the 2002 Olympic bobsled track or book a private package with an Olympic athlete and behind-the-scenes access.",
+   "duration": "2-3 hours",
+   "cost": "~$200+/person; private packages by quote",
+   "kids": false,
+   "url": "https://utaholympiclegacy.org",
+   "lux": true
+  },
+  {
+   "name": "Alf Engen Ski Museum",
+   "category": "museums",
+   "why": "Free interactive ski-history museum at the Olympic Park.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://utaholympiclegacy.org",
+   "lux": false
+  },
+  {
+   "name": "Park City Powder Cats snowcat skiing",
+   "category": "adventure",
+   "why": "Guided snowcat day in untracked Uinta powder for strong skiers; private cat available.",
+   "duration": "full day",
+   "cost": "~$700+/person; private cat by quote",
+   "kids": false,
+   "url": "https://www.pccats.com",
+   "lux": true
+  },
+  {
+   "name": "Heli-skiing from Park City",
+   "category": "adventure",
+   "why": "Guided heli-ski day in the Wasatch backcountry for advanced skiers, arranged via Powderbird, Blue Sky or hotel concierges.",
+   "duration": "full day",
+   "cost": "~$1,500+/person; private from ~$12,000",
+   "kids": false,
+   "url": "https://www.powderbird.com",
+   "lux": true
+  },
+  {
+   "name": "Viking Yurt sleigh dinner",
+   "category": "food",
+   "why": "Sleigh or heated cab up the mountain to a six-course dinner in a yurt at 8,000 feet.",
+   "duration": "4 hours",
+   "cost": "~$200+/person",
+   "kids": false,
+   "url": "https://www.thevikingyurt.com",
+   "lux": true
+  },
+  {
+   "name": "Snowed Inn horse-drawn sleigh ride and dinner",
+   "category": "outdoors",
+   "why": "Horse-drawn sleigh ride from the Payday lift to a western dinner; the one easy outdoor outing.",
+   "duration": "2-3 hours",
+   "cost": "~$100/adult",
+   "kids": true,
+   "url": "https://www.snowedinnsleighcompany.com",
+   "lux": false
+  },
+  {
+   "name": "Rancho Luna Lobos dog sledding",
+   "category": "animals",
+   "why": "Mush your own husky team through the snow; private sleds available.",
+   "duration": "2-3 hours",
+   "cost": "~$150-250/person",
+   "kids": true,
+   "url": "https://www.rancholunalobos.com",
+   "lux": true
+  },
+  {
+   "name": "Montage Deer Valley spa day",
+   "category": "relax",
+   "why": "35,000 sq ft spa with pools and treatments; an indulgent afternoon after skiing.",
+   "duration": "half day",
+   "cost": "~$250-500/treatment",
+   "kids": false,
+   "url": "https://www.montage.com/deervalley/spa/",
+   "lux": true
+  },
+  {
+   "name": "Stein Eriksen Spa",
+   "category": "relax",
+   "why": "Five-star spa with heated outdoor pool and hot tubs at Silver Lake.",
+   "duration": "half day",
+   "cost": "~$250-500/treatment",
+   "kids": false,
+   "url": "https://www.steinlodge.com/spa/",
+   "lux": true
+  },
+  {
+   "name": "High West Distillery tour and tasting",
+   "category": "food",
+   "why": "Guided tour and whiskey tasting at Park City's ski-in Old Town distillery.",
+   "duration": "1.5 hours",
+   "cost": "~$40-100/person",
+   "kids": false,
+   "url": "https://www.highwest.com",
+   "lux": true
+  },
+  {
+   "name": "Deer Valley apres circuit",
+   "category": "food",
+   "why": "Fireside cocktails, champagne and live music slopeside at Montage, Stein Eriksen and Goldener Hirsch.",
+   "duration": "2 hours",
+   "cost": "~$50-150/person",
+   "kids": false,
+   "url": "https://www.deervalley.com",
+   "lux": false
+  },
+  {
+   "name": "Guided snowmobile tour",
+   "category": "adventure",
+   "why": "Private guided snowmobile tour to mountain viewpoints.",
+   "duration": "2-3 hours",
+   "cost": "~$200-400/machine",
+   "kids": true,
+   "url": "https://www.visitparkcity.com/things-to-do/winter-activities/",
+   "lux": true
+  },
+  {
+   "name": "Park City Mountain Alpine Coaster",
+   "category": "adventure",
+   "why": "Year-round mountain coaster through the trees.",
+   "duration": "1 hour",
+   "cost": "~$30/ride",
+   "kids": true,
+   "url": "https://www.parkcitymountain.com",
+   "lux": false
+  },
+  {
+   "name": "Historic Main Street galleries and nightlife",
+   "category": "shopping",
+   "why": "Galleries, boutiques and lively bars along the 1880s mining-town Main Street.",
+   "duration": "evening",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.visitparkcity.com",
+   "lux": false
+  },
+  {
+   "name": "Park City Museum",
+   "category": "museums",
+   "why": "Mining history in the old City Hall, including the territorial jail.",
+   "duration": "1-2 hours",
+   "cost": "~$15/adult",
+   "kids": true,
+   "url": "https://parkcityhistory.org",
+   "lux": false
+  },
+  {
+   "name": "Ice Castles (Midway)",
+   "category": "sights",
+   "why": "Glowing walk-through ice castle, best on an evening slot.",
+   "duration": "2 hours",
+   "cost": "~$25/adult",
+   "kids": true,
+   "url": "https://icecastles.com/utah",
+   "lux": false
+  },
+  {
+   "name": "Homestead Crater soak",
+   "category": "relax",
+   "why": "Swim in a 95-degree geothermal pool inside a limestone dome 30 minutes away.",
+   "duration": "1 hour",
+   "cost": "~$20-30/person",
+   "kids": true,
+   "url": "https://www.homesteadresort.com/things-to-do/homestead-crater/",
+   "lux": false
+  },
+  {
+   "name": "Egyptian Theatre",
+   "category": "shows",
+   "why": "Historic Main Street theater with concerts and comedy.",
+   "duration": "2 hours",
+   "cost": "Varies",
+   "kids": true,
+   "url": "https://egyptiantheatrecompany.org",
+   "lux": false
+  },
+  {
+   "name": "Sundance Mountain Resort day trip",
+   "category": "sights",
+   "why": "Robert Redford's small resort 45 minutes away: art studio, Tree Room and quiet skiing.",
+   "duration": "half day",
+   "cost": "Varies",
+   "kids": true,
+   "url": "https://www.sundanceresort.com",
+   "lux": false
+  }
+ ]
+}

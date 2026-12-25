@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Private luxury sunrise tour to Moraine Lake and Lake Louise",
+   "category": "sights",
+   "why": "Mercedes Sprinter pickup, private driver-guide, blankets and hot drinks for dawn at Moraine Lake (road closed to private cars since 2023).",
+   "duration": "5 hours",
+   "cost": "~$1,200-1,650 per private vehicle",
+   "kids": true,
+   "url": "https://www.travelalberta.com/",
+   "lux": true
+  },
+  {
+   "name": "Helicopter flight over the Rockies",
+   "category": "adventure",
+   "why": "Canmore departures over the Three Sisters, Mt. Assiniboine or the Continental Divide; private flights available.",
+   "duration": "25-45 min",
+   "cost": "~CA$359-599/person; private extra",
+   "kids": true,
+   "url": "https://www.banffadventures.com/",
+   "lux": true
+  },
+  {
+   "name": "Heli-landing at Marvel Pass",
+   "category": "adventure",
+   "why": "Helicopter flight with a mountaintop landing near Mt. Assiniboine.",
+   "duration": "1.5 hours",
+   "cost": "~CA$1,998/person (2-person minimum)",
+   "kids": false,
+   "url": "https://www.banffadventures.com/",
+   "lux": true
+  },
+  {
+   "name": "Private Icefields Parkway and Columbia Icefield day",
+   "category": "sights",
+   "why": "Private driver along one of the world's great drives past Peyto Lake to the Ice Explorer glacier ride and Skywalk.",
+   "duration": "10 hours",
+   "cost": "~CA$1,200-2,000 per vehicle + ~CA$100/person icefield",
+   "kids": true,
+   "url": "https://www.banffjaspercollection.com/attractions/columbia-icefield/",
+   "lux": true
+  },
+  {
+   "name": "Willow Stream Spa at Fairmont Banff Springs",
+   "category": "relax",
+   "why": "European-style mineral pools, waterfall whirlpools and treatments in the castle.",
+   "duration": "half day",
+   "cost": "~CA$250-500/person",
+   "kids": false,
+   "url": "https://www.fairmont.com/banff-springs/",
+   "lux": true
+  },
+  {
+   "name": "Lake Louise horse-drawn sleigh ride (winter)",
+   "category": "adventure",
+   "why": "Blanket-wrapped sleigh ride along the frozen lake below Victoria Glacier.",
+   "duration": "45 min",
+   "cost": "~CA$60-80/person",
+   "kids": true,
+   "url": "https://www.fairmont.com/lake-louise/",
+   "lux": false
+  },
+  {
+   "name": "Dog sledding in Kananaskis or Lake Louise (winter)",
+   "category": "animals",
+   "why": "Mush a team through the backcountry with a guide.",
+   "duration": "2-3 hours",
+   "cost": "~CA$250-400/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private ski instructor at Lake Louise or Sunshine (winter)",
+   "category": "sports",
+   "why": "Skip lift lines and get guided to the best runs at two of Canada's top ski resorts.",
+   "duration": "full day",
+   "cost": "~CA$800-1,000/day private + lift tickets",
+   "kids": true,
+   "url": "https://www.skilouise.com/",
+   "lux": true
+  },
+  {
+   "name": "Golf at Fairmont Banff Springs (summer)",
+   "category": "sports",
+   "why": "Stanley Thompson's classic mountain course along the Bow River.",
+   "duration": "4-5 hours",
+   "cost": "~CA$250-300/round",
+   "kids": false,
+   "url": "https://www.fairmont.com/banff-springs/",
+   "lux": true
+  },
+  {
+   "name": "Afternoon tea at Fairmont Chateau Lake Louise",
+   "category": "food",
+   "why": "Tea service in the Lakeview Lounge facing the glacier and lake.",
+   "duration": "1.5 hours",
+   "cost": "~CA$80-100/person",
+   "kids": true,
+   "url": "https://www.fairmont.com/lake-louise/",
+   "lux": true
+  },
+  {
+   "name": "Lake Louise canoe",
+   "category": "water",
+   "why": "Paddle the turquoise lake from the Fairmont boathouse (summer).",
+   "duration": "1 hour",
+   "cost": "~CA$165+/hour",
+   "kids": true,
+   "url": "https://www.fairmont.com/lake-louise/",
+   "lux": false
+  },
+  {
+   "name": "Banff Gondola and Sky Bistro",
+   "category": "sights",
+   "why": "Eight-minute ride up Sulphur Mountain to boardwalks and dinner with a 360-degree view.",
+   "duration": "2-3 hours",
+   "cost": "~CA$70-90/person + dining",
+   "kids": true,
+   "url": "https://www.banffjaspercollection.com/attractions/banff-gondola/",
+   "lux": false
+  },
+  {
+   "name": "Lake Minnewanka Cruise",
+   "category": "water",
+   "why": "Narrated cruise to Devil's Gap on Banff's largest lake (summer).",
+   "duration": "1 hour",
+   "cost": "~CA$70/adult",
+   "kids": true,
+   "url": "https://www.banffjaspercollection.com/attractions/lake-minnewanka-cruise/",
+   "lux": false
+  },
+  {
+   "name": "Lake Louise Summer Gondola",
+   "category": "animals",
+   "why": "Chairlift over grizzly habitat with frequent bear sightings and a wildlife interpretive centre.",
+   "duration": "2 hours",
+   "cost": "~CA$60/adult",
+   "kids": true,
+   "url": "https://www.skilouise.com/",
+   "lux": false
+  },
+  {
+   "name": "Kananaskis Nordic Spa",
+   "category": "relax",
+   "why": "Outdoor hot-cold pools, saunas and a sauna house in the mountains.",
+   "duration": "3-4 hours",
+   "cost": "~CA$120/person",
+   "kids": false,
+   "url": "https://www.kananaskisnordicspa.com/",
+   "lux": false
+  },
+  {
+   "name": "Banff Upper Hot Springs",
+   "category": "relax",
+   "why": "Historic hot pool with mountain views; go after dark.",
+   "duration": "1.5 hours",
+   "cost": "~CA$20/adult",
+   "kids": true,
+   "url": "https://www.hotsprings.ca/",
+   "lux": false
+  },
+  {
+   "name": "Park Distillery tasting",
+   "category": "food",
+   "why": "Banff's grain-to-glass distillery: gin, vodka and whisky tasting on Banff Avenue.",
+   "duration": "1 hour",
+   "cost": "~CA$20-40/person",
+   "kids": false,
+   "url": "https://www.parkdistillery.com/",
+   "lux": false
+  },
+  {
+   "name": "Banff Trail Riders steak cookout ride",
+   "category": "adventure",
+   "why": "Horseback or wagon ride to a riverside cowboy cookout.",
+   "duration": "3-4 hours",
+   "cost": "~CA$150-250/person",
+   "kids": true,
+   "url": "https://www.horseback.com/",
+   "lux": false
+  },
+  {
+   "name": "Whyte Museum of the Canadian Rockies",
+   "category": "museums",
+   "why": "Art and mountain history in the heart of Banff.",
+   "duration": "1.5 hours",
+   "cost": "~CA$15/adult",
+   "kids": true,
+   "url": "https://www.whyte.org/",
+   "lux": false
+  },
+  {
+   "name": "Cave and Basin National Historic Site",
+   "category": "museums",
+   "why": "Birthplace of Canada's national parks, with a thermal cave.",
+   "duration": "1.5 hours",
+   "cost": "~CA$9/adult",
+   "kids": true,
+   "url": "https://parks.canada.ca/lhn-nhs/ab/caveandbasin",
+   "lux": false
+  },
+  {
+   "name": "Vermilion Lakes Drive at sunset",
+   "category": "sights",
+   "why": "Mount Rundle reflections minutes from town.",
+   "duration": "1 hour",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Banff Avenue shopping and galleries",
+   "category": "shopping",
+   "why": "Outfitters, Canadian art galleries and boutiques.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Johnston Canyon catwalks",
+   "category": "outdoors",
+   "why": "The one easy nature walk: canyon catwalks to waterfalls (a guided ice walk in winter).",
+   "duration": "2 hours",
+   "cost": "Free with park pass; guided ice walk ~CA$100",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

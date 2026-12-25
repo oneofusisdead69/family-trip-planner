@@ -1,0 +1,659 @@
+{
+ "name": "Washington, D.C.",
+ "region": "District of Columbia",
+ "theme": "culture",
+ "asof": "2026-12-24",
+ "why": "Most of the Smithsonian museums, monuments and the National Zoo are free, so families can see a lot without big ticket costs. Best in spring (April-May) or fall (Sept-Oct); summer is hot and passes are busiest March-August.",
+ "bestFor": "Free museums and American history",
+ "travel": "Both households fly into Reagan National (DCA, closest; Metro to the Mall), Dulles (IAD) or BWI. Nonstop ~4h45-5h from LAX, ~4h45-5h from SEA.",
+ "stays": [
+  {
+   "name": "Residence Inn Washington, DC National Mall",
+   "kind": "hotel",
+   "area": "Southwest / near Capitol",
+   "price": "$220-400/night",
+   "why": "About 6 minutes' walk to the Mall; full kitchens, free breakfast, pool, and 3- and 4-bedroom suites on request.",
+   "goodFor": "Big multi-bedroom suites",
+   "url": "https://www.marriott.com/en-us/hotels/wascp-residence-inn-washington-dc-capitol/"
+  },
+  {
+   "name": "Embassy Suites Washington DC Convention Center",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$200-350/night",
+   "why": "Two-room family suites and free breakfast, walkable to Metro Center and the Mall.",
+   "goodFor": "Two-room suites",
+   "url": ""
+  },
+  {
+   "name": "Homewood Suites Washington DC Convention Center",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$200-350/night",
+   "why": "Two-bedroom-style suites with two kings, full kitchen and sofa bed.",
+   "goodFor": "Two-family suite",
+   "url": ""
+  },
+  {
+   "name": "Capitol Hill Hotel",
+   "kind": "hotel",
+   "area": "Capitol Hill",
+   "price": "$200-350/night",
+   "why": "Suites with full kitchens a short walk from the Capitol and Library of Congress.",
+   "goodFor": "Kitchen suites",
+   "url": ""
+  },
+  {
+   "name": "Cambria Hotel Washington DC Convention Center",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$170-300/night",
+   "why": "About half a mile from the Smithsonian museums; good value.",
+   "goodFor": "Value near the Mall",
+   "url": ""
+  },
+  {
+   "name": "Hyatt House Washington DC / The Wharf",
+   "kind": "hotel",
+   "area": "The Wharf",
+   "price": "$220-380/night",
+   "why": "Connecting suites with two king beds in separate areas, about a mile from the Mall.",
+   "goodFor": "Waterfront suites",
+   "url": "https://www.hyatt.com/hyatt-house/en-US/wasxs-hyatt-house-washington-dc-the-wharf"
+  },
+  {
+   "name": "Homewood Suites Washington DC Capitol-Navy Yard",
+   "kind": "hotel",
+   "area": "Navy Yard",
+   "price": "$180-320/night",
+   "why": "All-suite hotel with full kitchens; one-bedroom suites sleep six, near Nationals Park.",
+   "goodFor": "Ballpark-area suites",
+   "url": "https://www.hilton.com/en/hotels/wascahw-homewood-suites-washington-dc-capitol-navy-yard/"
+  },
+  {
+   "name": "Residence Inn Washington Capitol Hill/Navy Yard",
+   "kind": "hotel",
+   "area": "Navy Yard",
+   "price": "$180-300/night",
+   "why": "Suites with kitchens and sofa beds near the Navy Yard riverfront.",
+   "goodFor": "Kitchen suites",
+   "url": "https://www.marriott.com/en-us/hotels/wasxr-residence-inn-washington-capitol-hill-navy-yard/"
+  },
+  {
+   "name": "Washington Marriott at Metro Center",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$200-350/night",
+   "why": "Central hotel with a pool, recommended for families near major sights.",
+   "goodFor": "Central with pool",
+   "url": ""
+  },
+  {
+   "name": "Holiday Inn Washington Capitol - National Mall",
+   "kind": "hotel",
+   "area": "Southwest",
+   "price": "$150-280/night",
+   "why": "Budget pick on the official tourism site's family list, steps from Air and Space.",
+   "goodFor": "Budget near the Mall",
+   "url": ""
+  },
+  {
+   "name": "The Ritz-Carlton, Washington, D.C.",
+   "kind": "hotel",
+   "area": "West End",
+   "price": "$600+/night",
+   "why": "Luxury option with 32 suites, near Georgetown and the Mall.",
+   "goodFor": "Luxury suites",
+   "url": ""
+  },
+  {
+   "name": "Capitol Hill rowhouse rentals (Airbnb/Vrbo)",
+   "kind": "rental",
+   "area": "Capitol Hill / Eastern Market",
+   "price": "$300-600/night",
+   "why": "Renovated historic rowhouses within ~12 minutes' walk of the Capitol and Eastern Market. Expect some neighbor noise.",
+   "goodFor": "Whole-home stay",
+   "url": ""
+  },
+  {
+   "name": "Sojourn Capitol Hill Home on the Park (3BR)",
+   "kind": "rental",
+   "area": "Capitol Hill",
+   "price": "$400-650/night",
+   "why": "Three-bedroom managed home on a park, roomy enough for two families.",
+   "goodFor": "Two-family home",
+   "url": ""
+  },
+  {
+   "name": "Sojourn Courtland Towers",
+   "kind": "rental",
+   "area": "Arlington, VA",
+   "price": "$250-400/night",
+   "why": "Two-bedroom, two-bath furnished apartments; Pack 'n Play and high chair on request.",
+   "goodFor": "Metro-side apartment",
+   "url": ""
+  },
+  {
+   "name": "Arlington two-bedroom apartments (Marriott Homes & Villas)",
+   "kind": "rental",
+   "area": "Arlington, VA",
+   "price": "$250-450/night",
+   "why": "Managed two-king-bedroom units with rooftop and gym, a short Metro ride to the Mall.",
+   "goodFor": "Managed two-bedroom",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "National Air and Space Museum",
+   "category": "museums",
+   "why": "Rockets, planes and Apollo artifacts; 13 galleries open with more opening in 2026. Free timed-entry pass required.",
+   "duration": "half day",
+   "cost": "Free (timed pass)",
+   "kids": true,
+   "url": "https://airandspace.si.edu"
+  },
+  {
+   "name": "National Museum of Natural History",
+   "category": "museums",
+   "why": "Dinosaur hall, the Hope Diamond and an insect zoo; no pass needed.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://naturalhistory.si.edu"
+  },
+  {
+   "name": "National Museum of American History",
+   "category": "museums",
+   "why": "Star-Spangled Banner, Dorothy's ruby slippers and hands-on spaces.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://americanhistory.si.edu"
+  },
+  {
+   "name": "National Museum of African American History and Culture",
+   "category": "museums",
+   "why": "Powerful, popular museum; free timed passes required, released 30 days ahead and 9am same-day.",
+   "duration": "half day",
+   "cost": "Free (timed pass)",
+   "kids": false,
+   "url": "https://nmaahc.si.edu"
+  },
+  {
+   "name": "U.S. Holocaust Memorial Museum",
+   "category": "museums",
+   "why": "Permanent exhibit needs a timed pass March-August; best for ages 11+.",
+   "duration": "3 hours",
+   "cost": "Free (pass Mar-Aug)",
+   "kids": false,
+   "url": "https://www.ushmm.org"
+  },
+  {
+   "name": "Washington Monument",
+   "category": "sights",
+   "why": "Elevator to the top for city views; reserve tickets ($1 fee) or try same-day.",
+   "duration": "1-2 hours",
+   "cost": "Free (+$1 online)",
+   "kids": true,
+   "url": "https://www.nps.gov/wamo/"
+  },
+  {
+   "name": "U.S. Capitol tour",
+   "category": "sights",
+   "why": "Book via visitthecapitol.gov up to 90 days out or through your member of Congress.",
+   "duration": "2 hours",
+   "cost": "Free (reserve)",
+   "kids": true,
+   "url": "https://www.visitthecapitol.gov"
+  },
+  {
+   "name": "Lincoln Memorial & monuments walk",
+   "category": "sights",
+   "why": "Lincoln, WWII, MLK and Korean memorials; magical lit up at night.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/linc/"
+  },
+  {
+   "name": "Bureau of Engraving and Printing",
+   "category": "sights",
+   "why": "Watch money being printed; tickets needed March-August.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.bep.gov"
+  },
+  {
+   "name": "Smithsonian's National Zoo",
+   "category": "animals",
+   "why": "Giant pandas, elephants and lions in Rock Creek Park.",
+   "duration": "half day",
+   "cost": "Free (parking extra)",
+   "kids": true,
+   "url": "https://nationalzoo.si.edu"
+  },
+  {
+   "name": "International Spy Museum",
+   "category": "museums",
+   "why": "Kids take on a spy identity and complete missions at L'Enfant Plaza.",
+   "duration": "3 hours",
+   "cost": "~$30-35/adult, ~$20-25/child",
+   "kids": true,
+   "url": "https://www.spymuseum.org"
+  },
+  {
+   "name": "Planet Word",
+   "category": "museums",
+   "why": "Interactive language museum, a hit with kids; free.",
+   "duration": "2 hours",
+   "cost": "Free (suggested donation)",
+   "kids": true,
+   "url": "https://planetwordmuseum.org"
+  },
+  {
+   "name": "National Postal Museum",
+   "category": "museums",
+   "why": "Free Smithsonian museum with planes, trains and stamps by Union Station.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://postalmuseum.si.edu"
+  },
+  {
+   "name": "National Building Museum",
+   "category": "museums",
+   "why": "Design and construction exhibits in a huge Great Hall.",
+   "duration": "2 hours",
+   "cost": "~$10-15/person",
+   "kids": true,
+   "url": "https://www.nbm.org"
+  },
+  {
+   "name": "National Children's Museum",
+   "category": "museums",
+   "why": "Hands-on museum for younger kids; advance tickets strongly recommended.",
+   "duration": "2-3 hours",
+   "cost": "~$19-20/person, under 1 free",
+   "kids": true,
+   "url": "https://nationalchildrensmuseum.org"
+  },
+  {
+   "name": "National Geographic Museum of Exploration",
+   "category": "museums",
+   "why": "Immersive exploration exhibits downtown.",
+   "duration": "2 hours",
+   "cost": "~$25-35/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tidal Basin paddle boats",
+   "category": "water",
+   "why": "Pedal past the Jefferson Memorial; seasonal, roughly spring-fall.",
+   "duration": "1 hour",
+   "cost": "~$40-50/boat per hour",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Capitol River Cruises",
+   "category": "water",
+   "why": "45-minute Potomac sightseeing cruise from Georgetown.",
+   "duration": "1 hour",
+   "cost": "~$25/adult, ~$15/child 3-12",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kennedy Center Millennium Stage",
+   "category": "shows",
+   "why": "Free family-friendly performance daily at 6pm; no tickets needed.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.kennedy-center.org"
+  },
+  {
+   "name": "Rock Creek Park Nature Center & Planetarium",
+   "category": "outdoors",
+   "why": "Junior Ranger activities and free planetarium shows (ages ~4+).",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/rocr/"
+  },
+  {
+   "name": "Georgetown Waterfront Park",
+   "category": "parks",
+   "why": "Splash fountain in summer, ice rink in winter, Potomac views.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "U.S. Botanic Garden",
+   "category": "parks",
+   "why": "Free conservatory by the Capitol; Children's Garden open spring-fall.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.usbg.gov"
+  },
+  {
+   "name": "George Washington's Mount Vernon",
+   "category": "sights",
+   "why": "Estate tour with a hands-on history room; best for older kids.",
+   "duration": "half day",
+   "cost": "~$30/adult, ~$15/child",
+   "kids": true,
+   "url": "https://www.mountvernon.org"
+  },
+  {
+   "name": "Washington Nationals game",
+   "category": "sports",
+   "why": "Ballpark on the Navy Yard riverfront; April-September.",
+   "duration": "half day",
+   "cost": "~$20-100/seat",
+   "kids": true,
+   "url": "https://www.mlb.com/nationals"
+  },
+  {
+   "name": "Eastern Market",
+   "category": "shopping",
+   "why": "Weekend market with crafts and food stalls on Capitol Hill.",
+   "duration": "2 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "https://easternmarket-dc.org"
+  },
+  {
+   "name": "LEGO Discovery Center Washington D.C.",
+   "category": "adventure",
+   "why": "Indoor LEGO play center for ages ~3-10, in Springfield, VA.",
+   "duration": "2-3 hours",
+   "cost": "~$25-35/person",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Ted's Bulletin",
+   "cuisine": "American diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Capitol Hill (8th St SE)",
+   "why": "Voted Best Kid-Friendly Restaurant by City Paper readers; homemade pop-tarts.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.tedsbulletin.com"
+  },
+  {
+   "name": "Market Lunch",
+   "cuisine": "Breakfast counter",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Eastern Market",
+   "why": "Counter-service blueberry pancakes inside Eastern Market.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Founding Farmers",
+   "cuisine": "Farm-to-table American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Foggy Bottom",
+   "why": "Tourist and local favorite open from breakfast to late night.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.wearefoundingfarmers.com"
+  },
+  {
+   "name": "Silver Diner",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Navy Yard",
+   "why": "Opens early and closes late; ping-pong tables for older kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.silverdiner.com"
+  },
+  {
+   "name": "Mitsitam Café",
+   "cuisine": "Indigenous American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "National Mall (American Indian Museum)",
+   "why": "Best museum cafeteria on the Mall, with seasonal Native foods.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "America's Table Café",
+   "cuisine": "American cafeteria",
+   "meal": "lunch",
+   "price": "$",
+   "area": "National Mall (American History Museum)",
+   "why": "Quick lunch of pizza and barbecue without leaving the Mall.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ben's Chili Bowl",
+   "cuisine": "Half-smokes & chili",
+   "meal": "lunch",
+   "price": "$",
+   "area": "U Street",
+   "why": "DC icon since 1958 for half-smokes, chili dogs and milkshakes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://benschilibowl.com"
+  },
+  {
+   "name": "The Roost",
+   "cuisine": "Food hall",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Capitol Hill",
+   "why": "About a dozen vendors so everyone picks their own.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Union Market",
+   "cuisine": "Food hall",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "NoMa",
+   "why": "Food stalls from tacos and dumplings to Chesapeake oysters.",
+   "diet": "",
+   "kids": true,
+   "url": "https://unionmarketdc.com"
+  },
+  {
+   "name": "Kura Sushi",
+   "cuisine": "Conveyor sushi",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "H Street",
+   "why": "Casual, interactive conveyor sushi kids love.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Florida Avenue Grill",
+   "cuisine": "Soul food",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Shaw",
+   "why": "Long-running DC institution for Southern comfort food.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Ebbitt Grill",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown near the White House",
+   "why": "Historic since 1856, with a raw bar and shareable desserts.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ebbitt.com"
+  },
+  {
+   "name": "Carmine's DC",
+   "cuisine": "Family-style Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Penn Quarter",
+   "why": "Big shared platters a few blocks from the Mall.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.carminesnyc.com"
+  },
+  {
+   "name": "bartaco (The Wharf)",
+   "cuisine": "Tacos",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "The Wharf",
+   "why": "Gives kids room to be kids; also in Mount Vernon Triangle.",
+   "diet": "",
+   "kids": true,
+   "url": "https://bartaco.com"
+  },
+  {
+   "name": "Comet Ping Pong",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Upper Northwest",
+   "why": "Pizza with ping-pong and games for kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Medium Rare",
+   "cuisine": "Steak frites",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Capitol Hill & Cleveland Park",
+   "why": "Simple fixed steak-frites menu that is easy with kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.mediumrarerestaurant.com"
+  },
+  {
+   "name": "Firefly",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Dupont Circle",
+   "why": "Kid options like grilled cheese alongside grown-up plates.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bluejacket",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Navy Yard",
+   "why": "Kid-friendly starters and sandwiches in a big brewery space.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Duke's Counter",
+   "cuisine": "Pub & curries",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Woodley Park",
+   "why": "Curries for adults, plenty of kid-friendly plates; near the Zoo.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Royal Sands Social Club",
+   "cuisine": "Bar & games",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "The Wharf",
+   "why": "Arcade games, Skee-Ball and a kids' menu with mac and cheese.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rappahannock Oyster Bar",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "The Wharf",
+   "why": "Chesapeake oysters on the Wharf; better for older kids.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Ice Cream Jubilee",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Navy Yard & Georgetown",
+   "why": "Creative local ice cream near the ballpark.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Dolcezza",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Several locations",
+   "why": "DC's well-loved gelato and coffee.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Thomas Sweet",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Georgetown",
+   "why": "Retro shop where kids blend candy into their ice cream.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jeni's Splendid Ice Creams",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Several locations",
+   "why": "Creative flavors from a James Beard-winning ice cream maker.",
+   "diet": "",
+   "kids": true,
+   "url": "https://jenis.com"
+  }
+ ]
+}

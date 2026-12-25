@@ -1,0 +1,157 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "sweet e's cafe": {
+   "google": 4.7,
+   "googleN": 3380,
+   "one": 47,
+   "wl": "Sweet E's Café",
+   "addr": "1006 Kapahulu Ave, Honolulu, HI 96816",
+   "status": "open"
+  },
+  "musubi cafe iyasume (pacific monarch)": {
+   "google": 4.5,
+   "googleN": 1671,
+   "one": 45,
+   "wl": "Musubi Cafe IYASUME",
+   "addr": "2427 Kūhiō Ave., Honolulu, HI 96815",
+   "status": "open"
+  },
+  "over easy": {
+   "google": 4.7,
+   "googleN": 1846,
+   "one": 27,
+   "wl": "Over Easy",
+   "addr": "418 Kuulei Rd #103, Kailua, HI 96734",
+   "status": "open"
+  },
+  "farm to barn cafe & juicery": {
+   "google": 4.8,
+   "googleN": 869,
+   "one": 8,
+   "wl": "Farm To Barn Cafe & Juicery",
+   "addr": "66-320 Kamehameha Hwy, Haleiwa, HI 96712",
+   "status": "open"
+  },
+  "ono seafood": {
+   "google": 4.6,
+   "googleN": 2825,
+   "one": 50,
+   "wl": "Ono Seafood",
+   "addr": "747 Kapahulu Ave, Honolulu, HI 96816",
+   "status": "open"
+  },
+  "poke for the people": {
+   "google": 4.9,
+   "googleN": 898,
+   "one": 7,
+   "wl": "Poke for the People",
+   "addr": "66-214 Kamehameha Hwy Unit A, Haleiwa, HI 96712",
+   "status": "open"
+  },
+  "seven brothers": {
+   "google": 4.8,
+   "googleN": 1286,
+   "one": 15,
+   "wl": "Seven Brothers Burgers",
+   "addr": "66-197 Kamehameha Hwy, Haleiwa, HI 96712",
+   "status": "open"
+  },
+  "jax wood fired pizza": {
+   "google": 4.9,
+   "googleN": 1378,
+   "one": 12,
+   "wl": "Jax Wood Fired Pizza - Haleiwa Town",
+   "addr": "66-197 Kamehameha Hwy, Haleiwa, HI 96712",
+   "status": "open"
+  },
+  "senia": {
+   "google": 4.6,
+   "googleN": 856,
+   "one": 28,
+   "wl": "Senia",
+   "addr": "75 N King St, Honolulu, HI 96817",
+   "status": "open"
+  },
+  "miro kaimuki": {
+   "google": 4.7,
+   "googleN": 413,
+   "one": 5,
+   "wl": "Miro Kaimuki - The Counter",
+   "addr": "1108 12th Ave C, Honolulu, HI 96816",
+   "status": "open"
+  },
+  "arden waikiki": {
+   "google": null,
+   "googleN": null,
+   "one": 0,
+   "wl": "Waikiki",
+   "addr": "Honolulu, HI 96815",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Liliha Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Oahu",
+   "why": "Liliha Bakery, a beloved establishment since 1950, is renowned for its delectable breakfast offerings and comforting dishes.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 4816,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 4816.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Fête",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Oahu",
+   "why": "Fête, located in Honolulu, is a popular restaurant celebrated for its farm-to-table approach and fusion of contemporary American dishes with Hawaiian flavors.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 1726,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1726.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Fresh Catch Kapahulu",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Oahu",
+   "why": "Fresh Catch Kapahulu is a casual seafood deli that offers a variety of local-style poke, seafood, plate lunches, stews, and soups.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 1398,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1398.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

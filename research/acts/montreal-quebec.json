@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Private Montréal city tour by luxury SUV",
+   "category": "sights",
+   "why": "Chauffeured tour of Old Montréal, Mount Royal lookout, the Plateau and Saint Joseph's Oratory.",
+   "duration": "3-5 hours",
+   "cost": "~$580+ per vehicle",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private chauffeured transfer to Québec City via the Chemin du Roy",
+   "category": "sights",
+   "why": "Turn the drive into a guided day along the historic King's Road with stops in riverside villages.",
+   "duration": "full day",
+   "cost": "~$1,000-3,500 per group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Notre-Dame Basilica & AURA light show",
+   "category": "sights",
+   "why": "The jaw-dropping Gothic Revival interior, and AURA's evening light-and-music show; book premium seats.",
+   "duration": "1-1.5 hours",
+   "cost": "~$20-40/adult",
+   "kids": true,
+   "url": "https://www.basiliquenotredame.ca",
+   "lux": false
+  },
+  {
+   "name": "Montréal Museum of Fine Arts",
+   "category": "museums",
+   "why": "Canada's most visited art museum, across five pavilions on Sherbrooke St.",
+   "duration": "2-3 hours",
+   "cost": "~$25/adult",
+   "kids": true,
+   "url": "https://www.mbam.qc.ca",
+   "lux": false
+  },
+  {
+   "name": "Pointe-à-Callière Museum",
+   "category": "museums",
+   "why": "Archaeology museum built over the city's birthplace, with underground ruins.",
+   "duration": "2 hours",
+   "cost": "~$25/adult",
+   "kids": true,
+   "url": "https://pacmusee.qc.ca",
+   "lux": false
+  },
+  {
+   "name": "Bota Bota, spa-sur-l'eau",
+   "category": "relax",
+   "why": "Nordic spa on a converted ferry in the Old Port, with hot pools facing the skyline; book a massage and the new floating pavilion.",
+   "duration": "half day",
+   "cost": "~$60-100 thermal; massages ~$150-250",
+   "kids": false,
+   "url": "https://botabota.ca",
+   "lux": true
+  },
+  {
+   "name": "Strøm Nordic Spa Old Québec",
+   "category": "relax",
+   "why": "Thermal circuit and outdoor hot pools on the St. Lawrence below the old city; add a massage.",
+   "duration": "half day",
+   "cost": "~$70-110 thermal; massages ~$150-250",
+   "kids": false,
+   "url": "https://www.stromspa.com",
+   "lux": true
+  },
+  {
+   "name": "Private Mile End and Plateau food tour",
+   "category": "food",
+   "why": "Private guide to bagels, smoked meat and Montréal's best bakeries and wine bars.",
+   "duration": "3 hours",
+   "cost": "~$150-300/person private",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Jean-Talon Market",
+   "category": "food",
+   "why": "One of North America's great open-air markets, especially in summer and fall.",
+   "duration": "1-2 hours",
+   "cost": "Free (food extra)",
+   "kids": true,
+   "url": "https://www.marchespublics-mtl.com",
+   "lux": false
+  },
+  {
+   "name": "Sucrerie de la Montagne sugar shack",
+   "category": "food",
+   "why": "Traditional maple feast with fiddle music in a log cabin in the woods (best in spring).",
+   "duration": "3 hours",
+   "cost": "~$50-70/adult",
+   "kids": true,
+   "url": "https://www.sucreriedelamontagne.com",
+   "lux": false
+  },
+  {
+   "name": "Cirque du Soleil big top in Montréal",
+   "category": "shows",
+   "why": "Cirque's hometown summer premiere in the Old Port; book VIP Rouge seating with lounge.",
+   "duration": "2.5 hours",
+   "cost": "~$80-250/seat; VIP more",
+   "kids": true,
+   "url": "https://www.cirquedusoleil.com",
+   "lux": true
+  },
+  {
+   "name": "Montréal Canadiens game at the Bell Centre",
+   "category": "sports",
+   "why": "NHL hockey with one of the loudest crowds in sports; club seats add lounges.",
+   "duration": "3 hours",
+   "cost": "~$100-400/seat",
+   "kids": true,
+   "url": "https://www.nhl.com/canadiens",
+   "lux": false
+  },
+  {
+   "name": "Festival International de Jazz de Montréal",
+   "category": "shows",
+   "why": "The world's largest jazz festival (late June-early July), with free outdoor stages and ticketed shows.",
+   "duration": "evening",
+   "cost": "Free outdoor; tickets ~$50-150",
+   "kids": true,
+   "url": "https://www.montrealjazzfest.com",
+   "lux": false
+  },
+  {
+   "name": "Mount Royal Park & Kondiaronk Belvedere",
+   "category": "outdoors",
+   "why": "One easy outdoor outing: the classic lookout over downtown, by car or a short walk.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.lemontroyal.qc.ca",
+   "lux": false
+  },
+  {
+   "name": "Old Québec private walking tour",
+   "category": "sights",
+   "why": "Historian-led walk through the walled city, Place Royale and Petit-Champlain.",
+   "duration": "2-3 hours",
+   "cost": "~$300-500 per group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Funiculaire du Vieux-Québec & Petit-Champlain",
+   "category": "sights",
+   "why": "Ride down to North America's oldest shopping street.",
+   "duration": "1-2 hours",
+   "cost": "~$5/ride",
+   "kids": true,
+   "url": "https://www.funiculaire-quebec.com",
+   "lux": false
+  },
+  {
+   "name": "Citadelle of Québec",
+   "category": "sights",
+   "why": "Star-shaped fortress with the Royal 22nd Regiment's Changing of the Guard in summer.",
+   "duration": "1.5-2 hours",
+   "cost": "~$20/adult",
+   "kids": true,
+   "url": "https://www.lacitadelle.qc.ca",
+   "lux": false
+  },
+  {
+   "name": "Musée de la civilisation",
+   "category": "museums",
+   "why": "Excellent museum on Québec history and Indigenous cultures in the Old Port.",
+   "duration": "2 hours",
+   "cost": "~$25/adult",
+   "kids": true,
+   "url": "https://www.mcq.org",
+   "lux": false
+  },
+  {
+   "name": "Old Québec food walking tour",
+   "category": "food",
+   "why": "Tastings of maple, cheeses and French-Canadian classics in the old city.",
+   "duration": "3 hours",
+   "cost": "~$75-100/person",
+   "kids": true,
+   "url": "https://localfoodtours.com/quebec/",
+   "lux": false
+  },
+  {
+   "name": "Private Île d'Orléans wine, cider and cheese tour",
+   "category": "food",
+   "why": "Chauffeured circuit of the island's vineyards, ice-cider makers and farm stands, 20 minutes from Old Québec.",
+   "duration": "4-5 hours",
+   "cost": "~$600-1,000 per group",
+   "kids": false,
+   "url": "https://tourisme.iledorleans.com",
+   "lux": true
+  },
+  {
+   "name": "Montmorency Falls Park",
+   "category": "outdoors",
+   "why": "Falls taller than Niagara; cable car and suspension bridge, just outside Québec City.",
+   "duration": "1-2 hours",
+   "cost": "Park ~$9; cable car ~$20/adult",
+   "kids": true,
+   "url": "https://www.sepaq.com/en/destinations/parc-chute-montmorency",
+   "lux": false
+  },
+  {
+   "name": "Hôtel de Glace visit (or a night in an ice suite)",
+   "category": "sights",
+   "why": "Ice hotel rebuilt each winter (January-March); the brave can book a themed suite.",
+   "duration": "1-2 hours",
+   "cost": "~$30/adult visit; overnight ~$500+",
+   "kids": true,
+   "url": "https://www.valcartier.com",
+   "lux": false
+  },
+  {
+   "name": "Charlevoix day: Baie-Saint-Paul galleries and Casino de Charlevoix",
+   "category": "sights",
+   "why": "Scenic drive to the art town of Baie-Saint-Paul and the casino at Le Manoir Richelieu; best done with a private driver.",
+   "duration": "full day",
+   "cost": "~$800-1,500 per group private",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Carnaval de Québec",
+   "category": "shows",
+   "why": "The world's biggest winter carnival in February, with night parades and ice palace.",
+   "duration": "half day",
+   "cost": "Effigy pass ~$20-30",
+   "kids": true,
+   "url": "https://carnaval.qc.ca",
+   "lux": false
+  }
+ ]
+}

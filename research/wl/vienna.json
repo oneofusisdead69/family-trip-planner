@@ -1,0 +1,155 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "ulrich": {
+   "google": 4.5,
+   "googleN": 6099,
+   "one": 191,
+   "wl": "ULRICH",
+   "addr": "Sankt-Ulrichs-Platz 1, 1070 Wien, Austria",
+   "status": "open"
+  },
+  "café diglas": {
+   "google": 4.2,
+   "googleN": 6249,
+   "one": 397,
+   "wl": "Café Diglas",
+   "addr": "Wollzeile 10, 1010 Wien, Austria",
+   "status": "open"
+  },
+  "parémi boulangerie-pâtisserie": {
+   "google": 4.6,
+   "googleN": 3467,
+   "one": 135,
+   "wl": "PARÉMI Boulangerie – Pâtisserie",
+   "addr": "Bäckerstraße 10, 1010 Wien, Austria",
+   "status": "open"
+  },
+  "diningruhm": {
+   "google": 4.7,
+   "googleN": 1249,
+   "one": 20,
+   "wl": "DiningRuhm",
+   "addr": "Lambrechtgasse 9/1-2, 1040 Wien, Austria",
+   "status": "open"
+  },
+  "mochi": {
+   "google": 4.6,
+   "googleN": 2988,
+   "one": 58,
+   "wl": "Mochi",
+   "addr": "Praterstraße 15, 1020 Wien, Austria",
+   "status": "open"
+  },
+  "labstelle": {
+   "google": 4.5,
+   "googleN": 1461,
+   "one": 49,
+   "wl": "Labstelle",
+   "addr": "Lugeck 6, 1010 Wien, Austria",
+   "status": "open"
+  },
+  "edvard": {
+   "google": 4.6,
+   "googleN": 375,
+   "one": 16,
+   "wl": "Restaurant EDVARD",
+   "addr": "Schottenring 24/1010, 1010 Wien, Austria",
+   "status": "open"
+  },
+  "silvio nickol gourmet restaurant": {
+   "google": 4.8,
+   "googleN": 221,
+   "one": 4,
+   "wl": "Silvio Nickol",
+   "addr": "Coburgbastei 4, 1010 Wien, Austria",
+   "status": "open"
+  },
+  "mraz & sohn": {
+   "google": 4.7,
+   "googleN": 814,
+   "one": 23,
+   "wl": "Mraz & Sohn",
+   "addr": "Wallensteinstraße 59, 1200 Wien, Austria",
+   "status": "open"
+  },
+  "pramerl & the wolf": {
+   "google": 4.7,
+   "googleN": 370,
+   "one": 8,
+   "wl": "Pramerl and the Wolf",
+   "addr": "Pramergasse 21, 1090 Wien, Austria",
+   "status": "open"
+  },
+  "amador": {
+   "google": 4.6,
+   "googleN": 512,
+   "one": 15,
+   "wl": "Restaurant Amador",
+   "addr": "Grinzinger Str. 86, 1190 Wien, Austria",
+   "status": "open"
+  },
+  "reznicek": {
+   "google": 4.6,
+   "googleN": 776,
+   "one": 24,
+   "wl": "Reznicek",
+   "addr": "Reznicekgasse 10, 1090 Wien, Austria",
+   "status": "open"
+  },
+  "eis-greissler": {
+   "google": 4.6,
+   "googleN": 1871,
+   "one": 43,
+   "wl": "Eis-Greissler",
+   "addr": "Rotenturmstraße 14, 1010 Wien, Austria",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Café Délice Vienna",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Vienna",
+   "why": "Café Délice Vienna is a specialty coffee shop located in Vienna's 3rd district, offering a great selection of freshly roasted coffees from their own roastery.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.cafedelicevienna.at/",
+   "google": 4.9,
+   "googleN": 680,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 680.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Crème de la Crème",
+   "cuisine": "Patisserie",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Vienna",
+   "why": "Crème de la Crème is a charming patisserie located in Josefstadt, near the University of Vienna.",
+   "diet": "",
+   "kids": false,
+   "url": "https://cremedelacreme.at/",
+   "google": 4.8,
+   "googleN": 1382,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1382.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 7,
+  "dinner": 10,
+  "treats": 3
+ }
+}

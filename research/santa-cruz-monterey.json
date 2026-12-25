@@ -1,0 +1,719 @@
+{
+ "name": "Santa Cruz & Monterey Bay",
+ "region": "California",
+ "theme": "beach",
+ "asof": "2026-12-24",
+ "why": "A classic boardwalk, one of the world's best aquariums, sea otters, redwoods and tidepools all within an hour's drive. Best Jun-Oct for warmer, sunnier beach days (Sep-Oct is clearest); winter brings monarchs and gray whales.",
+ "bestFor": "Boardwalk, aquarium and sea otters",
+ "travel": "LA household: drive ~5h30-6h on US-101, or fly LAX-San Jose (~1h15) then ~45 min to Santa Cruz. Seattle household: nonstop SEA-San Jose ~2h, then ~45 min drive (Monterey ~1h15).",
+ "stays": [
+  {
+   "name": "Seascape Beach Resort",
+   "kind": "hotel",
+   "area": "Aptos (Rio del Mar)",
+   "price": "$300-550/night",
+   "why": "All-suite resort on the bluff with kitchens, three pools and a path to the beach; suites sleep up to 8.",
+   "goodFor": "Suites for two families",
+   "url": "https://seascaperesort.com/"
+  },
+  {
+   "name": "Chaminade Resort & Spa",
+   "kind": "hotel",
+   "area": "Santa Cruz hills",
+   "price": "$250-450/night",
+   "why": "Wooded hilltop resort with pool, tennis and trails; 10 minutes to the Boardwalk.",
+   "goodFor": "Space to roam, pool",
+   "url": "https://www.chaminade.com/"
+  },
+  {
+   "name": "Dream Inn Santa Cruz",
+   "kind": "hotel",
+   "area": "Cowell Beach, Santa Cruz",
+   "price": "$300-550/night",
+   "why": "Every room faces the bay; beachfront pool and a short walk to the Wharf and Boardwalk.",
+   "goodFor": "Walk to the Boardwalk",
+   "url": "https://www.dreaminnsantacruz.com/"
+  },
+  {
+   "name": "Hotel Paradox",
+   "kind": "hotel",
+   "area": "Downtown Santa Cruz",
+   "price": "$200-350/night",
+   "why": "Forest-themed hotel with heated pool, between downtown and the beach.",
+   "goodFor": "Mid-range with a pool",
+   "url": ""
+  },
+  {
+   "name": "Best Western Plus Capitola By-the-Sea Inn & Suites",
+   "kind": "hotel",
+   "area": "Capitola",
+   "price": "$170-300/night",
+   "why": "Pool, free breakfast and suites a short walk to Capitola Village beach.",
+   "goodFor": "Value suites near Capitola",
+   "url": "https://www.bestwestern.com/"
+  },
+  {
+   "name": "Inn at Depot Hill",
+   "kind": "hotel",
+   "area": "Capitola",
+   "price": "$300-500/night",
+   "why": "Boutique B&B on the bluff above Capitola Village; nice for a parents-plus-older-kids stay.",
+   "goodFor": "Charming Capitola base",
+   "url": ""
+  },
+  {
+   "name": "Hyatt Regency Monterey Hotel & Spa",
+   "kind": "hotel",
+   "area": "Monterey (Del Monte Golf Course)",
+   "price": "$200-400/night",
+   "why": "Two pools, playground, fire pits and lawn games on a golf course near downtown.",
+   "goodFor": "Pools and lawns for kids",
+   "url": ""
+  },
+  {
+   "name": "Embassy Suites by Hilton Monterey Bay Seaside",
+   "kind": "hotel",
+   "area": "Seaside",
+   "price": "$200-350/night",
+   "why": "Two-room suites, indoor pool and cooked-to-order breakfast; near Dennis the Menace Playground.",
+   "goodFor": "Two-room suites, breakfast",
+   "url": "https://www.hilton.com/en/hotels/mryeses-embassy-suites-monterey-bay-seaside/"
+  },
+  {
+   "name": "Monterey Tides",
+   "kind": "hotel",
+   "area": "Seaside/Sand City dunes",
+   "price": "$220-400/night",
+   "why": "Beachfront hotel on the dunes with a pool and big bay views.",
+   "goodFor": "Beachfront on the bay",
+   "url": ""
+  },
+  {
+   "name": "Spindrift Inn",
+   "kind": "hotel",
+   "area": "Cannery Row, Monterey",
+   "price": "$250-450/night",
+   "why": "Boutique inn on the sand on Cannery Row, steps from the aquarium.",
+   "goodFor": "Walk to the aquarium",
+   "url": "https://www.spindriftinn.com/"
+  },
+  {
+   "name": "Asilomar Conference Grounds",
+   "kind": "hotel",
+   "area": "Pacific Grove",
+   "price": "$150-300/night",
+   "why": "Historic state-park lodge among dunes and pines with a heated pool; budget-friendly.",
+   "goodFor": "Budget nature stay",
+   "url": "https://www.visitasilomar.com/"
+  },
+  {
+   "name": "Portola Hotel & Spa",
+   "kind": "hotel",
+   "area": "Downtown Monterey",
+   "price": "$250-450/night",
+   "why": "Near Fisherman's Wharf with a pool; easy walk or bike path to Cannery Row.",
+   "goodFor": "Walkable downtown base",
+   "url": "https://www.portolahotel.com/"
+  },
+  {
+   "name": "Pajaro Dunes beach houses",
+   "kind": "rental",
+   "area": "Pajaro Dunes, near Watsonville",
+   "price": "$350-900/night",
+   "why": "Gated beachfront colony of houses and condos between Santa Cruz and Monterey; dozens fit families.",
+   "goodFor": "Beach house for two families",
+   "url": ""
+  },
+  {
+   "name": "Seascape condo rentals",
+   "kind": "rental",
+   "area": "Aptos",
+   "price": "$300-600/night",
+   "why": "Owner-listed suites and condos at Seascape sleep 4-8 with resort pools.",
+   "goodFor": "Condo with resort amenities",
+   "url": ""
+  },
+  {
+   "name": "Capitola Village cottages",
+   "kind": "rental",
+   "area": "Capitola",
+   "price": "$300-700/night",
+   "why": "Cottages and condos steps from Capitola's sandy beach, shops and restaurants.",
+   "goodFor": "Walkable beach village",
+   "url": ""
+  },
+  {
+   "name": "Seabright and East Side beach houses",
+   "kind": "rental",
+   "area": "Santa Cruz (Seabright)",
+   "price": "$300-700/night",
+   "why": "Multi-bedroom homes near Seabright Beach and the harbor, close to the Boardwalk.",
+   "goodFor": "Close to the Boardwalk",
+   "url": ""
+  },
+  {
+   "name": "Pacific Grove homes",
+   "kind": "rental",
+   "area": "Pacific Grove",
+   "price": "$300-700/night",
+   "why": "Victorian cottages and homes near the monarch sanctuary and Lovers Point beach.",
+   "goodFor": "Quiet, near the aquarium",
+   "url": ""
+  },
+  {
+   "name": "Rio del Mar beach homes",
+   "kind": "rental",
+   "area": "Aptos",
+   "price": "$350-900/night",
+   "why": "Larger beach homes near Rio del Mar and Seacliff State Beach, quieter than Santa Cruz.",
+   "goodFor": "Quiet beach base",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Santa Cruz Beach Boardwalk",
+   "category": "parks",
+   "why": "California's oldest amusement park with the 1924 Giant Dipper, kiddie rides, arcade and mini golf; full ride schedule in summer.",
+   "duration": "full day",
+   "cost": "Free entry; ~$60-80 ride wristband",
+   "kids": true,
+   "url": "https://beachboardwalk.com/"
+  },
+  {
+   "name": "Monterey Bay Aquarium",
+   "category": "animals",
+   "why": "World-class aquarium with sea otters, kelp forest and jellies; buy tickets online in advance.",
+   "duration": "full day",
+   "cost": "$65/adult, $50/youth, under 4 free",
+   "kids": true,
+   "url": "https://www.montereybayaquarium.org/"
+  },
+  {
+   "name": "Santa Cruz Wharf sea lions",
+   "category": "animals",
+   "why": "Walk the long pier to see and hear sea lions lounging under it.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Natural Bridges State Beach",
+   "category": "outdoors",
+   "why": "Rock arch, tidepools and California's only state monarch preserve; monarchs mid-Oct to Jan.",
+   "duration": "2-3 hours",
+   "cost": "$10 parking",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=541"
+  },
+  {
+   "name": "Roaring Camp Railroads",
+   "category": "sights",
+   "why": "Steam train ride through redwoods up Bear Mountain, plus gold panning.",
+   "duration": "half day",
+   "cost": "~$40/adult, ~$30/child",
+   "kids": true,
+   "url": "https://www.roaringcamp.com/"
+  },
+  {
+   "name": "Henry Cowell Redwoods State Park",
+   "category": "outdoors",
+   "why": "Flat Redwood Grove Loop among giant redwoods, next to Roaring Camp.",
+   "duration": "2 hours",
+   "cost": "$10 parking",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=546"
+  },
+  {
+   "name": "Mystery Spot",
+   "category": "sights",
+   "why": "Quirky 45-minute tour of a tilted redwood cabin where balls roll uphill.",
+   "duration": "1 hour",
+   "cost": "~$10/person plus parking",
+   "kids": true,
+   "url": "https://www.mysteryspot.com/"
+  },
+  {
+   "name": "Seymour Marine Discovery Center",
+   "category": "museums",
+   "why": "UCSC marine lab with a blue whale skeleton and touch tanks.",
+   "duration": "1-2 hours",
+   "cost": "~$10/adult",
+   "kids": true,
+   "url": "https://seymourcenter.ucsc.edu/"
+  },
+  {
+   "name": "Santa Cruz Surfing Museum",
+   "category": "museums",
+   "why": "Tiny free museum in the lighthouse at Lighthouse Point above Steamer Lane surfers.",
+   "duration": "1 hour",
+   "cost": "Free (donation)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Surf lesson at Cowell Beach",
+   "category": "sports",
+   "why": "Gentle, beginner-friendly waves; local schools teach kids and adults.",
+   "duration": "2 hours",
+   "cost": "$90-150/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Elkhorn Slough kayaking",
+   "category": "water",
+   "why": "Calm slough with rafts of sea otters and harbor seals; kids ride with adults.",
+   "duration": "half day",
+   "cost": "$50-90/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Elkhorn Slough Safari boat",
+   "category": "animals",
+   "why": "Naturalist pontoon tour to see otters, seals and birds up close.",
+   "duration": "2 hours",
+   "cost": "~$55/adult, ~$45/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monterey whale watching",
+   "category": "animals",
+   "why": "Gray whales Dec-May, humpbacks spring to fall; tours leave Fisherman's Wharf.",
+   "duration": "3-4 hours",
+   "cost": "$70-80/adult",
+   "kids": false,
+   "url": "https://montereybaywhalewatch.com/"
+  },
+  {
+   "name": "Dennis the Menace Playground",
+   "category": "parks",
+   "why": "Famous creative playground at Lake El Estero with a steam train and climbing structures.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pacific Grove Monarch Butterfly Sanctuary",
+   "category": "animals",
+   "why": "Wintering monarchs cluster in eucalyptus Nov-Feb.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Point Lobos State Natural Reserve",
+   "category": "outdoors",
+   "why": "Stunning coves, sea lions and short trails just south of Carmel.",
+   "duration": "half day",
+   "cost": "$10 parking",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=571"
+  },
+  {
+   "name": "17-Mile Drive",
+   "category": "sights",
+   "why": "Scenic toll drive through Pebble Beach past Lone Cypress and beaches.",
+   "duration": "2 hours",
+   "cost": "~$12/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Carmel Beach and village",
+   "category": "relax",
+   "why": "White-sand beach at the foot of a fairy-tale village; dogs and kids welcome.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Capitola Village and beach",
+   "category": "relax",
+   "why": "Colorful village with a sheltered swim-friendly beach, wharf and shops.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cannery Row and Fisherman's Wharf",
+   "category": "sights",
+   "why": "Steinbeck's waterfront strip with shops, candy and sea lions off the wharf.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Surrey bikes on the Monterey Rec Trail",
+   "category": "outdoors",
+   "why": "Flat waterfront path from Cannery Row to Lovers Point; rent bikes or surreys.",
+   "duration": "2 hours",
+   "cost": "$30-60/hour",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Santa Cruz Museum of Natural History",
+   "category": "museums",
+   "why": "Small hands-on natural history museum by Seabright Beach with a life-size whale statue.",
+   "duration": "1 hour",
+   "cost": "~$10/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Seacliff State Beach",
+   "category": "water",
+   "why": "Calm beach with campground and picnic areas in Aptos; gentle for kids.",
+   "duration": "half day",
+   "cost": "$10 parking",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monterey Bay kayaking from Cannery Row",
+   "category": "water",
+   "why": "Paddle among kelp beds with otters right off the aquarium shore.",
+   "duration": "2 hours",
+   "cost": "$40-70/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Mount Hermon zip lines",
+   "category": "adventure",
+   "why": "Redwood canopy zipline tours in the Santa Cruz Mountains; age and weight minimums apply.",
+   "duration": "3 hours",
+   "cost": "$100-130/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Downtown Santa Cruz Pacific Avenue",
+   "category": "shopping",
+   "why": "Walkable main street with bookstores, toy shops, cafés and street musicians.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Zachary's",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Downtown Santa Cruz",
+   "why": "Downtown breakfast institution; known for Mike's Mess scramble.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Linda's Seabreeze Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Seabright, Santa Cruz",
+   "why": "Cozy pancake and omelet spot near the beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Walnut Avenue Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Santa Cruz",
+   "why": "Hearty breakfasts and benedicts downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Carmel Belle",
+   "cuisine": "Californian café",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Carmel-by-the-Sea",
+   "why": "Seasonal breakfast bowls and sandwiches in the village.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "LouLou's Griddle in the Middle",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Monterey Wharf 2",
+   "why": "Pancakes and fish on the working wharf.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gayle's Bakery & Rosticceria",
+   "cuisine": "Bakery deli",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Capitola",
+   "why": "Huge cases of sandwiches, salads, rotisserie and cakes; easy for picky eaters.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.gaylesbakery.com/"
+  },
+  {
+   "name": "Betty Burgers",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Santa Cruz (several)",
+   "why": "1950s-style burgers, fries and milkshakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pizza My Heart",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Capitola and Santa Cruz",
+   "why": "Local surf-shack pizza chain born in Capitola.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paris Bakery",
+   "cuisine": "Bakery café",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Downtown Monterey and Seaside",
+   "why": "Sandwiches, salads and pastry cases.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Phil's Fish Market",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Castroville (moved from Moss Landing)",
+   "why": "Famous cioppino and fish and chips; confirm the current location.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monterey's Fish House",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Monterey",
+   "why": "Local favorite for grilled fish and oysters away from the tourist strip.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Crow's Nest",
+   "cuisine": "Seafood and American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Santa Cruz Harbor",
+   "why": "Harbor views for parents and a toy treasure chest for kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Shadowbrook",
+   "cuisine": "Californian",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Capitola",
+   "why": "Hillside restaurant reached by a little funicular; special-occasion dinner.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Laili",
+   "cuisine": "Afghan/Mediterranean",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Santa Cruz",
+   "why": "Beloved Afghan-Mediterranean with a garden patio; many vegetarian dishes.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Oswald",
+   "cuisine": "Contemporary American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Santa Cruz",
+   "why": "Polished seasonal cooking for a parents' night out.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Gabriella Café",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Santa Cruz",
+   "why": "Intimate Italian with local produce.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Kianti's Pizza & Pasta Bar",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Santa Cruz",
+   "why": "Kid-tested pizza and pasta, easy group dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paradise Beach Grille",
+   "cuisine": "Californian seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Capitola Village",
+   "why": "Waterfront deck over Soquel Creek and the beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Zelda's on the Beach",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Capitola Village",
+   "why": "Casual beachfront patio in the heart of the village.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Fisherman's Grotto",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Fisherman's Wharf, Monterey",
+   "why": "Family-owned since 1950; clam chowder and sourdough bread.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.oldfishermansgrotto.com/"
+  },
+  {
+   "name": "Fish Hopper",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cannery Row, Monterey",
+   "why": "Over-the-water dining in a former cannery near the aquarium.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rosine's",
+   "cuisine": "American comfort",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Monterey",
+   "why": "Family-run comfort food in big portions and huge cakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Flying Fish Grill",
+   "cuisine": "Asian seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Carmel-by-the-Sea",
+   "why": "Longtime family-owned Asian seafood grill, dinner only.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Allegro Pizzeria",
+   "cuisine": "Pizza and Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Carmel",
+   "why": "Carmel's neighborhood pizzeria for 30+ years.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Penny Ice Creamery",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown Santa Cruz",
+   "why": "Creative seasonal ice cream with housemade waffle cones.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thepennyicecreamery.com/"
+  },
+  {
+   "name": "Marianne's Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Ocean Street, Santa Cruz",
+   "why": "Old-school scoop shop with dozens of flavors.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pacific Cookie Company",
+   "cuisine": "Cookies",
+   "meal": "treats",
+   "price": "$",
+   "area": "Pacific Avenue, Santa Cruz",
+   "why": "Cookies baked all day so they come warm.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Verve Coffee Roasters",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Santa Cruz and Capitola",
+   "why": "Santa Cruz's own specialty coffee roaster.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.vervecoffee.com/"
+  }
+ ]
+}

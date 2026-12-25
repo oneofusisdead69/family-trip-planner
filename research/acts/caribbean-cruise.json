@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Coco Beach Club day or overwater cabana, Perfect Day at CocoCay",
+   "category": "relax",
+   "why": "CocoCay: Royal Caribbean's most exclusive area, with infinity pool, private beach, included lunch and overwater cabanas for up to 8.",
+   "duration": "Full day",
+   "cost": "~$300/person entry; cabanas up to ~$3,800",
+   "kids": false,
+   "url": "https://www.royalcaribbean.com/perfectdaycococay",
+   "lux": true
+  },
+  {
+   "name": "Hideaway Beach (adults-only), CocoCay",
+   "category": "relax",
+   "why": "CocoCay: 18+ beach with its own pool, DJ, bars and included food.",
+   "duration": "Full day",
+   "cost": "~$40-100/person, dynamic",
+   "kids": false,
+   "url": "https://www.royalcaribbean.com/perfectdaycococay",
+   "lux": false
+  },
+  {
+   "name": "Celebration Key Paradise Plaza and private cabana",
+   "category": "relax",
+   "why": "Grand Bahama: Carnival's new destination, best done with a reserved cabana or Calypso Lagoon adults area.",
+   "duration": "Full day",
+   "cost": "$300-1,000 per cabana",
+   "kids": true,
+   "url": "https://www.carnival.com/celebration-key",
+   "lux": false
+  },
+  {
+   "name": "Ocean Cay MSC Marine Reserve - Yacht Club beach",
+   "category": "relax",
+   "why": "Ocean Cay: MSC's private island; Yacht Club guests get a private beach with service.",
+   "duration": "Full day",
+   "cost": "Included for Yacht Club",
+   "kids": false,
+   "url": "https://www.msccruisesusa.com/",
+   "lux": true
+  },
+  {
+   "name": "Private catamaran to El Cielo and Palancar reef",
+   "category": "water",
+   "why": "Cozumel: your own crewed catamaran to snorkel the starfish sandbar and reefs, with open bar.",
+   "duration": "4-5 hours",
+   "cost": "$1,200-2,500 per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Paradise Beach Cozumel",
+   "category": "relax",
+   "why": "Cozumel: beach club with pool, loungers and floating water toys a short ride from the pier.",
+   "duration": "3-4 hours",
+   "cost": "$20-40/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Atlantis Submarine Cozumel",
+   "category": "sights",
+   "why": "Cozumel: real submarine dive to 100 ft along the reef wall.",
+   "duration": "2 hours",
+   "cost": "~$120/person",
+   "kids": true,
+   "url": "https://www.atlantisadventures.com/",
+   "lux": false
+  },
+  {
+   "name": "San Gervasio Mayan ruins private tour",
+   "category": "sights",
+   "why": "Cozumel: island's main Maya site, sacred to the goddess Ixchel; go with a private guide.",
+   "duration": "2.5-3 hours",
+   "cost": "$150-300 private",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private boat to Stingray City and Starfish Point",
+   "category": "animals",
+   "why": "Grand Cayman: private charter to wade with stingrays on the sandbar before the group boats, then snorkel Coral Gardens.",
+   "duration": "3-4 hours",
+   "cost": "$800-1,500 per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Spa and beach day at The Ritz-Carlton, Grand Cayman",
+   "category": "relax",
+   "why": "Grand Cayman: book the La Prairie spa and stay for the Seven Mile Beach loungers and lunch.",
+   "duration": "4-5 hours",
+   "cost": "$300-600/person",
+   "kids": false,
+   "url": "https://www.ritzcarlton.com/en/hotels/gcmrz-the-ritz-carlton-grand-cayman/",
+   "lux": true
+  },
+  {
+   "name": "Seven Mile Beach",
+   "category": "relax",
+   "why": "Grand Cayman: classic calm-water beach lined with resorts.",
+   "duration": "3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Cayman Crystal Caves",
+   "category": "outdoors",
+   "why": "Grand Cayman: easy guided walk through limestone caves and tropical forest; the one easy nature outing.",
+   "duration": "1.5 hours",
+   "cost": "~$60/person",
+   "kids": true,
+   "url": "https://caymancrystalcaves.com/",
+   "lux": false
+  },
+  {
+   "name": "Little French Key private island",
+   "category": "relax",
+   "why": "Roatán: small private island with beach, snorkeling and animal sanctuary.",
+   "duration": "4 hours",
+   "cost": "$50-150/person",
+   "kids": true,
+   "url": "https://littlefrenchkey.com/",
+   "lux": false
+  },
+  {
+   "name": "Anthony's Key Resort dolphin encounter (RIMS)",
+   "category": "animals",
+   "why": "Roatán: dolphin swim or encounter at the Roatán Institute for Marine Sciences.",
+   "duration": "2-3 hours",
+   "cost": "$100-200/person",
+   "kids": true,
+   "url": "https://www.anthonyskey.com/",
+   "lux": false
+  },
+  {
+   "name": "West Bay Beach snorkeling",
+   "category": "water",
+   "why": "Roatán: shallow reef right off a white-sand beach.",
+   "duration": "3 hours",
+   "cost": "$20-60/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private Chacchoben Mayan ruins tour",
+   "category": "sights",
+   "why": "Costa Maya: jungle Maya city with tall pyramids; private guide avoids the cruise crowds.",
+   "duration": "4 hours",
+   "cost": "$150-300 private",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Bacalar Lagoon of Seven Colors",
+   "category": "water",
+   "why": "Costa Maya: freshwater lagoon in seven shades of blue; private pontoon boat recommended.",
+   "duration": "6-7 hours",
+   "cost": "$150-300/person private",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Kennedy Space Center Chat with an Astronaut / KSC Explore tour",
+   "category": "museums",
+   "why": "Cape Canaveral: Space Shuttle Atlantis plus a premium small-group bus tour or lunch with a veteran astronaut.",
+   "duration": "Half to full day",
+   "cost": "$75 admission plus $50-100 premium add-ons",
+   "kids": true,
+   "url": "https://www.kennedyspacecenter.com/",
+   "lux": true
+  },
+  {
+   "name": "Private Everglades airboat tour",
+   "category": "outdoors",
+   "why": "Near Miami: private airboat through the sawgrass to see alligators and birds.",
+   "duration": "1.5-2 hours",
+   "cost": "$400-700 per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Phillip and Patricia Frost Museum of Science",
+   "category": "museums",
+   "why": "Miami: aquarium, planetarium and science halls on the bay.",
+   "duration": "2-3 hours",
+   "cost": "~$35/person",
+   "kids": true,
+   "url": "https://www.frostscience.org/",
+   "lux": false
+  },
+  {
+   "name": "Shipboard thermal suite and spa day",
+   "category": "relax",
+   "why": "Onboard: thermal suite pass and treatment on a sea day.",
+   "duration": "Half day",
+   "cost": "$100-300/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Discover Mexico Park",
+   "category": "museums",
+   "why": "Cozumel: open-air park of miniature Mexican landmarks and a tequila tasting.",
+   "duration": "2 hours",
+   "cost": "~$40/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Gumbalimba Park",
+   "category": "animals",
+   "why": "Roatán: monkeys and macaws in a jungle park with a short zipline option.",
+   "duration": "2-3 hours",
+   "cost": "$50-100/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

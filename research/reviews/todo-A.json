@@ -1,0 +1,506 @@
+[
+{
+"slug": "park-city",
+"name": "Harvest",
+"area": "Park City",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 660
+},
+{
+"slug": "park-city",
+"name": "The Bridge Cafe and Grill",
+"area": "Park City Mountain base",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 570
+},
+{
+"slug": "park-city",
+"name": "Bartolo's",
+"area": "Park City",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 430
+},
+{
+"slug": "park-city",
+"name": "Hearth and Hill",
+"area": "Kimball Junction",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 499
+},
+{
+"slug": "park-city",
+"name": "Davanza's",
+"area": "Park City",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 850
+},
+{
+"slug": "park-city",
+"name": "Freshies Lobster Co.",
+"area": "Park City",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 670
+},
+{
+"slug": "park-city",
+"name": "Vessel Kitchen",
+"area": "Kimball Junction",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 570
+},
+{
+"slug": "park-city",
+"name": "Tarahumara",
+"area": "Midway",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 756
+},
+{
+"slug": "park-city",
+"name": "Riverhorse on Main",
+"area": "Main Street",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 985
+},
+{
+"slug": "park-city",
+"name": "Twisted Fern",
+"area": "Prospector",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 548
+},
+{
+"slug": "park-city",
+"name": "Fletcher's",
+"area": "Main Street",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 665
+},
+{
+"slug": "park-city",
+"name": "Handle",
+"area": "Main Street",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 857
+},
+{
+"slug": "park-city",
+"name": "Firewood",
+"area": "Main Street",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 360
+},
+{
+"slug": "park-city",
+"name": "Chimayo",
+"area": "Main Street",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 750
+},
+{
+"slug": "park-city",
+"name": "Yuki Yama Sushi",
+"area": "Main Street",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 681
+},
+{
+"slug": "park-city",
+"name": "Atticus Coffee, Teahouse & Gifts",
+"area": "Main Street",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 701
+},
+{
+"slug": "park-city",
+"name": "Hugo Coffee",
+"area": "Kimball Junction",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 191
+},
+{
+"slug": "whistler",
+"name": "Crepe Montagne",
+"area": "Whistler Village",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 552
+},
+{
+"slug": "whistler",
+"name": "Mount Currie Coffee Company",
+"area": "Whistler Village",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 116
+},
+{
+"slug": "whistler",
+"name": "Southside Diner",
+"area": "Creekside",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 172
+},
+{
+"slug": "whistler",
+"name": "Portobello",
+"area": "Upper Village (Fairmont)",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 184
+},
+{
+"slug": "whistler",
+"name": "Moguls Coffee House",
+"area": "Whistler Village",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 137
+},
+{
+"slug": "whistler",
+"name": "Splitz Grill",
+"area": "Whistler Village",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 310
+},
+{
+"slug": "whistler",
+"name": "Creekbread",
+"area": "Creekside",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 343
+},
+{
+"slug": "whistler",
+"name": "Hunter Gather",
+"area": "Whistler Village North",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 324
+},
+{
+"slug": "whistler",
+"name": "Pasta Lupino",
+"area": "Whistler Village North",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 275
+},
+{
+"slug": "whistler",
+"name": "Ohyama Ramen",
+"area": "Whistler Village",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 257
+},
+{
+"slug": "whistler",
+"name": "Araxi Restaurant & Oyster Bar",
+"area": "Whistler Village",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 900
+},
+{
+"slug": "whistler",
+"name": "Bar Oso",
+"area": "Whistler Village",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 250
+},
+{
+"slug": "whistler",
+"name": "Il Caminetto",
+"area": "Whistler Village",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 240
+},
+{
+"slug": "whistler",
+"name": "Alta Bistro",
+"area": "Whistler Village",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 325
+},
+{
+"slug": "whistler",
+"name": "21 Steps Kitchen & Bar",
+"area": "Whistler Village",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 716
+},
+{
+"slug": "whistler",
+"name": "COWS Whistler",
+"area": "Whistler Village",
+"meal": "treats",
+"yelp": 4.1,
+"yelpN": 291
+},
+{
+"slug": "mammoth",
+"name": "The Warming Hut",
+"area": "Mammoth Lakes",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 1000
+},
+{
+"slug": "mammoth",
+"name": "The Stove",
+"area": "Mammoth Lakes",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 1300
+},
+{
+"slug": "mammoth",
+"name": "Mammoth Coffee Roasting Co",
+"area": "Mammoth Lakes",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 343
+},
+{
+"slug": "mammoth",
+"name": "Stellar Brew & Natural Cafe",
+"area": "Mammoth Lakes",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 574
+},
+{
+"slug": "mammoth",
+"name": "Looney Bean Coffee",
+"area": "Mammoth Lakes",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 375
+},
+{
+"slug": "mammoth",
+"name": "GOJIRA Ramen & Sushi",
+"area": "Mammoth Lakes",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 2500
+},
+{
+"slug": "mammoth",
+"name": "Noodle-Ly",
+"area": "Mammoth Lakes",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 619
+},
+{
+"slug": "mammoth",
+"name": "Toomey's",
+"area": "The Village",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 1400
+},
+{
+"slug": "mammoth",
+"name": "Giovanni's",
+"area": "Mammoth Lakes",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 1088
+},
+{
+"slug": "mammoth",
+"name": "Shelter Distilling",
+"area": "Mammoth Lakes",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 645
+},
+{
+"slug": "mammoth",
+"name": "The Mogul Restaurant",
+"area": "Mammoth Lakes",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 770
+},
+{
+"slug": "mammoth",
+"name": "Mammoth Rock Brasserie",
+"area": "Mammoth Lakes",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 500
+},
+{
+"slug": "mammoth",
+"name": "Harmony Brazilian Steakhouse & Bar",
+"area": "Mammoth Lakes",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 241
+},
+{
+"slug": "mammoth",
+"name": "The Lakefront Restaurant",
+"area": "Lakes Basin (Tamarack Lodge)",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 400
+},
+{
+"slug": "mammoth",
+"name": "Black Velvet Coffee",
+"area": "Mammoth Lakes",
+"meal": "treats",
+"yelp": 4.3,
+"yelpN": 752
+},
+{
+"slug": "mammoth",
+"name": "Dessert'D Organic Bake Shop",
+"area": "Mammoth Lakes",
+"meal": "treats",
+"yelp": 4.0,
+"yelpN": 223
+},
+{
+"slug": "lake-tahoe",
+"name": "Fire Sign Cafe",
+"area": "Tahoe City",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 1400
+},
+{
+"slug": "lake-tahoe",
+"name": "Tahoe House Bakery & Gourmet",
+"area": "Tahoe City",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 590
+},
+{
+"slug": "lake-tahoe",
+"name": "Ernie's Coffee Shop",
+"area": "South Lake Tahoe",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 758
+},
+{
+"slug": "lake-tahoe",
+"name": "Sprouts Natural Foods Cafe",
+"area": "South Lake Tahoe",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 2200
+},
+{
+"slug": "lake-tahoe",
+"name": "T's Mesquite Rotisserie",
+"area": "Incline Village",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 845
+},
+{
+"slug": "lake-tahoe",
+"name": "La Mexicana",
+"area": "Kings Beach",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 580
+},
+{
+"slug": "lake-tahoe",
+"name": "Tunnel Creek Cafe",
+"area": "Incline Village",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 500
+},
+{
+"slug": "lake-tahoe",
+"name": "Kalani's",
+"area": "Heavenly Village",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 1600
+},
+{
+"slug": "lake-tahoe",
+"name": "Christy Hill",
+"area": "Tahoe City",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 650
+},
+{
+"slug": "lake-tahoe",
+"name": "Wolfdale's Cuisine Unique",
+"area": "Tahoe City",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 343
+},
+{
+"slug": "lake-tahoe",
+"name": "Soule Domain",
+"area": "Kings Beach",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 665
+},
+{
+"slug": "lake-tahoe",
+"name": "The Edge Restaurant & Lounge",
+"area": "Stateline, Nevada",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 887
+},
+{
+"slug": "lake-tahoe",
+"name": "The Baked Bear",
+"area": "South Lake Tahoe",
+"meal": "treats",
+"yelp": 4.2,
+"yelpN": 605
+},
+{
+"slug": "lake-tahoe",
+"name": "Poppy's Frozen Yogurt",
+"area": "Tahoe City",
+"meal": "treats",
+"yelp": 4.2,
+"yelpN": 161
+}
+]

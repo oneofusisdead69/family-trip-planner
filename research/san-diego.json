@@ -1,0 +1,865 @@
+{
+ "name": "San Diego",
+ "region": "California",
+ "theme": "beach",
+ "asof": "2026-12-24",
+ "stays": [
+  {
+   "name": "Hotel del Coronado",
+   "kind": "hotel",
+   "area": "Coronado",
+   "price": "$450-800/night",
+   "why": "Iconic beachfront resort with wide sandy beach, evening kids' programs and new Shore House family suites after a big renovation.",
+   "goodFor": "Splurge beach stay",
+   "url": "https://www.hoteldel.com"
+  },
+  {
+   "name": "Loews Coronado Bay Resort",
+   "kind": "hotel",
+   "area": "Coronado (Silver Strand)",
+   "price": "$250-400/night + resort fee",
+   "why": "Bayfront resort with kids' camp, children's pool and easy access to Silver Strand beach.",
+   "goodFor": "Kids club, calm bay",
+   "url": "https://www.loewshotels.com/coronado-bay-resort"
+  },
+  {
+   "name": "Paradise Point Resort & Spa",
+   "kind": "hotel",
+   "area": "Mission Bay",
+   "price": "$300-450/night + resort fee",
+   "why": "Island resort with five pools, bayside bungalows steps from the sand, and SeaWorld minutes away.",
+   "goodFor": "Bungalows on the bay",
+   "url": "https://www.paradisepoint.com"
+  },
+  {
+   "name": "Hyatt Regency Mission Bay Spa & Marina",
+   "kind": "hotel",
+   "area": "Mission Bay",
+   "price": "$250-400/night + resort fee",
+   "why": "Three heated pools with waterslides plus a marina with kayaks and boats; shuttle to SeaWorld and Belmont Park.",
+   "goodFor": "Waterslides",
+   "url": "https://www.hyatt.com/hyatt-regency/en-US/sanis-hyatt-regency-mission-bay-spa-and-marina"
+  },
+  {
+   "name": "Catamaran Resort Hotel & Spa",
+   "kind": "hotel",
+   "area": "Pacific Beach / Mission Bay",
+   "price": "$250-450/night",
+   "why": "Bayfront grounds with free beach chairs, kids' activities and beach movie nights; boardwalk is a block away.",
+   "goodFor": "Beach + boardwalk",
+   "url": "https://www.catamaranresort.com"
+  },
+  {
+   "name": "Bahia Resort Hotel",
+   "kind": "hotel",
+   "area": "Mission Beach (bayside)",
+   "price": "$200-350/night",
+   "why": "Value-minded bay resort with kitchenette suites, a rescue seal exhibit and Bahia Belle paddlewheel cruises.",
+   "goodFor": "Value resort",
+   "url": "https://www.bahiahotel.com"
+  },
+  {
+   "name": "La Jolla Shores Hotel",
+   "kind": "hotel",
+   "area": "La Jolla Shores",
+   "price": "$370-450/night",
+   "why": "Right on San Diego's gentlest beach, with a kids' pool, free beach gear and some kitchenette rooms.",
+   "goodFor": "Toddler-friendly beach",
+   "url": ""
+  },
+  {
+   "name": "Omni La Costa Resort & Spa",
+   "kind": "hotel",
+   "area": "Carlsbad",
+   "price": "$350-550/night",
+   "why": "Eight pools with waterslides and a beach-entry pool, Kidtopia kids club, minutes from LEGOLAND.",
+   "goodFor": "LEGOLAND + resort",
+   "url": "https://www.omnihotels.com/lacosta"
+  },
+  {
+   "name": "LEGOLAND California Hotel & Castle Hotel",
+   "kind": "hotel",
+   "area": "Carlsbad (at LEGOLAND)",
+   "price": "$300-500/night",
+   "why": "Themed rooms (pirates, knights, princess) with park tickets in packages and early park access.",
+   "goodFor": "Little LEGO fans",
+   "url": "https://www.legoland.com/california/places-to-stay/"
+  },
+  {
+   "name": "Embassy Suites San Diego Bay Downtown",
+   "kind": "hotel",
+   "area": "Downtown / Embarcadero",
+   "price": "$260-400/night",
+   "why": "Two-room suites, free made-to-order breakfast and an indoor pool, walkable to USS Midway and Seaport Village.",
+   "goodFor": "Suites + breakfast",
+   "url": "https://www.hilton.com/en/hotels/sandnes-embassy-suites-san-diego-bay-downtown/"
+  },
+  {
+   "name": "Hampton Inn & Suites SeaWorld Near Old Town",
+   "kind": "hotel",
+   "area": "Old Town / Mission Bay",
+   "price": "$160-250/night",
+   "why": "Budget pick with free breakfast and a pool, close to Old Town, SeaWorld and the trolley.",
+   "goodFor": "Budget base",
+   "url": ""
+  },
+  {
+   "name": "Town and Country San Diego",
+   "kind": "hotel",
+   "area": "Mission Valley",
+   "price": "$160-250/night",
+   "why": "Large Hotel Circle resort with pools and trolley access; good-value base for zoo and Old Town days.",
+   "goodFor": "Mid-budget base",
+   "url": "https://www.towncountry.com"
+  },
+  {
+   "name": "Crystal Pier Hotel & Cottages",
+   "kind": "hotel",
+   "area": "Pacific Beach",
+   "price": "$300-600/night",
+   "why": "Cottages built on the pier over the waves, with kitchenettes and private decks; book far ahead.",
+   "goodFor": "Unique cottage stay",
+   "url": "https://www.crystalpier.com"
+  },
+  {
+   "name": "South Mission Beach cottages (near Belmont Park)",
+   "kind": "rental",
+   "area": "Mission Beach",
+   "price": "$300-600/night",
+   "why": "Cottages on the narrow sandbar steps from both ocean and bay, a short walk to Belmont Park rides.",
+   "goodFor": "Walk-everywhere beach",
+   "url": ""
+  },
+  {
+   "name": "Bayside Walk cottages, Mission Beach",
+   "kind": "rental",
+   "area": "Mission Beach (bayside)",
+   "price": "$300-550/night",
+   "why": "Bay-facing homes on calm Mission Bay water, better for little swimmers; ocean is a block away.",
+   "goodFor": "Calm-water families",
+   "url": ""
+  },
+  {
+   "name": "Pacific Beach boardwalk condos near Crystal Pier (e.g., Ocean Point)",
+   "kind": "rental",
+   "area": "Pacific Beach",
+   "price": "$250-450/night",
+   "why": "Two-bedroom boardwalk condos near Crystal Pier with kitchens and beach gear, close to bike paths.",
+   "goodFor": "Boardwalk condo",
+   "url": ""
+  },
+  {
+   "name": "Coronado Shores condos",
+   "kind": "rental",
+   "area": "Coronado",
+   "price": "$300-550/night",
+   "why": "Towers on Coronado Beach with heated pools; units sleep 4-6 and are walkable to the Hotel del.",
+   "goodFor": "Beachfront condo",
+   "url": ""
+  },
+  {
+   "name": "Coronado Cays condos and homes",
+   "kind": "rental",
+   "area": "Coronado Cays",
+   "price": "$250-450/night",
+   "why": "Quiet marina community near Silver Strand beach with pools; some listings need long minimum stays.",
+   "goodFor": "Quiet marina stay",
+   "url": ""
+  },
+  {
+   "name": "La Jolla Shores beach homes",
+   "kind": "rental",
+   "area": "La Jolla Shores",
+   "price": "$500-1,000/night",
+   "why": "Homes a few minutes' walk from Kellogg Park playground and the gentle Shores beach.",
+   "goodFor": "Bigger groups",
+   "url": ""
+  },
+  {
+   "name": "Carlsbad Village beach rentals",
+   "kind": "rental",
+   "area": "Carlsbad",
+   "price": "$300-600/night",
+   "why": "Houses and condos near the beach and village restaurants, about 10 minutes from LEGOLAND.",
+   "goodFor": "LEGOLAND trips",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "San Diego Zoo",
+   "category": "animals",
+   "why": "World-famous zoo in Balboa Park with guided bus tour and Skyfari aerial tram.",
+   "duration": "Full day",
+   "cost": "~$78 adult / $68 child",
+   "kids": true,
+   "url": "https://zoo.sandiegozoo.org"
+  },
+  {
+   "name": "San Diego Zoo Safari Park",
+   "category": "animals",
+   "why": "1,800-acre Escondido park with Africa Tram, cheetah runs and the Frequent Flyers bird show.",
+   "duration": "Full day",
+   "cost": "~$76 adult / $66 child",
+   "kids": true,
+   "url": "https://www.sdzsafaripark.org"
+  },
+  {
+   "name": "LEGOLAND California",
+   "category": "adventure",
+   "why": "Rides and LEGO builds aimed at ages 2-12; tickets include SEA LIFE Aquarium.",
+   "duration": "Full day",
+   "cost": "$69-139/person",
+   "kids": true,
+   "url": "https://www.legoland.com/california/"
+  },
+  {
+   "name": "LEGOLAND Water Park",
+   "category": "water",
+   "why": "Seasonal water park next to LEGOLAND; add with a Resort Hopper ticket.",
+   "duration": "Half day",
+   "cost": "Hopper ~$109-164",
+   "kids": true,
+   "url": "https://www.legoland.com/california/"
+  },
+  {
+   "name": "SeaWorld San Diego",
+   "category": "animals",
+   "why": "Marine animal exhibits, shows, coasters and Sesame Street kids' area on Mission Bay.",
+   "duration": "Full day",
+   "cost": "From ~$60 online",
+   "kids": true,
+   "url": "https://seaworld.com/san-diego/"
+  },
+  {
+   "name": "Sesame Place San Diego",
+   "category": "adventure",
+   "why": "Sesame Street rides and seasonal water play in Chula Vista, made for preschoolers.",
+   "duration": "Full day",
+   "cost": "~$50-75",
+   "kids": true,
+   "url": "https://sesameplace.com/san-diego/"
+  },
+  {
+   "name": "USS Midway Museum",
+   "category": "museums",
+   "why": "Climb into cockpits and explore a real aircraft carrier; audio tour included.",
+   "duration": "3-4 hours",
+   "cost": "~$39 adult / $29 youth online",
+   "kids": true,
+   "url": "https://www.midway.org"
+  },
+  {
+   "name": "Maritime Museum of San Diego",
+   "category": "museums",
+   "why": "Board the 1863 Star of India and other historic ships on the Embarcadero.",
+   "duration": "2 hours",
+   "cost": "~$26-28 adult",
+   "kids": true,
+   "url": "https://sdmaritime.org"
+  },
+  {
+   "name": "Fleet Science Center",
+   "category": "museums",
+   "why": "100+ hands-on exhibits in Balboa Park, with Kid City for under-sixes.",
+   "duration": "2-3 hours",
+   "cost": "~$25",
+   "kids": true,
+   "url": "https://www.fleetscience.org"
+  },
+  {
+   "name": "San Diego Natural History Museum (The NAT)",
+   "category": "museums",
+   "why": "Five floors of SoCal nature, dinosaurs and a Living Lab with live critters.",
+   "duration": "2 hours",
+   "cost": "~$25",
+   "kids": true,
+   "url": "https://www.sdnhm.org"
+  },
+  {
+   "name": "San Diego Model Railroad Museum",
+   "category": "museums",
+   "why": "Huge operating model railroad layouts plus a Toy Train Gallery kids love.",
+   "duration": "1-2 hours",
+   "cost": "~$15",
+   "kids": true,
+   "url": "https://www.sdmrm.org"
+  },
+  {
+   "name": "Balboa Park Miniature Railroad & Carousel",
+   "category": "parks",
+   "why": "Short train ride and historic carousel near the zoo entrance; cheap and toddler-perfect.",
+   "duration": "1 hour",
+   "cost": "~$4/ride",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The New Children's Museum",
+   "category": "museums",
+   "why": "Play-based art museum downtown for kids; closed Tuesdays.",
+   "duration": "2-3 hours",
+   "cost": "$25 adult / $20 child",
+   "kids": true,
+   "url": "https://thinkplaycreate.org"
+  },
+  {
+   "name": "Birch Aquarium at Scripps",
+   "category": "animals",
+   "why": "Ocean aquarium on a La Jolla hilltop with tide pool plaza and big kelp tank.",
+   "duration": "2 hours",
+   "cost": "~$30; book online",
+   "kids": true,
+   "url": "https://aquarium.ucsd.edu"
+  },
+  {
+   "name": "Cabrillo National Monument tide pools",
+   "category": "outdoors",
+   "why": "Point Loma tide pools plus lighthouse and harbor views; go at low tide.",
+   "duration": "2-3 hours",
+   "cost": "$20/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/cabr/"
+  },
+  {
+   "name": "La Jolla Cove and Children's Pool seals",
+   "category": "animals",
+   "why": "Watch seals and sea lions from the seawall walk; beach closes to people Dec 15-May 15 for pups.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "La Jolla Shores Beach & Kellogg Park",
+   "category": "water",
+   "why": "Gentle waves, playground and grassy park; San Diego's best beach for little kids.",
+   "duration": "Half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "La Jolla sea caves kayak tour",
+   "category": "adventure",
+   "why": "Guided paddle past the seven sea caves and sea lions; ages 5-6+ who can swim.",
+   "duration": "90 min-2 hours",
+   "cost": "~$60-80/person",
+   "kids": false,
+   "url": "https://bikeandkayaktours.com"
+  },
+  {
+   "name": "La Jolla kayak & snorkel tour",
+   "category": "water",
+   "why": "Kayak the ecological reserve then snorkel with garibaldi and leopard sharks (summer best).",
+   "duration": "2.5 hours",
+   "cost": "~$90-130",
+   "kids": false,
+   "url": "https://bikeandkayaktours.com/kayak-tours/kayak-snorkel"
+  },
+  {
+   "name": "Surf lesson at La Jolla Shores (Surf Diva)",
+   "category": "sports",
+   "why": "Beginner lessons on gentle waves for ages 5+, board and rash guard included.",
+   "duration": "1.5 hours",
+   "cost": "From ~$105/person",
+   "kids": false,
+   "url": "https://surfdiva.com"
+  },
+  {
+   "name": "Whale watching cruise",
+   "category": "water",
+   "why": "Gray whale migration peaks Dec-Apr; 3-4 hour bay and ocean cruises leave from downtown.",
+   "duration": "3-4 hours",
+   "cost": "~$70-90 adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Flagship San Diego Bay harbor cruise",
+   "category": "sights",
+   "why": "Narrated 1-2 hour bay loops past Navy ships, sea lions and the skyline.",
+   "duration": "1-2 hours",
+   "cost": "~$37 adult",
+   "kids": true,
+   "url": "https://www.flagshipsd.com"
+  },
+  {
+   "name": "Coronado Ferry and Coronado Beach",
+   "category": "sights",
+   "why": "Ferry across the bay to Coronado's wide, sparkling beach and Orange Ave shops.",
+   "duration": "Half day",
+   "cost": "Ferry ~$8-10 each way",
+   "kids": true,
+   "url": "https://www.flagshipsd.com"
+  },
+  {
+   "name": "Belmont Park",
+   "category": "adventure",
+   "why": "Seaside amusement park with the 1925 Giant Dipper coaster, mini golf and arcade.",
+   "duration": "2-4 hours",
+   "cost": "~$40-65 unlimited pass",
+   "kids": true,
+   "url": "https://www.belmontpark.com"
+  },
+  {
+   "name": "Mission Bay bike path & Mission Beach boardwalk",
+   "category": "outdoors",
+   "why": "Flat 12-mile path and boardwalk; rent kids' bikes or child seats in Mission Beach.",
+   "duration": "2-3 hours",
+   "cost": "Bikes ~$10-16/hr",
+   "kids": true,
+   "url": "https://www.sandiego.org/things-to-do/article/mission-bay-bike-path"
+  },
+  {
+   "name": "Old Town San Diego State Historic Park",
+   "category": "sights",
+   "why": "Historic adobes, a schoolhouse, shops and free Junior Ranger programs on Saturdays.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "San Diego Padres game at Petco Park",
+   "category": "sports",
+   "why": "Watch from the grassy Park at the Park hill beyond the outfield; season Apr-Sep.",
+   "duration": "3-4 hours",
+   "cost": "From ~$15",
+   "kids": true,
+   "url": "https://www.mlb.com/padres/tickets"
+  },
+  {
+   "name": "Seaport Village & historic carousel",
+   "category": "shopping",
+   "why": "Bayfront shops and eateries with an 1895 Looff carousel.",
+   "duration": "1-2 hours",
+   "cost": "Carousel ~$5",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Liberty Public Market & Liberty Station",
+   "category": "food",
+   "why": "Food hall in a former Navy base with lots of choices and lawns for kids to run.",
+   "duration": "1-2 hours",
+   "cost": "$-$$",
+   "kids": true,
+   "url": "https://www.libertypublicmarket.com"
+  },
+  {
+   "name": "The Flower Fields at Carlsbad Ranch",
+   "category": "outdoors",
+   "why": "Rainbow ranunculus fields in spring (opens Mar 1, 2027); near LEGOLAND.",
+   "duration": "1-2 hours",
+   "cost": "~$27 adult / $17 child",
+   "kids": true,
+   "url": "https://www.theflowerfields.com"
+  },
+  {
+   "name": "Sunset Cliffs Natural Park",
+   "category": "relax",
+   "why": "Clifftop walk for sunset views over the Pacific in Point Loma; watch kids near edges.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Little Italy Mercato farmers market",
+   "category": "food",
+   "why": "Saturday street market with produce, snacks and treats in Little Italy.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Kono's Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Pacific Beach",
+   "why": "Huge breakfast burritos and plates by Crystal Pier; breakfast and lunch only.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Breakfast Republic",
+   "cuisine": "Brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Multiple (Pacific Beach, North Park)",
+   "why": "Playful brunch spot with egg chairs and kid favorites like pancakes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.breakfastrepublic.com"
+  },
+  {
+   "name": "Hash House a Go Go",
+   "cuisine": "American comfort",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Hillcrest",
+   "why": "Famously giant portions of hash and flapjacks; expect weekend waits.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.hashhouseagogo.com"
+  },
+  {
+   "name": "Great Maple",
+   "cuisine": "New American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Hillcrest",
+   "why": "Retro-diner brunch with maple-bacon donuts; takes reservations.",
+   "diet": "Vegan hash option",
+   "kids": true,
+   "url": "https://www.greatmaple.com"
+  },
+  {
+   "name": "Richard Walker's Pancake House",
+   "cuisine": "Pancakes",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Family-run pancake house loved for puffy oven-baked pancakes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.richardwalkers.com"
+  },
+  {
+   "name": "Clayton's Coffee Shop",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Coronado",
+   "why": "Classic 1941 counter diner on Orange Ave for breakfast or a beach burrito.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Brockton Villa",
+   "cuisine": "Californian",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "La Jolla",
+   "why": "1894 cottage over La Jolla Cove; famous for breakfast with a view.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.brocktonvilla.com"
+  },
+  {
+   "name": "Cafe 222",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Downtown",
+   "why": "Cheerful downtown breakfast and lunch spot; closes early afternoon.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Oscar's Mexican Seafood",
+   "cuisine": "Fish tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Pacific Beach / Ocean Beach",
+   "why": "The most-recommended fish taco in town; try the smoked fish taco.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.oscarsmexicanseafood.com"
+  },
+  {
+   "name": "Mitch's Seafood",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Point Loma",
+   "why": "Dockside fish tacos and fresh catch right off the boats.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.mitchsseafood.com"
+  },
+  {
+   "name": "Point Loma Seafoods",
+   "cuisine": "Seafood market",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Point Loma",
+   "why": "Fish market and counter since 1963; sandwiches and fish & chips by the docks.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pointlomaseafoods.com"
+  },
+  {
+   "name": "South Beach Bar & Grille",
+   "cuisine": "Fish tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Ocean Beach",
+   "why": "Ocean-view mahi fish taco institution in OB for 20+ years.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Hodad's",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Ocean Beach",
+   "why": "Legendary bacon cheeseburgers, wedge fries and big shakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Phil's BBQ",
+   "cuisine": "Barbecue",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Point Loma (Sports Arena)",
+   "why": "Hugely popular local BBQ with big ribs and an easy family vibe.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.philsbbq.net"
+  },
+  {
+   "name": "Las Cuatro Milpas",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Barrio Logan",
+   "why": "1933 institution reopened in 2026; rolled tacos, tamales and handmade tortillas, 8am-3pm.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Crack Shack",
+   "cuisine": "Fried chicken",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Little Italy",
+   "why": "Open-air chicken spot with lawn games and bocce for kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.crackshack.com"
+  },
+  {
+   "name": "Panama 66",
+   "cuisine": "Gastropub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Balboa Park",
+   "why": "Casual cafe next to the sculpture garden lawn, great mid-museum break.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Filippi's Pizza Grotto",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Little Italy",
+   "why": "Family-owned since 1950; walk through the Italian deli to red-checked tables.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Casa Guadalajara",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Old Town",
+   "why": "Festive Old Town favorite with mariachis and big combo plates.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.casaguadalajara.com"
+  },
+  {
+   "name": "Old Town Mexican Cafe",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Old Town",
+   "why": "Watch tortillas being made at the window; margaritas and mariachis.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe Coyote",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Old Town",
+   "why": "Long-running Old Town patio spot with handmade tortillas.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Miguel's Cocina",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Coronado",
+   "why": "Kid-friendly courtyard Mexican on Orange Ave with tacos and quesadillas.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.miguelscocina.com"
+  },
+  {
+   "name": "Puesto La Jolla",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "La Jolla",
+   "why": "Lively taqueria with a picky-eater-friendly menu near the Cove.",
+   "diet": "Good veggie tacos",
+   "kids": true,
+   "url": "https://www.puestomexican.com"
+  },
+  {
+   "name": "The Marine Room",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "La Jolla Shores",
+   "why": "Waves crash on the windows at high tide; special-occasion dinner.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.marineroom.com"
+  },
+  {
+   "name": "Ironside Fish & Oyster",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Little Italy",
+   "why": "Stylish seafood hall known for oysters and lobster rolls.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.ironsidefishandoyster.com"
+  },
+  {
+   "name": "Bali Hai",
+   "cuisine": "Polynesian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Shelter Island",
+   "why": "Classic tiki spot with skyline-and-bay sunset views.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.balihairestaurant.com"
+  },
+  {
+   "name": "Corvette Diner",
+   "cuisine": "American diner",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Liberty Station",
+   "why": "1950s-themed diner with comfort food and a huge arcade.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Old Spaghetti Factory",
+   "cuisine": "Italian-American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Gaslamp",
+   "why": "Easy, affordable pasta dinners for the whole family downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pizza Port Carlsbad",
+   "cuisine": "Pizza & brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Carlsbad Village",
+   "why": "Busy, family-friendly pizza hall a short drive from LEGOLAND.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pizzaport.com"
+  },
+  {
+   "name": "King's Fish House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Carlsbad",
+   "why": "Reliable seafood across from the outlets and LEGOLAND.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.kingsfishhouse.com"
+  },
+  {
+   "name": "MooTime Creamery",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Coronado",
+   "why": "Giant sundaes and 'Mootacos' (ice cream in taco-shaped cones) on Orange Ave.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Salt & Straw",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Little Italy",
+   "why": "Inventive scoops on India Street.",
+   "diet": "",
+   "kids": true,
+   "url": "https://saltandstraw.com"
+  },
+  {
+   "name": "Extraordinary Desserts",
+   "cuisine": "Desserts",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Little Italy",
+   "why": "Gorgeous cakes and pastries in a big airy cafe.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.extraordinarydesserts.com"
+  },
+  {
+   "name": "The Baked Bear",
+   "cuisine": "Ice cream sandwiches",
+   "meal": "treats",
+   "price": "$",
+   "area": "Pacific Beach",
+   "why": "Build-your-own ice cream sandwiches a block from the boardwalk.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thebakedbear.com"
+  },
+  {
+   "name": "Cali Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Gaslamp",
+   "why": "Small-batch ice cream shop downtown since 2016.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

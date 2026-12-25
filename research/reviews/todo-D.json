@@ -1,0 +1,362 @@
+[
+{
+"slug": "napa-sonoma",
+"name": "Boon Fly Cafe",
+"area": "Carneros (Napa)",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 2700
+},
+{
+"slug": "napa-sonoma",
+"name": "Grace's Table",
+"area": "Downtown Napa",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 2700
+},
+{
+"slug": "napa-sonoma",
+"name": "Sunflower Caffe",
+"area": "Sonoma Plaza",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 1900
+},
+{
+"slug": "napa-sonoma",
+"name": "The Parish Cafe",
+"area": "Healdsburg",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 800
+},
+{
+"slug": "napa-sonoma",
+"name": "Costeaux French Bakery & Cafe",
+"area": "Healdsburg",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 1000
+},
+{
+"slug": "napa-sonoma",
+"name": "Gott's Roadside",
+"area": "St. Helena (also Oxbow Public Market, Napa)",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 2700
+},
+{
+"slug": "napa-sonoma",
+"name": "Mothers Tacos",
+"area": "Napa",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 500
+},
+{
+"slug": "napa-sonoma",
+"name": "El Molino Central",
+"area": "Boyes Hot Springs (Sonoma)",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 1500
+},
+{
+"slug": "napa-sonoma",
+"name": "Farmstead at Long Meadow Ranch",
+"area": "St. Helena",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 5200
+},
+{
+"slug": "napa-sonoma",
+"name": "Mustards Grill",
+"area": "Highway 29, Yountville/Napa",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 2800
+},
+{
+"slug": "napa-sonoma",
+"name": "Bistro Jeanty",
+"area": "Yountville",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 2600
+},
+{
+"slug": "napa-sonoma",
+"name": "Bottega",
+"area": "Yountville",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 3800
+},
+{
+"slug": "napa-sonoma",
+"name": "Charlie's Napa Valley",
+"area": "St. Helena",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 119
+},
+{
+"slug": "napa-sonoma",
+"name": "the girl & the fig",
+"area": "Sonoma Plaza",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 4700
+},
+{
+"slug": "napa-sonoma",
+"name": "Bouchon Bakery",
+"area": "Yountville",
+"meal": "treats",
+"yelp": 4.2,
+"yelpN": 4000
+},
+{
+"slug": "napa-sonoma",
+"name": "Noble Folk Ice Cream & Pie Bar",
+"area": "Healdsburg",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 670
+},
+{
+"slug": "oregon-coast",
+"name": "Blue Scorcher Bakery & Caf\u00e9",
+"area": "Astoria",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 558
+},
+{
+"slug": "oregon-coast",
+"name": "Lazy Susan Cafe",
+"area": "Cannon Beach",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 929
+},
+{
+"slug": "oregon-coast",
+"name": "Nelscott Breakfast House",
+"area": "Lincoln City",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 1100
+},
+{
+"slug": "oregon-coast",
+"name": "Little Brown Hen Cafe",
+"area": "Florence",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 648
+},
+{
+"slug": "oregon-coast",
+"name": "Cannon Beach Smokehouse and Charcuterie",
+"area": "Cannon Beach",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 503
+},
+{
+"slug": "oregon-coast",
+"name": "Hwy 101 Burger",
+"area": "Lincoln City",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 1200
+},
+{
+"slug": "oregon-coast",
+"name": "Pub Fish & Chips",
+"area": "Lincoln City",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 460
+},
+{
+"slug": "oregon-coast",
+"name": "Nosh Eatery",
+"area": "Florence",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 297
+},
+{
+"slug": "oregon-coast",
+"name": "Bridgewater Bistro",
+"area": "Astoria",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 1300
+},
+{
+"slug": "oregon-coast",
+"name": "Oros Fireside Restaurant",
+"area": "Cannon Beach",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 318
+},
+{
+"slug": "oregon-coast",
+"name": "Clearwater Restaurant",
+"area": "Newport Bayfront",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 2000
+},
+{
+"slug": "oregon-coast",
+"name": "Local Ocean Seafoods",
+"area": "Newport Bayfront",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 2800
+},
+{
+"slug": "oregon-coast",
+"name": "Waterfront Depot Restaurant",
+"area": "Old Town Florence",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 1000
+},
+{
+"slug": "oregon-coast",
+"name": "La Pomodori Ristorante",
+"area": "Florence",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 147
+},
+{
+"slug": "pch",
+"name": "Ripplewood Cafe",
+"area": "Big Sur",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 181
+},
+{
+"slug": "pch",
+"name": "Jeannine's Bakery & Restaurant",
+"area": "Santa Barbara",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 646
+},
+{
+"slug": "pch",
+"name": "Helena Avenue Bakery",
+"area": "Funk Zone, Santa Barbara",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 783
+},
+{
+"slug": "pch",
+"name": "Big Sur Taphouse",
+"area": "Big Sur",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 497
+},
+{
+"slug": "pch",
+"name": "Splash Cafe",
+"area": "Pismo Beach",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 5600
+},
+{
+"slug": "pch",
+"name": "Lilly's Tacos",
+"area": "Santa Barbara",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 1500
+},
+{
+"slug": "pch",
+"name": "Shadowbrook",
+"area": "Capitola",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 6200
+},
+{
+"slug": "pch",
+"name": "Sierra Mar",
+"area": "Big Sur (Post Ranch Inn)",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 549
+},
+{
+"slug": "pch",
+"name": "Robin's Restaurant",
+"area": "Cambria",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 2700
+},
+{
+"slug": "pch",
+"name": "Loquita",
+"area": "Funk Zone, Santa Barbara",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 1800
+},
+{
+"slug": "santa-cruz-monterey",
+"name": "Zachary's",
+"area": "Downtown Santa Cruz (Pacific Ave)",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 1400
+},
+{
+"slug": "santa-cruz-monterey",
+"name": "Gayle's Bakery & Rosticceria",
+"area": "Capitola",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 2200
+},
+{
+"slug": "santa-cruz-monterey",
+"name": "The Real Taco",
+"area": "Santa Cruz (Mission St)",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 174
+},
+{
+"slug": "santa-cruz-monterey",
+"name": "Monterey's Fish House",
+"area": "Monterey (Del Monte Ave)",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 3300
+},
+{
+"slug": "santa-cruz-monterey",
+"name": "The Penny Ice Creamery",
+"area": "Santa Cruz (41st Ave)",
+"meal": "treats",
+"yelp": 4.2,
+"yelpN": 378
+}
+]

@@ -1,0 +1,119 @@
+{
+  "jamaica": [
+    {"town": "Montego Bay", "url": "https://wanderlog.com/list/geoCategory/75368/where-to-eat-best-restaurants-in-montego-bay"},
+    {"town": "Montego Bay", "url": "https://wanderlog.com/list/geoCategory/41455/nice-restaurants-and-fine-dining-in-montego-bay"},
+    {"town": "Negril", "url": "https://wanderlog.com/list/geoCategory/75373/where-to-eat-best-restaurants-in-negril"},
+    {"town": "Negril", "url": "https://wanderlog.com/list/geoCategory/61094/michelin-star-restaurants-in-negril"},
+    {"town": "Ocho Rios", "url": "https://wanderlog.com/list/geoCategory/75375/where-to-eat-best-restaurants-in-ocho-rios"}
+  ],
+  "lake-tahoe": [
+    {"town": "South Lake Tahoe", "url": "https://wanderlog.com/list/geoCategory/75130/where-to-eat-best-restaurants-in-south-lake-tahoe"},
+    {"town": "South Lake Tahoe", "url": "https://wanderlog.com/list/geoCategory/41217/nice-restaurants-and-fine-dining-in-south-lake-tahoe"},
+    {"town": "Tahoe City", "url": "https://wanderlog.com/list/geoCategory/203488/where-to-eat-best-restaurants-in-tahoe-city"},
+    {"town": "Incline Village", "url": "https://wanderlog.com/list/geoCategory/203812/where-to-eat-best-restaurants-in-incline-village"}
+  ],
+  "lisbon": [
+    {"town": "Lisbon", "url": "https://wanderlog.com/list/geoCategory/74226/where-to-eat-best-restaurants-in-lisbon"},
+    {"town": "Lisbon", "url": "https://wanderlog.com/list/geoCategory/70657/best-places-to-eat-in-lisbon"},
+    {"town": "Cascais", "url": "https://wanderlog.com/list/geoCategory/74417/where-to-eat-best-restaurants-in-cascais"},
+    {"town": "Cascais", "url": "https://wanderlog.com/list/geoCategory/40504/nice-restaurants-and-fine-dining-in-cascais"}
+  ],
+  "london": [
+    {"town": "London", "url": "https://wanderlog.com/list/geoCategory/74214/where-to-eat-best-restaurants-in-london"},
+    {"town": "London", "url": "https://wanderlog.com/list/geoCategory/29590/best-restaurants-to-have-dinner-in-london"}
+  ],
+  "los-cabos": [
+    {"town": "Cabo San Lucas", "url": "https://wanderlog.com/list/geoCategory/75409/where-to-eat-best-restaurants-in-cabo-san-lucas"},
+    {"town": "Cabo San Lucas", "url": "https://wanderlog.com/list/geoCategory/41496/nice-restaurants-and-fine-dining-in-cabo-san-lucas"},
+    {"town": "San Jose del Cabo", "url": "https://wanderlog.com/list/geoCategory/75415/where-to-eat-best-restaurants-in-san-jose-del-cabo"},
+    {"town": "Los Cabos", "url": "https://wanderlog.com/list/geoCategory/208693/where-to-eat-best-restaurants-in-los-cabos"}
+  ],
+  "madrid": [
+    {"town": "Madrid", "url": "https://wanderlog.com/list/geoCategory/74221/where-to-eat-best-restaurants-in-madrid"},
+    {"town": "Madrid", "url": "https://wanderlog.com/list/geoCategory/70652/best-places-to-eat-in-madrid"}
+  ],
+  "maine-nova-scotia": [
+    {"town": "Bar Harbor", "url": "https://wanderlog.com/list/geoCategory/75144/where-to-eat-best-restaurants-in-bar-harbor"},
+    {"town": "Kennebunkport", "url": "https://wanderlog.com/list/geoCategory/203511/where-to-eat-best-restaurants-in-kennebunkport"},
+    {"town": "Kennebunk", "url": "https://wanderlog.com/list/geoCategory/203806/where-to-eat-best-restaurants-in-kennebunk"},
+    {"town": "Halifax", "url": "https://wanderlog.com/list/geoCategory/74976/where-to-eat-best-restaurants-in-halifax"}
+  ],
+  "mammoth": [
+    {"town": "Mammoth Lakes", "url": "https://wanderlog.com/list/geoCategory/203384/where-to-eat-best-restaurants-in-mammoth-lakes"},
+    {"town": "Mammoth Lakes", "url": "https://wanderlog.com/list/geoCategory/372416/best-restaurants-to-have-dinner-in-mammoth-lakes"}
+  ],
+  "maui": [
+    {"town": "Maui", "url": "https://wanderlog.com/list/geoCategory/203252/where-to-eat-best-restaurants-in-maui"},
+    {"town": "Lahaina", "url": "https://wanderlog.com/list/geoCategory/75042/where-to-eat-best-restaurants-in-lahaina"},
+    {"town": "Kihei", "url": "https://wanderlog.com/list/geoCategory/203261/where-to-eat-best-restaurants-in-kihei"},
+    {"town": "Paia", "url": "https://wanderlog.com/list/geoCategory/203656/where-to-eat-best-restaurants-in-paia"}
+  ],
+  "mexican-riviera": [
+    {"town": "Long Beach", "url": "https://wanderlog.com/list/geoCategory/75089/where-to-eat-best-restaurants-in-long-beach"},
+    {"town": "Cabo San Lucas", "url": "https://wanderlog.com/list/geoCategory/75409/where-to-eat-best-restaurants-in-cabo-san-lucas"},
+    {"town": "Ensenada", "url": "https://wanderlog.com/list/geoCategory/209567/where-to-eat-best-restaurants-in-ensenada"},
+    {"town": "Mazatlan", "url": "https://wanderlog.com/list/geoCategory/75417/where-to-eat-best-restaurants-in-mazatlan"},
+    {"town": "Puerto Vallarta", "url": "https://wanderlog.com/list/geoCategory/75408/where-to-eat-best-restaurants-in-puerto-vallarta"}
+  ],
+  "mexico-city": [
+    {"town": "Mexico City", "url": "https://wanderlog.com/list/geoCategory/75405/where-to-eat-best-restaurants-in-mexico-city"},
+    {"town": "Mexico City", "url": "https://wanderlog.com/list/geoCategory/30781/best-restaurants-to-have-dinner-in-mexico-city"}
+  ],
+  "montevideo": [
+    {"town": "Montevideo", "url": "https://wanderlog.com/list/geoCategory/75539/where-to-eat-best-restaurants-in-montevideo"},
+    {"town": "Colonia del Sacramento", "url": "https://wanderlog.com/list/geoCategory/75611/where-to-eat-best-restaurants-in-colonia-del-sacramento"},
+    {"town": "José Ignacio", "url": "https://wanderlog.com/list/geoCategory/209304/where-to-eat-best-restaurants-in-jose-ignacio"}
+  ],
+  "montreal-quebec": [
+    {"town": "Montréal", "url": "https://wanderlog.com/list/geoCategory/74965/where-to-eat-best-restaurants-in-montreal"},
+    {"town": "Montréal", "url": "https://wanderlog.com/list/geoCategory/41052/nice-restaurants-and-fine-dining-in-montreal"},
+    {"town": "Québec City", "url": "https://wanderlog.com/list/geoCategory/74970/where-to-eat-best-restaurants-in-quebec-city"},
+    {"town": "Québec City", "url": "https://wanderlog.com/list/geoCategory/41057/nice-restaurants-and-fine-dining-in-quebec-city"}
+  ],
+  "napa-sonoma": [
+    {"town": "Napa", "url": "https://wanderlog.com/list/geoCategory/75033/where-to-eat-best-restaurants-in-napa"},
+    {"town": "Napa Valley", "url": "https://wanderlog.com/list/geoCategory/208319/where-to-eat-best-restaurants-in-napa-valley"},
+    {"town": "Yountville", "url": "https://wanderlog.com/list/geoCategory/203686/where-to-eat-best-restaurants-in-yountville"},
+    {"town": "Healdsburg", "url": "https://wanderlog.com/list/geoCategory/75084/where-to-eat-best-restaurants-in-healdsburg"},
+    {"town": "Sonoma", "url": "https://wanderlog.com/list/geoCategory/75107/where-to-eat-best-restaurants-in-sonoma"}
+  ],
+  "new-orleans": [
+    {"town": "New Orleans", "url": "https://wanderlog.com/list/geoCategory/74997/where-to-eat-best-restaurants-in-new-orleans"},
+    {"town": "New Orleans", "url": "https://wanderlog.com/list/geoCategory/30373/best-restaurants-to-have-dinner-in-new-orleans"}
+  ],
+  "new-york": [
+    {"town": "New York City", "url": "https://wanderlog.com/list/geoCategory/74988/where-to-eat-best-restaurants-in-new-york-city"},
+    {"town": "New York City", "url": "https://wanderlog.com/list/geoCategory/73204/most-popular-restaurants-in-new-york-city"}
+  ],
+  "new-zealand": [
+    {"town": "Auckland", "url": "https://wanderlog.com/list/geoCategory/75440/where-to-eat-best-restaurants-in-auckland"},
+    {"town": "Queenstown", "url": "https://wanderlog.com/list/geoCategory/75447/where-to-eat-best-restaurants-in-queenstown"},
+    {"town": "Waiheke Island", "url": "https://wanderlog.com/list/geoCategory/208778/where-to-eat-best-restaurants-in-waiheke-island"}
+  ],
+  "oahu": [
+    {"town": "Oahu", "url": "https://wanderlog.com/list/geoCategory/203251/where-to-eat-best-restaurants-in-oahu"},
+    {"town": "Honolulu", "url": "https://wanderlog.com/list/geoCategory/74995/where-to-eat-best-restaurants-in-honolulu"},
+    {"town": "Honolulu", "url": "https://wanderlog.com/list/geoCategory/30371/best-restaurants-to-have-dinner-in-honolulu"},
+    {"town": "Haleiwa", "url": "https://wanderlog.com/list/geoCategory/75167/where-to-eat-best-restaurants-in-haleiwa"}
+  ],
+  "okanagan": [
+    {"town": "Kelowna", "url": "https://wanderlog.com/list/geoCategory/74974/where-to-eat-best-restaurants-in-kelowna"},
+    {"town": "Penticton", "url": "https://wanderlog.com/list/geoCategory/203182/where-to-eat-best-restaurants-in-penticton"}
+  ],
+  "oregon-coast": [
+    {"town": "Cannon Beach", "url": "https://wanderlog.com/list/geoCategory/75252/where-to-eat-best-restaurants-in-cannon-beach"},
+    {"town": "Astoria", "url": "https://wanderlog.com/list/geoCategory/75221/where-to-eat-the-best-restaurants-in-astoria"},
+    {"town": "Newport", "url": "https://wanderlog.com/list/geoCategory/75232/where-to-eat-best-restaurants-in-newport"},
+    {"town": "Lincoln City", "url": "https://wanderlog.com/list/geoCategory/203469/where-to-eat-best-restaurants-in-lincoln-city"}
+  ],
+  "orlando": [
+    {"town": "Orlando", "url": "https://wanderlog.com/list/geoCategory/74994/where-to-eat-best-restaurants-in-orlando"},
+    {"town": "Orlando", "url": "https://wanderlog.com/list/geoCategory/41081/nice-restaurants-and-fine-dining-in-orlando"},
+    {"town": "Kissimmee", "url": "https://wanderlog.com/list/geoCategory/75095/where-to-eat-best-restaurants-in-kissimmee"}
+  ],
+  "paris": [
+    {"town": "Paris", "url": "https://wanderlog.com/list/geoCategory/74215/where-to-eat-best-restaurants-in-paris"},
+    {"town": "Paris", "url": "https://wanderlog.com/list/geoCategory/70646/best-places-to-eat-in-paris"},
+    {"town": "Paris", "url": "https://wanderlog.com/list/geoCategory/45656/the-50-best-french-restaurants-and-bistros-in-paris"}
+  ]
+}

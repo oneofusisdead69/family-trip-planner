@@ -1,0 +1,737 @@
+{
+ "name": "Oahu",
+ "region": "Hawaii",
+ "theme": "island",
+ "asof": "2026-12-24",
+ "why": "Oahu packs calm lagoons, easy snorkeling, Pearl Harbor history, and big-city food into one short-drive island, so two households can split up and regroup easily. Best April-May and September-October for crowds and prices; December-April adds whale season and big North Shore surf.",
+ "bestFor": "first Hawaii trip with mixed ages",
+ "travel": "Both households fly into Honolulu (HNL). Nonstop ~5h45 from LAX, ~6h from SEA; Waikiki is ~25 min from the airport, Ko Olina ~30 min, North Shore ~1h. Rent a car or SUV for island days.",
+ "stays": [
+  {
+   "name": "Aulani, A Disney Resort & Spa",
+   "kind": "hotel",
+   "area": "Ko Olina",
+   "price": "$600-1,100/night",
+   "why": "Disney-run resort with a lazy river, kids' club, character breakfasts, and 1-2 bedroom villas that sleep large groups.",
+   "goodFor": "kids' club and villas",
+   "url": "https://www.disneyaulani.com"
+  },
+  {
+   "name": "Four Seasons Resort Oahu at Ko Olina",
+   "kind": "hotel",
+   "area": "Ko Olina",
+   "price": "$900-1,600/night",
+   "why": "Quiet luxury on a calm Ko Olina lagoon with a family pool, kids' programs, and connecting rooms.",
+   "goodFor": "splurge with young kids",
+   "url": "https://www.fourseasons.com/oahu/"
+  },
+  {
+   "name": "Marriott's Ko Olina Beach Club",
+   "kind": "hotel",
+   "area": "Ko Olina",
+   "price": "$450-800/night",
+   "why": "Two-bedroom villas with full kitchens, several pools, and lagoon beach access; good for two families sharing.",
+   "goodFor": "villas with kitchens",
+   "url": ""
+  },
+  {
+   "name": "Hilton Hawaiian Village Waikiki Beach Resort",
+   "kind": "hotel",
+   "area": "Waikiki",
+   "price": "$300-450/night",
+   "why": "Sprawling resort with five pools, a calm saltwater lagoon for little swimmers, and Friday fireworks.",
+   "goodFor": "pools and lagoon",
+   "url": "https://www.hiltonhawaiianvillage.com"
+  },
+  {
+   "name": "Sheraton Waikiki Beach Resort",
+   "kind": "hotel",
+   "area": "Waikiki",
+   "price": "$350-550/night",
+   "why": "Central beachfront hotel with an infinity pool, kids' pool with slide, and Kai Market buffet on site.",
+   "goodFor": "central beachfront",
+   "url": ""
+  },
+  {
+   "name": "Outrigger Reef Waikiki Beach Resort",
+   "kind": "hotel",
+   "area": "Waikiki",
+   "price": "$280-400/night",
+   "why": "Directly on the sand with a supervised kids' club for ages 5-12 and some rooms with kitchenettes.",
+   "goodFor": "beachfront mid-range",
+   "url": "https://www.outrigger.com"
+  },
+  {
+   "name": "Embassy Suites by Hilton Waikiki Beach Walk",
+   "kind": "hotel",
+   "area": "Waikiki",
+   "price": "$300-450/night",
+   "why": "Two-room suites plus free cooked-to-order breakfast make it easy for families to spread out.",
+   "goodFor": "suites with breakfast",
+   "url": ""
+  },
+  {
+   "name": "Aston Waikiki Beach Tower",
+   "kind": "hotel",
+   "area": "Waikiki",
+   "price": "$450-700/night",
+   "why": "All-suite tower across from Waikiki Beach with one- and two-bedroom units and full kitchens.",
+   "goodFor": "big suites near beach",
+   "url": ""
+  },
+  {
+   "name": "Hyatt Place Waikiki Beach",
+   "kind": "hotel",
+   "area": "Waikiki",
+   "price": "$200-300/night",
+   "why": "Budget-friendly option a block from the beach with free breakfast and a pool.",
+   "goodFor": "budget with breakfast",
+   "url": ""
+  },
+  {
+   "name": "Ilikai Hotel & Luxury Suites",
+   "kind": "hotel",
+   "area": "Waikiki (Ala Moana end)",
+   "price": "$250-400/night",
+   "why": "Large rooms and suites with full kitchens next to the Hilton lagoon and Ala Moana Center.",
+   "goodFor": "kitchens on a budget",
+   "url": "https://www.ilikaihotel.com"
+  },
+  {
+   "name": "The Ritz-Carlton O'ahu, Turtle Bay",
+   "kind": "hotel",
+   "area": "North Shore",
+   "price": "$500-900/night",
+   "why": "North Shore resort with a waterslide pool, horseback rides, and winter big-wave watching nearby.",
+   "goodFor": "North Shore base",
+   "url": "https://www.turtlebayresort.com"
+  },
+  {
+   "name": "Ko Olina Beach Villas Resort",
+   "kind": "rental",
+   "area": "Ko Olina",
+   "price": "$700-1,400/night",
+   "why": "Owner-rented 2-3 bedroom oceanfront condos at Ko Olina, steps from the calm lagoons; commonly booked on Vrbo.",
+   "goodFor": "two families together",
+   "url": ""
+  },
+  {
+   "name": "Ko Olina Kai Golf Villas",
+   "kind": "rental",
+   "area": "Ko Olina",
+   "price": "$350-600/night",
+   "why": "Townhome-style 2-3 bedroom rentals on the golf course with shared pools, a short walk or shuttle to the lagoons.",
+   "goodFor": "value at Ko Olina",
+   "url": ""
+  },
+  {
+   "name": "Kuilima Estates condos (Turtle Bay)",
+   "kind": "rental",
+   "area": "North Shore (Kahuku)",
+   "price": "$250-450/night",
+   "why": "Permitted resort-zone condos with pools, some with bunk beds, walkable to Turtle Bay beaches.",
+   "goodFor": "legal North Shore rental",
+   "url": ""
+  },
+  {
+   "name": "Waikiki Banyan",
+   "kind": "rental",
+   "area": "Waikiki",
+   "price": "$200-350/night",
+   "why": "Condo-hotel with one-bedroom units and kitchens, a big rec deck, and a short walk to the beach and zoo.",
+   "goodFor": "budget condo with kitchen",
+   "url": ""
+  },
+  {
+   "name": "Waikiki Shore condos",
+   "kind": "rental",
+   "area": "Waikiki (Fort DeRussy)",
+   "price": "$350-600/night",
+   "why": "Beachfront condo building with 1-2 bedroom units rented by owners and managers, right on the sand.",
+   "goodFor": "beachfront condo",
+   "url": ""
+  },
+  {
+   "name": "Kailua beach homes",
+   "kind": "rental",
+   "area": "Kailua (Windward)",
+   "price": "$400-900/night",
+   "why": "Multi-bedroom houses near calm Kailua and Lanikai beaches; check Honolulu's minimum-stay rules before booking.",
+   "goodFor": "quiet beach-town stay",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Hanauma Bay Nature Preserve",
+   "category": "water",
+   "why": "Protected reef bay with calm snorkeling; reservations open 2 days ahead and a short video is required. Closed Mon-Tue.",
+   "duration": "half day",
+   "cost": "$25/adult nonresident, under 13 free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pearl Harbor National Memorial (USS Arizona)",
+   "category": "sights",
+   "why": "Free visitor center and boat to the USS Arizona Memorial; reserve timed tickets on recreation.gov.",
+   "duration": "half day",
+   "cost": "Free ($1 reservation fee)",
+   "kids": false,
+   "url": "https://www.nps.gov/valr/"
+  },
+  {
+   "name": "Battleship Missouri Memorial",
+   "category": "museums",
+   "why": "Walk the decks of the ship where WWII ended; great pairing with Pearl Harbor for older kids.",
+   "duration": "2-3 hours",
+   "cost": "~$40/adult, ~$20/child",
+   "kids": false,
+   "url": "https://ussmissouri.org"
+  },
+  {
+   "name": "Pearl Harbor Aviation Museum",
+   "category": "museums",
+   "why": "Hangars of vintage aircraft and flight simulators on Ford Island.",
+   "duration": "2 hours",
+   "cost": "~$30/adult, ~$15/child",
+   "kids": true,
+   "url": "https://www.pearlharboraviationmuseum.org"
+  },
+  {
+   "name": "Polynesian Cultural Center",
+   "category": "shows",
+   "why": "Six island villages, canoe rides, an evening luau, and the Ha night show in Laie.",
+   "duration": "full day",
+   "cost": "From ~$70/adult, ~$56/child",
+   "kids": true,
+   "url": "https://www.polynesia.com"
+  },
+  {
+   "name": "Kualoa Ranch",
+   "category": "adventure",
+   "why": "Movie-site, jungle, and ATV tours on a 4,000-acre windward ranch where Jurassic Park was filmed.",
+   "duration": "half day",
+   "cost": "~$60-170 per tour",
+   "kids": true,
+   "url": "https://www.kualoa.com"
+  },
+  {
+   "name": "Diamond Head State Monument hike",
+   "category": "outdoors",
+   "why": "Steep 1.6-mile round-trip crater hike with Waikiki views; timed reservation required for out-of-state visitors.",
+   "duration": "2 hours",
+   "cost": "$5/person plus $10 parking",
+   "kids": false,
+   "url": "https://gostateparks.hawaii.gov/diamondhead"
+  },
+  {
+   "name": "Honolulu Zoo",
+   "category": "animals",
+   "why": "Shady zoo at the edge of Waikiki with a keiki zoo, playground, and African savanna; go in the cool morning.",
+   "duration": "2-3 hours",
+   "cost": "~$21/adult, ~$13/child",
+   "kids": true,
+   "url": "https://www.honoluluzoo.org"
+  },
+  {
+   "name": "Waikiki Aquarium",
+   "category": "animals",
+   "why": "Small, colorful aquarium with monk seals and reef tanks; easy afternoon after the zoo.",
+   "duration": "1-2 hours",
+   "cost": "~$12/adult, kids discounted",
+   "kids": true,
+   "url": "https://www.waikikiaquarium.org"
+  },
+  {
+   "name": "Bishop Museum",
+   "category": "museums",
+   "why": "Hawaii's state museum with a planetarium, volcano hall, and hands-on keiki activities.",
+   "duration": "3 hours",
+   "cost": "~$34/adult, ~$25/child",
+   "kids": true,
+   "url": "https://www.bishopmuseum.org"
+  },
+  {
+   "name": "Atlantis Submarines Waikiki",
+   "category": "adventure",
+   "why": "Real submarine dive to about 100 feet past reefs and wrecks; kids must be 36 inches tall.",
+   "duration": "2 hours",
+   "cost": "~$130/adult, ~$60/child",
+   "kids": true,
+   "url": "https://www.atlantisadventures.com"
+  },
+  {
+   "name": "Wet'n'Wild Hawaii",
+   "category": "parks",
+   "why": "Kapolei water park with slides, wave pool, and bodyboarding; limited days and hours, check calendar.",
+   "duration": "half day",
+   "cost": "~$60-140 depending on session",
+   "kids": true,
+   "url": "https://www.wetnwildhawaii.com"
+  },
+  {
+   "name": "Waimea Valley",
+   "category": "outdoors",
+   "why": "Paved garden walk to a lifeguarded waterfall swimming hole with changing rooms.",
+   "duration": "half day",
+   "cost": "~$25/adult, ~$15/child",
+   "kids": true,
+   "url": "https://www.waimeavalley.net"
+  },
+  {
+   "name": "Shark's Cove snorkeling",
+   "category": "water",
+   "why": "Rocky tide pools full of fish; only safe in summer when North Shore waves are flat.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Laniakea Beach turtles",
+   "category": "animals",
+   "why": "Green sea turtles often haul out on the sand here; watch from behind the volunteer ropes.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kayak to the Mokulua Islands",
+   "category": "water",
+   "why": "Paddle from Kailua or Lanikai to the offshore Mokes; rentals and guided trips in Kailua town.",
+   "duration": "half day",
+   "cost": "~$70-150/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Lanikai Pillbox Hike",
+   "category": "outdoors",
+   "why": "Short, steep ridge hike to WWII bunkers with views over Lanikai and the Mokulua Islands.",
+   "duration": "1.5 hours",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Makapu'u Point Lighthouse Trail",
+   "category": "outdoors",
+   "why": "Paved 2-mile round trip to a 1909 lighthouse; whale spotting from the top in winter.",
+   "duration": "1.5 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paradise Cove Luau",
+   "category": "shows",
+   "why": "Oceanfront luau at Ko Olina with Hawaiian games, imu ceremony, and fire dancing.",
+   "duration": "evening",
+   "cost": "~$150+/adult, kids less",
+   "kids": true,
+   "url": "https://www.paradisecove.com"
+  },
+  {
+   "name": "Ko Olina Lagoons",
+   "category": "relax",
+   "why": "Four man-made, rock-protected lagoons with calm, shallow water ideal for small kids.",
+   "duration": "half day",
+   "cost": "Free (limited public parking)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Surf lesson on Waikiki Beach",
+   "category": "sports",
+   "why": "Gentle, rolling Waikiki waves are the classic place to learn; many beach stands offer group lessons.",
+   "duration": "2 hours",
+   "cost": "~$90-150/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Whale-watching cruise",
+   "category": "animals",
+   "why": "Humpbacks visit December through May; cruises leave from Waikiki and Ko Olina.",
+   "duration": "2-3 hours",
+   "cost": "~$89-129/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kuhio Beach Hula Show",
+   "category": "shows",
+   "why": "Free sunset hula and music by the Duke Kahanamoku statue on select evenings.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hilton Hawaiian Village Friday fireworks",
+   "category": "shows",
+   "why": "Short fireworks show over Waikiki most Friday nights, visible from the beach.",
+   "duration": "30 min",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Dole Plantation",
+   "category": "food",
+   "why": "Pineapple Express train, giant garden maze, and Dole Whip on the drive to the North Shore.",
+   "duration": "2 hours",
+   "cost": "Free entry; train ~$15",
+   "kids": true,
+   "url": "https://www.doleplantation.com"
+  },
+  {
+   "name": "Iolani Palace",
+   "category": "sights",
+   "why": "The only royal palace in the US, with an audio tour of Hawaii's monarchy.",
+   "duration": "1.5 hours",
+   "cost": "~$30/adult, kids discounted",
+   "kids": false,
+   "url": "https://www.iolanipalace.org"
+  },
+  {
+   "name": "Byodo-In Temple",
+   "category": "sights",
+   "why": "Replica Japanese temple in a misty valley with koi ponds and a giant bell kids can ring.",
+   "duration": "1 hour",
+   "cost": "~$5/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Haleiwa Town",
+   "category": "shopping",
+   "why": "Surf-town main street with shave ice, galleries, and surf shops.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ala Moana Center",
+   "category": "shopping",
+   "why": "Huge open-air mall with a Foodland market and nightly-ish hula; easy rainy-day stop.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.alamoanacenter.com"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Eggs 'n Things",
+   "cuisine": "Pancakes and breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Waikiki",
+   "why": "Waikiki breakfast institution since 1974, famous for whipped-cream pancake towers.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.eggsnthings.com"
+  },
+  {
+   "name": "Liliha Bakery",
+   "cuisine": "Diner and bakery",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Honolulu (several locations)",
+   "why": "Since 1950; diner breakfasts plus coco puffs and butter rolls kids love.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.lilihabakery.com"
+  },
+  {
+   "name": "Cinnamon's Restaurant",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Kailua",
+   "why": "Windward favorite for red velvet and guava pancakes before a Kailua beach day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kono's North Shore",
+   "cuisine": "Breakfast burritos and sandwiches",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Haleiwa",
+   "why": "Kalua pig breakfast bombers and shakes before North Shore beach-hopping.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Giovanni's Shrimp Truck",
+   "cuisine": "Garlic shrimp plates",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kahuku and Haleiwa",
+   "why": "The original North Shore shrimp truck since 1993; plates about $15.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.giovannisshrimptruck.com"
+  },
+  {
+   "name": "Rainbow Drive-In",
+   "cuisine": "Plate lunch",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kapahulu",
+   "why": "Classic local plate lunches and loco moco near Leonard's Bakery.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.rainbowdrivein.com"
+  },
+  {
+   "name": "Ono Seafood",
+   "cuisine": "Poke",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kapahulu",
+   "why": "Tiny counter with some of Honolulu's best shoyu and spicy ahi poke bowls.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Marugame Udon",
+   "cuisine": "Japanese udon",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Waikiki",
+   "why": "Watch noodles made fresh; cheap, fast, and easy for picky kids. Walk-in only.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Highway Inn",
+   "cuisine": "Hawaiian comfort food",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kaka'ako",
+   "why": "Family-run since 1947; laulau, kalua pig, and poi in a casual setting.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.myhighwayinn.com"
+  },
+  {
+   "name": "Helena's Hawaiian Food",
+   "cuisine": "Traditional Hawaiian",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kalihi",
+   "why": "James Beard-honored Hawaiian spot since 1946; get the pipikaula short ribs.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.helenashawaiianfood.com"
+  },
+  {
+   "name": "Waikiki Food Hall",
+   "cuisine": "Food hall",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Royal Hawaiian Center",
+   "why": "Eight local food concepts under one roof so everyone picks their own; open 8am-11pm.",
+   "diet": "Varied options",
+   "kids": true,
+   "url": "https://www.royalhawaiiancenter.com/waikiki-food-hall"
+  },
+  {
+   "name": "Stix Asia",
+   "cuisine": "Asian food hall",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Waikiki Shopping Plaza",
+   "why": "Basement food hall with ramen, dumplings, and Korean and Thai counters.",
+   "diet": "Varied options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ted's Bakery",
+   "cuisine": "Plate lunch and pies",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Sunset Beach",
+   "why": "North Shore stop for plate lunches and the famous chocolate haupia pie.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.tedsbakery.com"
+  },
+  {
+   "name": "Duke's Waikiki",
+   "cuisine": "Hawaiian seafood and steaks",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Waikiki",
+   "why": "Beachfront sunset dinners with live music and Hula Pie; busy but fun for families.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.dukeswaikiki.com"
+  },
+  {
+   "name": "Hula Grill Waikiki",
+   "cuisine": "Hawaiian seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Waikiki",
+   "why": "Second-floor ocean views and Diamond Head sunsets, a calmer sibling to Duke's.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.hulagrillwaikiki.com"
+  },
+  {
+   "name": "Maui Brewing Co. Waikiki",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Waikiki (Beachcomber)",
+   "why": "Big open-air brewpub with pizzas, burgers, and a family-friendly vibe.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Arancino on Beachwalk",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Waikiki",
+   "why": "Cozy family-style Italian since 1996; pastas and pizzas please all ages.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mahina & Sun's",
+   "cuisine": "Modern Hawaiian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Waikiki (Surfjack Hotel)",
+   "why": "Shareable whole fried fish family feast by the pool.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Eating House 1849",
+   "cuisine": "Hawaii regional",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "International Market Place",
+   "why": "Roy Yamaguchi's nod to plantation-era cooking; a nicer night out.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kai Market",
+   "cuisine": "Buffet",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Sheraton Waikiki",
+   "why": "Big buffet with local dishes and live entertainment; easy for mixed appetites.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monkeypod Kitchen Ko Olina",
+   "cuisine": "Farm-to-table",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Ko Olina",
+   "why": "Wood-fired pizzas, fresh fish, and cream pies near the lagoons; open daily 11am-10pm.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": "https://www.monkeypodkitchen.com"
+  },
+  {
+   "name": "Haleiwa Joe's",
+   "cuisine": "Seafood and steaks",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Haleiwa",
+   "why": "Harbor-side North Shore favorite since 1998 for fish and prime rib.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.haleiwajoes.com"
+  },
+  {
+   "name": "Buzz's Original Steakhouse",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kailua",
+   "why": "Old-school beach steakhouse across from Kailua Beach Park.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Leonard's Bakery",
+   "cuisine": "Malasadas",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kapahulu",
+   "why": "Hot sugared Portuguese doughnuts since 1952; the line moves fast.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.leonardshawaii.com"
+  },
+  {
+   "name": "Matsumoto Shave Ice",
+   "cuisine": "Shave ice",
+   "meal": "treats",
+   "price": "$",
+   "area": "Haleiwa",
+   "why": "Family-owned since 1951; add mochi, azuki beans, or condensed milk.",
+   "diet": "",
+   "kids": true,
+   "url": "https://matsumotoshaveice.com"
+  },
+  {
+   "name": "Waiola Shave Ice",
+   "cuisine": "Shave ice",
+   "meal": "treats",
+   "price": "$",
+   "area": "Mo'ili'ili",
+   "why": "Locals say it has the fluffiest shave ice on the island.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Island Vintage Shave Ice",
+   "cuisine": "Shave ice",
+   "meal": "treats",
+   "price": "$",
+   "area": "Royal Hawaiian Center",
+   "why": "Fresh fruit syrups in Waikiki; try the Heavenly Lilikoi.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pipeline Bakeshop & Creamery",
+   "cuisine": "Malasadas and ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kaimuki",
+   "why": "Malasadas stuffed with ice cream, a fun twist on the classic.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

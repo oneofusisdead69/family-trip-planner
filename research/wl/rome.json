@@ -1,0 +1,169 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "barnum roma": {
+   "google": 4.6,
+   "googleN": 4893,
+   "one": 147,
+   "wl": "Barnum Roma",
+   "addr": "Via del Pellegrino, 63/65, 00186 Roma RM, Italy",
+   "status": "open"
+  },
+  "pasticceria barberini": {
+   "google": 4.5,
+   "googleN": 2041,
+   "one": 90,
+   "wl": "Pasticceria Barberini",
+   "addr": "Via Marmorata, 41, 00153 Roma RM, Italy",
+   "status": "open"
+  },
+  "caffè cornetto roma": {
+   "google": 4.6,
+   "googleN": 407,
+   "one": 10,
+   "wl": "Caffè Cornetto Roma",
+   "addr": "Via Ricasoli, 21/23/25, 00185 Roma RM, Italy",
+   "status": "open"
+  },
+  "casa manco": {
+   "google": 4.9,
+   "googleN": 1591,
+   "one": 12,
+   "wl": "Casa Manco",
+   "addr": "Via Aldo Manuzio, 66C, 00153 Roma RM, Italy",
+   "status": "open"
+  },
+  "trapizzino trastevere": {
+   "google": 4.6,
+   "googleN": 10164,
+   "one": 236,
+   "wl": "Trapizzino | Trastevere",
+   "addr": "Piazza Trilussa, 46, 00153 Roma RM, Italy",
+   "status": "open"
+  },
+  "antico forno roscioli": {
+   "google": 4.5,
+   "googleN": 8077,
+   "one": 295,
+   "wl": "Antico Forno Roscioli",
+   "addr": "Via dei Chiavari, 34, 00186 Roma RM, Italy",
+   "status": "open"
+  },
+  "supplizio": {
+   "google": 4.5,
+   "googleN": 3355,
+   "one": 85,
+   "wl": "Supplizio",
+   "addr": "Via dei Banchi Vecchi, 143, 00186 Roma RM, Italy",
+   "status": "open"
+  },
+  "la pergola": {
+   "google": 4.6,
+   "googleN": 1470,
+   "one": 55,
+   "wl": "La Pergola",
+   "addr": "Via Alberto Cadlolo, 101, 00136 Roma RM, Italy",
+   "status": "open"
+  },
+  "imàgo": {
+   "google": 4.6,
+   "googleN": 461,
+   "one": 19,
+   "wl": "Imàgo",
+   "addr": "Piazza della Trinità dei Monti, 6, 00187 Roma RM, Italy",
+   "status": "open"
+  },
+  "enoteca la torre": {
+   "google": 4.5,
+   "googleN": 364,
+   "one": 14,
+   "wl": "Enoteca La Torre",
+   "addr": "Lungotevere delle Armi, 23, 00195 Roma RM, Italy",
+   "status": "open"
+  },
+  "acquolina": {
+   "google": 4.5,
+   "googleN": 396,
+   "one": 20,
+   "wl": "ACQUOLINA | Nuova Cucina Mediterranea",
+   "addr": "Via del Vantaggio, 14, 00186 Roma RM, Italy",
+   "status": "open"
+  },
+  "ristorante all'oro": {
+   "google": 4.5,
+   "googleN": 1008,
+   "one": 43,
+   "wl": "Ristorante All'Oro",
+   "addr": "Via Giuseppe Pisanelli, 23/25, 00196 Roma RM, Italy",
+   "status": "open"
+  },
+  "idylio by apreda": {
+   "google": 4.5,
+   "googleN": 255,
+   "one": 14,
+   "wl": "Idylio by Apreda",
+   "addr": "Piazza dei Caprettari, 56/60, 00186 Roma RM, Italy",
+   "status": "open"
+  },
+  "zia restaurant": {
+   "google": 4.7,
+   "googleN": 724,
+   "one": 17,
+   "wl": "Zia Restaurant",
+   "addr": "Via Goffredo Mameli, 45, 00153 Roma RM, Italy",
+   "status": "open"
+  },
+  "piatto romano": {
+   "google": 4.5,
+   "googleN": 1365,
+   "one": 47,
+   "wl": "Piatto Romano",
+   "addr": "Via Giovanni Battista Bodoni, 62, 00153 Roma RM, Italy",
+   "status": "open"
+  },
+  "gelateria del teatro": {
+   "google": 4.6,
+   "googleN": 4220,
+   "one": 99,
+   "wl": "Gelateria del Teatro",
+   "addr": "V. dei Coronari, 65/66, 00186 Roma RM, Italy",
+   "status": "open"
+  },
+  "pasticceria regoli": {
+   "google": 4.5,
+   "googleN": 6803,
+   "one": 335,
+   "wl": "Regoli Pasticceria",
+   "addr": "Via dello Statuto, 60, 00185 Roma RM, Italy",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Two Sizes",
+   "cuisine": "Pastry shop",
+   "meal": "treats",
+   "price": "$",
+   "area": "Rome",
+   "why": "Two Sizes is a popular spot near Piazza Navona known for its delectable tiramisu in two sizes - small and big.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 18787,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 18787.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

@@ -1,0 +1,856 @@
+{
+ "name": "Costa Rica",
+ "region": "Arenal & Guanacaste",
+ "theme": "national",
+ "asof": "2026-12-24",
+ "stays": [
+  {
+   "name": "Arenal Manoa & Hot Springs",
+   "kind": "hotel",
+   "area": "La Fortuna",
+   "price": "$300-450/night",
+   "why": "Top-rated family pick with big volcano views; guests say the pools and slides are a hit with kids.",
+   "goodFor": "Volcano views + pools with slides",
+   "url": "https://www.arenalmanoa.com"
+  },
+  {
+   "name": "Volcano Lodge & Springs",
+   "kind": "hotel",
+   "area": "La Fortuna",
+   "price": "$180-300/night",
+   "why": "Frequent top family pick, set between town and Tabacon with its own hot spring pools.",
+   "goodFor": "Mid-range hot springs base",
+   "url": ""
+  },
+  {
+   "name": "Hotel Los Lagos Spa & Resort",
+   "kind": "hotel",
+   "area": "La Fortuna",
+   "price": "$180-260/night",
+   "why": "Highly rated resort with hot springs, water slides and lakes; tagged great for families.",
+   "goodFor": "Kids who love slides",
+   "url": "https://www.hotelloslagos.com"
+  },
+  {
+   "name": "Arenal Kioro Suites & Spa",
+   "kind": "hotel",
+   "area": "La Fortuna",
+   "price": "$300-500/night",
+   "why": "Family suites (4 adults + child), kids' pool and eight private Titoku hot spring pools.",
+   "goodFor": "Suites with private hot springs",
+   "url": ""
+  },
+  {
+   "name": "Tabacon Thermal Resort & Spa",
+   "kind": "hotel",
+   "area": "La Fortuna",
+   "price": "$450-800/night",
+   "why": "Famous thermal river resort; staying includes access to the hot springs day guests pay $115+ for.",
+   "goodFor": "Splurge hot springs stay",
+   "url": "https://www.tabacon.com"
+  },
+  {
+   "name": "Nayara Gardens",
+   "kind": "hotel",
+   "area": "La Fortuna",
+   "price": "$500-900/night",
+   "why": "Luxury eco-certified resort near Arenal Volcano National Park, described as family-friendly.",
+   "goodFor": "Luxury rainforest stay",
+   "url": ""
+  },
+  {
+   "name": "Cabinas Ecogarden Arenal",
+   "kind": "hotel",
+   "area": "La Fortuna",
+   "price": "$50-90/night",
+   "why": "Simple value cabins near town; a budget-friendly base for an activity-packed Arenal stop.",
+   "goodFor": "Budget Arenal base",
+   "url": ""
+  },
+  {
+   "name": "Tamarindo Diria Beach Resort",
+   "kind": "hotel",
+   "area": "Tamarindo",
+   "price": "$200-350/night",
+   "why": "Beachfront in town with a lagoon family pool and a kids' club for ages 4-12.",
+   "goodFor": "Walkable beach + kids' club",
+   "url": "https://tamarindodiria.com"
+  },
+  {
+   "name": "Occidental Tamarindo",
+   "kind": "hotel",
+   "area": "Tamarindo",
+   "price": "$250-450/night (all-incl.)",
+   "why": "The most-cited family all-inclusive in Tamarindo; meals and pools covered in one price.",
+   "goodFor": "All-inclusive ease",
+   "url": ""
+  },
+  {
+   "name": "Seis Playas Hotel",
+   "kind": "hotel",
+   "area": "Tamarindo",
+   "price": "$90-150/night",
+   "why": "Budget hotel with a huge pool and on-site restaurant, a short walk to the beach.",
+   "goodFor": "Budget beach stay",
+   "url": ""
+  },
+  {
+   "name": "Hotel Bosque del Mar",
+   "kind": "hotel",
+   "area": "Playa Hermosa",
+   "price": "$250-400/night",
+   "why": "32-suite eco boutique on the sand with a kids' pool and discounted rates for under-11s.",
+   "goodFor": "Calm beach, boutique feel",
+   "url": ""
+  },
+  {
+   "name": "Villas Sol Hotel & Beach Resort",
+   "kind": "hotel",
+   "area": "Playa Hermosa",
+   "price": "$180-300/night",
+   "why": "Hillside resort overlooking Playa Hermosa with ocean and forest views.",
+   "goodFor": "Mid-range Papagayo resort",
+   "url": ""
+  },
+  {
+   "name": "Andaz Costa Rica Resort at Peninsula Papagayo",
+   "kind": "hotel",
+   "area": "Peninsula Papagayo",
+   "price": "$500-900/night",
+   "why": "Lush 2026 family pick where monkeys often swing through the trees.",
+   "goodFor": "Upscale with wildlife",
+   "url": ""
+  },
+  {
+   "name": "Four Seasons Resort Costa Rica at Peninsula Papagayo",
+   "kind": "hotel",
+   "area": "Peninsula Papagayo",
+   "price": "$1,200-2,500/night",
+   "why": "Ultra-luxe resort on kid-friendly lists, with a strong kids program and calm beaches.",
+   "goodFor": "Once-in-a-lifetime splurge",
+   "url": "https://www.fourseasons.com/costarica/"
+  },
+  {
+   "name": "Sunrise Condos",
+   "kind": "rental",
+   "area": "Tamarindo",
+   "price": "$180-350/night",
+   "why": "Gated complex listed as among the most sought-after rentals in Tamarindo; full kitchens.",
+   "goodFor": "Gated condo near town",
+   "url": ""
+  },
+  {
+   "name": "La Vista Condos",
+   "kind": "rental",
+   "area": "Tamarindo",
+   "price": "$200-400/night",
+   "why": "Bay-view complex with 24-hour security and an infinity-edge community pool.",
+   "goodFor": "Ocean-view pool condo",
+   "url": ""
+  },
+  {
+   "name": "Villas Langosta",
+   "kind": "rental",
+   "area": "Playa Langosta",
+   "price": "$250-450/night",
+   "why": "Small, quiet, secure 11-unit complex right at the beach, 10 minutes south of Tamarindo.",
+   "goodFor": "Quiet beachfront condo",
+   "url": ""
+  },
+  {
+   "name": "Langosta Beach Club",
+   "kind": "rental",
+   "area": "Playa Langosta",
+   "price": "$200-400/night",
+   "why": "Condo complex with pool near Playa Langosta's calmer sands, a short drive from Tamarindo.",
+   "goodFor": "Pool condo near beach",
+   "url": ""
+  },
+  {
+   "name": "Sol y Mar Condos",
+   "kind": "rental",
+   "area": "Playa Hermosa",
+   "price": "$200-400/night",
+   "why": "Billed as the only condo complex directly on Playa Hermosa, with a resort-style pool; 3BR units sleep 6.",
+   "goodFor": "Beachfront family condo",
+   "url": ""
+  },
+  {
+   "name": "Casa Arena Volcano View Villa",
+   "kind": "rental",
+   "area": "La Fortuna",
+   "price": "$350-600/night",
+   "why": "6-bedroom villa with pool in a gated community near town; reviewers praise it for families.",
+   "goodFor": "Big family or group",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Mistico Arenal Hanging Bridges",
+   "category": "outdoors",
+   "why": "Walk 16 bridges through the rainforest canopy with volcano views; easy for all ages.",
+   "duration": "2-3 hours",
+   "cost": "$39/adult",
+   "kids": true,
+   "url": "https://www.misticopark.com"
+  },
+  {
+   "name": "La Fortuna Waterfall",
+   "category": "outdoors",
+   "why": "Dramatic 70m waterfall reached by about 500 steps; kids 8 and under enter free.",
+   "duration": "2 hours",
+   "cost": "$18-20/adult",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Arenal Volcano National Park hike",
+   "category": "outdoors",
+   "why": "Easy trails at the volcano's base over old lava flows with views of the cone.",
+   "duration": "2-3 hours",
+   "cost": "Small park fee; tours ~$50+",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tabacon Hot Springs day pass",
+   "category": "relax",
+   "why": "The famous thermal river and pools; book early, day passes are limited.",
+   "duration": "Half day",
+   "cost": "$115-197/adult",
+   "kids": true,
+   "url": "https://www.tabacon.com/day-pass/"
+  },
+  {
+   "name": "Baldi Hot Springs day pass",
+   "category": "water",
+   "why": "25 thermal pools plus water slides; cheaper child rates.",
+   "duration": "Half day",
+   "cost": "$51/adult, $38/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ecotermales Fortuna",
+   "category": "relax",
+   "why": "Small, capped-attendance hot springs in a forest setting; quieter than the big resorts.",
+   "duration": "3 hours",
+   "cost": "$49/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paradise Hot Springs",
+   "category": "relax",
+   "why": "Mid-priced hot springs, less expensive than Tabacon, good for an evening soak.",
+   "duration": "2-3 hours",
+   "cost": "~$40-60/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sky Adventures Arenal zip line & tram",
+   "category": "adventure",
+   "why": "Aerial tram up, then Sky Trek zip lines over the forest; ages 5+ and 1.1 m+.",
+   "duration": "2-4 hours",
+   "cost": "~$100-130/adult",
+   "kids": false,
+   "url": "https://skyadventures.travel/skytrek/"
+  },
+  {
+   "name": "Sky Walk hanging bridges (Sky Adventures)",
+   "category": "outdoors",
+   "why": "Guided hike over five suspension bridges near El Castillo; can pair with the tram.",
+   "duration": "2 hours",
+   "cost": "~$40-60/adult",
+   "kids": true,
+   "url": "https://skyadventures.travel"
+  },
+  {
+   "name": "Bogarin Trail sloth tour",
+   "category": "animals",
+   "why": "Flat 2 km trail near town known for sloth sightings; stroller-friendly.",
+   "duration": "2 hours",
+   "cost": "$35-70",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Penas Blancas safari float",
+   "category": "water",
+   "why": "Gentle raft float spotting caimans, monkeys and sloths; good for kids and seniors.",
+   "duration": "3-4 hours",
+   "cost": "$53-83/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Venado Caves",
+   "category": "adventure",
+   "why": "Guided crawl through limestone caves with helmets and boots; muddy fun for older kids.",
+   "duration": "4-5 hours",
+   "cost": "$45-100",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Rio Celeste waterfall hike (Tenorio)",
+   "category": "outdoors",
+   "why": "Day trip to the sky-blue river and waterfall; a longer, hillier hike.",
+   "duration": "Full day",
+   "cost": "~$45+ with entry",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "North Fields Coffee tour",
+   "category": "food",
+   "why": "Interactive coffee and chocolate farm tour with tasting and La Fortuna pickup.",
+   "duration": "2.5 hours",
+   "cost": "~$40-60",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Don Juan Arenal coffee & chocolate tour",
+   "category": "food",
+   "why": "Family-friendly coffee, chocolate and sugarcane tour on covered trails.",
+   "duration": "2 hours",
+   "cost": "~$40-55",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Arenal Vida Campesina farm",
+   "category": "food",
+   "why": "Small local family farm where you pick, peel and roast your own coffee.",
+   "duration": "2-3 hours",
+   "cost": "~$40-60",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Arenal Natura Ecological Park",
+   "category": "animals",
+   "why": "Wildlife park with guided walks (including night hikes) good for sloths and frogs.",
+   "duration": "2 hours",
+   "cost": "~$35-50",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Iguana Surf lessons",
+   "category": "sports",
+   "why": "Group lessons for ages 3+ on Tamarindo's beginner-friendly waves.",
+   "duration": "1.5-2 hours",
+   "cost": "$45-56 group, $80 private",
+   "kids": true,
+   "url": "https://iguanasurf.net"
+  },
+  {
+   "name": "Witch's Rock Surf Camp lessons",
+   "category": "sports",
+   "why": "Tamarindo's original surf school; lessons for ages 4+.",
+   "duration": "2 hours",
+   "cost": "~$50-80",
+   "kids": true,
+   "url": "https://witchsrocksurfcamp.com"
+  },
+  {
+   "name": "Marlin del Rey catamaran sunset sail",
+   "category": "water",
+   "why": "66-ft catamaran with snorkel stop, light meal and sunset from Tamarindo or Coco.",
+   "duration": "4.5 hours",
+   "cost": "$113/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pacific Lounge family catamaran",
+   "category": "water",
+   "why": "Morning sail with snorkeling and an onboard entertainer for kids.",
+   "duration": "4.5 hours",
+   "cost": "$90-105/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Catalina Islands snorkel",
+   "category": "water",
+   "why": "Two snorkel stops with rays and reef fish; best for confident swimmers.",
+   "duration": "4-5 hours",
+   "cost": "$99-115/adult",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Palo Verde river safari",
+   "category": "animals",
+   "why": "Covered boat on the Tempisque River spotting crocodiles, monkeys and birds.",
+   "duration": "Half day",
+   "cost": "~$100-140 with transfer",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Diamante wildlife sanctuary pass",
+   "category": "animals",
+   "why": "Sanctuary with sloths, cats and more at an eco park on Matapalo Beach.",
+   "duration": "2 hours",
+   "cost": "$56/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Diamante Adventure Pass",
+   "category": "adventure",
+   "why": "Zip lines plus sanctuary and buffet lunch in one day pass.",
+   "duration": "Full day",
+   "cost": "~$145/adult",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Hacienda Guachipelin adventure combo",
+   "category": "adventure",
+   "why": "Zip line, horseback, river tubing and hot springs near Rincon de la Vieja; age minimums apply.",
+   "duration": "Full day",
+   "cost": "~$148/adult",
+   "kids": false,
+   "url": "https://www.guachipelin.com"
+  },
+  {
+   "name": "Rincon de la Vieja Las Pailas trail",
+   "category": "outdoors",
+   "why": "Loop past bubbling mud pots and fumaroles; tickets sold online via SINAC.",
+   "duration": "2-3 hours",
+   "cost": "~$10-17 park fee",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bolas Locas Mini Golf",
+   "category": "sports",
+   "why": "Mini golf in Tamarindo for an easy afternoon or rainy-hour break.",
+   "duration": "1 hour",
+   "cost": "~$10-15",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tamarindo Beach",
+   "category": "relax",
+   "why": "Long town beach with gentle beginner waves and sunset views.",
+   "duration": "Half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Playa Hermosa beach day",
+   "category": "relax",
+   "why": "Calm, gray-sand bay in Papagayo, usually gentle for swimming.",
+   "duration": "Half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Manuel Antonio National Park guided tour",
+   "category": "animals",
+   "why": "Guided walk for sloths and monkeys plus beach time; closed Tuesdays.",
+   "duration": "3-4 hours",
+   "cost": "~$20 entry + guide",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Soda La Hormiga",
+   "cuisine": "Costa Rican soda",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "La Fortuna",
+   "why": "Cheap, traditional gallo pinto breakfast in town.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Comalito Tortilleria",
+   "cuisine": "Costa Rican",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "La Fortuna",
+   "why": "Fresh tortillas and empanadas for a quick breakfast on the go.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Open Kitchen",
+   "cuisine": "Brunch cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "La Fortuna",
+   "why": "Relaxed brunch spot for a leisurely breakfast.",
+   "diet": "Vegan and gluten-free options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "D'Balu",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "La Fortuna",
+   "why": "Pancakes in an air-conditioned dining room.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rainforest Cafe",
+   "cuisine": "Cafe",
+   "meal": "treats",
+   "price": "$",
+   "area": "La Fortuna",
+   "why": "Good coffee, pastries and light meals at reasonable prices.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Red Frog Coffee Roaster",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "La Fortuna",
+   "why": "Local roaster with coffee and breakfast burritos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Soda y Restaurante Rodriguez",
+   "cuisine": "Costa Rican soda",
+   "meal": "lunch",
+   "price": "$",
+   "area": "La Fortuna",
+   "why": "Classic soda for big, cheap casados.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Geckos Waterfall Grill",
+   "cuisine": "Casual grill",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "La Fortuna",
+   "why": "Easy lunch stop right by the La Fortuna Waterfall.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jalapas",
+   "cuisine": "Costa Rican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "La Fortuna",
+   "why": "Family restaurant with a lookout near town.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Don Rufino",
+   "cuisine": "Grill / international",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "La Fortuna",
+   "why": "Often called the finest restaurant in town, with a relaxed dress code.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chifa La Familia Feliz",
+   "cuisine": "Peruvian-Chinese",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "La Fortuna",
+   "why": "Peruvian chifa with causa and stir-fries; a fun change of pace.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lava Lounge",
+   "cuisine": "American / Costa Rican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "La Fortuna",
+   "why": "Popular downtown spot with everything from burgers to casados.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Nene's",
+   "cuisine": "Costa Rican / seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "La Fortuna",
+   "why": "Local favorite for fish, steak and nightly specials.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Que Rico Arenal",
+   "cuisine": "Italian / pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "El Castillo road",
+   "why": "Wood-fired pizza with volcano views.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Santa Paletta",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "La Fortuna",
+   "why": "Affordable corner shop with paletas, milkshakes and slushies.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Amorini Heladeria",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "La Fortuna",
+   "why": "Ice cream on the downtown plaza.",
+   "diet": "Many vegan options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe Tico",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Tamarindo",
+   "why": "Western or traditional tico breakfasts and breakfast tacos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Waffle Monkey",
+   "cuisine": "Waffles / coffee",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Tamarindo",
+   "why": "Belgian waffles and coffee at tables right on the beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Green Papaya Taco Bar",
+   "cuisine": "Tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Tamarindo",
+   "why": "Tamarindo's best-reviewed spot; casual and cheap.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Nogui's",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tamarindo",
+   "why": "Long-running beachfront institution with sand-side tables.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Seasons by Shlomy",
+   "cuisine": "Mediterranean",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tamarindo",
+   "why": "Israeli chef's Mediterranean plates with lots of seafood.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lola's",
+   "cuisine": "Beach bar / seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Playa Avellanas",
+   "why": "Laid-back beach restaurant south of town; closed Mondays, cash only.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pangas Beach Club",
+   "cuisine": "Seafood / grill",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Tamarindo",
+   "why": "Often rated Tamarindo's best, by the estuary; book ahead Dec-Apr.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Patagonia",
+   "cuisine": "Argentine grill",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Tamarindo",
+   "why": "Top steakhouse in town; grills big enough to share.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bamboo Sushi Club",
+   "cuisine": "Sushi / fusion",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Tamarindo",
+   "why": "Sushi in a Japanese garden setting.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Java Coffee",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Playas del Coco",
+   "why": "Chill cafe and good breakfast spot.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Father Rooster",
+   "cuisine": "Tacos / bar",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Playa Ocotal",
+   "why": "Beachfront tacos and drinks just south of Coco.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Roberto's",
+   "cuisine": "Seafood / Costa Rican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Playa Hermosa",
+   "why": "Frequently top-listed casual spot in Playa Hermosa.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Donde Claudio y Gloria",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Playas del Coco",
+   "why": "Casual beachfront landmark since 1955.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Papagayo Seafood",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Playas del Coco",
+   "why": "Dependable seafood on the main strip, often with live music.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Aquasport",
+   "cuisine": "Seafood / grill",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Playa Hermosa",
+   "why": "Sunset dinners on the sand with live music and huge portions.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Heladeria El Coco",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Playas del Coco",
+   "why": "Gelato downtown near the beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Venezia Gelati Caffe",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Tamarindo",
+   "why": "Gelato on the main strip.",
+   "diet": "Vegan sorbets",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Avion",
+   "cuisine": "Mexican / bar",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Manuel Antonio",
+   "why": "Dine beside an old cargo plane with sunset views; good for kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Emilio's Cafe",
+   "cuisine": "Cafe / desserts",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Manuel Antonio",
+   "why": "Ocean-view cafe known for carrot cake and chocolate desserts.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

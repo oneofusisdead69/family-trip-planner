@@ -1,0 +1,241 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "papi's ohana": {
+   "google": 4.9,
+   "googleN": 1106,
+   "one": 18,
+   "wl": "Papi's Ohana",
+   "addr": "3481 Lower Honoapiilani Rd b102, Lahaina, HI 96761",
+   "status": "open"
+  },
+  "maui fruit ninja": {
+   "google": 4.5,
+   "googleN": 125,
+   "one": 10,
+   "wl": "Maui Fruit Ninja",
+   "addr": "65 Kai Ala Dr, Lahaina, HI 96761",
+   "status": "open"
+  },
+  "nalu's south shore grill": {
+   "google": 4.7,
+   "googleN": 5276,
+   "one": 84,
+   "wl": "Nalu's South Shore Grill",
+   "addr": "1280 S Kihei Rd, Kihei, HI 96753",
+   "status": "open"
+  },
+  "kalia cafe": {
+   "google": 4.5,
+   "googleN": 650,
+   "one": 25,
+   "wl": "Kalia Cafe",
+   "addr": "2395 S Kihei Rd #115, Kihei, HI 96753",
+   "status": "open"
+  },
+  "maui bread": {
+   "google": 4.6,
+   "googleN": 591,
+   "one": 14,
+   "wl": "Maui Bread Company",
+   "addr": "2395 S Kihei Rd #117, Kihei, HI 96753",
+   "status": "open"
+  },
+  "sixtytwo marcket": {
+   "google": 4.7,
+   "googleN": 387,
+   "one": 9,
+   "wl": "SixtyTwo MarcKet",
+   "addr": "62 N Market St #100, Wailuku, HI 96793",
+   "status": "open"
+  },
+  "leoda's kitchen and pie shop": {
+   "google": 4.7,
+   "googleN": 5213,
+   "one": 50,
+   "wl": "Leoda's Kitchen and Pie Shop",
+   "addr": "820 Olowalu Village Rd, Lahaina, HI 96761",
+   "status": "open"
+  },
+  "south maui fish company": {
+   "google": 4.8,
+   "googleN": 1947,
+   "one": 16,
+   "wl": "South Maui Fish Company",
+   "addr": "1794 S Kihei Rd, Kihei, HI 96753",
+   "status": "open"
+  },
+  "flatbread company": {
+   "google": 4.7,
+   "googleN": 3491,
+   "one": 47,
+   "wl": "Flatbread Company",
+   "addr": "89 Hana Hwy, Paia, HI 96779",
+   "status": "open"
+  },
+  "freshies maui": {
+   "google": 4.7,
+   "googleN": 582,
+   "one": 13,
+   "wl": "Freshies Maui",
+   "addr": "3620 Baldwin Ave, Makawao, HI 96768",
+   "status": "open"
+  },
+  "ocean organic farm and distillery": {
+   "google": 4.7,
+   "googleN": 1587,
+   "one": 0,
+   "wl": "Ocean Vodka Organic Farm and Distillery",
+   "addr": "4051 Omaopio Rd, Kula, HI 96790",
+   "status": "open"
+  },
+  "satori": {
+   "google": 4.5,
+   "googleN": 169,
+   "one": 7,
+   "wl": "Satori",
+   "addr": "3655 Baldwin Ave, Makawao, HI 96768",
+   "status": "open"
+  },
+  "kula bistro": {
+   "google": 4.7,
+   "googleN": 2599,
+   "one": 50,
+   "wl": "Kula Bistro",
+   "addr": "4566 Lower Kula Rd, Kula, HI 96790",
+   "status": "open"
+  },
+  "mama's fish house": {
+   "google": 4.8,
+   "googleN": 11957,
+   "one": 194,
+   "wl": "Mama's Fish House",
+   "addr": "799 Poho Pl, Paia, HI 96779",
+   "status": "open"
+  },
+  "nylos": {
+   "google": 4.7,
+   "googleN": 209,
+   "one": 9,
+   "wl": "nyloS Restaurant",
+   "addr": "115 Baldwin Ave, Paia, HI 96779",
+   "status": "open"
+  },
+  "ululani's hawaiian shave ice": {
+   "google": 4.8,
+   "googleN": 2133,
+   "one": 43,
+   "wl": "Ululani's Hawaiian Shave Ice",
+   "addr": "61 S Kihei Rd, Kihei, HI 96753",
+   "status": "open"
+  },
+  "island cream co": {
+   "google": 4.8,
+   "googleN": 1458,
+   "one": 10,
+   "wl": "Island Cream Co.",
+   "addr": "305 Keawe St, Lahaina, HI 96761",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Tropical Ice Cream And Café",
+   "cuisine": "Ice cream shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Kihei",
+   "why": "Tropical Ice Cream and Café is a delightful gem located in Kihei, perfect for anyone craving a sweet treat.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 408,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 408.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Old Lahaina Luau",
+   "cuisine": "Hawaiian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Maui",
+   "why": "Nestled along the stunning coastline of Maui, the Old Lahaina Luau has been a cherished tradition since 1986.",
+   "diet": "",
+   "kids": false,
+   "url": "https://oldlahainaluau.com/",
+   "google": 4.7,
+   "googleN": 5001,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 5001.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Merriman's Kapalua",
+   "cuisine": "Hawaiian",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Maui",
+   "why": "Merriman's Kapalua is a renowned oceanfront restaurant located at the point on Kapalua Bay in the Kapalua Resort.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.merrimanshawaii.com/location/maui/",
+   "google": 4.7,
+   "googleN": 2885,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 2885.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Hali'imaile General Store",
+   "cuisine": "Hawaiian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Maui",
+   "why": "Nestled on the picturesque slopes of Haleakala in Maui's Upcountry region, Hali'imaile General Store is a renowned culinary destination offering a modern twist on Hawaiian regional cuisine.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 1851,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 1851.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Nuka",
+   "cuisine": "Japanese",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Maui",
+   "why": "Nuka is a sleek Japanese venue offering a diverse menu of small plates, sushi, specialty rolls, and a variety of drinks.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 819,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 819.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

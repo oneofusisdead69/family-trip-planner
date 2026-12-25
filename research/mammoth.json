@@ -1,0 +1,679 @@
+{
+ "name": "Mammoth Lakes",
+ "region": "California",
+ "theme": "snow",
+ "asof": "2026-12-24",
+ "why": "A huge, sunny ski mountain with a strong ski school, plus tubing, snowmobiles and hot springs for non-skiers, all in a compact town with free shuttles. Best mid-December to March; spring skiing often lasts into May.",
+ "bestFor": "Ski school, tubing and snow days",
+ "travel": "LA household can drive ~5h (about 310 miles) up US-395; carry chains, as chain controls are common. Seattle: fly SEA to Reno nonstop ~2h, then ~3h drive south on US-395, or fly to LAX/Burbank and drive with the LA family.",
+ "stays": [
+  {
+   "name": "The Westin Monache Resort",
+   "kind": "hotel",
+   "area": "The Village",
+   "price": "$350-800/night",
+   "why": "Upscale suites with kitchens steps from the Village gondola to Canyon Lodge.",
+   "goodFor": "Walk to gondola and dining",
+   "url": "https://www.mammothmountain.com/plan-your-trip/mammoth-hotels"
+  },
+  {
+   "name": "The Village Lodge",
+   "kind": "hotel",
+   "area": "The Village",
+   "price": "$250-600/night",
+   "why": "Condo-style suites with kitchens above Village shops and the gondola.",
+   "goodFor": "Two-family suites",
+   "url": ""
+  },
+  {
+   "name": "Mammoth Mountain Inn",
+   "kind": "hotel",
+   "area": "Main Lodge",
+   "price": "$200-500/night",
+   "why": "Across from Main Lodge and near Woolly's, so ski school drop-off is easy.",
+   "goodFor": "Ski school access",
+   "url": ""
+  },
+  {
+   "name": "Juniper Springs Resort",
+   "kind": "hotel",
+   "area": "Eagle Lodge",
+   "price": "$250-600/night",
+   "why": "Ski-in/ski-out studio to 3-bedroom condos with a heated pool and hot tubs.",
+   "goodFor": "Ski-in/ski-out families",
+   "url": "https://www.mammothmountain.com/plan-your-trip/mammoth-hotels/juniper-springs-resort"
+  },
+  {
+   "name": "Tamarack Lodge & Resort",
+   "kind": "hotel",
+   "area": "Lakes Basin",
+   "price": "$200-600/night",
+   "why": "Historic lodge and cabins at the cross-country ski center, with the Lakefront Restaurant.",
+   "goodFor": "Cozy cabins, snowshoeing",
+   "url": ""
+  },
+  {
+   "name": "Cinnamon Bear Inn",
+   "kind": "hotel",
+   "area": "Town",
+   "price": "$150-300/night",
+   "why": "Cozy, well-reviewed inn on the shuttle line, popular with families.",
+   "goodFor": "Budget-friendly charm",
+   "url": ""
+  },
+  {
+   "name": "Alpenhof Lodge",
+   "kind": "hotel",
+   "area": "Near the Village",
+   "price": "$130-280/night",
+   "why": "Highly rated value lodge minutes from the mountain.",
+   "goodFor": "Value near the Village",
+   "url": ""
+  },
+  {
+   "name": "Austria Hof Lodge",
+   "kind": "hotel",
+   "area": "Canyon Lodge area",
+   "price": "$180-400/night",
+   "why": "Lodge near Canyon Lodge with an apres-ski bar and lounge.",
+   "goodFor": "Near Canyon Lodge",
+   "url": ""
+  },
+  {
+   "name": "The Mammoth Creek Inn",
+   "kind": "hotel",
+   "area": "Old Mammoth",
+   "price": "$170-350/night",
+   "why": "Well-reviewed inn with family rooms near the ice rink and Snowcreek.",
+   "goodFor": "Quiet Old Mammoth base",
+   "url": ""
+  },
+  {
+   "name": "Shilo Inns Mammoth Lakes",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$120-250/night",
+   "why": "Simple budget base with an indoor pool on Main Street.",
+   "goodFor": "Budget",
+   "url": ""
+  },
+  {
+   "name": "SureStay Plus by Best Western Mammoth Lakes",
+   "kind": "hotel",
+   "area": "Town",
+   "price": "$110-220/night",
+   "why": "No-frills, low-cost rooms on the free shuttle line.",
+   "goodFor": "Lowest cost",
+   "url": ""
+  },
+  {
+   "name": "Sunstone Lodge (Juniper Springs)",
+   "kind": "rental",
+   "area": "Eagle Lodge",
+   "price": "$250-550/night",
+   "why": "Condo building in the Juniper Springs complex with pool, hot tub and ski lockers.",
+   "goodFor": "Condos with ski lockers",
+   "url": ""
+  },
+  {
+   "name": "The Lodges at Snowcreek",
+   "kind": "rental",
+   "area": "Old Mammoth",
+   "price": "$400-1,000/night",
+   "why": "Larger luxury townhomes about 2 miles from Eagle Lodge.",
+   "goodFor": "Two families together",
+   "url": "https://www.mammothmountain.com/lodging/mammoth-luxury-home-rentals/snowcreek"
+  },
+  {
+   "name": "Snowbird Condos",
+   "kind": "rental",
+   "area": "Canyon Lodge",
+   "price": "$250-550/night",
+   "why": "Condos steps from Canyon Lodge, now in the Mammoth Lodging Collection.",
+   "goodFor": "Walk to lifts",
+   "url": "https://www.mammothmountain.com/plan-your-trip/mammoth-hotels/snowbird-condos"
+  },
+  {
+   "name": "Mammoth Ski & Racquet Club",
+   "kind": "rental",
+   "area": "Canyon Lodge",
+   "price": "$200-500/night",
+   "why": "Condo complex a short walk or shuttle to Canyon Lodge.",
+   "goodFor": "Kitchen and space",
+   "url": ""
+  },
+  {
+   "name": "Tyrolean Village",
+   "kind": "rental",
+   "area": "Near Canyon Lodge",
+   "price": "$250-450/night",
+   "why": "Walk-to-lift townhomes, some with private hot tubs, sleeping six.",
+   "goodFor": "Walk-to-lift townhomes",
+   "url": ""
+  },
+  {
+   "name": "Canyon Lodge ski-in condos",
+   "kind": "rental",
+   "area": "Canyon / Eagle",
+   "price": "$300-700/night",
+   "why": "Many 2-3 bedroom ski-in condos along the ski-back trails (work when Canyon is open).",
+   "goodFor": "Ski-in convenience",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Ski or Ride Mammoth Mountain",
+   "category": "sports",
+   "why": "3,500 acres of terrain with long, sunny groomers; buy online ahead for big savings.",
+   "duration": "full day",
+   "cost": "~$209-269/adult day (peak); kids 4 and under free",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/plan-your-trip/lift-tickets"
+  },
+  {
+   "name": "Mammoth Ski & Snowboard School",
+   "category": "sports",
+   "why": "Kids' group lessons and Mountain Rangers programs; helmets required for ages 3-14.",
+   "duration": "full day",
+   "cost": "~$200-300/child/day with lift",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/discover-mammoth/camps-teams/rangers"
+  },
+  {
+   "name": "June Mountain",
+   "category": "sports",
+   "why": "Smaller, quieter sister mountain 30 min north; great for beginners.",
+   "duration": "full day",
+   "cost": "Cheaper than Mammoth; Ikon valid",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Woolly's Tube Park",
+   "category": "adventure",
+   "why": "Two 512-ft lanes with a conveyor back up; often open even when skiing is closed.",
+   "duration": "2 hours",
+   "cost": "~$45-60/session",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/winter-activities/woolly's-tube-park"
+  },
+  {
+   "name": "Woolly's Snow Play Area",
+   "category": "parks",
+   "why": "Build snowmen and ride surf sleds; good for kids under 42 inches.",
+   "duration": "1-2 hours",
+   "cost": "~$20-30",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/things-to-do/activities/snow-play"
+  },
+  {
+   "name": "Mountain Coaster",
+   "category": "adventure",
+   "why": "Twisting coaster ride at Woolly's Adventure Summit.",
+   "duration": "1 hour",
+   "cost": "~$30/ride",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/things-to-do/activities/mountain-coaster"
+  },
+  {
+   "name": "Winter Zipline at Woolly's",
+   "category": "adventure",
+   "why": "Zipline ride over the snow at Woolly's Adventure Summit.",
+   "duration": "1 hour",
+   "cost": "~$30-40",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Scenic Gondola to the Summit",
+   "category": "sights",
+   "why": "Gondola to 11,053 ft with views of the Minarets and the Eastern Sierra.",
+   "duration": "2 hours",
+   "cost": "~$40-60/adult",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/things-to-do/winter-activities"
+  },
+  {
+   "name": "Guided Snowmobile Tour",
+   "category": "adventure",
+   "why": "Guided rides through forest trails for beginners and experienced riders.",
+   "duration": "2 hours",
+   "cost": "~$150-300/sled",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Sno-Go Bike Rides",
+   "category": "adventure",
+   "why": "Ski-bikes on the mountain, a fun alternative to skiing.",
+   "duration": "2 hours",
+   "cost": "~$100+",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Mammoth Dog Teams Sled Ride",
+   "category": "animals",
+   "why": "25-minute husky-pulled sled rides through the forest; perfect for kids.",
+   "duration": "1 hour",
+   "cost": "~$150/adult, less for kids",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tamarack Cross-Country Ski Center",
+   "category": "outdoors",
+   "why": "19+ miles of groomed trails for skate, classic and snowshoe in the Lakes Basin.",
+   "duration": "half day",
+   "cost": "Trail pass ~$40; rentals extra",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Full-Moon Snowshoe Tour",
+   "category": "outdoors",
+   "why": "Guided night snowshoe from Tamarack Lodge with cocoa by the fire after.",
+   "duration": "2 hours",
+   "cost": "~$50-80",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Minaret Vista Snowshoe",
+   "category": "outdoors",
+   "why": "Groomed climb from Main Lodge to a big viewpoint.",
+   "duration": "half day",
+   "cost": "Free (rent snowshoes)",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Lakes Basin Snowshoe",
+   "category": "outdoors",
+   "why": "Family-friendly snowshoe routes around the frozen lakes.",
+   "duration": "2 hours",
+   "cost": "Free (rent snowshoes)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hot Creek Geologic Site",
+   "category": "sights",
+   "why": "Steaming blue pools in a canyon; viewing only, no soaking. Winter access by snowshoe.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.fs.usda.gov/r05/inyo/recreation/hot-creek-geologic-site"
+  },
+  {
+   "name": "Wild Willy's Hot Spring",
+   "category": "relax",
+   "why": "Natural soaking pools off Benton Crossing Rd; road may close in winter, then walk 1.5 miles.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Hilltop Hot Tub",
+   "category": "relax",
+   "why": "Small natural tub with mountain views east of US-395; road not plowed in winter.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "LA Kings Ice at Mammoth Lakes",
+   "category": "sports",
+   "why": "Indoor Olympic-size rink at Mammoth Creek Park, good for storm days.",
+   "duration": "2 hours",
+   "cost": "~$15-20 incl. skates",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Village at Mammoth",
+   "category": "shopping",
+   "why": "Heated plaza with shops, restaurants and the gondola; town's social hub.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Woolly's Mining Co.",
+   "category": "parks",
+   "why": "Kids pan for gems at the Adventure Center.",
+   "duration": "1 hour",
+   "cost": "~$15-25",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/things-to-do/activities/woollys-mining-co"
+  },
+  {
+   "name": "Mono Lake in Winter",
+   "category": "sights",
+   "why": "Tufa towers on a frozen-shore lake 30 min north on US-395.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kids Ski Free Week",
+   "category": "sports",
+   "why": "Early-December deal bundling a kid's ticket, lesson and rentals (check dates).",
+   "duration": "full day",
+   "cost": "~$199 package (2025 price)",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/plan-your-trip/deals-and-packages/kids-ski-free-week"
+  },
+  {
+   "name": "Mini Mountain Rangers",
+   "category": "sports",
+   "why": "Gentle ski lessons for 4-year-olds.",
+   "duration": "half day",
+   "cost": "See resort",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/discover-mammoth/camps-teams/rangers/mini-mountain-rangers"
+  },
+  {
+   "name": "Shelter Distilling apres",
+   "category": "relax",
+   "why": "Parents' apres spot in the Village with house spirits and small plates.",
+   "duration": "1-2 hours",
+   "cost": "$$",
+   "kids": false,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "The Stove",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Old Mammoth Rd",
+   "why": "Crowded classic breakfast spot; no longer open for dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Good Life Cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Main Street",
+   "why": "Breakfast favorite with buttermilk pancakes, open about 20 years.",
+   "diet": "Many vegetarian and vegan options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Toomey's",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "The Village",
+   "why": "Coconut pancakes at breakfast and bison meatloaf at dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Stellar Brew & Natural Cafe",
+   "cuisine": "Coffee / cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Main Street",
+   "why": "Breakfast burritos and coffee; busy on weekends.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Looney Bean Coffee Roaster",
+   "cuisine": "Coffee",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Town",
+   "why": "Local roaster with breakfast burritos and pastries.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Base Camp Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Main Street",
+   "why": "Small, family-oriented spot with burgers and Mexican dishes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Salsas Taqueria",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Town",
+   "why": "Quick, local-favorite tacos and burritos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Burgers Restaurant",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Near the Village",
+   "why": "Known for burgers with mountainous portions.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mammoth Pizza Co. & Slice Bar",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "The Village",
+   "why": "Quick slices between ski runs and the gondola.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bleu",
+   "cuisine": "Market / wine bar",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Main Street",
+   "why": "Market with sandwiches, wine and a good beer selection.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Mammoth Brewing Company",
+   "cuisine": "Brewpub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Near the Village",
+   "why": "Good place for a beer and a burger.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Roberto's Cafe",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Old Mammoth Rd",
+   "why": "Family-run since 1985 and open later than most.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Petra's Bistro & Wine Bar",
+   "cuisine": "Californian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Main Street",
+   "why": "Upscale date-night pick; book a week ahead.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Gomez's",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "The Village",
+   "why": "Family-friendly full-service Mexican in the Village.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "John's Pizza Works",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Town",
+   "why": "Family pizza place with an ice cream parlor and arcade.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lakefront Restaurant",
+   "cuisine": "Californian",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Tamarack Lodge",
+   "why": "Special-occasion dinner in a 100-year-old lodge.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Whitebark",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Westin Monache, Village",
+   "why": "Hotel restaurant with a kid-easy menu near the gondola.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mammoth Rock Brasserie",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Old Mammoth",
+   "why": "Brasserie dinners with views toward Mammoth Rock.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Morrison's",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Town",
+   "why": "Popular dinner spot for steaks and comfort food.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mountainside Bar & Grill",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Mammoth Mountain Inn",
+   "why": "Easy dinner by Main Lodge after ski school.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Shelter Distilling",
+   "cuisine": "Pub / small plates",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "The Village",
+   "why": "House-made spirits and beer, burgers and people-watching.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Vulcania",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Town",
+   "why": "Italian dinners and pasta.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Schat's Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Main Street",
+   "why": "Pastries and Sheepherder bread from the Bishop bakery family.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Black Velvet Coffee Roaster",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Town",
+   "why": "Favorite local espresso and wine bar.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hugs Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Town",
+   "why": "Craft ice cream, sorbets and baked cookies.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mammoth Coffee Roasting Company",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Town",
+   "why": "Local roaster for warm drinks before the slopes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

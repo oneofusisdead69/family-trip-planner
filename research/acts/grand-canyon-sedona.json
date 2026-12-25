@@ -1,0 +1,264 @@
+{
+ "acts": [
+  {
+   "name": "Private Jeep tour of Broken Arrow",
+   "category": "adventure",
+   "why": "Sedona's famous rock-crawling route over slickrock to Submarine Rock and Chicken Point, booked as a private Jeep for your group.",
+   "duration": "2-3 hours",
+   "cost": "~$150+/person shared; private Jeep ~$800-1,200",
+   "kids": true,
+   "url": "https://www.pinkjeeptours.com",
+   "lux": true
+  },
+  {
+   "name": "Sedona red-rock helicopter tour",
+   "category": "adventure",
+   "why": "Private helicopter flight over Cathedral Rock, Bell Rock and the canyons; add champagne or a longer loop.",
+   "duration": "15-60 min",
+   "cost": "~$100-300/person; private charter extra",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Sunrise hot-air balloon flight",
+   "category": "adventure",
+   "why": "Float over the red rocks at dawn with a champagne toast on landing; Sedona's signature splurge.",
+   "duration": "3-4 hours",
+   "cost": "~$300-400/person; private basket extra",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private Verde Valley wine tour",
+   "category": "food",
+   "why": "Chauffeured tasting day at Page Springs Cellars, DA Ranch and other Verde Valley wineries.",
+   "duration": "5 hours",
+   "cost": "~$489-749/group",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Spa day at Mii amo or L'Auberge Spa",
+   "category": "relax",
+   "why": "Signature treatments at Forbes five-star Mii amo (guests first) or the creekside L'Auberge Spa.",
+   "duration": "Half day",
+   "cost": "~$250-450/treatment",
+   "kids": false,
+   "url": "https://www.miiamo.com",
+   "lux": true
+  },
+  {
+   "name": "Verde Canyon Railroad, first class",
+   "category": "sights",
+   "why": "Scenic rail through a roadless canyon with first-class lounge seating, appetizers and open-air viewing cars.",
+   "duration": "4 hours",
+   "cost": "~$150-200/person first class",
+   "kids": true,
+   "url": "https://www.verdecanyonrr.com",
+   "lux": true
+  },
+  {
+   "name": "Private stargazing with an astronomer",
+   "category": "sights",
+   "why": "Private session with large telescopes under Sedona's dark skies, at your resort or a dark site.",
+   "duration": "1.5-2 hours",
+   "cost": "~$100+/person; private group rates",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Grand Canyon Railway, Luxury Dome or Parlor Class",
+   "category": "sights",
+   "why": "Ride from Williams to the South Rim in the glass-domed or private-platform parlor car with drinks and snacks (ages 16+ only).",
+   "duration": "Full day",
+   "cost": "~$240+/adult",
+   "kids": false,
+   "url": "https://www.thetrain.com/the-train/classes/luxury-dome-class/",
+   "lux": true
+  },
+  {
+   "name": "Papillon Imperial helicopter tour",
+   "category": "adventure",
+   "why": "40-50 minute flight from Tusayan over the Dragon Corridor, the canyon's deepest and widest stretch; private charters available.",
+   "duration": "1 hour",
+   "cost": "~$350-440/person",
+   "kids": true,
+   "url": "https://www.papillon.com/grand-canyon-national-park/helicopter-air-tours/imperial-air-tour/",
+   "lux": true
+  },
+  {
+   "name": "Private guided South Rim tour",
+   "category": "sights",
+   "why": "A private guide drives you to the best viewpoints, times sunset and handles parking and shuttles.",
+   "duration": "Half or full day",
+   "cost": "~$400-900/group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "South Rim Trail & Mather Point",
+   "category": "sights",
+   "why": "Paved rim walk past the most famous canyon views; stroll as much as you like.",
+   "duration": "1-3 hours",
+   "cost": "Park pass $35/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/grca/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Desert View Drive & Watchtower",
+   "category": "sights",
+   "why": "Scenic rim drive to Mary Colter's 1932 stone Watchtower with sweeping views.",
+   "duration": "Half day",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/grca/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Canyon Vistas Mule Ride",
+   "category": "animals",
+   "why": "Guided mule ride along the rim, a classic Grand Canyon experience.",
+   "duration": "3 hours",
+   "cost": "~$170/person",
+   "kids": true,
+   "url": "https://www.grandcanyonlodges.com",
+   "lux": false
+  },
+  {
+   "name": "Airport Mesa sunset",
+   "category": "sights",
+   "why": "The classic Sedona sunset viewpoint over the whole red-rock valley.",
+   "duration": "1 hour",
+   "cost": "Free-$3 parking",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Red Rock Crossing / Crescent Moon",
+   "category": "sights",
+   "why": "Oak Creek reflection views of Cathedral Rock, Sedona's most photographed scene.",
+   "duration": "1-2 hours",
+   "cost": "~$11/vehicle",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Bell Rock Pathway",
+   "category": "outdoors",
+   "why": "Easy, mostly flat path circling Bell Rock; the best low-effort red-rock walk.",
+   "duration": "1-2 hours",
+   "cost": "Red Rock Pass $5/day",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Bike the Rim (Bright Angel Bicycles)",
+   "category": "outdoors",
+   "why": "Cruise the Hermit Road greenway on bikes or e-bikes for rim views without crowds.",
+   "duration": "2-3 hours",
+   "cost": "~$30-60/bike",
+   "kids": true,
+   "url": "https://bikegrandcanyon.com",
+   "lux": false
+  },
+  {
+   "name": "Tlaquepaque Arts & Shopping Village",
+   "category": "shopping",
+   "why": "Spanish-colonial courtyard village of galleries and boutiques by Oak Creek.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.tlaq.com",
+   "lux": false
+  },
+  {
+   "name": "Jerome and Caduceus Cellars tasting",
+   "category": "sights",
+   "why": "Hillside former mining town of galleries and tasting rooms, including Maynard James Keenan's Caduceus.",
+   "duration": "Half day",
+   "cost": "Tastings ~$25-40",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Guided vortex and energy tour",
+   "category": "relax",
+   "why": "Local guide explains Sedona's famous vortex sites with meditation stops; a uniquely Sedona outing.",
+   "duration": "2 hours",
+   "cost": "~$100-150/person",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Montezuma Castle National Monument",
+   "category": "sights",
+   "why": "Remarkably preserved 800-year-old cliff dwelling, a short walk from the parking lot.",
+   "duration": "1 hour",
+   "cost": "$10/adult",
+   "kids": true,
+   "url": "https://www.nps.gov/moca/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Lowell Observatory",
+   "category": "museums",
+   "why": "Historic Flagstaff observatory where Pluto was discovered, with nightly telescope viewing.",
+   "duration": "2-3 hours",
+   "cost": "~$30/adult",
+   "kids": true,
+   "url": "https://lowell.edu",
+   "lux": false
+  },
+  {
+   "name": "Museum of Northern Arizona",
+   "category": "museums",
+   "why": "Excellent Native art, geology and Colorado Plateau exhibits in Flagstaff.",
+   "duration": "2 hours",
+   "cost": "~$20/adult",
+   "kids": true,
+   "url": "https://musnaz.org",
+   "lux": false
+  },
+  {
+   "name": "Out of Africa Wildlife Park",
+   "category": "animals",
+   "why": "Safari-style tour among giraffes and zebras plus big-cat feeding shows in Camp Verde.",
+   "duration": "3 hours",
+   "cost": "~$45/adult",
+   "kids": true,
+   "url": "https://www.outofafricapark.com",
+   "lux": false
+  },
+  {
+   "name": "Arizona Snowbowl",
+   "category": "sports",
+   "why": "Ski in winter or ride the scenic gondola in summer near Flagstaff.",
+   "duration": "Half day",
+   "cost": "Varies by season",
+   "kids": true,
+   "url": "https://www.snowbowl.ski",
+   "lux": false
+  },
+  {
+   "name": "Golf at Sedona Golf Resort",
+   "category": "sports",
+   "why": "Championship course with Cathedral Rock and Bell Rock views.",
+   "duration": "4-5 hours",
+   "cost": "~$100-200/round",
+   "kids": false,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

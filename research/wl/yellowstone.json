@@ -1,0 +1,231 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "persephone bakery": {
+   "google": 4.6,
+   "googleN": 2727,
+   "one": 72,
+   "wl": "Persephone Bakery",
+   "addr": "145 E Broadway Ave, Jackson, WY 83001",
+   "status": "open"
+  },
+  "the virginian restaurant": {
+   "google": 4.6,
+   "googleN": 1888,
+   "one": 54,
+   "wl": "Virginian Restaurant",
+   "addr": "740 W Broadway, Jackson, WY 83001",
+   "status": "open"
+  },
+  "cafe genevieve": {
+   "google": 4.4,
+   "googleN": 1728,
+   "one": 71,
+   "wl": "Cafe Genevieve",
+   "addr": "135 E Broadway Ave, Jackson, WY 83001",
+   "status": "open"
+  },
+  "running bear pancake house": {
+   "google": 4.5,
+   "googleN": 3400,
+   "one": 91,
+   "wl": "Running Bear Pancake House",
+   "addr": "538 Madison Ave, West Yellowstone, MT 59758",
+   "status": "open"
+  },
+  "yellowstone grill": {
+   "google": 4.4,
+   "googleN": 524,
+   "one": 31,
+   "wl": "Yellowstone Grill",
+   "addr": "404 Scott St W, Gardiner, MT 59030",
+   "status": "open"
+  },
+  "liberty burger": {
+   "google": 4.4,
+   "googleN": 2633,
+   "one": 104,
+   "wl": "Liberty Burger",
+   "addr": "160 N Cache St, Jackson, WY 83001",
+   "status": "open"
+  },
+  "firehole bar-b-que co.": {
+   "google": 4.7,
+   "googleN": 2985,
+   "one": 50,
+   "wl": "Firehole Bar-B-Que Co.",
+   "addr": "120 Firehole Ave, West Yellowstone, MT 59758",
+   "status": "temp"
+  },
+  "sitti's table": {
+   "google": 4.9,
+   "googleN": 315,
+   "one": 5,
+   "wl": "Sitti's Table",
+   "addr": "1034 13th St, Cody, WY 82414",
+   "status": "open"
+  },
+  "hand fire pizza": {
+   "google": 4.6,
+   "googleN": 2790,
+   "one": 81,
+   "wl": "Hand Fire Pizza",
+   "addr": "120 N Cache St #1137, Jackson, WY 83001",
+   "status": "open"
+  },
+  "wild west pizzeria & saloon": {
+   "google": 4.4,
+   "googleN": 4627,
+   "one": 162,
+   "wl": "Wild West Pizzeria & Saloon",
+   "addr": "14 Madison Ave, West Yellowstone, MT 59758",
+   "status": "mixed"
+  },
+  "picnic": {
+   "google": 4.7,
+   "googleN": 940,
+   "one": 21,
+   "wl": "Picnic",
+   "addr": "1110 Maple Way b, Jackson, WY 83001",
+   "status": "open"
+  },
+  "creekside market & deli": {
+   "google": 4.6,
+   "googleN": 460,
+   "one": 9,
+   "wl": "Creekside Market",
+   "addr": "545 N Cache St #1, Jackson, WY 83001",
+   "status": "open"
+  },
+  "bin22": {
+   "google": 4.6,
+   "googleN": 1106,
+   "one": 26,
+   "wl": "Bin22",
+   "addr": "200 W Broadway, Jackson, WY 83001",
+   "status": "open"
+  },
+  "the gun barrel steak & game house": {
+   "google": 4.4,
+   "googleN": 2936,
+   "one": 127,
+   "wl": "Gun Barrel Steak and Game House",
+   "addr": "862 W Broadway, Jackson, WY 83001",
+   "status": "open"
+  },
+  "the blue lion": {
+   "google": 4.5,
+   "googleN": 732,
+   "one": 29,
+   "wl": "The Blue Lion",
+   "addr": "160 N Millward St, Jackson, WY 83001",
+   "status": "open"
+  },
+  "glorietta trattoria": {
+   "google": 4.5,
+   "googleN": 944,
+   "one": 55,
+   "wl": "Glorietta Trattoria",
+   "addr": "242 N Glenwood St, Jackson, WY 83001",
+   "status": "temp"
+  },
+  "wonderland cafe & lodge": {
+   "google": 4.4,
+   "googleN": 1947,
+   "one": 148,
+   "wl": "Wonderland Cafe & Lodge",
+   "addr": "206 Main St, Gardiner, MT 59030",
+   "status": "open"
+  },
+  "cocolove": {
+   "google": 4.2,
+   "googleN": 302,
+   "one": 32,
+   "wl": "CocoLove",
+   "addr": "55 N Glenwood St, Jackson, WY 83001",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Beta Coffeehouse",
+   "cuisine": "Coffee shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Cody",
+   "why": "The Beta Coffeehouse is a locally owned and operated establishment that offers a unique and inviting atmosphere.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 293,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 293.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Cody Cattle Company",
+   "cuisine": "Dinner theater",
+   "meal": "lunch",
+   "price": "",
+   "area": "Cody",
+   "why": "The Cody Cattle Company is a lively and vibrant Western-themed locale in Cody, offering a homestyle American buffet and live country-western music shows.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 1579,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1579.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Bigg Chill",
+   "cuisine": "Ice cream shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Cody",
+   "why": "Nestled in the heart of downtown Cody, Bigg Chill is a delightful ice cream haven that promises to tantalize your taste buds with its unique and handcrafted flavors.",
+   "diet": "",
+   "kids": false,
+   "url": "https://thebiggchillicecream.netlify.app/",
+   "google": 4.8,
+   "googleN": 200,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 200.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Gather in Jackson Hole for Food & Drink",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Jackson",
+   "why": "Gather in Jackson Hole offers an inventive American menu with weekly specials and a relaxed atmosphere.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 1312,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1312.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 6,
+  "dinner": 7,
+  "treats": 3
+ }
+}

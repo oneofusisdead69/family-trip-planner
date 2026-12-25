@@ -1,0 +1,695 @@
+{
+ "name": "Grand Canyon & Sedona",
+ "region": "Arizona",
+ "theme": "road",
+ "asof": "2026-12-24",
+ "why": "A loop from red-rock Sedona up through pine-forest Flagstaff and Route 66 Williams to the South Rim mixes creek play, a vintage train and America's biggest view. Best March-May and Sept-Oct; the Polar Express makes Nov-Jan magical, with snow possible up high.",
+ "bestFor": "Road trip with a train ride and big views",
+ "travel": "LA household: drive ~7h to Sedona via I-10/I-17, or fly LAX-PHX (~1h15) then drive ~2h. Seattle household: fly SEA-PHX nonstop (~3h) then drive ~2h, ~6h door-to-door. Route: Sedona-Flagstaff 45 min, Flagstaff-Williams 35 min, Williams-South Rim ~1h (or the train).",
+ "stays": [
+  {
+   "name": "Hilton Sedona Resort at Bell Rock",
+   "kind": "hotel",
+   "area": "Village of Oak Creek, Sedona",
+   "price": "$250-450/night",
+   "why": "Two-room suites with fireplaces and balconies, family pools and the Bell Rock trail nearby.",
+   "goodFor": "Suites by the red rocks",
+   "url": "https://www.hilton.com/en/hotels/sdxsehh"
+  },
+  {
+   "name": "L'Auberge de Sedona",
+   "kind": "hotel",
+   "area": "Uptown Sedona (Oak Creek)",
+   "price": "$600-1,000/night",
+   "why": "Luxury creekside cottages with pool, spa and creekside dining; a special-occasion splurge.",
+   "goodFor": "Splurge night",
+   "url": ""
+  },
+  {
+   "name": "Arabella Hotel Sedona",
+   "kind": "hotel",
+   "area": "West Sedona",
+   "price": "$180-350/night",
+   "why": "Well-rated mid-range hotel with pool and red-rock views; rated highly by families.",
+   "goodFor": "Mid-range Sedona",
+   "url": ""
+  },
+  {
+   "name": "Little America Hotel Flagstaff",
+   "kind": "hotel",
+   "area": "Flagstaff",
+   "price": "$150-300/night",
+   "why": "Big rooms on 500 acres of pine forest with a pool and trails; a classic family stop.",
+   "goodFor": "Comfy Flagstaff stop",
+   "url": ""
+  },
+  {
+   "name": "Grand Canyon Railway Hotel",
+   "kind": "hotel",
+   "area": "Williams",
+   "price": "$150-280/night",
+   "why": "Next to the depot with indoor pool and train packages; walk to the morning departure.",
+   "goodFor": "Train trip base",
+   "url": "https://www.thetrain.com"
+  },
+  {
+   "name": "La Quinta Inn & Suites Williams-Grand Canyon Area",
+   "kind": "hotel",
+   "area": "Williams",
+   "price": "$100-200/night",
+   "why": "Budget-friendly with pool and breakfast on Route 66.",
+   "goodFor": "Budget Williams",
+   "url": "https://www.wyndhamhotels.com/laquinta/williams-arizona/la-quinta-williams-grand-canyon-area/overview"
+  },
+  {
+   "name": "El Tovar Hotel",
+   "kind": "hotel",
+   "area": "South Rim, Grand Canyon Village",
+   "price": "$350-600/night",
+   "why": "Historic 1905 lodge right on the rim; book up to 13 months ahead. Partial refresh closure June-Sept 2026.",
+   "goodFor": "Once-in-a-lifetime rim stay",
+   "url": "https://www.grandcanyonlodges.com"
+  },
+  {
+   "name": "Bright Angel Lodge & Cabins",
+   "kind": "hotel",
+   "area": "South Rim, Grand Canyon Village",
+   "price": "$150-350/night",
+   "why": "1935 rim-side lodge with cabins at mid-range prices, steps from the Bright Angel Trailhead.",
+   "goodFor": "Rim cabins",
+   "url": "https://www.grandcanyonlodges.com"
+  },
+  {
+   "name": "Maswik Lodge",
+   "kind": "hotel",
+   "area": "South Rim, Grand Canyon Village",
+   "price": "$250-350/night",
+   "why": "Modern rooms in the pines a short walk from the rim, with a food court for easy kid meals.",
+   "goodFor": "Modern in-park rooms",
+   "url": "https://www.grandcanyonlodges.com"
+  },
+  {
+   "name": "Best Western Premier Grand Canyon Squire Inn",
+   "kind": "hotel",
+   "area": "Tusayan",
+   "price": "$150-350/night",
+   "why": "Resort-style hotel with pool and family rooms 7 miles from the South Rim entrance.",
+   "goodFor": "Pool near the park",
+   "url": ""
+  },
+  {
+   "name": "The Grand Hotel at the Grand Canyon",
+   "kind": "hotel",
+   "area": "Tusayan",
+   "price": "$150-300/night",
+   "why": "Lodge-style hotel with indoor pool and dining just outside the park.",
+   "goodFor": "Easy park access",
+   "url": ""
+  },
+  {
+   "name": "Red Feather Lodge",
+   "kind": "hotel",
+   "area": "Tusayan",
+   "price": "$100-220/night",
+   "why": "Clean, family-run lodge about 6 miles from the canyon with pool; good value.",
+   "goodFor": "Budget near the rim",
+   "url": ""
+  },
+  {
+   "name": "Hilton Vacation Club Sedona Summit",
+   "kind": "rental",
+   "area": "West Sedona",
+   "price": "$200-400/night",
+   "why": "Condo-style suites with kitchens across many buildings, 4 pools and 4 hot tubs.",
+   "goodFor": "Two families with kitchens",
+   "url": ""
+  },
+  {
+   "name": "Hyatt Vacation Club at Pinon Pointe",
+   "kind": "rental",
+   "area": "Uptown Sedona",
+   "price": "$300-500/night",
+   "why": "Two-bedroom residences sleeping six on a bluff next to Tlaquepaque shops.",
+   "goodFor": "Walkable villa",
+   "url": ""
+  },
+  {
+   "name": "Villas at Poco Diablo",
+   "kind": "rental",
+   "area": "South Sedona",
+   "price": "$200-350/night",
+   "why": "Villa resort beside a family-friendly nine-hole golf course and tennis courts.",
+   "goodFor": "Space and lawns",
+   "url": ""
+  },
+  {
+   "name": "The Ridge on Sedona Golf Resort",
+   "kind": "rental",
+   "area": "Village of Oak Creek",
+   "price": "$200-400/night",
+   "why": "Two-bedroom lockoff villas near the golf course with pools; book via timeshare rentals.",
+   "goodFor": "Multi-bedroom villas",
+   "url": ""
+  },
+  {
+   "name": "Grand Canyon/Williams KOA cabins",
+   "kind": "rental",
+   "area": "Williams",
+   "price": "$90-180/night",
+   "why": "Camping cabins plus pool and kid activities; cheap and fun between Williams and the park.",
+   "goodFor": "Budget cabins",
+   "url": "https://koa.com/campgrounds/grand-canyon/site-type/cabin-accommodations/"
+  },
+  {
+   "name": "Williams and Parks forest cabins",
+   "kind": "rental",
+   "area": "Williams / Parks",
+   "price": "$200-400/night",
+   "why": "Multi-bedroom pine-forest cabins (some sleep 8) between Flagstaff and Williams on Airbnb/Vrbo.",
+   "goodFor": "Whole-family cabin",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Slide Rock State Park",
+   "category": "water",
+   "why": "An 80-foot natural sandstone waterslide in Oak Creek; best May-Sept, water shoes a must.",
+   "duration": "half day",
+   "cost": "$20-30/vehicle",
+   "kids": true,
+   "url": "https://azstateparks.com/slide-rock"
+  },
+  {
+   "name": "Pink Jeep Tours: Broken Arrow",
+   "category": "adventure",
+   "why": "Signature bumpy off-road jeep ride over red slickrock; book ahead.",
+   "duration": "2 hours",
+   "cost": "~$150+/adult",
+   "kids": true,
+   "url": "https://www.pinkjeeptours.com"
+  },
+  {
+   "name": "Bell Rock Pathway",
+   "category": "outdoors",
+   "why": "Easy wide trail circling iconic Bell Rock; kids can scramble on low slickrock.",
+   "duration": "1-2 hours",
+   "cost": "Red Rock Pass $5/day",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Red Rock Crossing / Crescent Moon",
+   "category": "relax",
+   "why": "Creekside picnic and splash spot with the classic Cathedral Rock view.",
+   "duration": "2 hours",
+   "cost": "~$11/vehicle",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Airport Mesa sunset",
+   "category": "sights",
+   "why": "Short drive-up overlook for Sedona's best sunset over the red rocks.",
+   "duration": "1 hour",
+   "cost": "Free-$3 parking",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tlaquepaque Arts & Shopping Village",
+   "category": "shopping",
+   "why": "Mexican-village-style courtyards with galleries, fountains and ice cream by Oak Creek.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.tlaq.com"
+  },
+  {
+   "name": "Montezuma Castle National Monument",
+   "category": "sights",
+   "why": "Short paved loop to a 900-year-old cliff dwelling; quick stop off I-17.",
+   "duration": "1 hour",
+   "cost": "$10/adult, kids free",
+   "kids": true,
+   "url": "https://www.nps.gov/moca/index.htm"
+  },
+  {
+   "name": "Out of Africa Wildlife Park",
+   "category": "animals",
+   "why": "Safari bus tour and tiger splash show in Camp Verde near Sedona.",
+   "duration": "half day",
+   "cost": "~$45/adult, $30/child",
+   "kids": true,
+   "url": "https://www.outofafricapark.com"
+  },
+  {
+   "name": "Verde Canyon Railroad",
+   "category": "sights",
+   "why": "Vintage train through a red-rock canyon from Clarkdale; open-air cars.",
+   "duration": "4 hours",
+   "cost": "~$100+/adult",
+   "kids": true,
+   "url": "https://www.verdecanyonrr.com"
+  },
+  {
+   "name": "Lowell Observatory",
+   "category": "museums",
+   "why": "See where Pluto was discovered and look through telescopes at night; reserve evening slots.",
+   "duration": "2-3 hours",
+   "cost": "~$30/adult, $20/child",
+   "kids": true,
+   "url": "https://lowell.edu"
+  },
+  {
+   "name": "Lava River Cave",
+   "category": "adventure",
+   "why": "Mile-long lava tube near Flagstaff at about 42 degrees; bring jackets and flashlights. Road closes in snow.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Museum of Northern Arizona",
+   "category": "museums",
+   "why": "Native art, dinosaurs and geology of the Colorado Plateau in Flagstaff.",
+   "duration": "2 hours",
+   "cost": "~$20/adult",
+   "kids": true,
+   "url": "https://musnaz.org"
+  },
+  {
+   "name": "Walnut Canyon National Monument",
+   "category": "outdoors",
+   "why": "Island Trail passes 1100s cliff dwellings; many stairs, kids love it.",
+   "duration": "2 hours",
+   "cost": "$25/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/waca/index.htm"
+  },
+  {
+   "name": "Sunset Crater Volcano National Monument",
+   "category": "sights",
+   "why": "Walk the Lava Flow Trail across black cinders below a young volcano.",
+   "duration": "1-2 hours",
+   "cost": "$25/vehicle (with Wupatki)",
+   "kids": true,
+   "url": "https://www.nps.gov/sucr/index.htm"
+  },
+  {
+   "name": "Arizona Snowbowl",
+   "category": "sports",
+   "why": "Winter skiing and snow play, summer scenic gondola, 14 miles from Flagstaff.",
+   "duration": "half day",
+   "cost": "Varies by season",
+   "kids": true,
+   "url": "https://www.snowbowl.ski"
+  },
+  {
+   "name": "Grand Canyon Railway to the South Rim",
+   "category": "sights",
+   "why": "Vintage train from Williams with strolling musicians and a Wild West shootout before departure.",
+   "duration": "full day",
+   "cost": "From ~$80/adult coach",
+   "kids": true,
+   "url": "https://www.thetrain.com"
+  },
+  {
+   "name": "The Polar Express (Grand Canyon Railway)",
+   "category": "shows",
+   "why": "Pajama train ride with cocoa and Santa; Nov 6, 2026 to Jan 3, 2027, 5:30 and 7:30 pm.",
+   "duration": "1.5 hours",
+   "cost": "~$60-100+/person",
+   "kids": true,
+   "url": "https://www.thetrain.com/events/polar-express/"
+  },
+  {
+   "name": "Bearizona Wildlife Park",
+   "category": "animals",
+   "why": "Drive-through bears, wolves and bison plus a walk-through baby animal area in Williams.",
+   "duration": "half day",
+   "cost": "~$40/adult",
+   "kids": true,
+   "url": "https://bearizona.com"
+  },
+  {
+   "name": "Grand Canyon Deer Farm",
+   "category": "animals",
+   "why": "Petting zoo where kids hand-feed deer, goats and more near Williams.",
+   "duration": "1-2 hours",
+   "cost": "~$15/person",
+   "kids": true,
+   "url": "https://deerfarm.com"
+  },
+  {
+   "name": "Historic Route 66 in Williams",
+   "category": "sights",
+   "why": "Neon signs, soda fountains and vintage shops on the last town bypassed by I-40.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "South Rim Trail & Mather Point",
+   "category": "sights",
+   "why": "Mostly paved rim walk linking viewpoints, Yavapai Geology Museum and the village.",
+   "duration": "half day",
+   "cost": "Park pass $35/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/grca/index.htm"
+  },
+  {
+   "name": "Grand Canyon Junior Ranger",
+   "category": "parks",
+   "why": "Free badge program for ages 4+ with ranger talks and guided family hikes.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://home.nps.gov/grca/learn/kidsyouth/junior-ranger.htm"
+  },
+  {
+   "name": "Desert View Drive & Watchtower",
+   "category": "sights",
+   "why": "25-mile scenic drive east to the Mary Colter watchtower with river views.",
+   "duration": "half day",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/grca/index.htm"
+  },
+  {
+   "name": "Bike the Rim (Bright Angel Bicycles)",
+   "category": "outdoors",
+   "why": "Rent bikes or kids' trailers and ride the car-free Greenway trail along the rim.",
+   "duration": "2-3 hours",
+   "cost": "~$30-50/bike",
+   "kids": true,
+   "url": "https://bikegrandcanyon.com"
+  },
+  {
+   "name": "Canyon Vistas Mule Ride",
+   "category": "animals",
+   "why": "Three-hour rim mule ride for ages 9+; book well ahead.",
+   "duration": "3 hours",
+   "cost": "~$170/person",
+   "kids": false,
+   "url": "https://www.grandcanyonlodges.com"
+  },
+  {
+   "name": "Grand Canyon IMAX at National Geographic Visitor Center",
+   "category": "shows",
+   "why": "Giant-screen canyon film in Tusayan; good rain or cold-day option.",
+   "duration": "1 hour",
+   "cost": "~$15/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Flagstaff Extreme Adventure Course",
+   "category": "adventure",
+   "why": "Treetop ropes and ziplines at Fort Tuthill; kids course for ages 7-11, adult course 12+. Seasonal.",
+   "duration": "2-3 hours",
+   "cost": "~$30 kids, $60+ adults",
+   "kids": false,
+   "url": "https://www.flagstaffextreme.com"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Coffee Pot Restaurant",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "West Sedona",
+   "why": "Famous for 101 omelets and all-day breakfast; crowded but worth it.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe Jose",
+   "cuisine": "Mexican-American",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "West Sedona",
+   "why": "Family-owned, repeat local winner for best breakfast and family dining.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "MartAnne's Breakfast Palace",
+   "cuisine": "Mexican breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Flagstaff",
+   "why": "Family-run local favorite for chilaquiles and huge plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pine Country Restaurant",
+   "cuisine": "Diner & pies",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Williams",
+   "why": "Family diner near the train depot known for fresh pies; perfect pre-train breakfast.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Creekside American Bistro",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Uptown Sedona",
+   "why": "Eclectic family restaurant with creek and red-rock views.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Oak Creek Brewery & Grill",
+   "cuisine": "Brewpub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tlaquepaque, Sedona",
+   "why": "Burgers, pizza and fish & chips on a patio by the shops.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Diablo Burger",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Downtown Flagstaff",
+   "why": "Local-beef burgers on English muffins; tiny and fun.",
+   "diet": "Veggie burger",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cruiser's Route 66 Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Williams",
+   "why": "1950s-style Route 66 diner with burgers and BBQ.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Maswik Food Court",
+   "cuisine": "Cafeteria",
+   "meal": "lunch",
+   "price": "$",
+   "area": "South Rim",
+   "why": "Quick, varied options inside the park for hungry kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Plaza Bonita",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tusayan",
+   "why": "Mexican plates just outside the South Rim entrance.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Elote Cafe",
+   "cuisine": "Modern Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Sedona",
+   "why": "Sedona's most acclaimed Mexican restaurant; expect a wait.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mariposa Latin Inspired Grill",
+   "cuisine": "Latin steakhouse",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "West Sedona",
+   "why": "Red-rock views and wood-fired steaks; a parents' splurge.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Cowboy Club Grille & Spirits",
+   "cuisine": "Southwestern",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Uptown Sedona",
+   "why": "Casual cowboy decor and adventurous dishes; kids and teens love it.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Picazzo's",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Sedona",
+   "why": "Easy, well-liked pizza night with lots of toppings.",
+   "diet": "Gluten-free crusts",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Hudson",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Sedona",
+   "why": "Industrial-chic room with big red-rock views.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pizzicletta",
+   "cuisine": "Wood-fired pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Flagstaff",
+   "why": "Some of Arizona's best Neapolitan pizza in a tiny room.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Brix Restaurant & Wine Bar",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Flagstaff",
+   "why": "Flagstaff's top fine dining for a grown-up night.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Rod's Steak House",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Williams",
+   "why": "Route 66 landmark since 1946 with a giant steer sign.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Tovar Dining Room",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "South Rim",
+   "why": "Historic 1905 dining room on the rim; reserve dinner ahead.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Big E Steakhouse",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Tusayan",
+   "why": "Western-style steakhouse near the South Rim.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Coronado Room",
+   "cuisine": "Southwestern",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Tusayan",
+   "why": "Sit-down Southwestern dinner in Tusayan's Squire Inn.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "CREAM Handmade Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Tlaquepaque, Sedona",
+   "why": "Handmade ice cream, shakes and waffle cones after shopping.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Macy's European Coffeehouse",
+   "cuisine": "Coffee & bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Flagstaff",
+   "why": "Beloved Flagstaff coffeehouse with pastries.",
+   "diet": "Vegetarian menu",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Black Cow Cafe",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Uptown Sedona",
+   "why": "Family-run since 1998 with homemade ice cream; try prickly pear.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bright Angel Fountain",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "South Rim",
+   "why": "Rim-side ice cream window next to Bright Angel Lodge; seasonal.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

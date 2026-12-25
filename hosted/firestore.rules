@@ -1,0 +1,41 @@
+rules_version = '2';
+// Template: tools/buildhosted.py copies this to build/firestore.rules with __OWNER_EMAIL__ replaced
+// by ownerEmail from config.js. firebase.json deploys the built copy.
+//
+// Who can do what:
+//   allowed member = signed in with a verified email that is in meta/config.members, or the owner.
+//   owner          = __OWNER_EMAIL__, or meta/config.ownerEmail.
+//   per-user collections: every member reads; each member writes only the doc whose id is their id
+//                         (meta/config.ids[email] if mapped, else their Firebase uid); the owner writes all.
+//   owner-only writes: lib, libx, cfg, meta. Shared collections: any member reads and writes.
+//   usage (Claude call counters): Cloud Function only.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function ownerConst() { return '__OWNER_EMAIL__'; }
+    function perUser() { return ['avail', 'themes', 'pv', 'sv', 'act', 'av', 'profiles', 'ev', 'ok', 'who']; }
+    function shared() { return ['trip', 'places', 'stays', 'acts', 'eats', 'costs', 'req', 'found']; }
+    function ownerOnly() { return ['libx', 'lib', 'cfg', 'meta']; }
+
+    function cfgPath() { return /databases/$(database)/documents/meta/config; }
+    function cfg() { return exists(cfgPath()) ? get(cfgPath()).data : {}; }
+    function signedIn() {
+      return request.auth != null
+        && request.auth.token.email is string
+        && request.auth.token.email_verified == true;
+    }
+    function email() { return request.auth.token.email.lower(); }
+    function isOwner() {
+      return signedIn() && (email() == ownerConst() || email() == string(cfg().get('ownerEmail', '')).lower());
+    }
+    function allowed() { return isOwner() || (signedIn() && email() in cfg().get('members', [])); }
+    function myId() { return cfg().get('ids', {}).get(email(), request.auth.uid); }
+
+    match /{col}/{docId} {
+      allow read: if col != 'usage' && allowed();
+      allow write: if col != 'usage' && (
+        isOwner()
+        || (allowed() && (col in shared() || (col in perUser() && docId == myId())))
+      );
+    }
+  }
+}

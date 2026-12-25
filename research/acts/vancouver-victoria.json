@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Harbour Air seaplane between Vancouver and Victoria",
+   "category": "sights",
+   "why": "35-minute floatplane flight harbor to harbor over the Gulf Islands; the stylish way to make the crossing.",
+   "duration": "35 min each way",
+   "cost": "from ~$99 CAD one-way",
+   "kids": true,
+   "url": "https://harbourair.com/",
+   "lux": true
+  },
+  {
+   "name": "Helicopter tour over Vancouver and the North Shore mountains",
+   "category": "adventure",
+   "why": "Helijet or a private helicopter from the downtown heliport over Stanley Park, the city and glaciers; mountain landings available.",
+   "duration": "30-90 min",
+   "cost": "$250-1,000/person",
+   "kids": true,
+   "url": "https://www.helijet.com/",
+   "lux": true
+  },
+  {
+   "name": "Private yacht charter in Vancouver harbour",
+   "category": "water",
+   "why": "Captained yacht from Coal Harbour around Stanley Park, English Bay and Indian Arm, with drinks and catering.",
+   "duration": "3-4 hours",
+   "cost": "$1,000-3,000 per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Willow Stream Spa at Fairmont Pacific Rim",
+   "category": "relax",
+   "why": "Forbes Five-Star spa with rooftop hot tubs and treatments.",
+   "duration": "3-4 hours",
+   "cost": "$250-500/person",
+   "kids": false,
+   "url": "https://www.fairmont.com/pacific-rim-vancouver/",
+   "lux": true
+  },
+  {
+   "name": "Afternoon tea at the Fairmont Empress",
+   "category": "food",
+   "why": "Victoria's most famous ritual, served in the Lobby Lounge since 1908.",
+   "duration": "2 hours",
+   "cost": "~$100-120 CAD/person",
+   "kids": true,
+   "url": "https://www.fairmont.com/empress-victoria/",
+   "lux": true
+  },
+  {
+   "name": "Private Butchart Gardens tour with afternoon tea",
+   "category": "parks",
+   "why": "Private driver or Brentwood Bay water taxi to 55 acres of gardens, with tea in the Dining Room.",
+   "duration": "3-4 hours",
+   "cost": "$50-75 entry; private tour $300+",
+   "kids": true,
+   "url": "https://www.butchartgardens.com/",
+   "lux": true
+  },
+  {
+   "name": "Prince of Whales whale watching (Ocean Magic or zodiac)",
+   "category": "animals",
+   "why": "Victoria: orcas and humpbacks in the Salish Sea; the covered Ocean Magic boat or a private charter is the comfortable option.",
+   "duration": "3 hours",
+   "cost": "$150-200/person; private charter more",
+   "kids": true,
+   "url": "https://www.princeofwhales.com/",
+   "lux": false
+  },
+  {
+   "name": "Eagle Wing Whale & Wildlife Tours",
+   "category": "animals",
+   "why": "Victoria: highly rated small-boat whale watching from Fisherman's Wharf.",
+   "duration": "3 hours",
+   "cost": "$150-200/person",
+   "kids": true,
+   "url": "https://eaglewingtours.com/",
+   "lux": false
+  },
+  {
+   "name": "Vancouver Canucks game in club seats",
+   "category": "sports",
+   "why": "NHL hockey at Rogers Arena; book club or suite seats for the premium version (Oct-Apr).",
+   "duration": "3 hours",
+   "cost": "$150-500/person",
+   "kids": true,
+   "url": "https://www.nhl.com/canucks",
+   "lux": true
+  },
+  {
+   "name": "Granville Island private food tour",
+   "category": "food",
+   "why": "Guided tasting tour of the public market and artisan shops.",
+   "duration": "2.5-3 hours",
+   "cost": "$100-150/person",
+   "kids": true,
+   "url": "https://granvilleisland.com/",
+   "lux": false
+  },
+  {
+   "name": "Capilano Suspension Bridge Park",
+   "category": "adventure",
+   "why": "Swaying bridge, Treetops Adventure and Cliffwalk in a rainforest canyon; private guided tours available.",
+   "duration": "2-3 hours",
+   "cost": "~$70 CAD/person",
+   "kids": true,
+   "url": "https://www.capbridge.com/",
+   "lux": false
+  },
+  {
+   "name": "Grouse Mountain Skyride",
+   "category": "sights",
+   "why": "Gondola to 1,100 m with city views, lumberjack show and restaurants.",
+   "duration": "3 hours",
+   "cost": "~$75 CAD/person",
+   "kids": true,
+   "url": "https://www.grousemountain.com/",
+   "lux": false
+  },
+  {
+   "name": "Stanley Park Seawall bike ride",
+   "category": "outdoors",
+   "why": "Flat 10 km loop around the park on rental bikes; the one easy outdoor outing.",
+   "duration": "2 hours",
+   "cost": "$15-40/person bike rental",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Vancouver Aquarium",
+   "category": "animals",
+   "why": "Sea otters, sea lions and Pacific exhibits in Stanley Park; behind-the-scenes encounters available.",
+   "duration": "2-3 hours",
+   "cost": "~$50 CAD/person",
+   "kids": true,
+   "url": "https://www.vanaqua.org/",
+   "lux": false
+  },
+  {
+   "name": "FlyOver Canada",
+   "category": "shows",
+   "why": "Flight-ride simulation across Canada at Canada Place.",
+   "duration": "30 min",
+   "cost": "~$35 CAD/person",
+   "kids": true,
+   "url": "https://www.flyovercanada.com/",
+   "lux": false
+  },
+  {
+   "name": "Gastown and the Steam Clock",
+   "category": "sights",
+   "why": "Cobblestone historic district with boutiques and cocktail bars.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Bard on the Beach or Arts Club Theatre",
+   "category": "shows",
+   "why": "Summer Shakespeare in waterfront tents at Vanier Park, or Broadway-style shows at the Arts Club.",
+   "duration": "2.5-3 hours",
+   "cost": "$50-120 CAD/person",
+   "kids": true,
+   "url": "https://bardonthebeach.org/",
+   "lux": false
+  },
+  {
+   "name": "Royal BC Museum",
+   "category": "museums",
+   "why": "Victoria: natural history and First Nations galleries on the Inner Harbour.",
+   "duration": "2 hours",
+   "cost": "~$30 CAD/person",
+   "kids": true,
+   "url": "https://royalbcmuseum.bc.ca/",
+   "lux": false
+  },
+  {
+   "name": "Craigdarroch Castle",
+   "category": "museums",
+   "why": "Victoria: 1890s coal baron's mansion with stained glass and period rooms.",
+   "duration": "1-1.5 hours",
+   "cost": "~$20 CAD/person",
+   "kids": true,
+   "url": "https://thecastle.ca/",
+   "lux": false
+  },
+  {
+   "name": "BC Parliament Buildings tour",
+   "category": "sights",
+   "why": "Victoria: free guided tours of the domed legislature on the harbor.",
+   "duration": "45 min",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.leg.bc.ca/",
+   "lux": false
+  },
+  {
+   "name": "Victoria Harbour Ferry and Fisherman's Wharf",
+   "category": "sights",
+   "why": "Little harbor ferries to the floating homes and food stalls of Fisherman's Wharf.",
+   "duration": "1-2 hours",
+   "cost": "$10-30/person",
+   "kids": true,
+   "url": "https://www.victoriaharbourferry.com/",
+   "lux": false
+  },
+  {
+   "name": "Cowichan Valley private wine tour",
+   "category": "food",
+   "why": "Day trip from Victoria to Vancouver Island's wine region with a private driver.",
+   "duration": "6 hours",
+   "cost": "$200-350/person private",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Science World",
+   "category": "museums",
+   "why": "Hands-on science center in the geodesic dome on False Creek.",
+   "duration": "2-3 hours",
+   "cost": "~$35 CAD/person",
+   "kids": true,
+   "url": "https://www.scienceworld.ca/",
+   "lux": false
+  }
+ ]
+}

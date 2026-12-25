@@ -1,0 +1,708 @@
+{
+ "name": "Mexico City",
+ "region": "Mexico",
+ "theme": "culture",
+ "asof": "2026-12-24",
+ "why": "Pyramids, castles, canal boats, masked wrestlers and world-class museums make history feel like an adventure, and the food is a highlight for every age. Best October-May (dry season); March-April is warm, while June-September brings afternoon rain.",
+ "bestFor": "History, museums and food lovers",
+ "travel": "Nonstop ~3h45-4h from LAX to MEX; from SEA ~5h nonstop where offered or ~7h with one stop. Airport to Roma/Condesa/Polanco is 30-60 min by authorized taxi or Uber.",
+ "stays": [
+  {
+   "name": "Four Seasons Hotel Mexico City",
+   "kind": "hotel",
+   "area": "Paseo de la Reforma / Ju\u00e1rez",
+   "price": "$700-1,200/night",
+   "why": "Hacienda-style courtyard hotel by Chapultepec with kids' amenities and suites.",
+   "goodFor": "Luxury near Chapultepec",
+   "url": "https://www.fourseasons.com/mexico/"
+  },
+  {
+   "name": "St. Regis Mexico City",
+   "kind": "hotel",
+   "area": "Paseo de la Reforma",
+   "price": "$500-900/night",
+   "why": "Tower hotel with indoor pool, butler service and large suites overlooking Reforma.",
+   "goodFor": "Luxury suites",
+   "url": ""
+  },
+  {
+   "name": "Camino Real Polanco M\u00e9xico",
+   "kind": "hotel",
+   "area": "Polanco",
+   "price": "$180-350/night",
+   "why": "Landmark modernist hotel with pools and tennis courts; walk to Chapultepec museums.",
+   "goodFor": "Pool and space",
+   "url": ""
+  },
+  {
+   "name": "JW Marriott Hotel Mexico City Polanco",
+   "kind": "hotel",
+   "area": "Polanco",
+   "price": "$250-450/night",
+   "why": "Reliable Polanco hotel steps from Chapultepec Park and the Anthropology Museum.",
+   "goodFor": "Museum access",
+   "url": ""
+  },
+  {
+   "name": "Hyatt Regency Mexico City",
+   "kind": "hotel",
+   "area": "Polanco",
+   "price": "$200-400/night",
+   "why": "Large hotel next to Chapultepec with family rooms and an easy walk to the zoo.",
+   "goodFor": "Near the zoo",
+   "url": ""
+  },
+  {
+   "name": "Las Alcobas, a Luxury Collection Hotel",
+   "kind": "hotel",
+   "area": "Polanco (Masaryk)",
+   "price": "$400-700/night",
+   "why": "Boutique luxury on Polanco's main shopping street with a spa.",
+   "goodFor": "Boutique luxury",
+   "url": ""
+  },
+  {
+   "name": "Condesa df",
+   "kind": "hotel",
+   "area": "Condesa",
+   "price": "$220-400/night",
+   "why": "Design hotel facing Parque Espa\u00f1a with a rooftop terrace; family-friendly neighborhood.",
+   "goodFor": "Stylish Condesa base",
+   "url": ""
+  },
+  {
+   "name": "Hotel Carlota",
+   "kind": "hotel",
+   "area": "Cuauht\u00e9moc / Ju\u00e1rez",
+   "price": "$180-320/night",
+   "why": "Modern boutique hotel with a courtyard pool; walkable to Roma and Reforma.",
+   "goodFor": "Pool in the city",
+   "url": ""
+  },
+  {
+   "name": "Hilton Mexico City Reforma",
+   "kind": "hotel",
+   "area": "Centro (Alameda Central)",
+   "price": "$150-280/night",
+   "why": "Big hotel overlooking Alameda Park, near Bellas Artes and the historic center.",
+   "goodFor": "Historic center access",
+   "url": ""
+  },
+  {
+   "name": "Hotel Geneve",
+   "kind": "hotel",
+   "area": "Zona Rosa / Ju\u00e1rez",
+   "price": "$100-180/night",
+   "why": "Historic 1907 hotel with classic charm and family rooms at good prices.",
+   "goodFor": "Budget with history",
+   "url": ""
+  },
+  {
+   "name": "Suites259",
+   "kind": "hotel",
+   "area": "Roma Norte",
+   "price": "$100-200/night",
+   "why": "Apartment-style suites with kitchenettes and a rooftop terrace.",
+   "goodFor": "Budget suites",
+   "url": ""
+  },
+  {
+   "name": "ULIV Family Apartments Polanco",
+   "kind": "rental",
+   "area": "Polanco",
+   "price": "$150-300/night",
+   "why": "Serviced family apartments with kitchens and multiple bedrooms in safe Polanco.",
+   "goodFor": "Serviced family apartment",
+   "url": ""
+  },
+  {
+   "name": "Condesa 3-bedroom apartments (Airbnb/Vrbo)",
+   "kind": "rental",
+   "area": "Condesa",
+   "price": "$150-350/night",
+   "why": "Many 3BR/6-8 guest flats near Parque M\u00e9xico, some with AC, parking, pool or gym.",
+   "goodFor": "Two families together",
+   "url": ""
+  },
+  {
+   "name": "Roma Norte 3-bedroom apartments",
+   "kind": "rental",
+   "area": "Roma Norte",
+   "price": "$150-350/night",
+   "why": "3BR units with balconies or rooftop pools walking distance to cafes and parks.",
+   "goodFor": "Walkable food scene",
+   "url": ""
+  },
+  {
+   "name": "Polanco family apartments",
+   "kind": "rental",
+   "area": "Polanco",
+   "price": "$200-450/night",
+   "why": "Larger, quieter apartments near Lincoln Park and Chapultepec museums.",
+   "goodFor": "Quiet upscale",
+   "url": ""
+  },
+  {
+   "name": "Coyoac\u00e1n houses",
+   "kind": "rental",
+   "area": "Coyoac\u00e1n",
+   "price": "$150-350/night",
+   "why": "Colonial-style homes with patios in leafy Coyoac\u00e1n, near Frida Kahlo Museum.",
+   "goodFor": "Garden and space",
+   "url": ""
+  },
+  {
+   "name": "San \u00c1ngel casas",
+   "kind": "rental",
+   "area": "San \u00c1ngel",
+   "price": "$150-350/night",
+   "why": "Cobblestone neighborhood with houses and gardens near the Saturday bazaar.",
+   "goodFor": "Quiet village feel",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Teotihuacan pyramids",
+   "category": "sights",
+   "why": "Climb-adjacent views of the Pyramids of the Sun and Moon; go early to beat heat and crowds.",
+   "duration": "full day",
+   "cost": "~$5/person entry; tours ~$40-80",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hot-air balloon over Teotihuacan",
+   "category": "adventure",
+   "why": "Sunrise flight over the pyramids; usually ages 6+ only.",
+   "duration": "half day",
+   "cost": "~$150-250/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Museo Nacional de Antropolog\u00eda",
+   "category": "museums",
+   "why": "World-class collection with the Aztec Sun Stone; can be explored in a morning.",
+   "duration": "half day",
+   "cost": "~$5/adult, kids under 13 free",
+   "kids": true,
+   "url": "https://www.mna.inah.gob.mx"
+  },
+  {
+   "name": "Chapultepec Castle",
+   "category": "sights",
+   "why": "Hilltop castle of Emperor Maximilian with city views, inside Chapultepec Park.",
+   "duration": "2-3 hours",
+   "cost": "~$5/adult, kids free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Papalote Museo del Ni\u00f1o",
+   "category": "museums",
+   "why": "Hands-on science and art museum in Chapultepec for kids up to about 10; buy online.",
+   "duration": "half day",
+   "cost": "~$15/person",
+   "kids": true,
+   "url": "https://www.papalote.org.mx"
+  },
+  {
+   "name": "Chapultepec Zoo",
+   "category": "animals",
+   "why": "Free zoo with 200+ species including giant pandas; closed Mondays.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chapultepec Lake rowboats",
+   "category": "water",
+   "why": "Rent a pedal or row boat on the park's main lake on a sunny afternoon.",
+   "duration": "1 hour",
+   "cost": "~$5-10/boat",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Xochimilco trajineras",
+   "category": "water",
+   "why": "Float colorful canal boats past mariachis and food vendors; best on weekday mornings for calm.",
+   "duration": "half day",
+   "cost": "~$30-40/hour per boat",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lucha libre at Arena M\u00e9xico",
+   "category": "shows",
+   "why": "Masked wrestling show, usually Tuesday, Friday and Sunday; grab souvenir masks outside.",
+   "duration": "3 hours",
+   "cost": "~$10-40/seat",
+   "kids": true,
+   "url": "https://cmll.com"
+  },
+  {
+   "name": "Ballet Folkl\u00f3rico de M\u00e9xico",
+   "category": "shows",
+   "why": "Colorful traditional dance at Palacio de Bellas Artes, usually Wednesday and Sunday.",
+   "duration": "2 hours",
+   "cost": "~$30-90/seat",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Frida Kahlo Museum (Casa Azul)",
+   "category": "museums",
+   "why": "Frida's blue house in Coyoac\u00e1n; timed tickets sell out, so book ahead.",
+   "duration": "2 hours",
+   "cost": "~$15/adult, kids less",
+   "kids": false,
+   "url": "https://www.museofridakahlo.org.mx"
+  },
+  {
+   "name": "Coyoac\u00e1n plaza and market",
+   "category": "sights",
+   "why": "Strolling plazas, ice cream and the market's tostadas make a relaxed afternoon.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Z\u00f3calo and Templo Mayor",
+   "category": "sights",
+   "why": "Giant main square, cathedral and excavated Aztec temple in the historic center.",
+   "duration": "half day",
+   "cost": "Templo Mayor ~$5",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Palacio Nacional Diego Rivera murals",
+   "category": "museums",
+   "why": "Epic murals of Mexican history on the Z\u00f3calo; bring ID, schedules vary.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Torre Latinoamericana viewpoint",
+   "category": "sights",
+   "why": "44th-floor observation deck over the historic center.",
+   "duration": "1 hour",
+   "cost": "~$10/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Museo Soumaya",
+   "category": "museums",
+   "why": "Shimmering Polanco landmark with a free art collection including Rodin.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "MUCHO Mundo Chocolate museum",
+   "category": "food",
+   "why": "Small Ju\u00e1rez museum on chocolate history with tasting; kids love it.",
+   "duration": "1-2 hours",
+   "cost": "~$5-10",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Street food tour",
+   "category": "food",
+   "why": "Guided tasting of tacos, tamales and market snacks in Roma or Centro.",
+   "duration": "half day",
+   "cost": "~$60-100/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mercado de La Ciudadela",
+   "category": "shopping",
+   "why": "Big crafts market for alebrijes, textiles and toys at fair prices.",
+   "duration": "2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bazar S\u00e1bado in San \u00c1ngel",
+   "category": "shopping",
+   "why": "Saturday art and crafts market in a colonial courtyard plus plaza painters.",
+   "duration": "half day",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Basilica of Our Lady of Guadalupe",
+   "category": "sights",
+   "why": "Mexico's most visited shrine; moving walkway to see the famous image.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Six Flags M\u00e9xico",
+   "category": "parks",
+   "why": "Big coaster park in the south of the city for a thrill day.",
+   "duration": "full day",
+   "cost": "~$30-50/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "KidZania Santa Fe",
+   "category": "parks",
+   "why": "Kids role-play jobs in a mini city; good for ages 4-12.",
+   "duration": "half day",
+   "cost": "~$20-30/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Club Am\u00e9rica or Liga MX match",
+   "category": "sports",
+   "why": "F\u00fatbol at the renovated Estadio Azteca (Estadio Banorte); passionate but family sections exist.",
+   "duration": "3 hours",
+   "cost": "~$20-60/seat",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mu\u00e9vete en Bici Sunday ride",
+   "category": "outdoors",
+   "why": "Paseo de la Reforma closes to cars on Sunday mornings for biking; rent Ecobici bikes.",
+   "duration": "2-3 hours",
+   "cost": "Free-$5",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Desierto de los Leones National Park",
+   "category": "outdoors",
+   "why": "Pine forest and ex-convent trails on the city's edge for a cool escape.",
+   "duration": "half day",
+   "cost": "~$2 entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Parque M\u00e9xico and Parque Espa\u00f1a",
+   "category": "relax",
+   "why": "Leafy Condesa parks with playgrounds, dog parades and cafes all around.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Panader\u00eda Rosetta",
+   "cuisine": "Bakery",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Roma Norte",
+   "why": "Elena Reygadas' bakery famous for guava rolls and conchas.",
+   "diet": "Many vegetarian pastries",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lalo!",
+   "cuisine": "Brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Roma Norte",
+   "why": "Colorful all-day brunch spot with chilaquiles and pancakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Cardenal",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Centro Hist\u00f3rico",
+   "why": "Classic breakfasts with hot chocolate and conchas in a grand dining room.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sanborns Casa de los Azulejos",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Centro Hist\u00f3rico",
+   "why": "Breakfast in a 16th-century tiled palace; enchiladas suizas.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fonda Margarita",
+   "cuisine": "Mexican home cooking",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Colonia del Valle",
+   "why": "Beloved morning-only fonda with stews and eggs from clay pots.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Contramar",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$$",
+   "area": "Roma Norte",
+   "why": "Long, lively lunches; famous tuna tostadas and red-green grilled fish.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Califa de Le\u00f3n",
+   "cuisine": "Tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "San Rafael",
+   "why": "Michelin-starred tiny taco stand; the gaonera steak taco is the star.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Expendio de Ma\u00edz Sin Nombre",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Roma Norte",
+   "why": "No-menu heirloom-corn tasting cooked in front of you.",
+   "diet": "Vegetarian friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mercado Roma",
+   "cuisine": "Food hall",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Roma Norte",
+   "why": "Gourmet food hall where everyone picks their own meal.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Restaurante Nicos",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Azcapotzalco",
+   "why": "Family-run classic with tableside guacamole and traditional dishes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mercado de Coyoac\u00e1n tostadas",
+   "cuisine": "Market food",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Coyoac\u00e1n",
+   "why": "Piled-high tostadas at market counters after Casa Azul.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Casa Virginia",
+   "cuisine": "Mexican/European",
+   "meal": "lunch",
+   "price": "$$$",
+   "area": "Roma Norte",
+   "why": "Casual family dining room by chef M\u00f3nica Pati\u00f1o.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Taquer\u00eda Orinoco",
+   "cuisine": "Tacos",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Roma Norte / Condesa",
+   "why": "Northern-style tacos and fries, open late and quick.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pujol",
+   "cuisine": "Mexican tasting",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Polanco",
+   "why": "Enrique Olvera's flagship with taco omakase and mole madre; book ahead.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Quintonil",
+   "cuisine": "Contemporary Mexican",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Polanco",
+   "why": "Acclaimed modern Mexican tasting menu; better for older kids.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Caf\u00e9 de Tacuba",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Centro Hist\u00f3rico",
+   "why": "1912 cafe with tiles, live music and traditional plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Azul Hist\u00f3rico",
+   "cuisine": "Regional Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Centro Hist\u00f3rico",
+   "why": "Tree-filled courtyard serving moles and regional dishes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "M\u00e1ximo",
+   "cuisine": "Bistro",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Roma Norte",
+   "why": "Seasonal market-driven menu, a Roma favorite.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Rosetta",
+   "cuisine": "Italian-Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Roma Norte",
+   "why": "Elegant dinner in a mansion from the bakery's chef.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Merotoro",
+   "cuisine": "Baja/Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Condesa",
+   "why": "Baja-inspired seafood and meats near Parque Espa\u00f1a.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Los Danzantes Coyoac\u00e1n",
+   "cuisine": "Oaxacan",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Coyoac\u00e1n",
+   "why": "Oaxacan dishes and mezcal on Coyoac\u00e1n's plaza.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pasillo de Humo",
+   "cuisine": "Oaxacan",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Condesa",
+   "why": "Oaxacan grill and tlayudas in a Parque M\u00e9xico upstairs space.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Vecchio Forno",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Roma Norte",
+   "why": "Easy wood-fired pizza for picky kids.",
+   "diet": "Vegetarian pizzas",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Churrer\u00eda El Moro",
+   "cuisine": "Churros",
+   "meal": "treats",
+   "price": "$",
+   "area": "Centro Hist\u00f3rico (Eje Central) and branches",
+   "why": "Churros and hot chocolate since 1935.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Never\u00eda Roxy",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Condesa",
+   "why": "Old-school ice cream parlor with fruit sorbets since 1946.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pasteler\u00eda Ideal",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Centro Hist\u00f3rico",
+   "why": "Giant bakery with towering display cakes; fun to wander.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Caf\u00e9 Avellaneda",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Coyoac\u00e1n",
+   "why": "Tiny specialty coffee bar for parents, hot chocolate for kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

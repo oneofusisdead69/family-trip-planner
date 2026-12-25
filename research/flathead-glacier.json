@@ -1,0 +1,695 @@
+{
+ "name": "Flathead Lake & Glacier NP",
+ "region": "Montana",
+ "theme": "lake",
+ "asof": "2026-12-24",
+ "why": "Swim, paddle and pick cherries on the West's largest natural freshwater lake, then drive Going-to-the-Sun Road to glaciers, waterfalls and mountain goats. Best mid-July to early September when the road is fully open; no vehicle reservations required for summer 2027.",
+ "bestFor": "Lake days plus big-mountain scenery",
+ "travel": "Fly to Glacier Park International (FCA, Kalispell): SEA-FCA nonstop ~1h20; LAX-FCA nonstop seasonal summer flights ~2h45 (or connect via SEA/SLC ~5h). Seattle household can also drive I-90 ~8-9h. Rent a car; Whitefish is 15 min, Bigfork 25 min, West Glacier 30 min from FCA.",
+ "stays": [
+  {
+   "name": "The Lodge at Whitefish Lake",
+   "kind": "hotel",
+   "area": "Whitefish Lake",
+   "price": "$350-700/night",
+   "why": "Lakefront resort with marina, indoor and outdoor pools, and condo-style multi-bedroom units.",
+   "goodFor": "Two families, lake access",
+   "url": "https://www.lodgeatwhitefishlake.com/"
+  },
+  {
+   "name": "Grouse Mountain Lodge",
+   "kind": "hotel",
+   "area": "Whitefish",
+   "price": "$200-350/night",
+   "why": "Spacious rooms and lofts with indoor pool, next to golf and the town trail.",
+   "goodFor": "Mid-range families",
+   "url": "https://www.grousemountainlodge.com/"
+  },
+  {
+   "name": "Firebrand Hotel",
+   "kind": "hotel",
+   "area": "Downtown Whitefish",
+   "price": "$300-500/night",
+   "why": "Walkable downtown hotel with rooftop hot tub; sister to the Lodge at Whitefish Lake.",
+   "goodFor": "Walk-to-dinner stays",
+   "url": "https://www.firebrandhotel.com/"
+  },
+  {
+   "name": "Kandahar Lodge",
+   "kind": "hotel",
+   "area": "Whitefish Mountain Resort",
+   "price": "$200-350/night",
+   "why": "Quiet base-village lodge steps from the summer alpine slide and gondola.",
+   "goodFor": "Mountain fun",
+   "url": ""
+  },
+  {
+   "name": "Averill's Flathead Lake Lodge",
+   "kind": "hotel",
+   "area": "Bigfork, east shore",
+   "price": "~$10,000+/week family of four, all-inclusive",
+   "why": "Classic all-inclusive dude ranch with horseback riding, sailing, kids' rodeo and teepee overnights; weekly stays May-Oct.",
+   "goodFor": "Bucket-list splurge",
+   "url": "https://www.flatheadlakelodge.com/"
+  },
+  {
+   "name": "Mountain Lake Lodge",
+   "kind": "hotel",
+   "area": "Woods Bay, near Bigfork",
+   "price": "$250-450/night",
+   "why": "Fireplace suites, infinity pool and lake views on the east shore.",
+   "goodFor": "Couples plus kids, suites",
+   "url": "https://www.mountainlakelodge.com/"
+  },
+  {
+   "name": "Marina Cay Resort",
+   "kind": "hotel",
+   "area": "Bigfork Bay",
+   "price": "$200-450/night",
+   "why": "Year-round resort with condos, boat rentals and a walk into Bigfork village.",
+   "goodFor": "Boating families",
+   "url": "https://www.marinacay.com/"
+  },
+  {
+   "name": "KwaTaqNuk Resort & Casino",
+   "kind": "hotel",
+   "area": "Polson, south shore",
+   "price": "$150-250/night",
+   "why": "Tribal-owned lakeside hotel with marina, pool and restaurant; good south-lake base.",
+   "goodFor": "Budget lakefront",
+   "url": ""
+  },
+  {
+   "name": "Lake McDonald Lodge",
+   "kind": "hotel",
+   "area": "Inside Glacier NP, Going-to-the-Sun Road",
+   "price": "$250-500/night",
+   "why": "Historic 1914 lodge and cabins on Lake McDonald; boat tours from the dock. Sells out fast; open mid-May to late Sept.",
+   "goodFor": "In-park magic",
+   "url": "https://www.glaciernationalparklodges.com/lodging/lake-mcdonald-lodge/"
+  },
+  {
+   "name": "Many Glacier Hotel",
+   "kind": "hotel",
+   "area": "Inside Glacier NP, east side",
+   "price": "$340-760/night",
+   "why": "Swiss-chalet hotel on Swiftcurrent Lake with moose, bear viewing and top hikes.",
+   "goodFor": "Wildlife lovers",
+   "url": "https://www.glaciernationalparklodges.com/lodging/many-glacier-hotel/"
+  },
+  {
+   "name": "Village Inn at Apgar",
+   "kind": "hotel",
+   "area": "Apgar, Lake McDonald",
+   "price": "$250-450/night",
+   "why": "Motel-style rooms right on the lake with kitchenettes; easy for kids.",
+   "goodFor": "Lakeside convenience",
+   "url": "https://www.glaciernationalparklodges.com/lodging/village-inn-at-apgar/"
+  },
+  {
+   "name": "Glacier Park Lodge",
+   "kind": "hotel",
+   "area": "East Glacier",
+   "price": "$250-450/night",
+   "why": "Grand 1913 lodge with pool, mini golf and Amtrak station; base for Two Medicine.",
+   "goodFor": "Train travelers, east side",
+   "url": "https://www.glacierparkcollection.com/lodging/glacier-park-lodge/"
+  },
+  {
+   "name": "West Glacier Cabins / Motel Lake McDonald (Glacier Park Collection)",
+   "kind": "hotel",
+   "area": "West Glacier",
+   "price": "$200-400/night",
+   "why": "Cabins steps from the West Entrance and Glacier Raft Co.",
+   "goodFor": "Park access",
+   "url": "https://www.glacierparkcollection.com/"
+  },
+  {
+   "name": "Under Canvas Glacier",
+   "kind": "hotel",
+   "area": "Coram, near West Glacier",
+   "price": "$300-550/night",
+   "why": "Safari-tent glamping with family tents and campfire s'mores.",
+   "goodFor": "Glamping fun",
+   "url": "https://www.undercanvas.com/camps/glacier/"
+  },
+  {
+   "name": "Whitefish Mountain Resort condos",
+   "kind": "rental",
+   "area": "Big Mountain village",
+   "price": "$200-450/night (2-3BR)",
+   "why": "Ski-in condos rent cheaply in summer, near alpine slide and trails.",
+   "goodFor": "Two families, value",
+   "url": ""
+  },
+  {
+   "name": "Whitefish Lake / City Beach home rentals",
+   "kind": "rental",
+   "area": "Whitefish",
+   "price": "$400-900/night (3-5BR)",
+   "why": "Lake houses with docks on Vrbo/Airbnb for both households together.",
+   "goodFor": "Big group, dock",
+   "url": ""
+  },
+  {
+   "name": "Bigfork / east-shore lakefront cabins",
+   "kind": "rental",
+   "area": "Bigfork, Woods Bay, Yellow Bay",
+   "price": "$300-700/night",
+   "why": "East shore is cherry-orchard country with private docks and swimming.",
+   "goodFor": "Lake-centered trip",
+   "url": ""
+  },
+  {
+   "name": "Polson / Finley Point lake homes",
+   "kind": "rental",
+   "area": "Polson",
+   "price": "$250-600/night",
+   "why": "Cheaper south-shore homes near state parks and the Wild Horse Island launch.",
+   "goodFor": "Value lake house",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Drive Going-to-the-Sun Road",
+   "category": "sights",
+   "why": "Glacier NP: 50-mile alpine road over Logan Pass; usually fully open early July to mid-Sept. No vehicle reservation in 2027.",
+   "duration": "full day",
+   "cost": "$35/vehicle (7-day pass)",
+   "kids": true,
+   "url": "https://www.nps.gov/glac/planyourvisit/goingtothesunroad.htm"
+  },
+  {
+   "name": "Trail of the Cedars",
+   "category": "outdoors",
+   "why": "Glacier NP: flat, stroller-friendly boardwalk loop through giant cedars to a gorge.",
+   "duration": "1 hour",
+   "cost": "Park entry",
+   "kids": true,
+   "url": "https://www.nps.gov/glac/index.htm"
+  },
+  {
+   "name": "Avalanche Lake hike",
+   "category": "outdoors",
+   "why": "Glacier NP: 4.5-mile round trip to a lake ringed by waterfalls; the best family hike on the west side.",
+   "duration": "half day",
+   "cost": "Park entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hidden Lake Overlook",
+   "category": "outdoors",
+   "why": "Glacier NP: 2.7-mile round-trip boardwalk from Logan Pass with mountain goats; 3-hour parking limit when shuttles run.",
+   "duration": "half day",
+   "cost": "Park entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Going-to-the-Sun Road shuttle",
+   "category": "sights",
+   "why": "Glacier NP: free park shuttle to Logan Pass; 2026 required next-day tickets on Recreation.gov.",
+   "duration": "half day",
+   "cost": "Free (small booking fee)",
+   "kids": true,
+   "url": "https://www.recreation.gov/"
+  },
+  {
+   "name": "Red Bus Tours",
+   "category": "sights",
+   "why": "Glacier NP: historic open-top 1930s buses with driver-guides on the Sun Road.",
+   "duration": "half to full day",
+   "cost": "~$70-150/adult, kids less",
+   "kids": true,
+   "url": "https://www.glaciernationalparklodges.com/red-bus-tours/"
+  },
+  {
+   "name": "Glacier Park Boat Company cruises",
+   "category": "water",
+   "why": "Glacier NP: scenic boat tours on Lake McDonald, Many Glacier and Two Medicine lakes.",
+   "duration": "1-2 hours",
+   "cost": "~$25-40/adult, ~$15-20/child",
+   "kids": true,
+   "url": "https://www.glacierparkboats.com/"
+  },
+  {
+   "name": "Lake McDonald kayak and rainbow rocks at Apgar",
+   "category": "water",
+   "why": "Glacier NP: rent kayaks at Apgar and wade over the colorful stones.",
+   "duration": "half day",
+   "cost": "~$20-30/hour rentals",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Running Eagle Falls",
+   "category": "outdoors",
+   "why": "Glacier NP, Two Medicine: easy 0.6-mile walk to a double waterfall.",
+   "duration": "1 hour",
+   "cost": "Park entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Glacier NP Junior Ranger program",
+   "category": "parks",
+   "why": "Glacier NP: free activity books and ranger talks earn kids a badge.",
+   "duration": "varies",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Glacier Raft Company whitewater rafting",
+   "category": "adventure",
+   "why": "West Glacier: family float or whitewater on the Middle Fork of the Flathead; age minimums apply.",
+   "duration": "half day",
+   "cost": "~$70-110/person",
+   "kids": true,
+   "url": "https://glacierraftco.com/"
+  },
+  {
+   "name": "Swan Mountain Outfitters horseback rides",
+   "category": "adventure",
+   "why": "Glacier NP: guided trail rides from Lake McDonald and Apgar; kids 7+.",
+   "duration": "1-3 hours",
+   "cost": "~$60-120/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Polebridge and Bowman Lake",
+   "category": "outdoors",
+   "why": "North Fork: rough dirt road to the famous Mercantile and a quiet lake.",
+   "duration": "full day",
+   "cost": "Park entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Whitefish Mountain Resort summer park",
+   "category": "adventure",
+   "why": "Whitefish: alpine slide, ziplines, aerial adventure park and scenic lift; summer only.",
+   "duration": "half day",
+   "cost": "~$15-125 per activity",
+   "kids": true,
+   "url": "https://skiwhitefish.com/"
+  },
+  {
+   "name": "Whitefish City Beach",
+   "category": "water",
+   "why": "Whitefish: swimming beach with docks, paddleboard rentals and snack shack.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Big Sky Waterpark",
+   "category": "water",
+   "why": "Columbia Falls: water slides, mini golf and bumper boats for hot afternoons.",
+   "duration": "half day",
+   "cost": "~$30-40/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Montana Vortex and House of Mystery",
+   "category": "sights",
+   "why": "Columbia Falls: quirky gravity-illusion stop kids love.",
+   "duration": "1 hour",
+   "cost": "~$12/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wild Horse Island State Park",
+   "category": "animals",
+   "why": "Flathead Lake: boat-only island with wild horses, bighorn sheep and hikes; rent a boat in Big Arm.",
+   "duration": "half day",
+   "cost": "Free (boat rental extra)",
+   "kids": true,
+   "url": "https://fwp.mt.gov/stateparks/wild-horse-island"
+  },
+  {
+   "name": "Flathead Lake State Parks (Wayfarers, Big Arm, Finley Point)",
+   "category": "parks",
+   "why": "Flathead Lake: swimming beaches, picnic areas and boat launches around the lake.",
+   "duration": "half day",
+   "cost": "~$8/vehicle non-residents",
+   "kids": true,
+   "url": "https://fwp.mt.gov/stateparks"
+  },
+  {
+   "name": "Flathead cherry stands and orchard picking",
+   "category": "food",
+   "why": "East shore: famous Flathead cherries ripen mid-July to mid-August; stands along Highway 35.",
+   "duration": "1-2 hours",
+   "cost": "~$5-8/lb",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kayak or SUP tour on Flathead Lake",
+   "category": "water",
+   "why": "Bigfork/Polson: outfitters like Sea Me Paddle lead family paddles on clear water.",
+   "duration": "half day",
+   "cost": "~$60-100/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bigfork Summer Playhouse",
+   "category": "shows",
+   "why": "Bigfork: Broadway musicals in a small-town theater, late May to August.",
+   "duration": "evening",
+   "cost": "~$35-50/ticket",
+   "kids": true,
+   "url": "https://www.bigforksummerplayhouse.com/"
+  },
+  {
+   "name": "Bigfork village and Electric Avenue",
+   "category": "shopping",
+   "why": "Bigfork: art galleries, sweets and harbor walk.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Miracle of America Museum",
+   "category": "museums",
+   "why": "Polson: quirky Americana museum with old cars, tanks and a pioneer town.",
+   "duration": "2 hours",
+   "cost": "~$10/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jewel Basin hiking",
+   "category": "outdoors",
+   "why": "Bigfork: alpine lakes and huckleberries above the valley; moderate hikes.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Conrad Mansion Museum",
+   "category": "museums",
+   "why": "Kalispell: 1895 mansion tours of a Flathead founder's home.",
+   "duration": "1 hour",
+   "cost": "~$15/adult",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Huckleberry picking",
+   "category": "outdoors",
+   "why": "Valley trails and Glacier NP: wild huckleberries ripen late July to August; carry bear spray.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Buffalo Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Whitefish",
+   "why": "Family-owned local favorite for big breakfasts and burgers.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Loula's Cafe",
+   "cuisine": "American / pie",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Whitefish",
+   "why": "Famous huckleberry-peach pie; breakfast, lunch and dinner with a kids menu.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Swift Creek Cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Whitefish",
+   "why": "Popular breakfast and lunch spot downtown.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Montana Coffee Traders",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Whitefish",
+   "why": "Local roaster since the 1980s with pastries.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sweet Peaks Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Whitefish, also Bigfork and Kalispell",
+   "why": "Small-batch ice cream with huckleberry and Flathead cherry flavors.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wasabi Sushi Bar",
+   "cuisine": "Sushi / Asian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Whitefish",
+   "why": "Voted best sushi in the Flathead; book ahead in summer.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tupelo Grille",
+   "cuisine": "Southern / Cajun",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Whitefish",
+   "why": "Whitefish standby since 1995 for shrimp and grits and steaks.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Abruzzo Italian Kitchen",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Whitefish",
+   "why": "Wood-fired pizza and pasta, good for groups.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mercantile Steak",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Kalispell",
+   "why": "Historic 1894 building steakhouse that is kid friendly.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Norm's News",
+   "cuisine": "Soda fountain / diner",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kalispell",
+   "why": "Old-school soda fountain with burgers and huckleberry shakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Echo Lake Cafe",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Bigfork",
+   "why": "Locals' breakfast spot for huckleberry pancakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Flathead Lake Brewing Co.",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Bigfork",
+   "why": "Pub food and root beer with lake vibes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Schafer's Restaurant",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Bigfork",
+   "why": "Upscale dinner spot in Bigfork village for a parents' night.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Cove Deli & Pizza",
+   "cuisine": "Deli / pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Polson",
+   "why": "Sandwiches, pizza and Wilcoxson's ice cream near the lake.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Nook at KwaTaqNuk",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Polson",
+   "why": "Lakeside lunch at the KwaTaqNuk marina.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Eddie's Cafe & Mercantile",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Apgar Village, Glacier NP",
+   "why": "Family-owned cafe with huckleberry ice cream after a lake day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Russell's Fireside Dining Room",
+   "cuisine": "Montana / American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Lake McDonald Lodge, Glacier NP",
+   "why": "Historic lodge dining room with local trout and bison.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Belton Chalet",
+   "cuisine": "Northwest",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "West Glacier",
+   "why": "1910 railway chalet dining room; nicer sit-down meal.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Polebridge Mercantile & Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Polebridge",
+   "why": "World-famous huckleberry bear claws; worth the dirt road.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Two Sisters Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Near Babb, east side",
+   "why": "Hikers' favorite for the Red Burger and huckleberry pie.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Park Cafe",
+   "cuisine": "American / pie",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "St. Mary",
+   "why": "East-entrance classic for pie and hot roast beef sandwiches.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Serrano's Mexican Restaurant",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "East Glacier",
+   "why": "Long-running east-side favorite for Mexican plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Glacier Highland Restaurant",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "West Glacier",
+   "why": "Casual all-day restaurant by the West Entrance for an easy post-park dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Huckleberry Patch",
+   "cuisine": "Huckleberry bakery / gifts",
+   "meal": "treats",
+   "price": "$",
+   "area": "Hungry Horse",
+   "why": "Huckleberry milkshakes and jams on the way to West Glacier.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "West Glacier Restaurant",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "West Glacier",
+   "why": "Quick lunch and huckleberry treats by the West Entrance.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

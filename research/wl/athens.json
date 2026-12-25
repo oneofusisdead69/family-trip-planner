@@ -1,0 +1,94 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "neratzia bistro": {
+   "google": 4.7,
+   "googleN": 1583,
+   "one": 17,
+   "wl": "Neratzia Bistro",
+   "addr": "Zan Moreas 6, Athina 117 41, Greece",
+   "status": "open"
+  },
+  "karamanlidika": {
+   "google": 4.7,
+   "googleN": 14440,
+   "one": 179,
+   "wl": "Karamanlidika",
+   "addr": "Evripidou 52, Athina 105 52, Greece",
+   "status": "open"
+  },
+  "aleria": {
+   "google": 4.7,
+   "googleN": 1706,
+   "one": 31,
+   "wl": "Aleria Restaurant",
+   "addr": "Meg. Alexandrou 57, Athina 104 35, Greece",
+   "status": "open"
+  },
+  "hervé": {
+   "google": 4.8,
+   "googleN": 1051,
+   "one": 13,
+   "wl": "Herve Restaurant",
+   "addr": "Trion Ierarchon 170, Athina 118 52, Greece",
+   "status": "open"
+  },
+  "spondi": {
+   "google": 4.5,
+   "googleN": 1454,
+   "one": 57,
+   "wl": "Spondi Restaurant",
+   "addr": "Pirronos 5, Athina 116 36, Greece",
+   "status": "open"
+  },
+  "varoulko seaside": {
+   "google": 4.6,
+   "googleN": 5195,
+   "one": 141,
+   "wl": "Varoulko Seaside Restaurant",
+   "addr": "Akti Koumoundourou 54, Pireas 185 33, Greece",
+   "status": "open"
+  },
+  "ithaki": {
+   "google": 4.7,
+   "googleN": 4843,
+   "one": 112,
+   "wl": "Old Ithaki",
+   "addr": "Agias Filotheis 2, Athina 105 56, Greece",
+   "status": "open"
+  },
+  "botrini's": {
+   "google": 4.5,
+   "googleN": 1149,
+   "one": 72,
+   "wl": "Botrini's Restaurant Athens",
+   "addr": "Leof. Vasileos Georgiou B 24B, Athina 152 33, Greece",
+   "status": "open"
+  },
+  "loukoumades ktistakis": {
+   "google": 4.8,
+   "googleN": 976,
+   "one": 14,
+   "wl": "Loukoumades Ktistakis",
+   "addr": "Sokratous 59, Athina 104 31, Greece",
+   "status": "open"
+  },
+  "lukumades": {
+   "google": 4.5,
+   "googleN": 9657,
+   "one": 200,
+   "wl": "Lukumades",
+   "addr": "Eolou 21 &, Agias Irinis Str, Athina 105 51, Greece",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

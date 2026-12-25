@@ -1,0 +1,892 @@
+{
+ "name": "Orlando",
+ "region": "Florida",
+ "theme": "parks",
+ "asof": "2026-12-24",
+ "stays": [
+  {
+   "name": "Disney's Art of Animation Resort",
+   "kind": "hotel",
+   "area": "Walt Disney World",
+   "price": "$250-550/night",
+   "why": "Family suites sleep 6 with two baths and a kitchenette, plus Skyliner gondola to EPCOT and Hollywood Studios.",
+   "goodFor": "Families of 5-6 on Disney",
+   "url": "https://disneyworld.disney.go.com/resorts/art-of-animation-resort/"
+  },
+  {
+   "name": "Disney's Pop Century Resort",
+   "kind": "hotel",
+   "area": "Walt Disney World",
+   "price": "$180-300/night",
+   "why": "Cheapest way to stay on Disney property with Skyliner access to two parks.",
+   "goodFor": "Budget Disney stays",
+   "url": "https://disneyworld.disney.go.com/resorts/pop-century-resort/"
+  },
+  {
+   "name": "Disney's Caribbean Beach Resort",
+   "kind": "hotel",
+   "area": "Walt Disney World",
+   "price": "$300-450/night",
+   "why": "Moderate resort on the Skyliner hub with a pirate-themed pool; a step up from value without deluxe prices.",
+   "goodFor": "Mid-budget Disney",
+   "url": "https://disneyworld.disney.go.com/resorts/caribbean-beach-resort/"
+  },
+  {
+   "name": "Disney's Polynesian Village Resort",
+   "kind": "hotel",
+   "area": "Walt Disney World",
+   "price": "$700-1,200/night",
+   "why": "On the monorail to Magic Kingdom with fireworks views across the lagoon and 'Ohana dining.",
+   "goodFor": "Splurge near Magic Kingdom",
+   "url": "https://disneyworld.disney.go.com/resorts/polynesian-resort/"
+  },
+  {
+   "name": "Disney's Animal Kingdom Lodge",
+   "kind": "hotel",
+   "area": "Walt Disney World",
+   "price": "$500-1,200/night",
+   "why": "Giraffes and zebras graze outside the windows on savanna views; kids love the animal programs.",
+   "goodFor": "Animal-loving kids",
+   "url": "https://disneyworld.disney.go.com/resorts/animal-kingdom-lodge/"
+  },
+  {
+   "name": "Disney's Wilderness Lodge",
+   "kind": "hotel",
+   "area": "Walt Disney World",
+   "price": "$600-1,000/night",
+   "why": "National-park lodge feel with a geyser and boat to Magic Kingdom; rooms sleep up to four.",
+   "goodFor": "Deluxe without monorail prices",
+   "url": "https://disneyworld.disney.go.com/resorts/wilderness-lodge-resort/"
+  },
+  {
+   "name": "Universal's Cabana Bay Beach Resort",
+   "kind": "hotel",
+   "area": "Universal Orlando",
+   "price": "$165-360/night",
+   "why": "Retro resort with 900 family suites, a lazy river and walking path to the Universal parks.",
+   "goodFor": "Universal on a budget",
+   "url": "https://www.loewshotels.com/cabana-bay"
+  },
+  {
+   "name": "Universal's Endless Summer Resort - Dockside Inn and Suites",
+   "kind": "hotel",
+   "area": "Universal Orlando",
+   "price": "$120-250/night",
+   "why": "Over half the rooms are two-bedroom suites sleeping six, often under $200 a night, with a kids' pool.",
+   "goodFor": "Big families at Universal",
+   "url": ""
+  },
+  {
+   "name": "Universal Terra Luna Resort",
+   "kind": "hotel",
+   "area": "Universal Orlando (Epic Universe)",
+   "price": "From ~$230/night",
+   "why": "New hotel by Epic Universe with early park entry; rooms max out at four guests.",
+   "goodFor": "Epic Universe trips",
+   "url": ""
+  },
+  {
+   "name": "Loews Royal Pacific Resort",
+   "kind": "hotel",
+   "area": "Universal Orlando",
+   "price": "$400-650/night",
+   "why": "Deluxe Universal hotel often recommended for families; walk or boat to the parks.",
+   "goodFor": "Upscale Universal stay",
+   "url": ""
+  },
+  {
+   "name": "Signia by Hilton Orlando Bonnet Creek",
+   "kind": "hotel",
+   "area": "Bonnet Creek (Disney area)",
+   "price": "$250-450/night",
+   "why": "Three-acre private water park with lazy river and slide, minutes from Disney parks.",
+   "goodFor": "Pool-day breaks near Disney",
+   "url": ""
+  },
+  {
+   "name": "Holiday Inn Resort Orlando Suites - Waterpark",
+   "kind": "hotel",
+   "area": "Lake Buena Vista",
+   "price": "$140-250/night",
+   "why": "Multi-room suites with kitchens plus a free on-site water park, mini golf and arcade.",
+   "goodFor": "Value suites with a water park",
+   "url": "https://www.ihg.com/holidayinnresorts/hotels/us/en/orlando/disfs/hoteldetail"
+  },
+  {
+   "name": "Margaritaville Resort Orlando",
+   "kind": "hotel",
+   "area": "Kissimmee (US-192)",
+   "price": "$180-350/night",
+   "why": "Resort fee includes Island H2O Water Park admission in season (Mar-Oct) and the Sunset Walk dining strip.",
+   "goodFor": "Water-park-included stays",
+   "url": "https://www.margaritavilleresorts.com/margaritaville-resort-orlando"
+  },
+  {
+   "name": "Margaritaville Cottages Orlando",
+   "kind": "rental",
+   "area": "Kissimmee (US-192)",
+   "price": "$300-600/night",
+   "why": "Multi-bedroom cottages with private pools; includes Island H2O access with the resort fee.",
+   "goodFor": "Groups wanting resort perks",
+   "url": "https://www.margaritavilleresorts.com/margaritaville-resort-orlando"
+  },
+  {
+   "name": "Encore Resort at Reunion",
+   "kind": "rental",
+   "area": "Kissimmee (Reunion)",
+   "price": "$210-600/night",
+   "why": "Gated pool-home community about 5 miles from Disney with a water park and homes from 4 to 10+ bedrooms.",
+   "goodFor": "Large or multigen families",
+   "url": ""
+  },
+  {
+   "name": "Reunion Resort vacation homes",
+   "kind": "rental",
+   "area": "Kissimmee (Reunion)",
+   "price": "$250-700/night",
+   "why": "Eligible rentals include a 5-acre water park with a 1,000-ft lazy river and kids' splash area.",
+   "goodFor": "Resort amenities in a home",
+   "url": "https://www.reunionresort.com"
+  },
+  {
+   "name": "Windsor at Westside",
+   "kind": "rental",
+   "area": "Kissimmee (Westside)",
+   "price": "$400-900/night",
+   "why": "Gated community of 8-9 bedroom pool homes near Disney with clubhouse, pool and playground.",
+   "goodFor": "Extended families",
+   "url": ""
+  },
+  {
+   "name": "Solara Resort",
+   "kind": "rental",
+   "area": "Kissimmee",
+   "price": "$350-800/night",
+   "why": "4-9 bedroom villas with a lagoon pool, FlowRider surf simulator and splash pad.",
+   "goodFor": "Families with teens",
+   "url": ""
+  },
+  {
+   "name": "Storey Lake Resort",
+   "kind": "rental",
+   "area": "Kissimmee",
+   "price": "$200-450/night",
+   "why": "Newer gated resort of condos, townhomes and villas with a lazy river and water features.",
+   "goodFor": "Mid-budget pool homes",
+   "url": ""
+  },
+  {
+   "name": "ChampionsGate",
+   "kind": "rental",
+   "area": "Davenport",
+   "price": "$200-500/night",
+   "why": "Gated 900-acre resort about 10 miles from Disney; homes have private pools plus a lazy river and arcade at the Oasis Club.",
+   "goodFor": "Budget pool homes with resort perks",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Magic Kingdom",
+   "category": "parks",
+   "why": "Castle, classic rides and fireworks; the must-do park for young kids.",
+   "duration": "Full day",
+   "cost": "From ~$119/day (date-based)",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/magic-kingdom/"
+  },
+  {
+   "name": "EPCOT",
+   "category": "parks",
+   "why": "World Showcase food and rides like Frozen Ever After and Guardians of the Galaxy.",
+   "duration": "Full day",
+   "cost": "From ~$119/day (date-based)",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/epcot/"
+  },
+  {
+   "name": "Disney's Hollywood Studios",
+   "category": "parks",
+   "why": "Toy Story Land and Star Wars: Galaxy's Edge in one park.",
+   "duration": "Full day",
+   "cost": "From ~$119/day (date-based)",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/hollywood-studios/"
+  },
+  {
+   "name": "Disney's Animal Kingdom",
+   "category": "parks",
+   "why": "Safari rides, Pandora and live animal trails.",
+   "duration": "Full day",
+   "cost": "From ~$119/day (date-based)",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/animal-kingdom/"
+  },
+  {
+   "name": "Universal Studios Florida",
+   "category": "parks",
+   "why": "Diagon Alley, Minions and big movie rides.",
+   "duration": "Full day",
+   "cost": "From $119/day",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us"
+  },
+  {
+   "name": "Universal Islands of Adventure",
+   "category": "parks",
+   "why": "Hogsmeade, VelociCoaster and Seuss Landing for little ones.",
+   "duration": "Full day",
+   "cost": "From $119/day",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us"
+  },
+  {
+   "name": "Universal Epic Universe",
+   "category": "parks",
+   "why": "Newest park with Super Nintendo World, Ministry of Magic and How to Train Your Dragon lands.",
+   "duration": "Full day",
+   "cost": "From $139/day",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us"
+  },
+  {
+   "name": "Universal Volcano Bay",
+   "category": "water",
+   "why": "Volcano-themed water park with virtual queues so you lounge instead of wait.",
+   "duration": "Full day",
+   "cost": "From $80/day",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us"
+  },
+  {
+   "name": "Disney's Blizzard Beach / Typhoon Lagoon",
+   "category": "water",
+   "why": "Disney's water parks; one is open at a time (Typhoon Lagoon reopens Jan 27, 2027).",
+   "duration": "Half to full day",
+   "cost": "$74 adult / $68 child",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/water-parks/"
+  },
+  {
+   "name": "SeaWorld Orlando",
+   "category": "parks",
+   "why": "Marine animal exhibits, Sesame Street land for small kids and big coasters for teens.",
+   "duration": "Full day",
+   "cost": "From ~$75/day",
+   "kids": true,
+   "url": "https://seaworld.com/orlando/"
+  },
+  {
+   "name": "Aquatica Orlando",
+   "category": "water",
+   "why": "SeaWorld's water park with family slides and a lazy river.",
+   "duration": "Half to full day",
+   "cost": "From ~$83/day",
+   "kids": true,
+   "url": "https://aquatica.com/orlando/"
+  },
+  {
+   "name": "Discovery Cove",
+   "category": "animals",
+   "why": "All-inclusive day snorkeling with rays and tropical fish in calm lagoons.",
+   "duration": "Full day",
+   "cost": "From ~$115+",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "LEGOLAND Florida",
+   "category": "parks",
+   "why": "Built for kids 2-12 with gentle rides and a water park; about 45 min from Orlando.",
+   "duration": "Full day",
+   "cost": "From ~$79 adult / $39 kid",
+   "kids": true,
+   "url": "https://www.legoland.com/florida/"
+  },
+  {
+   "name": "Peppa Pig Theme Park Florida",
+   "category": "parks",
+   "why": "Toddler-sized rides and splash pads next to LEGOLAND in Winter Haven.",
+   "duration": "Half day",
+   "cost": "From $32",
+   "kids": true,
+   "url": "https://www.peppapigthemepark.com/florida/"
+  },
+  {
+   "name": "Kennedy Space Center Visitor Complex",
+   "category": "museums",
+   "why": "See Space Shuttle Atlantis and real rockets; an easy day trip to the coast.",
+   "duration": "Full day",
+   "cost": "~$77 adult / $67 child",
+   "kids": true,
+   "url": "https://www.kennedyspacecenter.com"
+  },
+  {
+   "name": "Blue Spring State Park",
+   "category": "animals",
+   "why": "Hundreds of manatees gather in the warm spring from Nov to mid-March.",
+   "duration": "Half day",
+   "cost": "Small state park entry fee",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wekiwa Springs State Park",
+   "category": "outdoors",
+   "why": "72-degree spring for swimming plus kayaking and trails 20 min north of Orlando; reserve ahead.",
+   "duration": "Half day",
+   "cost": "Small state park entry fee",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kelly Park / Rock Springs",
+   "category": "water",
+   "why": "Lazy 3/4-mile tube float down a cool spring run; arrive early, capacity is limited.",
+   "duration": "Half day",
+   "cost": "Low county park fee",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Boggy Creek Airboat Adventures",
+   "category": "adventure",
+   "why": "Airboat rides through wetlands to spot gators and birds.",
+   "duration": "1-2 hours",
+   "cost": "~$44 (30 min) to ~$61 (1 hr)",
+   "kids": true,
+   "url": "https://bcairboats.com"
+  },
+  {
+   "name": "Gatorland",
+   "category": "animals",
+   "why": "Old-Florida gator park with shows, a zipline and lots of reptiles.",
+   "duration": "Half day",
+   "cost": "Combo with Boggy Creek from ~$53",
+   "kids": true,
+   "url": "https://www.gatorland.com"
+  },
+  {
+   "name": "Wild Florida Airboats & Wildlife Park",
+   "category": "adventure",
+   "why": "Airboat tours on Lake Cypress plus a gator park and drive-thru safari in Kenansville.",
+   "duration": "Half day",
+   "cost": "Varies by tour",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Merritt Island NWR Black Point Wildlife Drive",
+   "category": "outdoors",
+   "why": "7-mile one-way drive with wading birds and gators; pair with Kennedy Space Center.",
+   "duration": "1-2 hours",
+   "cost": "$10 per car",
+   "kids": true,
+   "url": "https://www.fws.gov/refuge/merritt-island"
+  },
+  {
+   "name": "Orlando Science Center",
+   "category": "museums",
+   "why": "Four floors of hands-on exhibits, planetarium and giant-screen films.",
+   "duration": "Half day",
+   "cost": "Check site; save buying online",
+   "kids": true,
+   "url": "https://www.osc.org"
+  },
+  {
+   "name": "Crayola Experience Orlando",
+   "category": "museums",
+   "why": "Hands-on crayon and slime making for young kids at Florida Mall.",
+   "duration": "2-3 hours",
+   "cost": "From ~$31",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Winter Park Scenic Boat Tour",
+   "category": "sights",
+   "why": "Narrated pontoon cruise through lakes and canals past historic mansions.",
+   "duration": "1 hour",
+   "cost": "~$20 adult / $10 child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pirates Dinner Adventure",
+   "category": "shows",
+   "why": "Interactive pirate show with a three-course meal near I-Drive.",
+   "duration": "2 hours",
+   "cost": "From ~$67",
+   "kids": true,
+   "url": "https://www.piratesdinneradventure.com"
+  },
+  {
+   "name": "Medieval Times Orlando",
+   "category": "shows",
+   "why": "Jousting knights and horsemanship with a four-course feast in Kissimmee.",
+   "duration": "2 hours",
+   "cost": "From ~$70-85",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Outta Control Magic Comedy Dinner Show",
+   "category": "shows",
+   "why": "Goofy magic and comedy with pizza at WonderWorks on I-Drive.",
+   "duration": "1.5 hours",
+   "cost": "~$40",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hoop-Dee-Doo Musical Revue",
+   "category": "shows",
+   "why": "Disney's long-running Wild West sing-along dinner at Fort Wilderness.",
+   "duration": "2 hours",
+   "cost": "~$66-74 adult / $39-44 child",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/hoop-dee-doo-musical-revue/"
+  },
+  {
+   "name": "ICON Park and The Wheel",
+   "category": "sights",
+   "why": "400-ft observation wheel over I-Drive with free admission and parking for the plaza.",
+   "duration": "1-2 hours",
+   "cost": "Free entry; rides from ~$29",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Andretti Indoor Karting & Games",
+   "category": "sports",
+   "why": "Indoor electric karts and a big arcade; good rainy-day option.",
+   "duration": "2-3 hours",
+   "cost": "Karting from ~$25",
+   "kids": false,
+   "url": "https://andrettikarting.com/orlando"
+  },
+  {
+   "name": "Fun Spot America",
+   "category": "adventure",
+   "why": "Classic go-karts, coasters and a splash pad in Orlando and Kissimmee.",
+   "duration": "Half day",
+   "cost": "Day pass varies",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Disney Springs",
+   "category": "shopping",
+   "why": "Free outdoor shopping and dining district; ride the Aerophile balloon for views.",
+   "duration": "2-4 hours",
+   "cost": "Free; balloon ~$25 adult",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/disney-springs/"
+  },
+  {
+   "name": "Lake Eola Park swan boats",
+   "category": "relax",
+   "why": "Pedal a swan boat around downtown's lake; open Tue-Sun.",
+   "duration": "1 hour",
+   "cost": "~$15-18 per 30 min",
+   "kids": true,
+   "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park"
+  },
+  {
+   "name": "Orlando Magic game",
+   "category": "sports",
+   "why": "NBA basketball at Kia Center downtown; season runs through mid-April.",
+   "duration": "3 hours",
+   "cost": "From ~$20 (resale varies)",
+   "kids": true,
+   "url": "https://www.nba.com/magic"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Chef Mickey's",
+   "cuisine": "Character buffet",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Contemporary Resort (Disney)",
+   "why": "Mickey and friends in chef hats visit every table; no park ticket needed.",
+   "diet": "",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/contemporary-resort/chef-mickeys/"
+  },
+  {
+   "name": "Cinderella's Royal Table",
+   "cuisine": "Character dining",
+   "meal": "breakfast",
+   "price": "$$$$",
+   "area": "Magic Kingdom",
+   "why": "Princess breakfast inside the castle; about $79 adult / $49 child.",
+   "diet": "",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/cinderella-royal-table/"
+  },
+  {
+   "name": "Topolino's Terrace",
+   "cuisine": "Character breakfast",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Riviera Resort (Disney)",
+   "why": "Rooftop Mickey character breakfast with Skyliner views; ~$59 adult / $39 child.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tusker House Restaurant",
+   "cuisine": "African-inspired buffet",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Animal Kingdom",
+   "why": "Donald and friends in safari gear at a hearty buffet before the safari.",
+   "diet": "",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/tusker-house-restaurant/"
+  },
+  {
+   "name": "Leaky Cauldron",
+   "cuisine": "British pub",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Universal Studios (Diagon Alley)",
+   "why": "Butterbeer and a full English inside Diagon Alley; breakfast until 10:30am.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us/things-to-do/dining/leaky-cauldron"
+  },
+  {
+   "name": "Keke's Breakfast Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Multiple Orlando locations",
+   "why": "Local chain with big pancakes and waffles; easy family breakfast off-property.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Se7en Bites",
+   "cuisine": "Bakery and Southern",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Milk District, Orlando",
+   "why": "All-day breakfast and famous pies with a kids menu; Michelin-listed brunch spot.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Satu'li Canteen",
+   "cuisine": "Bowls",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Animal Kingdom (Pandora)",
+   "why": "Often rated Disney's best quick service: fresh build-your-own bowls.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/animal-kingdom/satuli-canteen/"
+  },
+  {
+   "name": "Columbia Harbour House",
+   "cuisine": "Seafood and sandwiches",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Magic Kingdom",
+   "why": "Quieter quick service with fried shrimp, lobster rolls and kid meals.",
+   "diet": "",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/columbia-harbour-house/"
+  },
+  {
+   "name": "Three Broomsticks",
+   "cuisine": "British",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Islands of Adventure (Hogsmeade)",
+   "why": "Harry Potter-themed fish and chips and Butterbeer in Hogsmeade.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Toadstool Cafe",
+   "cuisine": "Mario-themed",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Epic Universe (Super Nintendo World)",
+   "why": "Mushroom-themed food with a kids menu; mobile order, no reservations.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us/things-to-do/dining/toadstool-cafe"
+  },
+  {
+   "name": "Oak & Star Tavern",
+   "cuisine": "BBQ",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Epic Universe (Celestial Park)",
+   "why": "Tied for best quick service at Universal in TouringPlans awards.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Le Gobelet Noir",
+   "cuisine": "French",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Epic Universe (Ministry of Magic)",
+   "why": "Award-winning quick service in the Wizarding World of Paris.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chicken Guy!",
+   "cuisine": "Chicken tenders",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Disney Springs",
+   "why": "Sauces galore; the go-to for picky young eaters.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Black Bean Deli",
+   "cuisine": "Cuban",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Mills 50, Orlando",
+   "why": "Local favorite for Cuban sandwiches and papas rellenas for nearly 20 years.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "4 Rivers Smokehouse",
+   "cuisine": "Texas BBQ",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Multiple Orlando locations",
+   "why": "Local BBQ chain with brisket and generous sides; very family-friendly.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Be Our Guest Restaurant",
+   "cuisine": "French-inspired",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Magic Kingdom (Fantasyland)",
+   "why": "Dine in the Beast's castle ballroom; the Beauty and the Beast setting wows kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/magic-kingdom/be-our-guest-restaurant/"
+  },
+  {
+   "name": "'Ohana",
+   "cuisine": "Polynesian family-style",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Polynesian Village (Disney)",
+   "why": "All-you-care-to-enjoy platters of skewers, noodles and wings shared family-style.",
+   "diet": "",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/dining/polynesian-resort/ohana/"
+  },
+  {
+   "name": "T-REX Cafe",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Disney Springs",
+   "why": "Animatronic dinosaurs and meteor showers; may overwhelm toddlers.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Summer House on the Lake",
+   "cuisine": "Californian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Disney Springs",
+   "why": "Lakeside spot serving lunch, dinner and weekend brunch with something for everyone.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paddlefish",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Disney Springs",
+   "why": "Steamboat dining with crab and seafood; good with older kids and teens.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Mythos Restaurant",
+   "cuisine": "Global",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Islands of Adventure",
+   "why": "Award-winning in-park table service inside a carved-rock grotto.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hooligan's Grog and Gruel",
+   "cuisine": "Viking pub fare",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Epic Universe (Isle of Berk)",
+   "why": "One of Universal's best-reviewed restaurants (4.7 on Google).",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Columbia Restaurant",
+   "cuisine": "Spanish-Cuban",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Celebration",
+   "why": "Sister to Florida's oldest restaurant; paella and roast pork with century-old recipes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.columbiarestaurant.com"
+  },
+  {
+   "name": "Celebration Town Tavern",
+   "cuisine": "Seafood and steak",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Celebration",
+   "why": "Family-owned tavern across from the Celebration lakefront.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe Tu Tu Tango",
+   "cuisine": "Tapas",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "International Drive",
+   "why": "Small plates in an artist-loft setting with live painters; short drive from Disney.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hawkers Asian Street Fare",
+   "cuisine": "Pan-Asian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Mills 50, Orlando",
+   "why": "Michelin-recommended small plates from Malaysia to Vietnam, great for sharing.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Flippers Pizzeria",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Multiple Orlando locations",
+   "why": "Local pizza chain with good value and lots of variety near the parks.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Buca di Beppo Celebration",
+   "cuisine": "Italian family-style",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Celebration (US-192)",
+   "why": "Huge shareable pasta platters built for big groups.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Prato",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Winter Park (Park Avenue)",
+   "why": "Wood-fired pizzas and pasta on Park Avenue; pair with the boat tour.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gideon's Bakehouse",
+   "cuisine": "Cookies",
+   "meal": "treats",
+   "price": "$",
+   "area": "Disney Springs",
+   "why": "Half-pound cookies locals call Florida's best chocolate chip; expect a line.",
+   "diet": "",
+   "kids": true,
+   "url": "https://gideonsbakehouse.com"
+  },
+  {
+   "name": "Voodoo Doughnut",
+   "cuisine": "Doughnuts",
+   "meal": "treats",
+   "price": "$",
+   "area": "Universal CityWalk",
+   "why": "Florida's only Voodoo with 50+ wild doughnuts daily.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kelly's Homemade Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Audubon Park, Orlando",
+   "why": "Rich handcrafted ice cream with classic and seasonal flavors.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Twistee Treat",
+   "cuisine": "Soft serve",
+   "meal": "treats",
+   "price": "$",
+   "area": "Multiple area locations",
+   "why": "Roadside soft serve in giant ice cream cone buildings.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Aloha Isle (Dole Whip)",
+   "cuisine": "Soft serve",
+   "meal": "treats",
+   "price": "$",
+   "area": "Magic Kingdom (Adventureland)",
+   "why": "The classic pineapple Dole Whip, a Disney rite of passage.",
+   "diet": "Dairy-free",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

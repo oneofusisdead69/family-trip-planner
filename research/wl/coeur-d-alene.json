@@ -1,0 +1,231 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "ten/6": {
+   "google": 4.8,
+   "googleN": 704,
+   "one": 9,
+   "wl": "Ten/6",
+   "addr": "1705 N Government Wy Ste 101, Coeur d'Alene, ID 83815",
+   "status": "open"
+  },
+  "izzy's comfort kitchen": {
+   "google": 4.7,
+   "googleN": 1161,
+   "one": 27,
+   "wl": "Izzy's Comfort Kitchen",
+   "addr": "726 N 4th St, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "the garnet cafe": {
+   "google": 4.6,
+   "googleN": 1448,
+   "one": 48,
+   "wl": "The Garnet Cafe",
+   "addr": "3646 N Government Wy Ste H, Coeur d'Alene, ID 83815",
+   "status": "open"
+  },
+  "michael d's eatery": {
+   "google": 4.7,
+   "googleN": 1534,
+   "one": 17,
+   "wl": "Michael D's Eatery",
+   "addr": "203 E Coeur D'Alene Lake Dr, Coeur d'Alene, ID 83814, USA",
+   "status": "open"
+  },
+  "jimmy's down the street": {
+   "google": 4.6,
+   "googleN": 2633,
+   "one": 76,
+   "wl": "Jimmy's Down the Street",
+   "addr": "1613 Sherman Ave, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "the breakfast nook": {
+   "google": 4.6,
+   "googleN": 1923,
+   "one": 53,
+   "wl": "The Breakfast Nook",
+   "addr": "1719 N 4th St, Coeur d'Alene, ID 83814, USA",
+   "status": "open"
+  },
+  "cafe carambola": {
+   "google": 4.9,
+   "googleN": 697,
+   "one": 6,
+   "wl": "Café Carambola",
+   "addr": "610 Hubbard Ave #110, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "best sandwich shack": {
+   "google": 4.8,
+   "googleN": 754,
+   "one": 10,
+   "wl": "Best Sandwich Shack",
+   "addr": "518 E Best Ave, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "meltz extreme grilled cheese": {
+   "google": 4.7,
+   "googleN": 2713,
+   "one": 36,
+   "wl": "Meltz Extreme Grilled Cheese",
+   "addr": "1735 W Kathleen Ave, Coeur d'Alene, ID 83815",
+   "status": "open"
+  },
+  "hudson's hamburgers": {
+   "google": 4.6,
+   "googleN": 2024,
+   "one": 58,
+   "wl": "Hudson's Hamburgers",
+   "addr": "207 Sherman Ave, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "the surf shack": {
+   "google": 4.6,
+   "googleN": 910,
+   "one": 28,
+   "wl": "The Surf Shack",
+   "addr": "305 E Appleway Ave, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "midtown bluebird": {
+   "google": 4.6,
+   "googleN": 772,
+   "one": 25,
+   "wl": "Midtown Bluebird",
+   "addr": "816 N 4th St, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "beverly's": {
+   "google": 4.5,
+   "googleN": 1273,
+   "one": 51,
+   "wl": "Beverly's",
+   "addr": "115 S 2nd St, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "tony's on the lake": {
+   "google": 4.4,
+   "googleN": 945,
+   "one": 46,
+   "wl": "Tony's On the Lake",
+   "addr": "6823 E Coeur D'Alene Lake Dr, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "satay bistro": {
+   "google": 4.7,
+   "googleN": 1082,
+   "one": 29,
+   "wl": "Satay Bistro",
+   "addr": "2501 N 4th St, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "315 cuisine": {
+   "google": 4.7,
+   "googleN": 768,
+   "one": 17,
+   "wl": "315 Cuisine",
+   "addr": "315 E Wallace Ave, Coeur d'Alene, ID 83814",
+   "status": "open"
+  },
+  "angelo's ristorante": {
+   "google": 4.6,
+   "googleN": 804,
+   "one": 36,
+   "wl": "Angelo's Ristorante",
+   "addr": "846 N 4th St, Coeur d'Alene, ID 83814, USA",
+   "status": "open"
+  },
+  "coeur d'alene coffee company": {
+   "google": 4.6,
+   "googleN": 750,
+   "one": 17,
+   "wl": "Coeur d'Alene Coffee Co",
+   "addr": "418 E Lakeside Ave Ste 9, Coeur d'Alene, ID 83814",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Ciccarelli's",
+   "cuisine": "Pizza",
+   "meal": "treats",
+   "price": "",
+   "area": "Coeur d'Alene",
+   "why": "Nestled in Coeur d'Alene, Idaho, Ciccarelli's is a delightful culinary gem that promises an unforgettable dining experience.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.ciccarellispizza.com/",
+   "google": 4.9,
+   "googleN": 207,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 207.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Cedars Floating Restaurant",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Coeur d'Alene",
+   "why": "Located at the meeting point of Lake Coeur d'Alene and the Spokane River, The Cedars Floating Restaurant has been a beloved dining spot since 1965.",
+   "diet": "",
+   "kids": false,
+   "url": "https://cedarsfloatingrestaurant.com/",
+   "google": 4.5,
+   "googleN": 2668,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 2668.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Vine and Olive Eatery and Wine Bar",
+   "cuisine": "Small plates",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Coeur d'Alene",
+   "why": "Vine and Olive CDA is a charming establishment that offers a rustic-chic atmosphere and serves delectable small plates, charcuterie, and desserts.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.vineandolivecda.com/",
+   "google": 4.6,
+   "googleN": 417,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 417.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Bardenay Restaurant & Distillery",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Coeur d'Alene",
+   "why": "Bardenay Restaurant & Distillery in Coeur d'Alene is a local distillery and restaurant offering creative Northwest cuisine and handcrafted cocktails in a spacious brick venue.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 3083,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 3083.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

@@ -1,0 +1,688 @@
+{
+ "name": "Bend",
+ "region": "Oregon",
+ "theme": "mountains",
+ "asof": "2026-12-24",
+ "why": "Sunny high-desert days, a lazy river float through town, volcanoes, caves and bike paths keep kids busy, and breweries feed the whole crew. Best late June to early September.",
+ "bestFor": "River floating, biking and easy adventure",
+ "travel": "Fly to Redmond (RDM), ~20-30 min drive to Bend. Nonstop ~2h from LAX and ~1h from SEA (seasonal/limited; else connect via PDX or SFO). Or drive: ~5h30 from Seattle, ~13h from LA. Door to door ~4-5h from Seattle by air, ~5-6h from LA.",
+ "stays": [
+  {
+   "name": "Sunriver Resort",
+   "kind": "hotel",
+   "area": "Sunriver (17 mi south)",
+   "price": "$300-600/night",
+   "why": "Resort with pools, bike paths, kayaks and The Cove; suites and multi-bedroom lodge houses.",
+   "goodFor": "Classic family resort",
+   "url": "https://www.sunriver-resort.com/"
+  },
+  {
+   "name": "Tetherow Resort",
+   "kind": "hotel",
+   "area": "West Bend",
+   "price": "$300-550/night",
+   "why": "Heated outdoor pools, fire pits and lodges with kitchens near both forest and downtown.",
+   "goodFor": "Pools + space",
+   "url": "https://www.tetherow.com/"
+  },
+  {
+   "name": "Riverhouse Lodge",
+   "kind": "hotel",
+   "area": "North Bend on the Deschutes",
+   "price": "$180-350/night",
+   "why": "On the river with trail access, seasonal pool, game room and rooms with kids' bunk beds.",
+   "goodFor": "Bunk rooms",
+   "url": "https://www.riverhouse.com/"
+  },
+  {
+   "name": "The Oxford Hotel Bend",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$300-500/night",
+   "why": "Upscale boutique hotel with large rooms, walkable to Drake Park and restaurants.",
+   "goodFor": "Walkable comfort",
+   "url": "https://www.oxfordhotelbend.com/"
+  },
+  {
+   "name": "LOGE Bend",
+   "kind": "hotel",
+   "area": "Century Drive (toward Mt. Bachelor)",
+   "price": "$150-300/night",
+   "why": "Outdoorsy hotel with bunk rooms, gear storage and fire pits on the way to the mountain.",
+   "goodFor": "Active families",
+   "url": "https://www.logecamps.com/"
+  },
+  {
+   "name": "Campfire Hotel",
+   "kind": "hotel",
+   "area": "Downtown / NE 3rd St",
+   "price": "$150-280/night",
+   "why": "Camp-themed hotel with bunk-bed suites and a pool; fun for kids, budget-friendly.",
+   "goodFor": "Budget fun",
+   "url": "https://www.campfirehotel.com/"
+  },
+  {
+   "name": "Wall Street Suites",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$150-300/night",
+   "why": "Studio and kitchen suites near the river, popular with biking families.",
+   "goodFor": "Kitchen suites",
+   "url": "https://www.wallstreetsuites.com/"
+  },
+  {
+   "name": "Hampton Inn & Suites Bend",
+   "kind": "hotel",
+   "area": "Near Old Mill District",
+   "price": "$170-300/night",
+   "why": "Reliable chain with free breakfast and pool, close to the Old Mill and river.",
+   "goodFor": "Easy budget",
+   "url": "https://www.hilton.com/"
+  },
+  {
+   "name": "Seventh Mountain Resort",
+   "kind": "hotel",
+   "area": "Century Drive",
+   "price": "$180-400/night",
+   "why": "Resort with pools, hot tubs, ice rink in winter and condo units sleeping families.",
+   "goodFor": "Pools on the way to Bachelor",
+   "url": "https://www.seventhmountain.com/"
+  },
+  {
+   "name": "Mt. Bachelor Village Resort",
+   "kind": "hotel",
+   "area": "West side above the river",
+   "price": "$200-450/night",
+   "why": "Condo-style units with kitchens near the Deschutes River Trail.",
+   "goodFor": "Condo-hotel",
+   "url": "https://www.mtbachelorvillage.com/"
+  },
+  {
+   "name": "Juniper Preserve (formerly Pronghorn)",
+   "kind": "hotel",
+   "area": "East of Bend",
+   "price": "$350-700/night",
+   "why": "Luxury resort with family pool and multi-bedroom villas; golf and stargazing.",
+   "goodFor": "Splurge villas",
+   "url": "https://www.juniperpreserve.com/"
+  },
+  {
+   "name": "Sunriver vacation homes",
+   "kind": "rental",
+   "area": "Sunriver",
+   "price": "$300-800/night",
+   "why": "Many homes include bikes and SHARC water park passes; easy for two families.",
+   "goodFor": "Two families + bikes",
+   "url": ""
+  },
+  {
+   "name": "Village Properties Sunriver",
+   "kind": "rental",
+   "area": "Sunriver",
+   "price": "$250-700/night",
+   "why": "Major Sunriver rental agency with homes from cabins to 6-bedrooms.",
+   "goodFor": "Choice of home sizes",
+   "url": "https://www.village-properties.com/"
+  },
+  {
+   "name": "Caldera Springs homes",
+   "kind": "rental",
+   "area": "Near Sunriver",
+   "price": "$400-900/night",
+   "why": "Newer homes with access to a private lake, pools and paths.",
+   "goodFor": "Upscale group house",
+   "url": ""
+  },
+  {
+   "name": "Seventh Mountain Resort condos (Vacasa)",
+   "kind": "rental",
+   "area": "Century Drive",
+   "price": "$150-350/night",
+   "why": "Condos with access to two heated pools and three hot tubs; closest to Mt. Bachelor.",
+   "goodFor": "Value condos",
+   "url": "https://www.vacasa.com/"
+  },
+  {
+   "name": "MBV Ski House Vacation Rentals",
+   "kind": "rental",
+   "area": "Mt. Bachelor Village",
+   "price": "$180-350/night",
+   "why": "One- and two-bedroom condos at Mt. Bachelor Village; book two side by side.",
+   "goodFor": "Side-by-side condos",
+   "url": ""
+  },
+  {
+   "name": "Northwest Crossing / Old Bend homes",
+   "kind": "rental",
+   "area": "West Bend",
+   "price": "$300-700/night",
+   "why": "Walkable neighborhoods with parks, food trucks and short drives to trails.",
+   "goodFor": "Neighborhood living",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Float the Deschutes through town",
+   "category": "water",
+   "why": "Classic Bend summer: tube from Riverbend Park to Drake Park; use the Bend Whitewater Park passageway. July-Aug best.",
+   "duration": "2-3 hours",
+   "cost": "Tube rental ~$20-30; shuttle ~$5",
+   "kids": true,
+   "url": "https://www.bendparksandrec.org/"
+  },
+  {
+   "name": "Bend Whitewater Park",
+   "category": "water",
+   "why": "Watch surfers, or float the gentle passageway channel at McKay Park.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.bendparksandrec.org/"
+  },
+  {
+   "name": "High Desert Museum",
+   "category": "museums",
+   "why": "Live animals, otters, birds of prey and living history; a top family stop.",
+   "duration": "half day",
+   "cost": "~$22/adult, ~$15/child",
+   "kids": true,
+   "url": "https://highdesertmuseum.org/"
+  },
+  {
+   "name": "Mt. Bachelor scenic chairlift",
+   "category": "sights",
+   "why": "Pine Marten lift to 7,775 ft for views and lunch; summer season late June to early Sept.",
+   "duration": "2-3 hours",
+   "cost": "~$30-40/adult",
+   "kids": true,
+   "url": "https://www.mtbachelor.com/"
+  },
+  {
+   "name": "Mt. Bachelor Bike Park",
+   "category": "adventure",
+   "why": "Lift-served downhill trails, including beginner and new intermediate runs.",
+   "duration": "half day",
+   "cost": "~$50-70 lift + rentals",
+   "kids": false,
+   "url": "https://www.mtbachelor.com/"
+  },
+  {
+   "name": "Smith Rock State Park",
+   "category": "outdoors",
+   "why": "Flat River Trail for families, or strenuous Misery Ridge for teens; go early in summer heat.",
+   "duration": "half day",
+   "cost": "$10-13 day-use parking",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/park_51.php"
+  },
+  {
+   "name": "Lava River Cave",
+   "category": "adventure",
+   "why": "Mile-long lava tube walk; bring jackets and lights. Free timed reservation needed for cars (early May to mid-Sept).",
+   "duration": "1.5 hours",
+   "cost": "$2 booking fee + recreation pass",
+   "kids": true,
+   "url": "https://www.recreation.gov/timed-entry/10089508"
+  },
+  {
+   "name": "Lava Lands Visitor Center / Lava Butte",
+   "category": "sights",
+   "why": "Climb or shuttle up a cinder cone in Newberry National Volcanic Monument.",
+   "duration": "2 hours",
+   "cost": "Recreation pass ~$5/car",
+   "kids": true,
+   "url": "https://www.fs.usda.gov/deschutes"
+  },
+  {
+   "name": "Newberry Caldera: Paulina Falls and Big Obsidian Flow",
+   "category": "outdoors",
+   "why": "Waterfall, lakes and a glittering obsidian trail; open early summer to fall.",
+   "duration": "full day",
+   "cost": "Recreation pass ~$5/car",
+   "kids": true,
+   "url": "https://www.fs.usda.gov/deschutes"
+  },
+  {
+   "name": "Sun Country Tours Big Eddy rafting",
+   "category": "adventure",
+   "why": "Short whitewater trip on the Deschutes; minimum ages apply.",
+   "duration": "half day",
+   "cost": "~$75/person",
+   "kids": false,
+   "url": "https://www.suncountrytours.com/"
+  },
+  {
+   "name": "Tumalo Creek Kayak & Canoe",
+   "category": "water",
+   "why": "Rent SUPs and kayaks on the river or join guided lake paddles.",
+   "duration": "2-3 hours",
+   "cost": "~$30-50/hour",
+   "kids": true,
+   "url": "https://www.tumalocreek.com/"
+  },
+  {
+   "name": "Wanderlust Tours canoe or cave trip",
+   "category": "adventure",
+   "why": "Naturalist-led canoe outings on Cascade lakes and volcano tours.",
+   "duration": "half day",
+   "cost": "~$90-130/person",
+   "kids": true,
+   "url": "https://www.wanderlusttours.com/"
+  },
+  {
+   "name": "Sparks Lake paddle",
+   "category": "water",
+   "why": "Mirror-calm alpine lake off the Cascade Lakes Highway with lava rock islands.",
+   "duration": "half day",
+   "cost": "Free (NW Forest Pass)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tumalo Falls",
+   "category": "outdoors",
+   "why": "97-ft waterfall a short walk from the parking lot.",
+   "duration": "2 hours",
+   "cost": "NW Forest Pass $5",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pilot Butte",
+   "category": "outdoors",
+   "why": "Volcano in town; hike or drive to the top for Cascade views.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/"
+  },
+  {
+   "name": "Deschutes River Trail walk",
+   "category": "outdoors",
+   "why": "Easy riverside path from the Old Mill to Farewell Bend and beyond.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Drake Park and Mirror Pond",
+   "category": "parks",
+   "why": "Picnics, geese and summer concerts downtown.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.bendparksandrec.org/"
+  },
+  {
+   "name": "SHARC Sunriver",
+   "category": "water",
+   "why": "Indoor/outdoor water park with lazy river and slides.",
+   "duration": "half day",
+   "cost": "~$30-40/person",
+   "kids": true,
+   "url": "https://www.sunriversharc.com/"
+  },
+  {
+   "name": "Sunriver Nature Center & Observatory",
+   "category": "animals",
+   "why": "Raptors, nature trail and summer evening telescope viewing.",
+   "duration": "2 hours",
+   "cost": "~$10/adult, ~$6/child",
+   "kids": true,
+   "url": "https://snco.org/"
+  },
+  {
+   "name": "Sunriver bike paths",
+   "category": "outdoors",
+   "why": "Over 30 miles of paved paths; rent bikes in the Village.",
+   "duration": "half day",
+   "cost": "Bike rental ~$25-40/day",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Mill District",
+   "category": "shopping",
+   "why": "Riverside shopping, Les Schwab Amphitheater and REI.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.oldmilldistrict.com/"
+  },
+  {
+   "name": "Les Schwab Amphitheater concert",
+   "category": "shows",
+   "why": "Big outdoor summer concerts on the river.",
+   "duration": "evening",
+   "cost": "Varies $50-150",
+   "kids": false,
+   "url": "https://www.bendconcerts.com/"
+  },
+  {
+   "name": "Tower Theatre",
+   "category": "shows",
+   "why": "Restored 1940 theater with family shows and films.",
+   "duration": "evening",
+   "cost": "Varies",
+   "kids": true,
+   "url": "https://www.towertheatre.org/"
+  },
+  {
+   "name": "Cascade Lakes Scenic Byway",
+   "category": "sights",
+   "why": "Drive past Mt. Bachelor to alpine lakes; stop at Elk Lake and Todd Lake.",
+   "duration": "full day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mt. Bachelor sunset dinner",
+   "category": "food",
+   "why": "Chairlift up for dinner at Pine Marten Lodge on select summer evenings.",
+   "duration": "evening",
+   "cost": "~$60-90/adult",
+   "kids": true,
+   "url": "https://www.mtbachelor.com/"
+  },
+  {
+   "name": "Bend Ale Trail (adults) with kid-friendly breweries",
+   "category": "food",
+   "why": "Many breweries have lawns and kids menus; get the passport app.",
+   "duration": "half day",
+   "cost": "Free passport",
+   "kids": true,
+   "url": "https://visitbend.com/"
+  }
+ ],
+ "eats": [
+  {
+   "name": "McKay Cottage",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "West Bend",
+   "why": "1916 bungalow serving comfort breakfasts and famous sticky buns.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.mckaycottage.com/"
+  },
+  {
+   "name": "The Sparrow Bakery",
+   "cuisine": "Bakery",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Old Iron Works",
+   "why": "Cardamom Ocean Rolls and breakfast sandwiches.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thesparrowbakery.net/"
+  },
+  {
+   "name": "Victorian Cafe",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "West Bend",
+   "why": "Bend's breakfast favorite, with nine kinds of eggs Benedict.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.victoriancafebend.com/"
+  },
+  {
+   "name": "Jackson's Corner",
+   "cuisine": "Cafe / pizza",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown and Eastside",
+   "why": "Order-at-counter breakfast and pizza with a kid-friendly vibe.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.jacksonscornerbend.com/"
+  },
+  {
+   "name": "Ben & Jerry's Old Mill",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Old Mill District",
+   "why": "Kid-size cones after a river walk.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Spork",
+   "cuisine": "Global street food",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "West Bend",
+   "why": "Bold global bowls and fried chicken; fast and casual.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": "https://www.sporkbend.com/"
+  },
+  {
+   "name": "The Podski",
+   "cuisine": "Food cart pod",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Downtown",
+   "why": "Ten food carts around a beer bar; everyone picks their own.",
+   "diet": "Many options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Crux Fermentation Project",
+   "cuisine": "Brewery pub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Old Mill area",
+   "why": "Big lawn, kids' mac and cheese and food trucks.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cruxfermentation.com/"
+  },
+  {
+   "name": "Spoken Moto",
+   "cuisine": "Coffee / food trucks",
+   "meal": "lunch",
+   "price": "$",
+   "area": "West Bend",
+   "why": "Motorbike-themed hangout with momo truck and room to run.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "M's Bakery",
+   "cuisine": "Bakery cafe",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Old Mill District",
+   "why": "Homemade breakfast and lunch fare near the river.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Worthy Brewing",
+   "cuisine": "Brewpub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "East Bend",
+   "why": "Kids menu, grassy areas and a hopservatory telescope.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.worthy.beer/"
+  },
+  {
+   "name": "Pine Tavern",
+   "cuisine": "Northwest",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown, Mirror Pond",
+   "why": "Bend's oldest restaurant (1936); famous fried sourdough scones.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pinetavern.com/"
+  },
+  {
+   "name": "Drake",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Bright brasserie for comfort fare and cocktails.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.drakebend.com/"
+  },
+  {
+   "name": "Wild Rose",
+   "cuisine": "Northern Thai",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Northern Thai curries and noodle soups; reserve ahead.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": "https://www.wildrosethai.com/"
+  },
+  {
+   "name": "Zydeco Kitchen & Cocktails",
+   "cuisine": "Southern / American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown",
+   "why": "Longtime downtown favorite for steaks and Cajun-inspired dishes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.zydecokitchen.com/"
+  },
+  {
+   "name": "Bos Taurus",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Downtown",
+   "why": "Splurge steakhouse for a parents' night.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.bostaurussteak.com/"
+  },
+  {
+   "name": "Deschutes Brewery Public House",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "The original Deschutes pub; robust menu and kid-friendly.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.deschutesbrewery.com/"
+  },
+  {
+   "name": "10 Barrel Brewing West",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "West Bend",
+   "why": "Pizzas and patio; very kid-friendly.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.10barrel.com/"
+  },
+  {
+   "name": "Bend Brewing Company",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown riverfront",
+   "why": "Great kids' menu and riverside seating.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.bendbrewingco.com/"
+  },
+  {
+   "name": "Cascade Lakes Lodge",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Century Drive",
+   "why": "Casual pub on the way back from the mountain.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cascadelakes.com/"
+  },
+  {
+   "name": "Hola!",
+   "cuisine": "Mexican-Peruvian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Old Mill District",
+   "why": "Riverside Mexican-Peruvian plates.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.holabend.com/"
+  },
+  {
+   "name": "Bar Rio",
+   "cuisine": "Latin",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Lively downtown spot with a well-known kimchi burger.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sunriver Brewing Company",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Sunriver Village",
+   "why": "Easy family dinner in Sunriver.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.sunriverbrewingcompany.com/"
+  },
+  {
+   "name": "Bontà Natural Artisan Gelato",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown and Westside",
+   "why": "Handcrafted gelato with dairy-free choices.",
+   "diet": "Dairy-free options",
+   "kids": true,
+   "url": "https://www.bontagelato.com/"
+  },
+  {
+   "name": "Nancy P's Baking Company",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "West Bend",
+   "why": "Cookies and scones beloved by locals.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Thump Coffee",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown",
+   "why": "Local roaster for parents' caffeine.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thumpcoffee.com/"
+  }
+ ]
+}

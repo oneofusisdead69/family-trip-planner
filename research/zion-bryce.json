@@ -1,0 +1,746 @@
+{
+ "name": "Zion & Bryce Canyon",
+ "region": "Utah",
+ "theme": "national",
+ "asof": "2026-12-24",
+ "why": "Two of America's most kid-friendly national parks sit about 90 minutes apart, with paved riverside walks, hoodoo loops and easy junior ranger wins. Best in April-May and Sept-Oct; summer is hot at Zion and some Bryce lodging closes in winter.",
+ "bestFor": "Classic national park hiking with kids",
+ "travel": "LA household: drive ~7h to Springdale via I-15, or fly LAX-LAS (~1h10) then drive ~2h45. Seattle household: fly SEA-LAS nonstop (~2h45) then drive ~2h45, ~6h door-to-door. Springdale to Bryce ~1h45; Kanab sits between both.",
+ "stays": [
+  {
+   "name": "Zion Lodge",
+   "kind": "hotel",
+   "area": "Inside Zion Canyon",
+   "price": "$250-350/night",
+   "why": "The only lodging inside Zion; cabins with porches put trailheads like Riverside Walk and Emerald Pools at your door.",
+   "goodFor": "Staying in the park",
+   "url": "https://www.zionlodge.com"
+  },
+  {
+   "name": "Cable Mountain Lodge",
+   "kind": "hotel",
+   "area": "Springdale (park entrance)",
+   "price": "$250-450/night",
+   "why": "Steps from the park entrance with suites, kitchenettes, an outdoor pool and canyon views.",
+   "goodFor": "Walk-to-park suites",
+   "url": "https://www.cablemountainlodge.com"
+  },
+  {
+   "name": "Desert Pearl Inn",
+   "kind": "hotel",
+   "area": "Springdale (Virgin River)",
+   "price": "$250-450/night",
+   "why": "Family-owned riverside inn with big rooms, kitchenettes and a pool for post-hike downtime.",
+   "goodFor": "Roomy riverside rooms",
+   "url": "https://www.desertpearl.com"
+  },
+  {
+   "name": "Best Western Plus Zion Canyon Inn & Suites",
+   "kind": "hotel",
+   "area": "Springdale",
+   "price": "$120-280/night",
+   "why": "Rooms sleeping up to 8 (king plus two queens), pool, hot tub and free buffet breakfast.",
+   "goodFor": "Big families on a budget",
+   "url": ""
+  },
+  {
+   "name": "SpringHill Suites Springdale Zion National Park",
+   "kind": "hotel",
+   "area": "Springdale",
+   "price": "$110-300/night",
+   "why": "All-suite hotel with free breakfast, pool, fire pit and guest laundry about 5 minutes from the park.",
+   "goodFor": "Value suites",
+   "url": "https://www.marriott.com/hotels/travel/sguzi-springhill-suites-springdale-zion-national-park"
+  },
+  {
+   "name": "Hampton Inn & Suites Springdale/Zion National Park",
+   "kind": "hotel",
+   "area": "Springdale",
+   "price": "$150-320/night",
+   "why": "Pool, free breakfast and connecting rooms on the Springdale shuttle line.",
+   "goodFor": "Reliable chain comfort",
+   "url": ""
+  },
+  {
+   "name": "Hyatt Place Springdale/Zion National Park",
+   "kind": "hotel",
+   "area": "Springdale",
+   "price": "$110-300/night",
+   "why": "Remodeled in 2025, central in town, with breakfast included and sofa-bed rooms.",
+   "goodFor": "Central value",
+   "url": ""
+  },
+  {
+   "name": "Bumbleberry Inn",
+   "kind": "hotel",
+   "area": "Springdale",
+   "price": "$130-300/night",
+   "why": "Includes a two-bedroom apartment option, pool, hot tub and kids' books and games.",
+   "goodFor": "Two-bedroom unit",
+   "url": ""
+  },
+  {
+   "name": "Under Canvas Zion",
+   "kind": "hotel",
+   "area": "Virgin (20 mi from park)",
+   "price": "$250-450/night",
+   "why": "Glamping tents with nightly s'mores; family tents with a kids' tent fit the whole crew. Seasonal.",
+   "goodFor": "Glamping adventure",
+   "url": ""
+  },
+  {
+   "name": "Zion Wildflower, BW Premier Collection",
+   "kind": "hotel",
+   "area": "Virgin",
+   "price": "$150-350/night",
+   "why": "Glamping tents, cabins and rooms with a seasonal pool, closer to St. George for grocery runs; closes part of winter.",
+   "goodFor": "Cabins and glamping",
+   "url": ""
+  },
+  {
+   "name": "Best Western Plus Ruby's Inn",
+   "kind": "hotel",
+   "area": "Bryce Canyon City",
+   "price": "$110-250/night",
+   "why": "Historic resort closest to Bryce with indoor and outdoor pools, family rooms, horse rides and a general store.",
+   "goodFor": "Bryce base with kids",
+   "url": "https://www.rubysinn.com"
+  },
+  {
+   "name": "Best Western Plus Bryce Canyon Grand Hotel",
+   "kind": "hotel",
+   "area": "Bryce Canyon City",
+   "price": "$130-280/night",
+   "why": "Newest and highest-rated hotel at Bryce with indoor and outdoor pools near the park road.",
+   "goodFor": "Newer Bryce hotel",
+   "url": "https://www.rubysinn.com"
+  },
+  {
+   "name": "The Lodge at Bryce Canyon",
+   "kind": "hotel",
+   "area": "Inside Bryce Canyon",
+   "price": "$220-350/night",
+   "why": "Historic lodge and cabins a short walk from the rim; open spring to fall only.",
+   "goodFor": "Rim-side stay",
+   "url": "https://www.visitbrycecanyon.com"
+  },
+  {
+   "name": "Best Western Red Hills",
+   "kind": "hotel",
+   "area": "Kanab",
+   "price": "$120-170/night",
+   "why": "Downtown Kanab with heated pool, arcade, picnic area and free breakfast; between Zion and Bryce.",
+   "goodFor": "Midpoint base",
+   "url": "https://www.bestwestern.com/en_US/book/hotels-in-kanab/best-western-red-hills/propertyCode.45005.html"
+  },
+  {
+   "name": "Zion Ponderosa Ranch Resort",
+   "kind": "rental",
+   "area": "East Zion (near Orderville)",
+   "price": "$200-600/night",
+   "why": "4,000-acre ranch with full-kitchen vacation homes, pool, mini golf, playground and horseback riding.",
+   "goodFor": "Two families, one big house",
+   "url": "https://www.zionponderosa.com"
+  },
+  {
+   "name": "Springdale vacation homes and condos",
+   "kind": "rental",
+   "area": "Springdale",
+   "price": "$250-600/night",
+   "why": "Multi-bedroom homes and condos (e.g., View 6 condos via Vacasa) within the shuttle zone.",
+   "goodFor": "Walkable rental base",
+   "url": "https://www.vacasa.com/usa/Zion-National-Park"
+  },
+  {
+   "name": "El Pueblo Townhomes",
+   "kind": "rental",
+   "area": "Kanab",
+   "price": "$150-300/night",
+   "why": "Two-story family townhomes near downtown Kanab, many with community pool and hot tub.",
+   "goodFor": "Budget multi-bedroom",
+   "url": ""
+  },
+  {
+   "name": "Kanab resort-style townhomes",
+   "kind": "rental",
+   "area": "Kanab",
+   "price": "$150-350/night",
+   "why": "Townhome communities with seasonal pools, hot tubs and pickleball, listed on Vrbo and Vacasa.",
+   "goodFor": "Pool and space",
+   "url": "https://www.vacasa.com/usa/Utah/Kanab/"
+  }
+ ],
+ "acts": [
+  {
+   "name": "Riverside Walk",
+   "category": "outdoors",
+   "why": "Flat, paved 2-mile round trip along the Virgin River at the Temple of Sinawava; the easiest kid hike in Zion.",
+   "duration": "1-2 hours",
+   "cost": "Park pass $35/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm"
+  },
+  {
+   "name": "Pa'rus Trail",
+   "category": "outdoors",
+   "why": "Wide, paved, flat trail from the visitor center; strollers, bikes and leashed dogs allowed.",
+   "duration": "1-2 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm"
+  },
+  {
+   "name": "Lower Emerald Pools Trail",
+   "category": "outdoors",
+   "why": "Half-mile paved trail behind a seasonal waterfall; Middle and Upper pools add more challenge. No swimming.",
+   "duration": "1-3 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm"
+  },
+  {
+   "name": "Zion Canyon Shuttle & Scenic Drive",
+   "category": "sights",
+   "why": "Shuttle runs about March-November (cars banned then); in winter you can drive the canyon yourself.",
+   "duration": "half day",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm"
+  },
+  {
+   "name": "Angels Landing (permit required)",
+   "category": "adventure",
+   "why": "Chain-assisted cliff hike for teens and adults only; seasonal or day-before lottery permit needed.",
+   "duration": "4-5 hours",
+   "cost": "$6 application + $3/person",
+   "kids": false,
+   "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm"
+  },
+  {
+   "name": "The Narrows (bottom-up wade)",
+   "category": "water",
+   "why": "Wade the Virgin River between canyon walls; best June-Sept, needs drysuit gear in cool months.",
+   "duration": "half day",
+   "cost": "Gear rental from ~$35",
+   "kids": false,
+   "url": "https://www.zionadventures.com/the-zion-narrows.html"
+  },
+  {
+   "name": "Canyon Overlook Trail",
+   "category": "outdoors",
+   "why": "Short 1-mile east-side hike to a huge canyon view; drive-up, no shuttle needed. Some drop-offs.",
+   "duration": "1 hour",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm"
+  },
+  {
+   "name": "Zion-Mount Carmel Highway & Tunnel",
+   "category": "sights",
+   "why": "Switchbacks and the 1930s tunnel to slickrock and bighorn sheep country on the east side.",
+   "duration": "1-2 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/index.htm"
+  },
+  {
+   "name": "Zion Junior Ranger Program",
+   "category": "parks",
+   "why": "Kids complete activity books and earn a badge at the visitor center or Human History Museum.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/learn/kidsyouth/index.htm"
+  },
+  {
+   "name": "Zion Human History Museum",
+   "category": "museums",
+   "why": "Small free museum and orientation film on the canyon's people; good shade break.",
+   "duration": "1 hour",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/index.htm"
+  },
+  {
+   "name": "Kolob Canyons Scenic Drive",
+   "category": "sights",
+   "why": "Quiet 5-mile drive to finger canyon views; Taylor Creek trail for older kids.",
+   "duration": "half day",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/index.htm"
+  },
+  {
+   "name": "Grafton Ghost Town",
+   "category": "sights",
+   "why": "Walk-through 1800s pioneer buildings and cemetery near Rockville; famous film location.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "E-bike the Pa'rus and Scenic Drive",
+   "category": "adventure",
+   "why": "Rent e-bikes in Springdale and ride the canyon at your own pace; bundle with Narrows gear.",
+   "duration": "half day",
+   "cost": "~$90-110/bike/day",
+   "kids": false,
+   "url": "https://zionguru.com/narrows-rental-equipment"
+  },
+  {
+   "name": "Family slot canyon canyoneering",
+   "category": "adventure",
+   "why": "Guided intro canyoneering for kids 5+ with ropes, gear and transport included.",
+   "duration": "full day",
+   "cost": "~$300+/person",
+   "kids": false,
+   "url": "https://www.zionadventures.com"
+  },
+  {
+   "name": "Zion Ponderosa ranch activities",
+   "category": "outdoors",
+   "why": "Mini golf, horseback rides, pool, tennis and playground on the East Zion ranch.",
+   "duration": "half day",
+   "cost": "Varies",
+   "kids": true,
+   "url": "https://www.zionponderosa.com"
+  },
+  {
+   "name": "Picnic on the Zion Lodge lawn",
+   "category": "relax",
+   "why": "Shady giant cottonwood and lawn with restrooms and water; easy rest stop between hikes.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.zionlodge.com"
+  },
+  {
+   "name": "Navajo Loop & Queen's Garden",
+   "category": "outdoors",
+   "why": "Bryce's best 3-mile hike down among hoodoos; Wall Street section closes in winter.",
+   "duration": "2-3 hours",
+   "cost": "Bryce pass $35/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/brca/index.htm"
+  },
+  {
+   "name": "Bryce Rim Trail: Sunrise to Sunset Point",
+   "category": "sights",
+   "why": "Flat, partly paved rim walk with the classic amphitheater views; great at sunrise.",
+   "duration": "1 hour",
+   "cost": "Bryce pass",
+   "kids": true,
+   "url": "https://www.nps.gov/brca/index.htm"
+  },
+  {
+   "name": "Mossy Cave Trail",
+   "category": "outdoors",
+   "why": "Short creekside walk to a waterfall and grotto off Hwy 12; icicles in winter.",
+   "duration": "1 hour",
+   "cost": "Bryce pass",
+   "kids": true,
+   "url": "https://www.nps.gov/brca/index.htm"
+  },
+  {
+   "name": "Bryce astronomy and night sky program",
+   "category": "parks",
+   "why": "About 100 ranger astronomy programs a year under some of America's darkest skies; mostly summer.",
+   "duration": "2 hours",
+   "cost": "Free with pass",
+   "kids": true,
+   "url": "https://www.nps.gov/brca/planyourvisit/astronomyprograms.htm"
+  },
+  {
+   "name": "Bryce Junior Ranger & ranger talks",
+   "category": "parks",
+   "why": "Kids finish two book tasks for a badge; geology talks at Sunset Point and full-moon hikes.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/brca/learn/kidsyouth/junior-ranger.htm"
+  },
+  {
+   "name": "Ruby's Inn horseback rides",
+   "category": "animals",
+   "why": "90-minute or half-day trail rides to the Bryce rim and Red Canyon; winter rides by reservation.",
+   "duration": "1.5-3 hours",
+   "cost": "~$80-120/person",
+   "kids": false,
+   "url": "https://www.rubysinn.com"
+  },
+  {
+   "name": "Ebenezer's Barn & Grill dinner show",
+   "category": "shows",
+   "why": "Chuckwagon dinner with live western music by the Bryce Canyon Wranglers; seasonal.",
+   "duration": "2 hours",
+   "cost": "~$35-45/adult",
+   "kids": true,
+   "url": "https://www.rubysinn.com"
+  },
+  {
+   "name": "Best Friends Animal Sanctuary",
+   "category": "animals",
+   "why": "Free guided tours of the country's largest no-kill sanctuary near Kanab; reserve ahead.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://bestfriends.org"
+  },
+  {
+   "name": "Coral Pink Sand Dunes State Park",
+   "category": "adventure",
+   "why": "Rent sandboards and sleds to fly down pink dunes; go mornings in summer.",
+   "duration": "half day",
+   "cost": "$15/vehicle + ~$25 board",
+   "kids": true,
+   "url": "https://stateparks.utah.gov/parks/coral-pink"
+  },
+  {
+   "name": "Little Hollywood Museum",
+   "category": "museums",
+   "why": "Free walk-through Western movie sets and props from Kanab's film heyday.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Moqui Cave",
+   "category": "museums",
+   "why": "Family-run cave with dinosaur tracks, fluorescent minerals and artifacts; stays cool year-round.",
+   "duration": "1 hour",
+   "cost": "~$7/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sand Hollow State Park",
+   "category": "water",
+   "why": "Warm red-sand beaches and a reservoir for swimming and paddling near Hurricane; summer.",
+   "duration": "half day",
+   "cost": "~$15-20/vehicle",
+   "kids": true,
+   "url": "https://stateparks.utah.gov/parks/sand-hollow"
+  },
+  {
+   "name": "Ruby's Inn General Store",
+   "category": "shopping",
+   "why": "Huge western general store for souvenirs, groceries and trail snacks next to the Bryce shuttle.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.rubysinn.com"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Deep Creek Coffee Company",
+   "cuisine": "Southwestern cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Springdale",
+   "why": "Big patio, breakfast burritos and huevos rancheros; breakfast is seasonal (roughly May-Sept).",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "MeMe's Cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Springdale",
+   "why": "All-day breakfast with crepes, plus burgers and sandwiches; small and casual.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Park House Cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Springdale",
+   "why": "Popular homestyle breakfast spot on the main road before shuttle time.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bryce Canyon Pines Restaurant",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Near Bryce (Hwy 12)",
+   "why": "Family-style roadhouse known for big breakfasts, elk burgers and homemade pie.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Houston's Trail's End",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Kanab",
+   "why": "Kanab staple since 1945 with hearty breakfasts and cowboy charm.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe Soleil",
+   "cuisine": "Cafe",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Springdale",
+   "why": "Laid-back cafe with daily specials, wraps and smoothies; easy pre-shuttle stop.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Oscar's Cafe",
+   "cuisine": "Tex-Mex",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Springdale",
+   "why": "Big plates of Tex-Mex and burgers on a busy patio; a long-time favorite.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Castle Dome Cafe",
+   "cuisine": "Grab-and-go",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Zion Lodge",
+   "why": "Quick sandwiches and ice cream right by the Zion Lodge shuttle stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Canyon Diner",
+   "cuisine": "Diner",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Ruby's Inn, Bryce Canyon City",
+   "why": "Fast burgers, pizza and sandwiches for families on the go at Bryce.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Lodge at Bryce Canyon Dining Room",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Inside Bryce Canyon",
+   "why": "Historic lodge dining near the rim; open spring to fall.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Peekaboo Canyon Wood Fired Kitchen",
+   "cuisine": "Vegetarian pizza",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kanab",
+   "why": "All-vegetarian wood-fired pizzas from Best Friends co-founders; kids love it.",
+   "diet": "All vegetarian/vegan",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Escobar's Mexican Restaurant",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kanab",
+   "why": "Local favorite for generous, inexpensive Mexican plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bit & Spur Restaurant & Saloon",
+   "cuisine": "Southwestern",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Springdale",
+   "why": "Springdale institution since 1981 with a wide menu that works for picky eaters.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Zion Pizza & Noodle Co.",
+   "cuisine": "Pizza & pasta",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Springdale",
+   "why": "Family pizza and noodles in a former church with a garden patio.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Zion Canyon Brew Pub",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Springdale (park entrance)",
+   "why": "Burgers and canyon views by the pedestrian park entrance.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "King's Landing Bistro",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Springdale",
+   "why": "Seasonal menu and full bar; a top date-night style pick, dinner Tue-Sat.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Spotted Dog Cafe",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Springdale",
+   "why": "European-style cafe with a patio; dinner seasonally.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Thai Sapa",
+   "cuisine": "Thai/Asian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Springdale",
+   "why": "Thai and Vietnamese dishes for a change from burgers.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cowboy's Buffet & Steak Room",
+   "cuisine": "American buffet",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Ruby's Inn, Bryce Canyon City",
+   "why": "Big buffet keeps every kid happy after a day at Bryce.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Stone Hearth Grille",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Tropic",
+   "why": "Best fine dining near Bryce with patio views; usually closed Nov-March.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Valhalla Pizzeria",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Inside Bryce Canyon",
+   "why": "Casual pizza and salad next to the Lodge; seasonal.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rocking V Cafe",
+   "cuisine": "Eclectic American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kanab",
+   "why": "Kanab's original destination restaurant in a historic building with art gallery.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sego Restaurant",
+   "cuisine": "Small plates",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kanab",
+   "why": "One of southern Utah's top restaurants with a creative seasonal menu.",
+   "diet": "Vegetarian options",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Wild Thyme Cafe",
+   "cuisine": "Farm-to-table",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kanab",
+   "why": "From-scratch dishes using its own organic gardens; expect a wait.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "FeelLove Coffee",
+   "cuisine": "Coffee & pastries",
+   "meal": "treats",
+   "price": "$",
+   "area": "Springdale",
+   "why": "Excellent coffee, pastries and toasts to fuel early starts.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bryce Canyon Coffee Company",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Tropic",
+   "why": "Espresso and treats on the way into Bryce's east side.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sevier Coffee Co. & Cafe",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Bryce Canyon City",
+   "why": "Coffee and snacks close to the Bryce park entrance.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kanab Creek Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kanab",
+   "why": "Artisan pastries and espresso; great breakfast to-go.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

@@ -1,0 +1,706 @@
+{
+ "name": "Pacific Coast Highway",
+ "region": "California",
+ "theme": "road",
+ "asof": "2026-12-24",
+ "why": "About 500 miles of coast split into 2-3 hour driving days, with an aquarium, boardwalk, castle, elephant seals and beaches to break up every leg. Best April-October; winter brings whales and seal pups but more storm closures.",
+ "bestFor": "Scenic road trip with daily stops",
+ "travel": "Start in San Francisco: Seattle household flies SEA-SFO nonstop ~2h; LA household flies LAX-SFO ~1h30 (or drives ~6h on I-5). Rent a one-way car and end in LA, plan 5-7 days. As of Dec 2026 Highway 1 through Big Sur is open end to end (Regent's Slide reopened Jan 14, 2026), but Julia Pfeiffer Burns SP closed Dec 14 for bridge repair and short Caltrans closures continue; check QuickMap.",
+ "stays": [
+  {
+   "name": "Dream Inn Santa Cruz",
+   "kind": "hotel",
+   "area": "Santa Cruz (Cowell Beach)",
+   "price": "$250-500/night",
+   "why": "Beachfront hotel with a pool, a short walk to the Boardwalk and wharf.",
+   "goodFor": "First night by the Boardwalk",
+   "url": ""
+  },
+  {
+   "name": "Portola Hotel & Spa",
+   "kind": "hotel",
+   "area": "Monterey (Fisherman's Wharf)",
+   "price": "$250-450/night",
+   "why": "Well-rated hotel walkable to the wharf with a pool; easy drive to the aquarium.",
+   "goodFor": "Central Monterey",
+   "url": ""
+  },
+  {
+   "name": "Asilomar Hotel & Conference Grounds",
+   "kind": "hotel",
+   "area": "Pacific Grove",
+   "price": "$180-350/night",
+   "why": "Historic lodges among dunes and tidepools; a favorite family hotel near Monterey.",
+   "goodFor": "Value near the beach",
+   "url": ""
+  },
+  {
+   "name": "Glen Oaks Big Sur",
+   "kind": "hotel",
+   "area": "Big Sur Valley",
+   "price": "$350-700/night",
+   "why": "Remodeled cabins and rooms in the redwoods with moderate pricing for Big Sur.",
+   "goodFor": "Redwood cabins",
+   "url": ""
+  },
+  {
+   "name": "Big Sur Lodge",
+   "kind": "hotel",
+   "area": "Pfeiffer Big Sur State Park",
+   "price": "$250-500/night",
+   "why": "Cottages inside the state park with a pool and trailheads at the door.",
+   "goodFor": "Stay inside the park",
+   "url": ""
+  },
+  {
+   "name": "Cavalier Oceanfront Resort",
+   "kind": "hotel",
+   "area": "San Simeon",
+   "price": "$170-350/night",
+   "why": "Bluff-top resort 8 minutes from Hearst Castle with two pools and firepits.",
+   "goodFor": "Hearst Castle base",
+   "url": ""
+  },
+  {
+   "name": "Cambria Pines Lodge",
+   "kind": "hotel",
+   "area": "Cambria",
+   "price": "$170-350/night",
+   "why": "Lodge on 25 wooded acres with gardens and a pool near Moonstone Beach.",
+   "goodFor": "Woodsy and affordable",
+   "url": ""
+  },
+  {
+   "name": "Madonna Inn",
+   "kind": "hotel",
+   "area": "San Luis Obispo",
+   "price": "$250-450/night",
+   "why": "Famous themed rooms (the Caveman room!) and pink cake; kids find it a blast.",
+   "goodFor": "Quirky overnight",
+   "url": "https://madonnainn.com"
+  },
+  {
+   "name": "Dolphin Bay Resort & Spa",
+   "kind": "hotel",
+   "area": "Shell Beach / Pismo Beach",
+   "price": "$450-900/night",
+   "why": "Bluff-top suites with full kitchens; roomy for two families.",
+   "goodFor": "Splurge suites",
+   "url": ""
+  },
+  {
+   "name": "Best Western Plus Santa Barbara",
+   "kind": "hotel",
+   "area": "Santa Barbara",
+   "price": "$200-350/night",
+   "why": "Budget-friendly base in a pricey town, listed by Visit Santa Barbara for families.",
+   "goodFor": "Value in Santa Barbara",
+   "url": ""
+  },
+  {
+   "name": "Residence Inn Santa Barbara Goleta",
+   "kind": "hotel",
+   "area": "Goleta",
+   "price": "$250-400/night",
+   "why": "Suites with kitchens and free breakfast, 15 minutes from downtown.",
+   "goodFor": "Kitchen suites",
+   "url": ""
+  },
+  {
+   "name": "Avania Inn of Santa Barbara",
+   "kind": "hotel",
+   "area": "Santa Barbara (State St)",
+   "price": "$180-350/night",
+   "why": "Affordable small hotel with a pool, walkable to State Street.",
+   "goodFor": "Affordable",
+   "url": ""
+  },
+  {
+   "name": "Rosewood Miramar Beach",
+   "kind": "hotel",
+   "area": "Montecito",
+   "price": "$1,000+/night",
+   "why": "Beachfront luxury resort with a kids' club; a big finale splurge.",
+   "goodFor": "Luxury finale",
+   "url": ""
+  },
+  {
+   "name": "Santa Cruz beach houses (Seabright / Pleasure Point)",
+   "kind": "rental",
+   "area": "Santa Cruz",
+   "price": "$300-700/night",
+   "why": "Multi-bedroom homes near the beach and Boardwalk, easy for two families.",
+   "goodFor": "Two families together",
+   "url": ""
+  },
+  {
+   "name": "Pacific Grove & Carmel cottages",
+   "kind": "rental",
+   "area": "Pacific Grove / Carmel-by-the-Sea",
+   "price": "$300-800/night",
+   "why": "Storybook cottages near the aquarium, tidepools and Carmel Beach.",
+   "goodFor": "Charming cottages",
+   "url": ""
+  },
+  {
+   "name": "Moonstone Beach & Cambria rentals",
+   "kind": "rental",
+   "area": "Cambria",
+   "price": "$250-600/night",
+   "why": "Homes in the pines near the Moonstone boardwalk and Hearst Castle.",
+   "goodFor": "Hearst Castle base",
+   "url": ""
+  },
+  {
+   "name": "Pismo & Shell Beach homes",
+   "kind": "rental",
+   "area": "Pismo Beach",
+   "price": "$300-700/night",
+   "why": "Beach houses walking distance to the pier and the dunes.",
+   "goodFor": "Beach town house",
+   "url": ""
+  },
+  {
+   "name": "Carpinteria beach rentals",
+   "kind": "rental",
+   "area": "Carpinteria",
+   "price": "$300-800/night",
+   "why": "Gentle 'world's safest beach' town 15 minutes south of Santa Barbara.",
+   "goodFor": "Calm beach for little kids",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Santa Cruz Beach Boardwalk",
+   "category": "parks",
+   "why": "Free-entry seaside amusement park with the 1924 Giant Dipper; winter wonderland runs into early January.",
+   "duration": "half day",
+   "cost": "Free entry; rides ~$7-8 or ~$50+ wristband",
+   "kids": true,
+   "url": "https://beachboardwalk.com"
+  },
+  {
+   "name": "Natural Bridges State Beach",
+   "category": "animals",
+   "why": "Arched rock and a monarch butterfly grove in fall and winter.",
+   "duration": "1-2 hours",
+   "cost": "~$10/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Roaring Camp Railroads",
+   "category": "sights",
+   "why": "Steam train up through redwoods near Felton, just outside Santa Cruz.",
+   "duration": "half day",
+   "cost": "~$40/adult, ~$30/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monterey Bay Aquarium",
+   "category": "animals",
+   "why": "World-class aquarium with sea otters, a kelp forest and touch pools; buy tickets online ahead.",
+   "duration": "full day",
+   "cost": "~$65/adult, ~$50/youth, under 4 free",
+   "kids": true,
+   "url": "https://www.montereybayaquarium.org"
+  },
+  {
+   "name": "Cannery Row",
+   "category": "shopping",
+   "why": "Historic waterfront street of shops and candy stores by the aquarium.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monterey Whale Watching",
+   "category": "animals",
+   "why": "Boat trips from Fisherman's Wharf; gray whales migrate Dec-April.",
+   "duration": "half day",
+   "cost": "~$60/adult, ~$45/child",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Elkhorn Slough Kayaking",
+   "category": "water",
+   "why": "Paddle among sea otters and seals in calm water at Moss Landing.",
+   "duration": "half day",
+   "cost": "~$50-90/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "17-Mile Drive",
+   "category": "sights",
+   "why": "Scenic toll road past Lone Cypress and Pebble Beach.",
+   "duration": "2 hours",
+   "cost": "~$12/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Point Lobos State Natural Reserve",
+   "category": "outdoors",
+   "why": "Short, flat coastal trails with seals, tidepools and coves.",
+   "duration": "half day",
+   "cost": "~$10/car",
+   "kids": true,
+   "url": "https://www.parks.ca.gov"
+  },
+  {
+   "name": "Bixby Creek Bridge",
+   "category": "sights",
+   "why": "The famous Big Sur photo stop; use the pullouts, not the shoulder.",
+   "duration": "30 min",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pfeiffer Big Sur State Park",
+   "category": "outdoors",
+   "why": "Redwood trails along the Big Sur River and a short hike to a waterfall.",
+   "duration": "half day",
+   "cost": "~$10/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pfeiffer Beach",
+   "category": "outdoors",
+   "why": "Purple-tinged sand and Keyhole Arch; narrow road, small lot.",
+   "duration": "1-2 hours",
+   "cost": "~$15/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "McWay Falls (Julia Pfeiffer Burns SP)",
+   "category": "sights",
+   "why": "Waterfall onto a beach; park closed from Dec 14, 2026 for bridge repair, check before going.",
+   "duration": "1 hour",
+   "cost": "~$10/car when open",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=578"
+  },
+  {
+   "name": "Elephant Seal Vista Point (Piedras Blancas)",
+   "category": "animals",
+   "why": "Free boardwalk overlooking hundreds of elephant seals; pups born Dec-Feb.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hearst Castle",
+   "category": "museums",
+   "why": "Hilltop mansion with famous pools; daytime tours include a film. Reserve ahead.",
+   "duration": "half day",
+   "cost": "~$35/adult, ~$18/child",
+   "kids": true,
+   "url": "https://hearstcastle.org"
+  },
+  {
+   "name": "Moonstone Beach Boardwalk",
+   "category": "outdoors",
+   "why": "Easy oceanfront boardwalk in Cambria with tidepools and sea otters.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Morro Rock",
+   "category": "sights",
+   "why": "Giant volcanic plug on a beach with otters in the bay.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pismo Beach Pier",
+   "category": "parks",
+   "why": "Classic pier and wide surf beach; rent boogie boards nearby.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pismo Beach Monarch Butterfly Grove",
+   "category": "animals",
+   "why": "Thousands of monarchs cluster in eucalyptus late Oct-Feb.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Oceano Dunes",
+   "category": "adventure",
+   "why": "Huge sand dunes for sandboarding, dune buggy rentals or beach driving.",
+   "duration": "half day",
+   "cost": "~$5/car; rentals ~$100+",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Madonna Inn Stop",
+   "category": "food",
+   "why": "Wildly decorated inn; peek at the rooms and grab pink champagne cake.",
+   "duration": "1 hour",
+   "cost": "Free to visit",
+   "kids": true,
+   "url": "https://madonnainn.com"
+  },
+  {
+   "name": "MOXI Museum",
+   "category": "museums",
+   "why": "Three floors of hands-on science and a rooftop view of Stearns Wharf.",
+   "duration": "2-3 hours",
+   "cost": "~$20/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Santa Barbara Zoo",
+   "category": "animals",
+   "why": "Small, beautiful zoo by the beach with giraffes and the Australian Walkabout.",
+   "duration": "half day",
+   "cost": "~$30/adult, ~$20/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Stearns Wharf & Sea Center",
+   "category": "museums",
+   "why": "West Coast's oldest working wooden wharf with a marine touch-tank center.",
+   "duration": "2 hours",
+   "cost": "Sea Center ~$15",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lil' Toot Water Taxi",
+   "category": "water",
+   "why": "Narrated little boat ride between the harbor and Stearns Wharf.",
+   "duration": "30 min",
+   "cost": "~$10/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Channel Islands Day Trip",
+   "category": "outdoors",
+   "why": "Boat to a national park island for hiking and dolphins (from Ventura).",
+   "duration": "full day",
+   "cost": "~$80/adult, ~$60/child",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Old Mission Santa Barbara",
+   "category": "sights",
+   "why": "Queen of the Missions with gardens and a museum.",
+   "duration": "1-2 hours",
+   "cost": "~$15/adult",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Gilda's",
+   "cuisine": "American / seafood",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Santa Cruz Wharf",
+   "why": "Original Stagnaro family spot on the wharf serving breakfast daily.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Zachary's",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Santa Cruz",
+   "why": "Local breakfast institution on Pacific Ave since 1985.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Aldo's Harborside",
+   "cuisine": "American / Italian",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Santa Cruz Harbor",
+   "why": "Harbor-view breakfast since 1963.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Big Sur Bakery",
+   "cuisine": "Bakery / cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Big Sur",
+   "why": "Road-trip-must pastries and coffee in the Big Sur valley.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jeannine's",
+   "cuisine": "American / bakery",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Santa Barbara",
+   "why": "Family bakery-restaurant with several locations.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "41st Ocean Breakfast & Grill",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Soquel (Santa Cruz)",
+   "why": "Family breakfast and lunch spot near Capitola.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Splash Cafe",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Pismo Beach",
+   "why": "Award-winning clam chowder in bread bowls, steps from the pier.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.splashcafe.com"
+  },
+  {
+   "name": "Duckie's Chowder House",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Cayucos",
+   "why": "No-fuss road-trip chowder and fish stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sebastian's",
+   "cuisine": "Sandwiches / burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Old San Simeon",
+   "why": "Historic general store cafe near Hearst Castle.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Shoreline Beach Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Leadbetter Beach, Santa Barbara",
+   "why": "Tables right on the sand after the beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Santa Barbara Shellfish Company",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Stearns Wharf",
+   "why": "Chowder and crab over the water; takeout if seats are full.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lilly's Taqueria",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Santa Barbara",
+   "why": "Beloved local taco counter.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Stagnaro Bros.",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Santa Cruz Wharf",
+   "why": "Family-run since the early 1900s with a family-friendly dining room.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Crow's Nest",
+   "cuisine": "Seafood / American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Santa Cruz Harbor",
+   "why": "Longtime harbor icon with ocean views.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tony & Alba's Pizza",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Santa Cruz",
+   "why": "Casual pizza spot for a tired-kids night.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Fisherman's Grotto",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Monterey Fisherman's Wharf",
+   "why": "Famous chowder since 1950; no kids' menu or strollers.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Monterey Fish House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Monterey",
+   "why": "Family-owned seafood favorite with locals.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Nepenthe",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Big Sur",
+   "why": "Cliffside terrace with huge ocean views; always busy.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Robin's",
+   "cuisine": "Global",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cambria",
+   "why": "Garden patio and globally inspired dishes.",
+   "diet": "Vegetarian-friendly",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Big Sky Cafe",
+   "cuisine": "Californian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "San Luis Obispo",
+   "why": "Family-friendly with organic soft-serve.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Brophy Bros.",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Santa Barbara Harbor",
+   "why": "Harbor seafood since 1986 with kids' fish and chips; expect a wait.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paradise Cafe",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Santa Barbara",
+   "why": "Local favorite since 1983.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Penny Ice Creamery",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown Santa Cruz",
+   "why": "Top-rated small-batch ice cream.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old West Cinnamon Rolls",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Pismo Beach",
+   "why": "Giant cinnamon rolls on Dolliver St.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Madonna Inn Copper Cafe",
+   "cuisine": "Bakery / cafe",
+   "meal": "treats",
+   "price": "$$",
+   "area": "San Luis Obispo",
+   "why": "Slices of the famous pink champagne cake.",
+   "diet": "",
+   "kids": true,
+   "url": "https://madonnainn.com/bakery"
+  },
+  {
+   "name": "McConnell's Fine Ice Creams",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "State St, Santa Barbara",
+   "why": "Small-batch ice cream since 1949.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

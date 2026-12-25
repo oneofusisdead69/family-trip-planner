@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "yellowstone",
+  "name": "Cafe Genevieve",
+  "verdict": "unknown",
+  "note": "No 1-star review text surfaced; available snippets are positive.",
+  "seen": "Restaurantji, MapQuest (Yelp data), Find Me Gluten Free",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Running Bear Pancake House",
+  "verdict": "unknown",
+  "note": "No 1-star review text surfaced; reviews mention waits. One listing showed it temporarily closed, so confirm hours.",
+  "seen": "MapQuest (Yelp data), Wanderlog, Roadtrippers",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Yellowstone Grill",
+  "verdict": "watch",
+  "note": "No bad-review pattern found, but several listings mark it closed or permanently closed; confirm it is open before planning.",
+  "seen": "MapQuest (Yelp data), Restaurantji, Airbnb, Visit Yellowstone Country",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Liberty Burger",
+  "verdict": "ok",
+  "note": "Complaints are mostly about slow kitchen at busy times and a vegan objecting to tallow frying.",
+  "seen": "Best of Jackson Hole, HappyCow, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Wild West Pizzeria & Saloon",
+  "verdict": "ok",
+  "note": "Complaints are mostly about price and a confusing menu; one undated, cut-off review alleges unfair treatment by staff.",
+  "seen": "Roadtrippers, Wanderlog (Google), Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Picnic",
+  "verdict": "ok",
+  "note": "Complaints are mostly about small portions and limited seating.",
+  "seen": "Wanderlog, MapQuest (Yelp data), Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Snake River Grill",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and value; one recent OpenTable 1-star had no text shown.",
+  "seen": "OpenTable, Wanderlog (Google), AAA",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "The Gun Barrel Steak & Game House",
+  "verdict": "ok",
+  "note": "Complaints are mostly about price and seasoning; one Yelp excerpt describes a dispute over change after paying.",
+  "seen": "OpenTable, Yelp excerpt, Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "The Blue Lion",
+  "verdict": "ok",
+  "note": "Complaints are mostly minor; one undated review describes wasps at an outdoor table.",
+  "seen": "OpenTable, Wanderlog, MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Glorietta Trattoria",
+  "verdict": "ok",
+  "note": "Lowest review found was a 2021 2-star about a cold dining room; no 1-star content surfaced.",
+  "seen": "OpenTable, Restaurantji, Sluurpy",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Gather",
+  "verdict": "ok",
+  "note": "One Aug 2025 Yelp review called service and food mediocre for the price; otherwise strongly positive.",
+  "seen": "Yelp excerpt via MapQuest, OpenTable, Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "Wonderland Cafe & Lodge",
+  "verdict": "unknown",
+  "note": "No negative review text surfaced; notes only say it gets very busy and reservations are needed.",
+  "seen": "Wanderlog, Spinach, Airbnb, Find Me Gluten Free",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "yellowstone",
+  "name": "CocoLove",
+  "verdict": "watch",
+  "note": "Several reviews describe understaffing and slow service, including orders going unfilled and refunds requested.",
+  "seen": "Google (via Birdeye), Wanderlog, Best of Jackson Hole",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Oscar's Cafe",
+  "verdict": "ok",
+  "note": "Only a mixed review about not living up to the hype found; no relevant complaints.",
+  "seen": "Menuweb, Tripadvisor, Roadtrippers, DoorDash",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Whiptail Grill",
+  "verdict": "unknown",
+  "note": "No 1-star review text surfaced; available user reviews are positive.",
+  "seen": "HappyCow, Tripadvisor, MapQuest, Foursquare",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Zion Pizza & Noodle Co.",
+  "verdict": "ok",
+  "note": "Complaints are minor: messy, over-topped pizza and staff unsure about ingredients for vegans.",
+  "seen": "HappyCow, Spinach, Wanderlog, MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Camp Outpost",
+  "verdict": "unknown",
+  "note": "No negative review text surfaced; the only listing found summarizes reviews as positive.",
+  "seen": "Airial aggregator",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Wild Thyme Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about price, small portions and occasionally slow service when short-staffed.",
+  "seen": "HappyCow, Wanderlog, MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Pizza Place",
+  "verdict": "ok",
+  "note": "Complaints are mostly that the pizza is average or tastes frozen; staff called friendly and place clean.",
+  "seen": "One Bite, Spinach, MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Rocking V Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about lunch parking, price and rich food; very few 1-star ratings.",
+  "seen": "HappyCow, Tripadvisor, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "The Stone Hearth Grille",
+  "verdict": "ok",
+  "note": "One June 2025 Yelp review describes inattentive service on a special-occasion dinner; otherwise praised.",
+  "seen": "MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Bit & Spur Restaurant & Saloon",
+  "verdict": "ok",
+  "note": "One Dec 2024 OpenTable 1-star had no text; other complaints are about parking and tight bar space.",
+  "seen": "OpenTable, Tripadvisor, AAA",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "zion-bryce",
+  "name": "Spotted Dog",
+  "verdict": "ok",
+  "note": "Complaints are mostly minor (heavy pepper, late-evening timing); recent reviews are positive.",
+  "seen": "Tripadvisor, Triptipedia, Roadtrippers, MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "grand-canyon-sedona",
+  "name": "Miley's Cafe",
+  "verdict": "unknown",
+  "note": "No negative review text surfaced; snippets praise staff and food.",
+  "seen": "Wanderlog, Visit Sedona",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "grand-canyon-sedona",
+  "name": "Creekside American Bistro",
+  "verdict": "ok",
+  "note": "Worst found was a 4-star review of slow service on an understaffed Christmas Day; otherwise strongly positive.",
+  "seen": "OpenTable, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "grand-canyon-sedona",
+  "name": "Shorebird",
+  "verdict": "ok",
+  "note": "Complaints are mostly about price and average cocktails/brunch; one diner said service fell short of high-end feel.",
+  "seen": "OpenTable, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "grand-canyon-sedona",
+  "name": "Mariposa Latin Inspired Grill",
+  "verdict": "ok",
+  "note": "One OpenTable 1-star says a manager was condescending to a large group about noise; worth noting for a two-family party.",
+  "seen": "OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "grand-canyon-sedona",
+  "name": "Dahl & DiLuca Ristorante Italiano",
+  "verdict": "ok",
+  "note": "Complaints are mostly about an uneven main course and one mention of a 3% surcharge added to the bill.",
+  "seen": "OpenTable, DoorDash, MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "grand-canyon-sedona",
+  "name": "Josephine's Modern American Bistro",
+  "verdict": "ok",
+  "note": "Only old (2015) complaints about value and unclear dessert pricing; recent reviews are positive.",
+  "seen": "OpenTable, MapQuest (Yelp data), Arizona PBS",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "bend",
+  "name": "Chow",
+  "verdict": "watch",
+  "note": "Reviews from Aug 2024 and Jul 2025 say food has slipped from its old standard (bland, disappointing); waits are common.",
+  "seen": "Tripadvisor, HappyCow, Bend Bulletin, Birdeye",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "bend",
+  "name": "Victorian Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about very long weekend waits and one overcooked-eggs breakfast.",
+  "seen": "MapQuest (Yelp data), Roadtrippers, MenuPix",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "bend",
+  "name": "Jackson's Corner",
+  "verdict": "unknown",
+  "note": "No negative review text surfaced; snippets praise staff and food and mention busy periods.",
+  "seen": "Sluurpy, Tripadvisor, Menuweb, Crema",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "bend",
+  "name": "Wild Rose",
+  "verdict": "ok",
+  "note": "Complaints are mostly about strict reservations, busy dinners and no Pad Thai.",
+  "seen": "Bend Source, Bend Bulletin, MapQuest (Yelp data), HappyCow",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "bend",
+  "name": "The Brickhouse",
+  "verdict": "unknown",
+  "note": "No negative review text surfaced; lowest seen was a 3-star OpenTable for ambience.",
+  "seen": "OpenTable, MapQuest (Yelp data), Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "bend",
+  "name": "Drake",
+  "verdict": "ok",
+  "note": "Complaints are mostly about price for the food and some overcooked or bland dishes, which staff fixed.",
+  "seen": "OpenTable, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "alaska-cruise",
+  "name": "Jam Cafe on Beatty",
+  "verdict": "ok",
+  "note": "Complaints are mostly about weekend lineups and one note of undercooked hashbrowns.",
+  "seen": "Vancouver Is Awesome, Wanderlog, Airbnb",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "alaska-cruise",
+  "name": "Medina Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about lineups and a noisy room.",
+  "seen": "Tripadvisor, Narcity (Yelp), BC Business, Find Me Gluten Free",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "alaska-cruise",
+  "name": "Mean Queen",
+  "verdict": "watch",
+  "note": "Several reviews say service is slow, with group dishes arriving at different times and seafood items sold out.",
+  "seen": "MapQuest (Yelp data), Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "alaska-cruise",
+  "name": "Miku",
+  "verdict": "ok",
+  "note": "Complaints are mostly about price and a loud room; lowest found were 3-star reviews.",
+  "seen": "OpenTable, Tripadvisor, Tripexpert",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "alaska-cruise",
+  "name": "Blue Water Cafe",
+  "verdict": "ok",
+  "note": "Worst found were older (2018-19) notes of slow service and so-so oysters; no 1-star text surfaced.",
+  "seen": "OpenTable, Tripadvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "alaska-cruise",
+  "name": "The Hangar on the Wharf",
+  "verdict": "unknown",
+  "note": "No negative review text surfaced; one listing showed it closed, likely stale or seasonal hours.",
+  "seen": "MapQuest (Yelp data), Wanderlog, Foursquare",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "caribbean-cruise",
+  "name": "The Fat Donkey Ice Cream & Fine Desserts",
+  "verdict": "ok",
+  "note": "Complaints are mostly about flavors selling out at busy times.",
+  "seen": "Wanderlog, Tripadvisor (via aggregator), MapQuest (Yelp data)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "tokyo",
+  "name": "Eggcellent Roppongi Hills",
+  "verdict": "drop",
+  "note": "Time Out (English and Japanese) lists it as closed; older complaints mention cold food and rude service.",
+  "seen": "Time Out, Wanderlog, Metropolis, Foursquare",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "tokyo",
+  "name": "Sushizanmai Honten",
+  "verdict": "ok",
+  "note": "Complaints are mostly that it is average sushi for the price; one Trip.com review alleges rude staff toward Chinese diners.",
+  "seen": "Trip.com, Wanderlog, Gurunavi, blogs",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "tokyo",
+  "name": "Nemuro Hanamaru KITTE Marunouchi",
+  "verdict": "ok",
+  "note": "Complaints are mostly long queues and slow plates at peak times; one note of oily salmon.",
+  "seen": "Foursquare, Tabelog, Wanderlog",
+  "asof": "2026-12-25"
+ }
+]

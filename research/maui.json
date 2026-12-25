@@ -1,0 +1,874 @@
+{
+ "name": "Maui",
+ "region": "Hawaii",
+ "theme": "island",
+ "asof": "2026-12-24",
+ "stays": [
+  {
+   "name": "Grand Wailea, A Waldorf Astoria Resort",
+   "kind": "hotel",
+   "area": "Wailea",
+   "price": "$720-900/night",
+   "why": "Nine connected pools with waterslides, a river ride and rope swing make it the island's top kid-pleaser.",
+   "goodFor": "Pool-obsessed kids, splurge",
+   "url": "https://www.grandwailea.com"
+  },
+  {
+   "name": "Hyatt Regency Maui Resort & Spa",
+   "kind": "hotel",
+   "area": "Kaanapali",
+   "price": "$375-600/night",
+   "why": "Big water playground with slides on Kaanapali Beach, walkable to Whalers Village.",
+   "goodFor": "Active families, West Maui base",
+   "url": ""
+  },
+  {
+   "name": "Sheraton Maui Resort & Spa",
+   "kind": "hotel",
+   "area": "Kaanapali",
+   "price": "$340-430/night",
+   "why": "Value pick on Kaanapali Beach next to Black Rock for easy snorkeling.",
+   "goodFor": "Mid-budget beach resort",
+   "url": ""
+  },
+  {
+   "name": "Four Seasons Resort Maui at Wailea",
+   "kind": "hotel",
+   "area": "Wailea",
+   "price": "$765+/night",
+   "why": "Family pool and a complimentary kids' club on calm Wailea Beach.",
+   "goodFor": "Luxury with kids' club",
+   "url": "https://www.fourseasons.com/maui/"
+  },
+  {
+   "name": "Wailea Beach Resort - Marriott, Maui",
+   "kind": "hotel",
+   "area": "Wailea",
+   "price": "$625+/night",
+   "why": "Daily supervised kids' club, rooms for 4+, and home of the Te Au Moana luau.",
+   "goodFor": "Kids' club, luau on site",
+   "url": "https://www.marriott.com/en-us/hotels/hnmmc-wailea-beach-resort-marriott-maui/"
+  },
+  {
+   "name": "Fairmont Kea Lani",
+   "kind": "hotel",
+   "area": "Wailea",
+   "price": "$850+/night",
+   "why": "All-suite rooms give families space, plus kids' programs on Polo Beach.",
+   "goodFor": "All-suite space",
+   "url": ""
+  },
+  {
+   "name": "The Ritz-Carlton Maui, Kapalua",
+   "kind": "hotel",
+   "area": "Kapalua",
+   "price": "$900+/night",
+   "why": "Large tiered pool complex near gentle Kapalua beaches; quieter than Kaanapali.",
+   "goodFor": "Quiet luxury",
+   "url": ""
+  },
+  {
+   "name": "The Resort at Kapalua Bay (formerly Montage)",
+   "kind": "hotel",
+   "area": "Kapalua",
+   "price": "$1,000-1,750/night",
+   "why": "Multi-bedroom residences with full kitchens above calm, kid-friendly Kapalua Bay. Now Marriott-run.",
+   "goodFor": "Big groups, splurge",
+   "url": ""
+  },
+  {
+   "name": "OUTRIGGER Kaanapali Beach Resort",
+   "kind": "hotel",
+   "area": "Kaanapali",
+   "price": "$400-550/night",
+   "why": "Hawaiian-culture-focused resort right on Kaanapali Beach with family activities.",
+   "goodFor": "Culture, beachfront",
+   "url": "https://www.outrigger.com/hawaii/maui/kaanapali-beach-resort-hotel"
+  },
+  {
+   "name": "OUTRIGGER Honua Kai Resort & Spa",
+   "kind": "hotel",
+   "area": "Kaanapali (North Beach)",
+   "price": "$300-930/night + $40 resort fee",
+   "why": "Condo-style suites with kitchens and big pools on a quieter stretch of beach.",
+   "goodFor": "Kitchens + resort pools",
+   "url": "https://www.outrigger.com/hawaii/maui/honua-kai"
+  },
+  {
+   "name": "Napili Kai Beach Resort",
+   "kind": "hotel",
+   "area": "Napili",
+   "price": "$350-550/night",
+   "why": "Low-rise resort on calm Napili Bay, often rated great for families.",
+   "goodFor": "Calm bay swimming",
+   "url": ""
+  },
+  {
+   "name": "Maui Coast Hotel",
+   "kind": "hotel",
+   "area": "Kihei",
+   "price": "$185-280/night",
+   "why": "Budget-friendly Kihei hotel across from Kamaole Beach, near cheap eats.",
+   "goodFor": "Budget South Maui",
+   "url": ""
+  },
+  {
+   "name": "Maui Seaside Hotel",
+   "kind": "hotel",
+   "area": "Kahului",
+   "price": "$155-260/night",
+   "why": "Lowest-cost base near the airport; central for day trips island-wide.",
+   "goodFor": "Tight budget, short stays",
+   "url": ""
+  },
+  {
+   "name": "Kamaole Sands",
+   "kind": "rental",
+   "area": "Kihei",
+   "price": "$170-420/night",
+   "why": "Condo complex across from Kamaole III Beach with wading pool, hot tubs, BBQs; many units on Vrbo.",
+   "goodFor": "Families on a budget",
+   "url": ""
+  },
+  {
+   "name": "Hale Kamaole",
+   "kind": "rental",
+   "area": "Kihei",
+   "price": "$250-400/night (est.)",
+   "why": "Two-bedroom condos across from Kamaole III; check AC per unit when booking on Vrbo/Airbnb.",
+   "goodFor": "Extra bedrooms, beach park",
+   "url": ""
+  },
+  {
+   "name": "Mana Kai Maui",
+   "kind": "rental",
+   "area": "Kihei (Keawakapu)",
+   "price": "$300-500/night",
+   "why": "Right on Keawakapu Beach with pool and store; rented through Vrbo and the front desk.",
+   "goodFor": "Beachfront condo",
+   "url": ""
+  },
+  {
+   "name": "Maui Sunset",
+   "kind": "rental",
+   "area": "North Kihei",
+   "price": "$200-350/night",
+   "why": "Fully air-conditioned condos fronting a beach park with tennis courts.",
+   "goodFor": "AC, value",
+   "url": ""
+  },
+  {
+   "name": "Napili Shores (by OUTRIGGER)",
+   "kind": "rental",
+   "area": "Napili",
+   "price": "$350-475/night",
+   "why": "Garden condos a short walk to Napili Bay; many units have sleeper sofas for kids.",
+   "goodFor": "Laid-back West Maui",
+   "url": "https://hawaiivacationcondos.outrigger.com/hawaii/maui/napili-shores-maui-by-outrigger"
+  },
+  {
+   "name": "Kaanapali Alii",
+   "kind": "rental",
+   "area": "Kaanapali",
+   "price": "$700-1,000/night",
+   "why": "Spacious 2-bedroom oceanfront condos with kitchens, pools and tennis.",
+   "goodFor": "Space + Kaanapali Beach",
+   "url": ""
+  },
+  {
+   "name": "Kaanapali Shores",
+   "kind": "rental",
+   "area": "Honokowai/Kaanapali",
+   "price": "$450-800/night",
+   "why": "Two-bedroom ocean-view condos with pools, near Kaanapali Beach and Black Rock.",
+   "goodFor": "Family condo with pool",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Molokini & Turtle Town Snorkel (Pride of Maui)",
+   "category": "water",
+   "why": "Big boat with slide and calm, protected Molokini crater for first-time snorkelers.",
+   "duration": "5 hours",
+   "cost": "$198-213/adult, $158/child 4-12",
+   "kids": true,
+   "url": "https://www.prideofmaui.com"
+  },
+  {
+   "name": "Trilogy Discover Molokini Sail",
+   "category": "water",
+   "why": "Catamaran snorkel sail to Molokini with breakfast and lunch included.",
+   "duration": "5 hours",
+   "cost": "~$200/adult, ~$140/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pacific Whale Foundation Whale Watch",
+   "category": "water",
+   "why": "Humpbacks Dec-Apr with naturalists and a Jr. Naturalist program for kids.",
+   "duration": "2 hours",
+   "cost": "~$80-120/adult, kids less",
+   "kids": true,
+   "url": "https://www.pacificwhale.org"
+  },
+  {
+   "name": "Kapalua Bay Beach",
+   "category": "water",
+   "why": "Sheltered crescent bay with gentle water and reef snorkeling right off the sand.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Black Rock Snorkel, Kaanapali Beach",
+   "category": "water",
+   "why": "Turtles and reef fish steps from the Kaanapali resorts.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Turtle Town Kayak & Snorkel (Makena)",
+   "category": "water",
+   "why": "Paddle and snorkel with green sea turtles on a guided tour; ages 5+ on some tours.",
+   "duration": "3 hours",
+   "cost": "~$99-125/person",
+   "kids": true,
+   "url": "https://www.hawaiianpaddlesports.com"
+  },
+  {
+   "name": "Hawaiian Outrigger Canoe & Snorkel",
+   "category": "water",
+   "why": "Paddle a traditional canoe from Wailea Beach Park to snorkel Turtle Town.",
+   "duration": "2-3 hours",
+   "cost": "~$100-150/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kids' Surf Lesson in Kihei",
+   "category": "sports",
+   "why": "Beginner group lessons at Kalama Park's gentle waves; many schools take ages 8+.",
+   "duration": "2 hours",
+   "cost": "$95-115/person group",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Maui Ocean Center",
+   "category": "animals",
+   "why": "Hawaii's big aquarium with an ocean tunnel; perfect rainy-day or pre-snorkel visit.",
+   "duration": "3 hours",
+   "cost": "~$50/adult, ~$40/child",
+   "kids": true,
+   "url": "https://mauioceancenter.com"
+  },
+  {
+   "name": "Surfing Goat Dairy",
+   "category": "animals",
+   "why": "Upcountry goat farm tour with cheese tasting; kids get up close with goats.",
+   "duration": "1 hour",
+   "cost": "$33/adult, $24/child 3-11",
+   "kids": true,
+   "url": "https://surfinggoatdairy.com"
+  },
+  {
+   "name": "Haleakala Summit Sunrise",
+   "category": "outdoors",
+   "why": "Watch sunrise above the clouds from 10,000 ft; bring layers, it's freezing.",
+   "duration": "half day",
+   "cost": "$30/vehicle + $1 sunrise reservation",
+   "kids": false,
+   "url": "https://www.nps.gov/hale/"
+  },
+  {
+   "name": "Iao Valley State Monument",
+   "category": "outdoors",
+   "why": "Short paved walk to the Iao Needle in a lush valley; easy with little ones.",
+   "duration": "1-2 hours",
+   "cost": "$5/person + $10 parking (non-residents)",
+   "kids": true,
+   "url": "https://gostateparks.hawaii.gov/iao-valley"
+  },
+  {
+   "name": "Pipiwai Trail to Waimoku Falls",
+   "category": "outdoors",
+   "why": "Bamboo forest and giant banyan on the way to a 400-ft waterfall near Hana.",
+   "duration": "3 hours",
+   "cost": "$30/vehicle park pass",
+   "kids": false,
+   "url": "https://www.nps.gov/hale/"
+  },
+  {
+   "name": "Waianapanapa State Park",
+   "category": "outdoors",
+   "why": "Black sand beach, sea caves and blowholes near Hana; reservations required.",
+   "duration": "2 hours",
+   "cost": "$5/person + $10/vehicle",
+   "kids": true,
+   "url": "https://gostateparks.hawaii.gov/waianapanapa"
+  },
+  {
+   "name": "Twin Falls",
+   "category": "outdoors",
+   "why": "First easy waterfall stop on the Road to Hana with a farm stand.",
+   "duration": "1 hour",
+   "cost": "$10 parking",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Road to Hana Drive",
+   "category": "sights",
+   "why": "Famous winding drive of waterfalls, bridges and banana bread stands; go early.",
+   "duration": "full day",
+   "cost": "Free (gas + stops)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Garden of Eden Arboretum",
+   "category": "parks",
+   "why": "Easy garden paths with waterfall and coastline views on the Hana road.",
+   "duration": "1 hour",
+   "cost": "~$20/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kahanu Garden (NTBG)",
+   "category": "museums",
+   "why": "Huge Piilanihale Heiau and ethnobotany garden near Hana; weekdays only.",
+   "duration": "1-2 hours",
+   "cost": "$18 self-guided",
+   "kids": true,
+   "url": "https://ntbg.org"
+  },
+  {
+   "name": "Kula Botanical Garden",
+   "category": "parks",
+   "why": "Upcountry gardens with flowers and koi; cool break from the beach.",
+   "duration": "1 hour",
+   "cost": "$15/adult, $5/child 6-12",
+   "kids": true,
+   "url": "https://kbgmaui.com"
+  },
+  {
+   "name": "Ali'i Kula Lavender Farm",
+   "category": "parks",
+   "why": "Lavender fields with Upcountry views and lavender treats; open Fri-Mon.",
+   "duration": "1 hour",
+   "cost": "$3/person, kids 12 & under free",
+   "kids": true,
+   "url": "https://www.aliikulalavender.com"
+  },
+  {
+   "name": "Maui Tropical Plantation Tram",
+   "category": "sights",
+   "why": "Tram tour through fruit and coffee crops; free grounds and shops.",
+   "duration": "1 hour",
+   "cost": "~$22/adult, $12/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kamaole Beach Parks I-III",
+   "category": "relax",
+   "why": "Three lifeguarded Kihei beaches with restrooms, showers and grassy picnic areas.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kanaha Beach Park",
+   "category": "relax",
+   "why": "Calm beach near the airport with picnic areas, showers and restrooms.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kapalua Ziplines",
+   "category": "adventure",
+   "why": "Dual ziplines over West Maui valleys with ATV rides between lines; ages 10+.",
+   "duration": "3 hours",
+   "cost": "$180-250/person",
+   "kids": false,
+   "url": "https://www.kapaluaziplines.com"
+  },
+  {
+   "name": "Skyline Haleakala Zipline",
+   "category": "adventure",
+   "why": "Hawaii's original zipline course on Haleakala slopes; ages 8+.",
+   "duration": "2 hours",
+   "cost": "~$120/adult, kids discounted",
+   "kids": false,
+   "url": "https://skylinehawaii.com"
+  },
+  {
+   "name": "NorthShore Zipline Co.",
+   "category": "adventure",
+   "why": "Eco zipline course in Haiku that takes kids as young as 5.",
+   "duration": "2 hours",
+   "cost": "~$100-150/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Lahaina Luau",
+   "category": "shows",
+   "why": "Maui's classic traditional luau on the oceanfront, still operating in Lahaina.",
+   "duration": "3 hours",
+   "cost": "~$230/adult, kids less",
+   "kids": true,
+   "url": "https://www.oldlahainaluau.com"
+  },
+  {
+   "name": "Te Au Moana Luau",
+   "category": "shows",
+   "why": "Interactive, family-friendly luau at the Wailea Beach Marriott.",
+   "duration": "3 hours",
+   "cost": "$265/adult, $83/child 6-12",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Magic in Paradise (David Kuraya)",
+   "category": "shows",
+   "why": "Family magic show at ProArts in Kihei with keiki discounts.",
+   "duration": "1.5 hours",
+   "cost": "~$50-80; kids $10 off",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Whalers Village Free Hula Show",
+   "category": "shows",
+   "why": "Free evening hula performances at the Kaanapali beachfront mall.",
+   "duration": "30 minutes",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.whalersvillage.com"
+  },
+  {
+   "name": "Whalers Village Shopping",
+   "category": "shopping",
+   "why": "Open-air beachfront mall with shops, treats and dining in Kaanapali.",
+   "duration": "2 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "https://www.whalersvillage.com"
+  },
+  {
+   "name": "Bailey House Museum (Hale Hoikeike)",
+   "category": "museums",
+   "why": "Hawaiian artifacts and missionary history in Wailuku; pair with Iao Valley.",
+   "duration": "1 hour",
+   "cost": "~$10/adult",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Schaefer International Gallery at MACC",
+   "category": "museums",
+   "why": "Free rotating art exhibits at the Maui Arts & Cultural Center in Kahului.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.mauiarts.org"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Kihei Caffe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Kihei",
+   "why": "Early-opening South Maui institution with huge portions and breakfast all day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Gazebo",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Napili",
+   "why": "Oceanside favorite for macadamia nut pancakes; expect a line.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kula Lodge",
+   "cuisine": "Island American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Kula",
+   "why": "Mountain-view breakfast at 3,000 ft; try Kula strawberry pancakes.",
+   "diet": "Veggie frittata",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Charley's Restaurant",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Paia",
+   "why": "Paia institution since 1969 with cowboy-size breakfasts.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Plantation House",
+   "cuisine": "Island American",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Kapalua",
+   "why": "Golf-course views and well-loved Benedicts; serves all day.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cohnrestaurants.com/theplantationhouse"
+  },
+  {
+   "name": "Grandma's Coffee House",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Keokea (Upcountry)",
+   "why": "Historic family cafe with scratch baked goods; good stop on the way down from Haleakala.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Leoda's Kitchen and Pie Shop",
+   "cuisine": "Comfort food & pies",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Olowalu",
+   "why": "Sandwiches and famous pies in a farmhouse setting; open daily 10-6.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.leodas.com"
+  },
+  {
+   "name": "Paia Fish Market",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Paia",
+   "why": "Casual fish plates and burgers at picnic tables; second location in Kihei.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Coconuts Fish Cafe",
+   "cuisine": "Fish tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kihei",
+   "why": "Beloved fish tacos at two Kihei spots; easy with kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Da Kitchen",
+   "cuisine": "Hawaiian plate lunch",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kihei",
+   "why": "Giant local plate lunches ($15-25); a first-meal tradition for many families.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sam Sato's",
+   "cuisine": "Saimin & dry mein",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Wailuku",
+   "why": "Local staple since 1933 for dry mein, saimin and manju; closed Sundays.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tin Roof",
+   "cuisine": "Local takeout",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kahului",
+   "why": "Chef Sheldon Simeon's takeout bowls near the airport; no seating.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kalei's Lahaina",
+   "cuisine": "Local plates",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Lahaina (Cannery Mall)",
+   "why": "Local comfort plates reopened at Lahaina Cannery Mall.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fork & Salad",
+   "cuisine": "Salads & bowls",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Kihei",
+   "why": "Fast, fresh Hawaii-sourced salads and bowls.",
+   "diet": "Very vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hana Huli Huli BBQ / Koki Beach chicken",
+   "cuisine": "Huli huli chicken",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Hana",
+   "why": "Smoky roadside huli huli chicken plates near Hana; bring cash.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kula Bistro",
+   "cuisine": "Italian",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kula",
+   "why": "Family-run Upcountry spot for pasta, pizza and big portions.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mama's Fish House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Paia (Kuau)",
+   "why": "Bucket-list oceanfront dinner since 1973; book far ahead.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monkeypod Kitchen (Wailea)",
+   "cuisine": "Island gastropub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Wailea",
+   "why": "The South Shore family default: wide menu, pizzas, relaxed room.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.monkeypodkitchen.com"
+  },
+  {
+   "name": "Monkeypod Kitchen (Kaanapali)",
+   "cuisine": "Island gastropub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kaanapali (Whalers Village)",
+   "why": "Oceanfront at Whalers Village; mostly walk-in, open till 10.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.monkeypodkitchen.com"
+  },
+  {
+   "name": "Duke's Beach House Maui",
+   "cuisine": "Hawaii Regional",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kaanapali (Honua Kai)",
+   "why": "Open-air beachside dinner with hula pie for dessert.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hula Grill Kaanapali",
+   "cuisine": "Hawaii Regional",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kaanapali",
+   "why": "Toes-in-sand tables at Whalers Village; easy family pick.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Merriman's Kapalua",
+   "cuisine": "Farm-to-table",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Kapalua",
+   "why": "Sunset point dining with local ingredients; special-occasion pick.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Sansei Seafood Restaurant & Sushi Bar",
+   "cuisine": "Sushi & Asian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kapalua",
+   "why": "Acclaimed sushi bar; kids like the crispy wontons and ramen.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sea House Restaurant",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Napili",
+   "why": "Open-air oceanfront at Napili Kai with award-winning happy hour.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mala Ocean Tavern",
+   "cuisine": "Island seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Lahaina",
+   "why": "First Front Street spot to reopen after the fire; waterfront tables.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Honu Oceanside",
+   "cuisine": "Seafood & pizza",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Lahaina",
+   "why": "Reopened in 2024; ocean views and pizzas that suit kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Matteo's Osteria",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Wailea",
+   "why": "Handmade pastas and pizzette in Wailea Town Center.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cool Cat Cafe",
+   "cuisine": "Burgers & diner",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kihei",
+   "why": "Fifties-style burger diner, reopened in Kihei after the Lahaina fire.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hali'imaile General Store",
+   "cuisine": "Hawaii Regional",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Hali'imaile (Upcountry)",
+   "why": "Fodor's Choice farmhouse dining with local ingredients and big portions.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ululani's Hawaiian Shave Ice",
+   "cuisine": "Shave ice",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kihei, Kahului & more",
+   "why": "Award-winning shave ice kids beg for daily ($6-10).",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tobi's Poke & Shave Ice",
+   "cuisine": "Shave ice & poke",
+   "meal": "treats",
+   "price": "$",
+   "area": "Paia & Kihei",
+   "why": "Paia favorite since 1992, now also in Kihei.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "T. Komoda Store and Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Makawao",
+   "why": "Century-old bakery famous for cream puffs and stick donuts; sells out by 10am.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Aunty Sandy's Banana Bread",
+   "cuisine": "Banana bread",
+   "meal": "treats",
+   "price": "$",
+   "area": "Keanae (Road to Hana)",
+   "why": "Top-rated warm banana bread on the Hana road; closed Sundays, bring cash.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Coconut Glen's",
+   "cuisine": "Coconut ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Road to Hana (MM 27.5)",
+   "why": "Quirky roadside stand with dairy-free coconut ice cream.",
+   "diet": "Dairy-free/vegan",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Surfing Monkey Hawaiian Shave Ice",
+   "cuisine": "Shave ice",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kihei",
+   "why": "South Maui shave ice with two locations.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "napa-sonoma",
+  "name": "Boon Fly Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about weekend waits and slow seating.",
+  "seen": "OpenTable, Google (via aggregators), Stark Insider",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Grace's Table",
+  "verdict": "ok",
+  "note": "Complaints are mostly one-off: a longtime regular found a recent dish off; no pattern.",
+  "seen": "OpenTable, Foursquare, Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Sunflower Caffe",
+  "verdict": "ok",
+  "note": "Complaints are about rising prices, unanswered phones, few restrooms and inattentive staff after food arrives.",
+  "seen": "Google, DoorDash, Travelsort",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "The Parish Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about crowds; OpenTable notes service can occasionally fluctuate.",
+  "seen": "OpenTable, Yelp rating",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Costeaux French Bakery & Cafe",
+  "verdict": "ok",
+  "note": "Only mild criticism found (menu not very French); no relevant complaints.",
+  "seen": "Roadtrippers, Birdeye, Google",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Gott's Roadside",
+  "verdict": "ok",
+  "note": "Complaints are mostly crowds and waits; a few mention occasionally overcooked burgers.",
+  "seen": "Yelp rating, TripAdvisor, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Mothers Tacos",
+  "verdict": "unknown",
+  "note": "No low-star review content for the Napa location found in snippets.",
+  "seen": "Yelp rating, DoorDash, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "El Molino Central",
+  "verdict": "ok",
+  "note": "Complaints are about sold-out items, small parking lot and small space.",
+  "seen": "Yelp, Birdeye, Michelin",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Farmstead at Long Meadow Ranch",
+  "verdict": "ok",
+  "note": "Only complaint found is low value score on OpenTable (price), not relevant.",
+  "seen": "OpenTable, Foursquare, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Mustards Grill",
+  "verdict": "ok",
+  "note": "Complaints are mostly prices and a 2025 blog calling food weak and outdoor seating dusty.",
+  "seen": "OpenTable, Google, Yelp rating, blog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Bistro Jeanty",
+  "verdict": "ok",
+  "note": "Older critic revisits (SF Chronicle, 2019 review) called food and service uneven; nothing recent found.",
+  "seen": "SF Chronicle via TripExpert, Wongnai, OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Bottega",
+  "verdict": "watch",
+  "note": "Several reviews call service inconsistent or terrible; ownership changed in 2025 amid a legal dispute.",
+  "seen": "OpenTable, Yelp rating, Wine Berserkers, news",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Charlie's Napa Valley",
+  "verdict": "ok",
+  "note": "Some diners found service inattentive; others praised it. No pattern of serious issues.",
+  "seen": "Birdeye, Yelp rating, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "the girl & the fig",
+  "verdict": "ok",
+  "note": "Lowest found was one 2-star OpenTable score with positive text; critics call it slightly uneven.",
+  "seen": "OpenTable, KQED",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Bouchon Bakery",
+  "verdict": "ok",
+  "note": "Complaints are mostly about long lines.",
+  "seen": "Yelp, Google, The Infatuation",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "napa-sonoma",
+  "name": "Noble Folk Ice Cream & Pie Bar",
+  "verdict": "ok",
+  "note": "One Oct 2025 review called staff resentful; others note sample limits, few seats and lines.",
+  "seen": "Yelp, Google (via aggregators)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Blue Scorcher Bakery & Café",
+  "verdict": "watch",
+  "note": "MapQuest marks it Closed (unconfirmed); reviews mention slow busy service and bland soup.",
+  "seen": "HappyCow, Roadtrippers, TripAdvisor, MapQuest",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Lazy Susan Cafe",
+  "verdict": "ok",
+  "note": "Main gripe is cash or check only (ATM across street); tiny tables. Bring cash.",
+  "seen": "Daily Astorian, Coast Weekend, AAA, MapQuest",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Nelscott Breakfast House",
+  "verdict": "ok",
+  "note": "Complaints are about limited parking and slow service when busy.",
+  "seen": "Wanderlog, Bring Fido, Explore Lincoln City",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Little Brown Hen Cafe",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets (about 4% of ratings are 1 star).",
+  "seen": "Yelp rating, Restaurantji, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Cannon Beach Smokehouse and Charcuterie",
+  "verdict": "ok",
+  "note": "Complaints are about a tiny, dark room and limited parking.",
+  "seen": "Yelp (via MapQuest), Casago, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Hwy 101 Burger",
+  "verdict": "ok",
+  "note": "One Aug 2024 DoorDash review said burgers came undercooked and dry several times; otherwise praised.",
+  "seen": "DoorDash, Yelp rating, Birdeye",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Pub Fish & Chips",
+  "verdict": "ok",
+  "note": "Mild complaints: greasy or thick fish coating, one odd-mannered staffer; no 1-star reviews seen.",
+  "seen": "Wanderlog, Yelp rating, meniu.menu",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Nosh Eatery",
+  "verdict": "ok",
+  "note": "Complaints are slow service when short-staffed and items selling out.",
+  "seen": "HappyCow, Menuweb, Wanderlog, MapQuest",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Bridgewater Bistro",
+  "verdict": "ok",
+  "note": "Lowest found was a 3-star OpenTable review saying food did not match the hype.",
+  "seen": "OpenTable, TripAdvisor, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Oros Fireside Restaurant",
+  "verdict": "unknown",
+  "note": "About 8% of ratings are 1 star, but no low-star review text found in snippets.",
+  "seen": "Restaurantji, Wanderlog, TravelPal",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Clearwater Restaurant",
+  "verdict": "ok",
+  "note": "Only critical note found is a 2018 tip calling it meh for the price.",
+  "seen": "Foursquare, Yelp (via MapQuest), TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Local Ocean Seafoods",
+  "verdict": "ok",
+  "note": "Complaints are about noise and a reservation mix-up (no longer on OpenTable).",
+  "seen": "OpenTable, Yelp rating, Roadfood",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "Waterfront Depot Restaurant",
+  "verdict": "ok",
+  "note": "Complaints are about a small, loud room, long waits and one so-so seafood platter.",
+  "seen": "Yelp (via MapQuest), Birdeye, Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "oregon-coast",
+  "name": "La Pomodori Ristorante",
+  "verdict": "ok",
+  "note": "Only mild criticism found (sauces too similar); no relevant complaints.",
+  "seen": "Birdeye, Wanderlog, Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Ripplewood Cafe",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets.",
+  "seen": "See Monterey, Petit Fute",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Jeannine's Bakery & Restaurant",
+  "verdict": "ok",
+  "note": "Complaints are weekend lines and one 1-star Yelp review about poor service.",
+  "seen": "TripAdvisor, Yelp, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Helena Avenue Bakery",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets.",
+  "seen": "Yelp (via MapQuest), Franki",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Big Sur Taphouse",
+  "verdict": "ok",
+  "note": "Mild complaints: some dry dishes, so-so service, one note of dirty bathrooms.",
+  "seen": "Yelp, Google rating, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Splash Cafe",
+  "verdict": "ok",
+  "note": "Complaints are crowds and lines and one note of small lobster portion.",
+  "seen": "Wanderlog, TripAdvisor, DoorDash",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Lilly's Tacos",
+  "verdict": "ok",
+  "note": "A few reviews call the meat dry and bland and one says service was unfriendly; cash only.",
+  "seen": "Yelp (via aggregators), Time Out, UCSB Magazine",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Shadowbrook",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets (about 2% of ratings are 1 star).",
+  "seen": "TripAdvisor, OpenTable, Yelp rating",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Sierra Mar",
+  "verdict": "ok",
+  "note": "Complaints are about price and value, pricey coffee add-ons and food sometimes underwhelming.",
+  "seen": "OpenTable, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Robin's Restaurant",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets.",
+  "seen": "OpenTable, TripAdvisor, Google rating",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "pch",
+  "name": "Loquita",
+  "verdict": "ok",
+  "note": "OpenTable notes occasional service lapses and a lively, loud room.",
+  "seen": "OpenTable, Michelin, TripAdvisor rating",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "santa-cruz-monterey",
+  "name": "Zachary's",
+  "verdict": "ok",
+  "note": "Complaints are long weekend lines and one old rant about a single waitress.",
+  "seen": "Birdeye, Google rating, Yelp rating",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "santa-cruz-monterey",
+  "name": "Gayle's Bakery & Rosticceria",
+  "verdict": "ok",
+  "note": "Complaints are mostly about waits and crowds.",
+  "seen": "Frankiapp, Yelp rating, Pos.do",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "santa-cruz-monterey",
+  "name": "The Real Taco",
+  "verdict": "unknown",
+  "note": "No low-star review content for this location found in snippets.",
+  "seen": "Yext, Stacker (Yelp data), Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "santa-cruz-monterey",
+  "name": "Monterey's Fish House",
+  "verdict": "ok",
+  "note": "One diner was not told the price of specials; otherwise complaints are about waits.",
+  "seen": "OpenTable, Roadtrippers, MenuPix",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "santa-cruz-monterey",
+  "name": "The Penny Ice Creamery",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets.",
+  "seen": "Stacker (Yelp data), Restaurantji, Wanderlog",
+  "asof": "2026-12-25"
+ }
+]

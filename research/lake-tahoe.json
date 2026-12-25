@@ -1,0 +1,717 @@
+{
+ "name": "Lake Tahoe",
+ "region": "California & Nevada",
+ "theme": "lake",
+ "asof": "2026-12-24",
+ "why": "Clear water, sandy beaches, easy paddling and short hikes give every age something to do, and the North and South shores offer very different bases. Best from late June to mid-September when the lake is warm enough to swim.",
+ "bestFor": "Beaches, paddling and lake cabins",
+ "travel": "LA: fly LAX to Reno (~1h30) then drive ~1h to the lake, or drive ~7-8h via US-395. Seattle: nonstop SEA to Reno ~2h, then ~1h drive. Sacramento (SMF) is another option, ~2h drive.",
+ "stays": [
+  {
+   "name": "The Landing Resort & Spa",
+   "kind": "hotel",
+   "area": "South Lake Tahoe (near Heavenly Village)",
+   "price": "$400-800/night",
+   "why": "Lakefront resort with beach access, pool and spa; suites suit families wanting a treat.",
+   "goodFor": "Splurge on the South Shore",
+   "url": "https://www.landingtahoe.com"
+  },
+  {
+   "name": "Basecamp Tahoe South",
+   "kind": "hotel",
+   "area": "South Lake Tahoe (Stateline)",
+   "price": "$120-250/night",
+   "why": "Playful budget hotel with bunk rooms and a rooftop hot tub, walkable to Heavenly Village.",
+   "goodFor": "Budget with kids",
+   "url": "https://www.basecamphotels.com/tahoe-south"
+  },
+  {
+   "name": "Camp Richardson Resort",
+   "kind": "hotel",
+   "area": "South Shore (Camp Rich / Pope Beach)",
+   "price": "$150-400/night",
+   "why": "1920s hotel plus cabins sleeping 2-8 on the beach, with marina, ice cream parlor and bike paths.",
+   "goodFor": "Classic beach cabins",
+   "url": "https://www.camprichardson.com"
+  },
+  {
+   "name": "Zephyr Cove Resort",
+   "kind": "hotel",
+   "area": "East Shore, Nevada (Zephyr Cove)",
+   "price": "$250-550/night",
+   "why": "Rustic lakeside cabins steps from a big beach, marina, parasailing and the M.S. Dixie II.",
+   "goodFor": "Beach and boating",
+   "url": "https://www.zephyrcove.com"
+  },
+  {
+   "name": "The Lodge at Edgewood Tahoe",
+   "kind": "hotel",
+   "area": "Stateline, Nevada",
+   "price": "$600-1,200/night",
+   "why": "Luxury lodge on the lake with a beach, pools and big rooms with fireplaces.",
+   "goodFor": "Luxury lakefront",
+   "url": "https://www.edgewoodtahoe.com"
+  },
+  {
+   "name": "Lake Tahoe Resort Hotel",
+   "kind": "hotel",
+   "area": "South Lake Tahoe",
+   "price": "$150-300/night",
+   "why": "All-suite hotel with separate living areas, an easy fit for a family of four or five.",
+   "goodFor": "Value suites",
+   "url": ""
+  },
+  {
+   "name": "Marriott's Timber Lodge",
+   "kind": "hotel",
+   "area": "Heavenly Village, South Lake Tahoe",
+   "price": "$250-500/night",
+   "why": "Villas with kitchens beside the gondola and village shops; two-bedroom units fit two families.",
+   "goodFor": "Kitchens and walkability",
+   "url": ""
+  },
+  {
+   "name": "Hyatt Regency Lake Tahoe Resort, Spa & Casino",
+   "kind": "hotel",
+   "area": "Incline Village, Nevada",
+   "price": "$350-700/night",
+   "why": "Full resort with a private beach, pools and lakeside cottages on the quieter North Shore.",
+   "goodFor": "North Shore resort",
+   "url": ""
+  },
+  {
+   "name": "The Incline Lodge",
+   "kind": "hotel",
+   "area": "Incline Village, Nevada",
+   "price": "$180-350/night",
+   "why": "Mid-priced lodge with pool and hot tub close to the lake and Sand Harbor.",
+   "goodFor": "Mid-range North Shore",
+   "url": ""
+  },
+  {
+   "name": "Granlibakken Tahoe",
+   "kind": "hotel",
+   "area": "Tahoe City",
+   "price": "$200-450/night",
+   "why": "Wooded resort with townhome units, a pool, and the Treetop Adventure Park next door.",
+   "goodFor": "Forest base near Tahoe City",
+   "url": "https://www.granlibakken.com"
+  },
+  {
+   "name": "Everline Resort & Spa",
+   "kind": "hotel",
+   "area": "Olympic Valley (Palisades Tahoe)",
+   "price": "$300-650/night",
+   "why": "Big mountain resort with heated pools and a water slide, 15 minutes from the lake.",
+   "goodFor": "Pools and mountain views",
+   "url": "https://www.hyatt.com/destination-by-hyatt/en-US/rnodh-everline-resort-and-spa-lake-tahoe"
+  },
+  {
+   "name": "Mourelatos Lakeshore Resort",
+   "kind": "hotel",
+   "area": "Tahoe Vista",
+   "price": "$300-600/night",
+   "why": "Small lakefront resort with its own beach; kitchenette units help with meals.",
+   "goodFor": "Private beach, North Shore",
+   "url": ""
+  },
+  {
+   "name": "Cedar Glen Lodge",
+   "kind": "hotel",
+   "area": "Tahoe Vista",
+   "price": "$180-400/night",
+   "why": "Cottages and rooms across from the lake with a pool, hot tub and fire pits.",
+   "goodFor": "Cottages for families",
+   "url": ""
+  },
+  {
+   "name": "Lakeland Village",
+   "kind": "rental",
+   "area": "South Lake Tahoe",
+   "price": "$250-600/night",
+   "why": "Condo and townhome complex on 19 acres with a private beach, pier, two pools and a playground.",
+   "goodFor": "Two families, beach access",
+   "url": ""
+  },
+  {
+   "name": "Tahoe Keys homes",
+   "kind": "rental",
+   "area": "South Lake Tahoe (Tahoe Keys)",
+   "price": "$300-800/night",
+   "why": "Neighborhood of houses on canals, many with docks; lots of 3-4 bedroom listings for groups.",
+   "goodFor": "Big houses with docks",
+   "url": ""
+  },
+  {
+   "name": "Incline Village condos",
+   "kind": "rental",
+   "area": "Incline Village, Nevada",
+   "price": "$200-500/night",
+   "why": "Plentiful family condos near Sand Harbor and Diamond Peak, many with pool and spa access.",
+   "goodFor": "North Shore condos",
+   "url": ""
+  },
+  {
+   "name": "West Shore cabins (Homewood / Tahoma)",
+   "kind": "rental",
+   "area": "West Shore",
+   "price": "$300-700/night",
+   "why": "Classic wood cabins near quiet beaches, Sugar Pine Point and Emerald Bay.",
+   "goodFor": "Old-Tahoe cabin feel",
+   "url": ""
+  },
+  {
+   "name": "Kings Beach & Tahoe Vista cabins",
+   "kind": "rental",
+   "area": "North Shore (California)",
+   "price": "$250-600/night",
+   "why": "Walkable to Kings Beach sand, kayak rentals and casual food.",
+   "goodFor": "Walk-to-beach cabins",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Emerald Bay State Park & Vikingsholm",
+   "category": "sights",
+   "why": "Iconic bay with a 1929 Scandinavian mansion; 30-min house tours in summer. Steep 1-mile trail down; park early or shuttle.",
+   "duration": "half day",
+   "cost": "Tour ~$15/adult, $10/child; parking fee",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=506"
+  },
+  {
+   "name": "Eagle Falls Trail",
+   "category": "outdoors",
+   "why": "Short, kid-friendly climb to a waterfall above Emerald Bay.",
+   "duration": "1-2 hours",
+   "cost": "Parking fee",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sand Harbor",
+   "category": "water",
+   "why": "Turquoise coves and boulders with gentle swimming; lot fills early in summer.",
+   "duration": "full day",
+   "cost": "~$10-15/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lake Tahoe Shakespeare Festival",
+   "category": "shows",
+   "why": "Evening shows on the Sand Harbor beach stage, July to late August.",
+   "duration": "evening",
+   "cost": "$20-120/ticket",
+   "kids": false,
+   "url": "https://laketahoeshakespeare.com"
+  },
+  {
+   "name": "Kings Beach State Recreation Area",
+   "category": "water",
+   "why": "Wide sandy beach with shallow water, playground and paddle rentals in town.",
+   "duration": "half day",
+   "cost": "Free (paid parking)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Commons Beach & Concerts",
+   "category": "parks",
+   "why": "Tahoe City beach with playground; free summer Sunday concerts.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pope & Baldwin Beaches",
+   "category": "water",
+   "why": "Long sandy South Shore beaches with shallow water and calm mornings.",
+   "duration": "half day",
+   "cost": "~$10/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Nevada Beach",
+   "category": "water",
+   "why": "Sandy beach with big mountain views and picnic areas near Stateline.",
+   "duration": "half day",
+   "cost": "~$10/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Zephyr Cove Beach & Parasailing",
+   "category": "adventure",
+   "why": "Busy beach with parasail flights, jet skis and boat rentals.",
+   "duration": "half day",
+   "cost": "Parasail ~$100+/person",
+   "kids": false,
+   "url": "https://www.zephyrcove.com"
+  },
+  {
+   "name": "M.S. Dixie II Paddlewheeler Cruise",
+   "category": "sights",
+   "why": "Narrated sternwheeler cruise from Zephyr Cove to Emerald Bay (summer).",
+   "duration": "2-3 hours",
+   "cost": "~$75-90/adult, less for kids",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kayak Tahoe Rentals & Tours",
+   "category": "water",
+   "why": "Rentals and guided paddles from Timber Cove and beaches incl. Emerald Bay.",
+   "duration": "2-4 hours",
+   "cost": "Rentals from ~$35, tours ~$80+",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tahoe City Kayak Sand Harbor Tour",
+   "category": "water",
+   "why": "Guided paddle along the East Shore boulders and coves.",
+   "duration": "half day",
+   "cost": "~$100+/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Clearly Tahoe Clear Kayaks",
+   "category": "water",
+   "why": "See-through kayaks and pedal kayaks; kids love seeing the lakebed.",
+   "duration": "2 hours",
+   "cost": "~$100+/boat",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Truckee River Raft Float",
+   "category": "water",
+   "why": "Gentle self-guided 5-mile float from Tahoe City with shuttle back (summer).",
+   "duration": "2-3 hours",
+   "cost": "~$50/adult, less for kids",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Heavenly Gondola & Epic Discovery",
+   "category": "adventure",
+   "why": "Gondola to big views plus ropes course, zip line and mountain coaster (summer).",
+   "duration": "half day",
+   "cost": "Gondola ~$60+, passes ~$100",
+   "kids": true,
+   "url": "https://www.skiheavenly.com"
+  },
+  {
+   "name": "Palisades Tahoe Aerial Tram",
+   "category": "sights",
+   "why": "Tram to High Camp with views, a pool and hiking in summer.",
+   "duration": "half day",
+   "cost": "~$60/adult",
+   "kids": true,
+   "url": "https://www.palisadestahoe.com"
+  },
+  {
+   "name": "Tahoe Treetop Adventure Park",
+   "category": "adventure",
+   "why": "Tree-to-tree ropes and zip courses in the forest, ages 5+.",
+   "duration": "2-3 hours",
+   "cost": "~$40-65/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Thunderbird Lodge Tour",
+   "category": "sights",
+   "why": "Historic 1939 lakeside estate with an underground tunnel; reservations only.",
+   "duration": "2 hours",
+   "cost": "~$75/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Taylor Creek Visitor Center",
+   "category": "animals",
+   "why": "Rainbow Trail and stream-profile chamber; kokanee salmon run in October.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tallac Historic Site",
+   "category": "museums",
+   "why": "Old-Tahoe summer estates on the shore with grounds to wander.",
+   "duration": "1-2 hours",
+   "cost": "Free grounds",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tahoe East Shore Trail",
+   "category": "outdoors",
+   "why": "Paved bike and walk path from Incline Village to Sand Harbor with lake views.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tahoe City Lakeside Bike Trail",
+   "category": "outdoors",
+   "why": "Flat, paved path along the lake and Truckee River; rent bikes in town.",
+   "duration": "2-3 hours",
+   "cost": "Bike rental ~$30-50",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gatekeeper's Museum",
+   "category": "museums",
+   "why": "Small Tahoe City museum on Washoe culture and lake history.",
+   "duration": "1 hour",
+   "cost": "~$5",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "UC Davis Tahoe Science Center",
+   "category": "museums",
+   "why": "Hands-on lake science exhibits in Incline Village.",
+   "duration": "1 hour",
+   "cost": "Donation",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "D.L. Bliss State Park",
+   "category": "outdoors",
+   "why": "Rocky coves, Lester Beach and the Rubicon Trail toward Emerald Bay.",
+   "duration": "half day",
+   "cost": "~$10/car",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Heavenly Village",
+   "category": "shopping",
+   "why": "Walkable shops, ice cream and summer outdoor movies by the gondola.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lake Tahoe AleWorX lawn games",
+   "category": "relax",
+   "why": "Outdoor beer garden and lawn games; easy late-afternoon unwind.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Kings Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Kings Beach",
+   "why": "Most popular morning spot in Kings Beach; worth the wait.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Log Cabin Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Kings Beach",
+   "why": "Real log cabin with a huge breakfast menu and ice cream.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Red Hut Cafe",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "South Lake Tahoe",
+   "why": "Local institution since 1959 with waffles and shakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ernie's Coffee Shop",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "South Lake Tahoe",
+   "why": "Cabin-style diner open since 1968 with hearty plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fire Sign Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "West Shore (Tahoe City)",
+   "why": "Pancakes and huevos rancheros since 1978; expect a line.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bert's Cafe",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "South Lake Tahoe",
+   "why": "All-day breakfast and classic diner food.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Post Office Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Carnelian Bay",
+   "why": "North Shore family breakfast favorite.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sprouts Cafe",
+   "cuisine": "Healthy cafe",
+   "meal": "lunch",
+   "price": "$",
+   "area": "South Lake Tahoe",
+   "why": "Long-running spot for wraps, smoothies and quick bites.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Getaway Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Meyers",
+   "why": "Good first or last stop on the way in or out of South Lake.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Keys Cafe",
+   "cuisine": "Cafe",
+   "meal": "lunch",
+   "price": "$",
+   "area": "South Lake Tahoe",
+   "why": "Relaxed cafe; kids like the fruit smoothies.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Spoon",
+   "cuisine": "Californian",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tahoe City (West Lake Blvd)",
+   "why": "Small local spot with fresh, seasonal plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gar Woods Grill & Pier",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$$",
+   "area": "Carnelian Bay",
+   "why": "Lakefront deck best for lunch; famous Wet Woody drink.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rosie's Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tahoe City",
+   "why": "Family favorite since the 1960s, open all day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Riva Grill",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Ski Run Marina, South Lake",
+   "why": "Lakefront dinner at the marina; sister to Gar Woods.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Za's Lakefront",
+   "cuisine": "Italian / pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Tahoe City",
+   "why": "Casual lakeview pizza, pasta and burgers for big groups.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jake's on the Lake",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Tahoe City",
+   "why": "Waterfront dining since 1978, for a nicer night.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Lanza's",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kings Beach",
+   "why": "Family recipes and big portions in a homey room.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lake Tahoe AleWorX",
+   "cuisine": "Pizza / pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "South Lake Tahoe (the Y)",
+   "why": "Wood-fired pizza and burgers with indoor and outdoor seating.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rojo's",
+   "cuisine": "Mexican / American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "South Lake Tahoe",
+   "why": "Kids' menu with plenty of choices.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Zephyr Cove Restaurant",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Zephyr Cove, Nevada",
+   "why": "Lakeshore setting for an easy family dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sunnyside Restaurant",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "West Shore (Tahoe City)",
+   "why": "Big lake deck, a classic summer sunset spot.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chambers Landing Bar & Grill",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Homewood",
+   "why": "Open-air lakefront dining, summer only.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bridgetender Tavern & Grill",
+   "cuisine": "Burgers / pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Tahoe City",
+   "why": "Riverside burgers on a patio by the Truckee River.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tahoe House Bakery & Gourmet",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Tahoe City",
+   "why": "Family bakery since 1977; nussgipfel sell out by mid-morning.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Susie Scoops",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "South Lake Tahoe",
+   "why": "Local scoop shop for after the beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Baked Bear",
+   "cuisine": "Ice cream sandwiches",
+   "meal": "treats",
+   "price": "$",
+   "area": "South Lake Tahoe",
+   "why": "Build-your-own cookie ice cream sandwiches.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Little Truckee Ice Creamery",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Truckee (Donner Lake)",
+   "why": "Classic ice cream stop near Donner Lake.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

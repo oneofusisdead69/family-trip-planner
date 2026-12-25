@@ -1,0 +1,163 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "five5eeds": {
+   "google": 4.6,
+   "googleN": 1849,
+   "one": 69,
+   "wl": "Five5eeds",
+   "addr": "1600 Snow Creek Dr EF, Park City, UT 84060",
+   "status": "open"
+  },
+  "saltbox": {
+   "google": 4.5,
+   "googleN": 426,
+   "one": 24,
+   "wl": "SALTBOX",
+   "addr": "1782 Prospector Ave, Park City, UT 84060",
+   "status": "open"
+  },
+  "nosh": {
+   "google": 4.8,
+   "googleN": 805,
+   "one": 25,
+   "wl": "Nosh",
+   "addr": "1890 Bonanza Dr #112, Park City, UT 84060",
+   "status": "open"
+  },
+  "baan thai cuisine & bar": {
+   "google": 4.6,
+   "googleN": 542,
+   "one": 9,
+   "wl": "Baan Thai Cuisine & Bar",
+   "addr": "710 Main St Ste 3-103, Park City, UT 84060",
+   "status": "open"
+  },
+  "harvest": {
+   "google": 4.6,
+   "googleN": 704,
+   "one": 24,
+   "wl": "Harvest",
+   "addr": "820 Park Ave #101, Park City, UT 84060",
+   "status": "open"
+  },
+  "the bridge cafe and grill": {
+   "google": 4.6,
+   "googleN": 2064,
+   "one": 55,
+   "wl": "The Bridge Cafe and Grill",
+   "addr": "upper deck, 825 Main St, Park City, UT 84060",
+   "status": "open"
+  },
+  "riverhorse on main": {
+   "google": 4.5,
+   "googleN": 1136,
+   "one": 62,
+   "wl": "Riverhorse on Main",
+   "addr": "540 Main St, Park City, UT 84060",
+   "status": "open"
+  },
+  "twisted fern": {
+   "google": 4.6,
+   "googleN": 734,
+   "one": 27,
+   "wl": "Twisted Fern",
+   "addr": "1300 Snow Creek Dr Ste RS, Park City, UT 84060",
+   "status": "open"
+  },
+  "fletcher's": {
+   "google": 4.5,
+   "googleN": 623,
+   "one": 20,
+   "wl": "Fletcher's",
+   "addr": "562 Main St, Park City, UT 84060",
+   "status": "open"
+  },
+  "handle": {
+   "google": 4.4,
+   "googleN": 765,
+   "one": 41,
+   "wl": "Handle",
+   "addr": "136 Heber Ave, Park City, UT 84060",
+   "status": "open"
+  },
+  "firewood": {
+   "google": 4.5,
+   "googleN": 595,
+   "one": 24,
+   "wl": "Firewood",
+   "addr": "306 Main St, Park City, UT 84060",
+   "status": "open"
+  },
+  "chimayo": {
+   "google": 4.5,
+   "googleN": 899,
+   "one": 34,
+   "wl": "Chimayo",
+   "addr": "368 Main St, Park City, UT 84060",
+   "status": "temp"
+  },
+  "yuki yama sushi": {
+   "google": 4.5,
+   "googleN": 1101,
+   "one": 56,
+   "wl": "Yuki Yama Sushi",
+   "addr": "586 Main St, Park City, UT 84060",
+   "status": "open"
+  },
+  "atticus coffee, teahouse & gifts": {
+   "google": 4.6,
+   "googleN": 1453,
+   "one": 37,
+   "wl": "Atticus Coffee & Teahouse",
+   "addr": "738 Main St Ste 103, Park City, UT 84060",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Ruth's Chris Steak House",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Park City",
+   "why": "Ruth's Chris Steak House is an upscale steakhouse located in the Park City Hotel, offering a sophisticated and elegant setting for diners.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.ruthschris.com/",
+   "google": 4.6,
+   "googleN": 1319,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1319.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Matilda",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "",
+   "area": "Park City",
+   "why": "Matilda is a culinary gem that has quickly become a favorite among both travelers and locals.",
+   "diet": "",
+   "kids": false,
+   "url": "https://matildaparkcity.com/",
+   "google": 4.5,
+   "googleN": 315,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 5% of 315.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 2
+ }
+}

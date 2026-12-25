@@ -1,0 +1,138 @@
+[
+{
+"slug": "los-cabos",
+"name": "Mama's Royal Caf\u00e9",
+"area": "Downtown Cabo San Lucas",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 260
+},
+{
+"slug": "los-cabos",
+"name": "7 Seas",
+"area": "Playa Acapulquito (Corridor)",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 202
+},
+{
+"slug": "los-cabos",
+"name": "Tacos Guss",
+"area": "Downtown Cabo San Lucas",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 1500
+},
+{
+"slug": "los-cabos",
+"name": "El Paisa",
+"area": "Cabo San Lucas",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 350
+},
+{
+"slug": "los-cabos",
+"name": "El Toro G\u00fcero",
+"area": "San Jos\u00e9 del Cabo",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 370
+},
+{
+"slug": "los-cabos",
+"name": "El Farall\u00f3n",
+"area": "Waldorf Astoria Pedregal",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 530
+},
+{
+"slug": "los-cabos",
+"name": "Acre",
+"area": "San Jos\u00e9 del Cabo outskirts",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 590
+},
+{
+"slug": "los-cabos",
+"name": "Sunset Monalisa",
+"area": "Corridor near Cabo San Lucas",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 759
+},
+{
+"slug": "los-cabos",
+"name": "Edith's",
+"area": "M\u00e9dano area",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 670
+},
+{
+"slug": "mexico-city",
+"name": "Lardo",
+"area": "Condesa",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 473
+},
+{
+"slug": "mexico-city",
+"name": "Maque",
+"area": "Condesa",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 233
+},
+{
+"slug": "mexico-city",
+"name": "El Tizoncito",
+"area": "Condesa",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 158
+},
+{
+"slug": "mexico-city",
+"name": "Taquer\u00eda El Califa",
+"area": "Condesa",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 127
+},
+{
+"slug": "mexico-city",
+"name": "Expendio de Ma\u00edz Sin Nombre",
+"area": "Roma Norte",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 141
+},
+{
+"slug": "mexico-city",
+"name": "M\u00e1ximo",
+"area": "Roma Norte",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 272
+},
+{
+"slug": "mexico-city",
+"name": "El Mayor",
+"area": "Centro Hist\u00f3rico",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 131
+},
+{
+"slug": "mexico-city",
+"name": "Churrer\u00eda El Moro (Centro)",
+"area": "Centro Hist\u00f3rico (Eje Central)",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 450
+}
+]

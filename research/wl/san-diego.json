@@ -1,0 +1,105 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "kono's cafe": {
+   "google": 4.8,
+   "googleN": 2984,
+   "one": 27,
+   "wl": "Kono's Cafe",
+   "addr": "704 Garnet Ave, San Diego, CA 92109",
+   "status": "open"
+  },
+  "wayfarer bread & pastry": {
+   "google": 4.7,
+   "googleN": 1146,
+   "one": 28,
+   "wl": "Wayfarer Bread & Pastry",
+   "addr": "5525 La Jolla Blvd, La Jolla, CA 92037",
+   "status": "open"
+  },
+  "brick & bell cafe": {
+   "google": 4.5,
+   "googleN": 790,
+   "one": 21,
+   "wl": "Brick & Bell Cafe - La Jolla",
+   "addr": "928 Silverado St, La Jolla, CA 92037",
+   "status": "open"
+  },
+  "tacos el gordo": {
+   "google": 4.5,
+   "googleN": 11993,
+   "one": 445,
+   "wl": "Tacos El Gordo",
+   "addr": "556 Broadway, Chula Vista, CA 91910",
+   "status": "open"
+  },
+  "animae": {
+   "google": 4.6,
+   "googleN": 1102,
+   "one": 32,
+   "wl": "Animae",
+   "addr": "969 Pacific Hwy, San Diego, CA 92101",
+   "status": "open"
+  },
+  "jeune et jolie": {
+   "google": 4.8,
+   "googleN": 1087,
+   "one": 8,
+   "wl": "Jeune et Jolie",
+   "addr": "2659 State St Ste 102, Carlsbad, CA 92008",
+   "status": "open"
+  },
+  "callie": {
+   "google": 4.5,
+   "googleN": 1265,
+   "one": 53,
+   "wl": "Callie",
+   "addr": "1195 Island Ave, San Diego, CA 92101",
+   "status": "open"
+  },
+  "mister a's": {
+   "google": 4.6,
+   "googleN": 2481,
+   "one": 83,
+   "wl": "Mister A's",
+   "addr": "2550 Fifth Ave 12th floor, San Diego, CA 92103",
+   "status": "open"
+  },
+  "cesarina": {
+   "google": 4.7,
+   "googleN": 2791,
+   "one": 50,
+   "wl": "Cesarina",
+   "addr": "4161 Voltaire St, San Diego, CA 92107",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Eddie V's Prime Seafood",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "San Diego",
+   "why": "Eddie V's Prime Seafood is an upscale restaurant chain known for its exquisite seafood and steak offerings.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.eddiev.com/locations/ca/la-jolla/la-jolla/8511?cmpid=br:ev_ag:ie_ch:loc_ca:EVGMB_sn:gmb_gt:la-jolla-ca-8511_pl:locurl_rd:1010",
+   "google": 4.7,
+   "googleN": 2382,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 2382.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

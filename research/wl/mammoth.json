@@ -1,0 +1,247 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "café crêpe mammoth": {
+   "google": 4.5,
+   "googleN": 265,
+   "one": 15,
+   "wl": "Café Crêpe",
+   "addr": "202 Old Mammoth Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "latin market": {
+   "google": 4.7,
+   "googleN": 482,
+   "one": 13,
+   "wl": "Latin Market",
+   "addr": "1566 Tavern Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "elixir superfood & juice": {
+   "google": 4.5,
+   "googleN": 301,
+   "one": 21,
+   "wl": "Elixir Superfood & Juice",
+   "addr": "3325 Main St Unit C, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "skadi": {
+   "google": 4.8,
+   "googleN": 334,
+   "one": 7,
+   "wl": "Skadi",
+   "addr": "3228 Main St, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "restaurant at convict lake": {
+   "google": 4.7,
+   "googleN": 278,
+   "one": 7,
+   "wl": "The Restaurant at Convict Lake",
+   "addr": "2000 Convict Lake Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "the warming hut": {
+   "google": 4.4,
+   "googleN": 909,
+   "one": 51,
+   "wl": "The Warming Hut",
+   "addr": "343 Old Mammoth Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "the stove": {
+   "google": 4.6,
+   "googleN": 1348,
+   "one": 30,
+   "wl": "The Stove",
+   "addr": "644 Old Mammoth Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "mammoth coffee roasting co": {
+   "google": 4.4,
+   "googleN": 334,
+   "one": 15,
+   "wl": "Mammoth Coffee Roasting, Co. home of URSA",
+   "addr": "436 Old Mammoth Rd #1, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "stellar brew & natural cafe": {
+   "google": 4.5,
+   "googleN": 741,
+   "one": 31,
+   "wl": "Stellar Brew & Natural Cafe",
+   "addr": "3280 Main St, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "looney bean coffee": {
+   "google": 4.6,
+   "googleN": 598,
+   "one": 16,
+   "wl": "Looney Bean Coffee Roaster",
+   "addr": "26 Old Mammoth Rd H, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "gojira ramen & sushi": {
+   "google": 4,
+   "googleN": 931,
+   "one": 101,
+   "wl": "GOJIRA Ramen & Sushi",
+   "addr": "452 Old Mammoth Rd #109, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "noodle-ly": {
+   "google": 4.4,
+   "googleN": 516,
+   "one": 44,
+   "wl": "Noodle-Ly",
+   "addr": "437 Old Mammoth Rd Ste 146, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "toomey's": {
+   "google": 4.2,
+   "googleN": 850,
+   "one": 54,
+   "wl": "Toomey's",
+   "addr": "6085 Minaret Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "giovanni's": {
+   "google": 4.3,
+   "googleN": 991,
+   "one": 52,
+   "wl": "Giovanni's Pizzeria",
+   "addr": "437 Old Mammoth Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "shelter distilling": {
+   "google": 4.2,
+   "googleN": 470,
+   "one": 30,
+   "wl": "Shelter Distilling",
+   "addr": "100 Canyon Blvd #217, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "the mogul restaurant": {
+   "google": 4.5,
+   "googleN": 680,
+   "one": 22,
+   "wl": "Mogul Restaurant",
+   "addr": "1528 Tavern Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "the lakefront restaurant": {
+   "google": 4.4,
+   "googleN": 209,
+   "one": 16,
+   "wl": "The Lakefront Restaurant",
+   "addr": "163 Twin Lakes Rd, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "black velvet coffee": {
+   "google": 4.4,
+   "googleN": 759,
+   "one": 62,
+   "wl": "Black Velvet Coffee Roaster | Espresso & Wine Bar",
+   "addr": "3343 Main St Ste F, Mammoth Lakes, CA 93546",
+   "status": "open"
+  },
+  "mammoth fun shop": {
+   "google": 4.7,
+   "googleN": 306,
+   "one": 1,
+   "wl": "Mammoth Fun Shop",
+   "addr": "3163 Main St, Mammoth Lakes, CA 93546",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Dessert'D Organic Bake Shop"
+ ],
+ "dropinfo": [
+  [
+   "Dessert'D Organic Bake Shop",
+   "Dessert'd Organic Bake Shop",
+   "437 Old Mammoth Rd #158, Mammoth Lakes, CA 93546"
+  ]
+ ],
+ "add": [
+  {
+   "name": "Mammoth Rock 'N' Bowl",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Mammoth Lakes",
+   "why": "Mammoth Rock 'N' Bowl is a multifaceted entertainment venue that caters to various interests.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.mammothrocknbowl.com/",
+   "google": 4.5,
+   "googleN": 623,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 5% of 623.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "McCoy Station",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "",
+   "area": "Mammoth Lakes",
+   "why": "Nestled high in the Sierra, McCoy Station is a must-visit spot for both adventure seekers and those looking to unwind.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.mammothmountain.com/things-to-do/restaurants?page=2",
+   "google": 4.5,
+   "googleN": 741,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 741.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Nik-N-Willie's Pizza-n-Subs",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Mammoth Lakes",
+   "why": "Nik-N-Willie's Pizza-n-Subs is a casual eatery known for its wide variety of classic and creative pizzas and sandwiches.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 723,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 723.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Dos Alas CubaRican Café & Lounge",
+   "cuisine": "Restaurant",
+   "meal": "lunch",
+   "price": "",
+   "area": "Mammoth Lakes",
+   "why": "Dos Alas CubaRican Café & Lounge is a charming restaurant nestled between downtown Mammoth and Snowcreek Resort, offering a delightful fusion of Cuban, Spanish, and Puerto Rican flavors.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 353,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 6% of 353.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 5,
+  "treats": 1
+ }
+}

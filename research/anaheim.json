@@ -1,0 +1,710 @@
+{
+ "name": "Anaheim (Disneyland Resort)",
+ "region": "California",
+ "theme": "parks",
+ "asof": "2026-12-24",
+ "why": "Two Disney parks, Knott's Berry Farm and Orange County beaches sit within a 30-minute radius, so you can mix big park days with lazy beach days. Best in late Jan-early Mar or Sep-early Nov for lower ticket tiers and smaller crowds.",
+ "bestFor": "Disney fans and theme-park kids",
+ "travel": "LA household can drive: ~45-90 min from central LA depending on traffic. Seattle household: nonstop SEA to SNA (John Wayne) ~2h40, or to LAX/LGB, then 20-40 min to Anaheim.",
+ "stays": [
+  {
+   "name": "Disneyland Hotel",
+   "kind": "hotel",
+   "area": "Disneyland Resort",
+   "price": "$550-900/night",
+   "why": "Original Disney hotel with themed towers, a monorail-slide pool and Goofy's Kitchen character dining; walk to the parks.",
+   "goodFor": "Disney immersion",
+   "url": "https://disneyland.disney.go.com/hotels/disneyland-hotel/"
+  },
+  {
+   "name": "Disney's Grand Californian Hotel & Spa",
+   "kind": "hotel",
+   "area": "Disneyland Resort",
+   "price": "$750-1,200/night",
+   "why": "Craftsman lodge with its own entrance into California Adventure; Disney Vacation Club villas fit larger groups.",
+   "goodFor": "Splurge, park access",
+   "url": "https://disneyland.disney.go.com/hotels/grand-californian-hotel/"
+  },
+  {
+   "name": "Pixar Place Hotel",
+   "kind": "hotel",
+   "area": "Disneyland Resort",
+   "price": "$450-750/night",
+   "why": "Pixar-themed rooms and rooftop pool a short walk from Downtown Disney; suites available.",
+   "goodFor": "Pixar-loving kids",
+   "url": "https://disneyland.disney.go.com/hotels/pixar-place-hotel/"
+  },
+  {
+   "name": "JW Marriott Anaheim Resort",
+   "kind": "hotel",
+   "area": "Anaheim Resort District",
+   "price": "$350-600/night",
+   "why": "Disney-approved Good Neighbor hotel with resort pool and multi-room suites, near the Convention Center.",
+   "goodFor": "Upscale off-site",
+   "url": "https://www.marriott.com/en-us/hotels/snajw-jw-marriott-anaheim-resort/overview/"
+  },
+  {
+   "name": "Anaheim Marriott Suites",
+   "kind": "hotel",
+   "area": "Garden Grove (Harbor Blvd)",
+   "price": "$220-380/night",
+   "why": "All-suite Good Neighbor hotel with sofa beds and separate living areas; Disney package option.",
+   "goodFor": "Suites on a budget",
+   "url": "https://www.marriott.com/en-us/hotels/laxah-anaheim-marriott-suites/overview/"
+  },
+  {
+   "name": "SpringHill Suites Anaheim Maingate",
+   "kind": "hotel",
+   "area": "Harbor Blvd, across from Disney",
+   "price": "$200-350/night",
+   "why": "Often named a top family Good Neighbor pick: walkable to the gates with free breakfast and a pool.",
+   "goodFor": "Walk to parks",
+   "url": "https://www.marriott.com/en-us/hotels/snams-springhill-suites-anaheim-maingate/overview/"
+  },
+  {
+   "name": "Howard Johnson by Wyndham Anaheim Hotel & Water Playground",
+   "kind": "hotel",
+   "area": "Harbor Blvd",
+   "price": "$170-300/night",
+   "why": "Mid-century hotel with a kids' water playground; walk to Disneyland and see fireworks from the grounds.",
+   "goodFor": "Budget with pool fun",
+   "url": ""
+  },
+  {
+   "name": "The Westin Anaheim Resort",
+   "kind": "hotel",
+   "area": "Anaheim Resort District",
+   "price": "$300-550/night",
+   "why": "Newer resort with a large pool deck and connecting rooms, a short walk to the Disney gates.",
+   "goodFor": "Polished mid-upscale",
+   "url": "https://www.marriott.com/en-us/hotels/snawi-the-westin-anaheim-resort/overview/"
+  },
+  {
+   "name": "Embassy Suites by Hilton Anaheim South",
+   "kind": "hotel",
+   "area": "Garden Grove",
+   "price": "$190-320/night",
+   "why": "Two-room suites with free cooked breakfast and evening reception; a quick shuttle or drive to Disney.",
+   "goodFor": "Space and free breakfast",
+   "url": ""
+  },
+  {
+   "name": "Best Western Plus Pavilions",
+   "kind": "hotel",
+   "area": "Harbor Blvd",
+   "price": "$150-250/night",
+   "why": "Disney's cheapest-listed Good Neighbor package hotel; simple, walkable and has family rooms.",
+   "goodFor": "Lowest-cost Good Neighbor",
+   "url": ""
+  },
+  {
+   "name": "Residence Inn at Anaheim Resort/Convention Center",
+   "kind": "hotel",
+   "area": "Anaheim Resort District",
+   "price": "$230-400/night",
+   "why": "Two-bedroom suites with full kitchens and free breakfast; great for two families sharing.",
+   "goodFor": "Two-bedroom suites",
+   "url": ""
+  },
+  {
+   "name": "WorldMark Anaheim",
+   "kind": "rental",
+   "area": "Anaheim Resort area",
+   "price": "$250-450/night",
+   "why": "Condo resort with 1-3 bedroom units, kitchens and pools, about a mile from Disneyland; bookable via rentals.",
+   "goodFor": "Multi-bedroom condos",
+   "url": ""
+  },
+  {
+   "name": "Vacasa Anaheim condos and bungalows",
+   "kind": "rental",
+   "area": "Anaheim",
+   "price": "$230-450/night",
+   "why": "Professionally managed condos and houses near the resort, e.g. 2BR/2.5BA units around $228/night before fees.",
+   "goodFor": "Managed rentals",
+   "url": "https://www.vacasa.com/usa/California/Anaheim"
+  },
+  {
+   "name": "Walk-to-Disney pool homes (Vrbo/Airbnb)",
+   "kind": "rental",
+   "area": "Anaheim neighborhoods south of Disney",
+   "price": "$450-900/night",
+   "why": "4-5 bedroom houses within a half-mile of Disney, many Disney-themed with private pools.",
+   "goodFor": "Two families together",
+   "url": ""
+  },
+  {
+   "name": "Garden Grove family homes",
+   "kind": "rental",
+   "area": "Garden Grove",
+   "price": "$300-600/night",
+   "why": "3-4 bedroom homes and townhouses 2-4 miles from Disney with yards and parking; quieter and cheaper.",
+   "goodFor": "Value for big groups",
+   "url": ""
+  },
+  {
+   "name": "Westminster Disney-themed rentals",
+   "kind": "rental",
+   "area": "Westminster",
+   "price": "$300-700/night",
+   "why": "2-bedroom condos up to 7-bedroom homes about 2-5 miles out, near Little Saigon food.",
+   "goodFor": "Large groups",
+   "url": ""
+  },
+  {
+   "name": "Huntington Beach beach rentals",
+   "kind": "rental",
+   "area": "Huntington Beach",
+   "price": "$350-800/night",
+   "why": "Split the stay: beach cottages and condos near the pier, about 25 minutes to Disney.",
+   "goodFor": "Beach base",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Disneyland Park",
+   "category": "parks",
+   "why": "The original Disney park: castle, classic dark rides, Star Wars: Galaxy's Edge and fireworks.",
+   "duration": "full day",
+   "cost": "$104-224/person (1 day, 1 park; date-tiered)",
+   "kids": true,
+   "url": "https://disneyland.disney.go.com/destinations/disneyland/"
+  },
+  {
+   "name": "Disney California Adventure",
+   "category": "parks",
+   "why": "Cars Land, Pixar Pier, Avengers Campus and Grizzly River Run; World of Color at night.",
+   "duration": "full day",
+   "cost": "$104-224/person (date-tiered)",
+   "kids": true,
+   "url": "https://disneyland.disney.go.com/destinations/disney-california-adventure/"
+  },
+  {
+   "name": "World of Color",
+   "category": "shows",
+   "why": "Nighttime water, light and projection show on Paradise Bay at California Adventure.",
+   "duration": "1 hour",
+   "cost": "Included with DCA ticket",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fantasmic!",
+   "category": "shows",
+   "why": "Mickey's Rivers of America nighttime spectacular in Disneyland; check schedule.",
+   "duration": "1 hour",
+   "cost": "Included with Disneyland ticket",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Knott's Berry Farm",
+   "category": "parks",
+   "why": "Coasters, Camp Snoopy for little kids and Old West Ghost Town; 15 min from Disney.",
+   "duration": "full day",
+   "cost": "From ~$65 online, $110 gate; parking ~$40",
+   "kids": true,
+   "url": "https://www.sixflags.com/knotts"
+  },
+  {
+   "name": "Knott's Soak City",
+   "category": "water",
+   "why": "Water park next to Knott's with slides and lazy river; open late May to Sept.",
+   "duration": "full day",
+   "cost": "~$55-110/person",
+   "kids": true,
+   "url": "https://www.sixflags.com/knottssoakcity"
+  },
+  {
+   "name": "Downtown Disney District",
+   "category": "shopping",
+   "why": "Free-entry promenade of shops, LEGO store, live music and Disney dining between the parks and hotels.",
+   "duration": "2-3 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Huntington Beach Pier and beach",
+   "category": "water",
+   "why": "Wide sandy beach with surf lessons, bike path and pier; mild water in late summer.",
+   "duration": "half day",
+   "cost": "Free; parking ~$15-20",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Balboa Fun Zone and Balboa Island ferry",
+   "category": "outdoors",
+   "why": "Tiny Ferris wheel, harbor cruises and a car ferry to Balboa Island for frozen bananas.",
+   "duration": "half day",
+   "cost": "Ferry ~$2-3; rides extra",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Newport Beach whale watching",
+   "category": "animals",
+   "why": "Gray whales migrate Dec-Apr, dolphins year-round; 2-hour boat trips from Newport Harbor.",
+   "duration": "half day",
+   "cost": "~$40-60/adult, less for kids",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Crystal Cove State Park",
+   "category": "outdoors",
+   "why": "Tide pools, historic beach cottages and coastal trails between Newport and Laguna.",
+   "duration": "half day",
+   "cost": "~$15 parking",
+   "kids": true,
+   "url": "https://www.crystalcovestatepark.org"
+  },
+  {
+   "name": "Laguna Beach tide pools",
+   "category": "outdoors",
+   "why": "Heisler Park and Treasure Island tide pools are best at low tide; pretty art town.",
+   "duration": "half day",
+   "cost": "Free; metered parking",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Aquarium of the Pacific",
+   "category": "animals",
+   "why": "Large Long Beach aquarium with shark lagoon and lorikeet aviary; 30 min from Anaheim.",
+   "duration": "half day",
+   "cost": "~$45/adult, ~$35/child",
+   "kids": true,
+   "url": "https://www.aquariumofpacific.org"
+  },
+  {
+   "name": "Discovery Cube Orange County",
+   "category": "museums",
+   "why": "Hands-on science center in Santa Ana aimed at kids up to about 12.",
+   "duration": "half day",
+   "cost": "~$30/person",
+   "kids": true,
+   "url": "https://www.discoverycube.org"
+  },
+  {
+   "name": "Pretend City Children's Museum",
+   "category": "museums",
+   "why": "Kid-size town in Irvine for ages 0-8 to role-play grocery, farm and fire station.",
+   "duration": "2-3 hours",
+   "cost": "~$20/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bowers Museum",
+   "category": "museums",
+   "why": "Santa Ana museum of world cultures with a Kidseum and big touring exhibitions.",
+   "duration": "2-3 hours",
+   "cost": "~$15-30/adult",
+   "kids": false,
+   "url": "https://www.bowers.org"
+  },
+  {
+   "name": "Medieval Times Buena Park",
+   "category": "shows",
+   "why": "Dinner show with jousting knights and horses; kids love cheering for their knight.",
+   "duration": "2 hours",
+   "cost": "~$70/adult, ~$45/child incl. dinner",
+   "kids": true,
+   "url": "https://www.medievaltimes.com"
+  },
+  {
+   "name": "Pirates Dinner Adventure",
+   "category": "shows",
+   "why": "Swashbuckling dinner show on an indoor pirate ship in Buena Park.",
+   "duration": "2 hours",
+   "cost": "~$70/adult, ~$45/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Los Angeles Angels game",
+   "category": "sports",
+   "why": "MLB baseball at Angel Stadium, minutes from Disney; season April-September.",
+   "duration": "3 hours",
+   "cost": "From ~$20/seat",
+   "kids": true,
+   "url": "https://www.mlb.com/angels"
+  },
+  {
+   "name": "Anaheim Ducks game",
+   "category": "sports",
+   "why": "NHL hockey at Honda Center; season October-April.",
+   "duration": "3 hours",
+   "cost": "From ~$35/seat",
+   "kids": true,
+   "url": "https://www.nhl.com/ducks"
+  },
+  {
+   "name": "Orange County Great Park",
+   "category": "outdoors",
+   "why": "Huge Irvine park with carousel, sports fields and a tethered balloon ride.",
+   "duration": "2-3 hours",
+   "cost": "Free; balloon ~$10-15",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "OC Zoo at Irvine Regional Park",
+   "category": "animals",
+   "why": "Small zoo of native Southwest animals plus pony rides and pedal boats in the park.",
+   "duration": "2-3 hours",
+   "cost": "~$5-10",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Anaheim Packing District",
+   "category": "food",
+   "why": "Restored 1919 citrus packing house turned food hall with 20+ stalls and a lively vibe.",
+   "duration": "1-2 hours",
+   "cost": "Pay as you go",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "South Coast Plaza",
+   "category": "shopping",
+   "why": "Huge upscale mall in Costa Mesa with a carousel and plenty of rainy-day space.",
+   "duration": "half day",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Surf lesson in Huntington Beach",
+   "category": "adventure",
+   "why": "Group or private lessons for kids and adults at Surf City's gentle beach breaks.",
+   "duration": "2 hours",
+   "cost": "~$80-120/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Beach day at Bolsa Chica State Beach",
+   "category": "relax",
+   "why": "Fire rings, wide sand and calm afternoons for picnics and s'mores at sunset.",
+   "duration": "half day",
+   "cost": "~$15 parking",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Goofy's Kitchen",
+   "cuisine": "Character buffet",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Disneyland Hotel",
+   "why": "Buffet with Goofy and friends at the table; also lunch and dinner.",
+   "diet": "Vegetarian options on buffet",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Plaza Inn",
+   "cuisine": "Character buffet",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Disneyland Park, Main Street",
+   "why": "Character breakfast in a Victorian dining room; reviews mixed on value.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mimi's Cafe",
+   "cuisine": "American cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Anaheim (near Disney)",
+   "why": "Big menu with breakfast all day; a local go-to across from the resort.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Original Pancake House",
+   "cuisine": "Pancakes",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Anaheim",
+   "why": "Dutch babies and apple pancakes; a classic pre-park fuel stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sugar Shack Cafe",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Huntington Beach Main St",
+   "why": "Old-school surf-town breakfast spot steps from the pier.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Porto's Bakery & Cafe",
+   "cuisine": "Cuban bakery",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Buena Park",
+   "why": "Famous potato balls, cheese rolls and guava pastries; lines move fast.",
+   "diet": "Many vegetarian pastries",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Earl of Sandwich",
+   "cuisine": "Sandwiches",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Downtown Disney",
+   "why": "Quick hot sandwiches between parks at one of the cheapest bites in the district.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "C\u00e9ntrico",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Downtown Disney",
+   "why": "Chef Carlos Gayt\u00e1n's casual Mexican spot opened in 2024.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Anaheim Packing House",
+   "cuisine": "Food hall",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Anaheim Packing District",
+   "why": "20+ vendors so everyone picks their own meal.",
+   "diet": "Plenty of vegetarian stalls",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Shin-Sen-Gumi",
+   "cuisine": "Ramen",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Center Street Promenade, Anaheim",
+   "why": "Hakata-style ramen with customizable noodles near the Packing House.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Roscoe's House of Chicken 'N Waffles",
+   "cuisine": "Soul food",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Anaheim",
+   "why": "LA classic fried chicken and waffles near the resort.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pho 79",
+   "cuisine": "Vietnamese",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Little Saigon, Garden Grove",
+   "why": "Long-running pho house; quick, cheap and kid-friendly broth bowls.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pacific Wharf Cafe",
+   "cuisine": "Bread bowls",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Disney California Adventure",
+   "why": "Soup in sourdough bread bowls at the San Francisco-themed wharf.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ralph Brennan's New Orleans Jazz Kitchen",
+   "cuisine": "Cajun/Creole",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Disney",
+   "why": "Remodeled with live jazz and a beignet counter.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paseo",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Disney",
+   "why": "Carlos Gayt\u00e1n's upscale Mexican restaurant in the former Catal space.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Blue Bayou Restaurant",
+   "cuisine": "Creole",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Disneyland, New Orleans Square",
+   "why": "Eat in twilight beside the Pirates of the Caribbean boats; book early.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mrs. Knott's Chicken Dinner Restaurant",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Knott's Berry Farm (outside gate)",
+   "why": "Fried chicken and biscuits since 1934, with boysenberry pie.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rainforest Cafe",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Disney",
+   "why": "Animatronic animals and thunderstorms make it a kid favorite.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Splitsville Luxury Lanes",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Disney",
+   "why": "Bowling plus burgers, sushi and pizza in one stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lamplight Lounge",
+   "cuisine": "Gastropub",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Disney California Adventure, Pixar Pier",
+   "why": "Pixar-sketch decor and lobster nachos; families welcome downstairs.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mama Cozza's",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Anaheim",
+   "why": "Old-school red-sauce Italian popular with locals and tourists for decades.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Promenade Pizza",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Center Street Promenade, Anaheim",
+   "why": "Easy family pizza near the Packing District.",
+   "diet": "Vegetarian pizzas",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Brodard Restaurant",
+   "cuisine": "Vietnamese",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Little Saigon (Garden Grove)",
+   "why": "Known for nem nuong spring rolls; a Little Saigon institution.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Duke's Huntington Beach",
+   "cuisine": "Hawaiian seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Huntington Beach Pier",
+   "why": "Sunset ocean views and Hula Pie for dessert.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Salt & Straw",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown Disney",
+   "why": "Small-batch scoops with rotating Disney-inspired flavors.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Beignets Expressed",
+   "cuisine": "Beignets",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown Disney (Jazz Kitchen)",
+   "why": "Walk-up window for hot beignets.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cozy Cone Motel",
+   "cuisine": "Snacks",
+   "meal": "treats",
+   "price": "$",
+   "area": "Disney California Adventure, Cars Land",
+   "why": "Themed cones of churros, popcorn and soft-serve.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sidecar Doughnuts",
+   "cuisine": "Doughnuts",
+   "meal": "treats",
+   "price": "$",
+   "area": "Huntington Beach",
+   "why": "Made-to-order doughnuts, a great post-beach treat.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

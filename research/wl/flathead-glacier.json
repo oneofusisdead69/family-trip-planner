@@ -1,0 +1,137 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "buffalo cafe": {
+   "google": 4.7,
+   "googleN": 1225,
+   "one": 31,
+   "wl": "Buffalo Cafe",
+   "addr": "514 E 3rd St, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "loula's cafe": {
+   "google": 4.6,
+   "googleN": 1400,
+   "one": 41,
+   "wl": "Loula's Cafe",
+   "addr": "300 E Second St E, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "swift creek cafe": {
+   "google": 4.6,
+   "googleN": 558,
+   "one": 27,
+   "wl": "Swift Creek Cafe",
+   "addr": "307 2nd St E, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "montana coffee traders": {
+   "google": 4.6,
+   "googleN": 678,
+   "one": 17,
+   "wl": "Montana Coffee Traders",
+   "addr": "110 Central Ave, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "jalisco cantina": {
+   "google": 4.4,
+   "googleN": 838,
+   "one": 50,
+   "wl": "Jalisco Cantina | Mexican",
+   "addr": "510 Wisconsin Ave, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "himalayan kitchen": {
+   "google": 4.8,
+   "googleN": 1051,
+   "one": 25,
+   "wl": "Himalayan Kitchen - Kalispell",
+   "addr": "1250 U.S. Hwy 2 W, Kalispell, MT 59901",
+   "status": "open"
+  },
+  "bonelli's bistro": {
+   "google": 4.5,
+   "googleN": 537,
+   "one": 14,
+   "wl": "Bonelli's Bistro | Italian",
+   "addr": "38 1st Ave E Ste c, Kalispell, MT 59901",
+   "status": "open"
+  },
+  "the desoto grill": {
+   "google": 4.7,
+   "googleN": 2125,
+   "one": 36,
+   "wl": "The Desoto Grill",
+   "addr": "227 1st St W, Kalispell, MT 59901",
+   "status": "open"
+  },
+  "tupelo grille": {
+   "google": 4.5,
+   "googleN": 918,
+   "one": 34,
+   "wl": "Tupelo Grille",
+   "addr": "17 Central Ave, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "abruzzo italian kitchen": {
+   "google": 4.5,
+   "googleN": 1450,
+   "one": 60,
+   "wl": "Abruzzo Italian Kitchen",
+   "addr": "115 Central Ave, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "whitefish lake restaurant": {
+   "google": 4.7,
+   "googleN": 699,
+   "one": 10,
+   "wl": "Whitefish Lake Restaurant",
+   "addr": "1200 US-93, Whitefish, MT 59937",
+   "status": "open"
+  },
+  "mercantile steak": {
+   "google": 4.7,
+   "googleN": 1065,
+   "one": 28,
+   "wl": "Mercantile Steak",
+   "addr": "30 2nd St W, Kalispell, MT 59901",
+   "status": "open"
+  },
+  "sweet peaks ice cream": {
+   "google": 4.8,
+   "googleN": 1057,
+   "one": 13,
+   "wl": "Sweet Peaks Ice Cream | Whitefish",
+   "addr": "419 E 3rd St, Whitefish, MT 59937",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Ceres Bakery Inc",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Kalispell",
+   "why": "Ceres Bakery Inc is a popular spot in Kalispell, known for its artisan breads and sweet treats like fruity danishes and sticky buns.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 390,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 390.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 6,
+  "dinner": 6,
+  "treats": 3
+ }
+}

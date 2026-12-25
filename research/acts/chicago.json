@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Private VIP tour of the Art Institute of Chicago",
+   "category": "museums",
+   "why": "A private guide leads you through Seurat, Hopper, Monet and the Modern Wing, including skip-the-line or early-morning access options.",
+   "duration": "2-3 hours",
+   "cost": "~$550+ per group; museum ~$32/adult",
+   "kids": true,
+   "url": "https://www.artic.edu",
+   "lux": true
+  },
+  {
+   "name": "Chicago Architecture Center River Cruise",
+   "category": "water",
+   "why": "The classic 90-minute docent-led river cruise past 40+ landmark buildings; book the first-class/upper-deck option.",
+   "duration": "1.5 hours",
+   "cost": "~$55-60/adult",
+   "kids": true,
+   "url": "https://www.architecture.org/rivercruise",
+   "lux": false
+  },
+  {
+   "name": "Private architecture yacht tour (Four Seasons yacht or private charter)",
+   "category": "water",
+   "why": "Private yacht with an architecture expert on the river, or a sunset Lake Michigan cruise with skyline views and drinks aboard.",
+   "duration": "2-3 hours",
+   "cost": "~$900-1,500+ per charter",
+   "kids": true,
+   "url": "https://www.fourseasons.com/chicago/",
+   "lux": true
+  },
+  {
+   "name": "Private skyline helicopter tour",
+   "category": "adventure",
+   "why": "45-minute private flight over the lakefront, Loop and Navy Pier for up to 3-5 passengers.",
+   "duration": "45 minutes",
+   "cost": "~$850-1,900 per flight",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Field Museum",
+   "category": "museums",
+   "why": "SUE the T. rex, ancient Egypt and natural history in a grand lakefront building.",
+   "duration": "half day",
+   "cost": "~$30-40/adult",
+   "kids": true,
+   "url": "https://www.fieldmuseum.org",
+   "lux": false
+  },
+  {
+   "name": "Museum of Science and Industry",
+   "category": "museums",
+   "why": "Huge science museum with a captured U-boat and coal mine; book the add-on experiences.",
+   "duration": "half day",
+   "cost": "~$30/adult",
+   "kids": true,
+   "url": "https://www.msichicago.org",
+   "lux": false
+  },
+  {
+   "name": "Shedd Aquarium",
+   "category": "animals",
+   "why": "Lake-view aquarium with belugas and coral reef; book a behind-the-scenes or animal encounter add-on.",
+   "duration": "2-4 hours",
+   "cost": "~$40-50/adult; encounters extra",
+   "kids": true,
+   "url": "https://www.sheddaquarium.org",
+   "lux": false
+  },
+  {
+   "name": "Skydeck Chicago (The Ledge)",
+   "category": "sights",
+   "why": "Glass boxes 103 floors up the Willis Tower; buy the Skip-the-Line pass.",
+   "duration": "1-2 hours",
+   "cost": "~$35-40/adult; skip-the-line extra",
+   "kids": true,
+   "url": "https://theskydeck.com",
+   "lux": false
+  },
+  {
+   "name": "360 Chicago (TILT)",
+   "category": "sights",
+   "why": "Observation deck in the old Hancock tower with the tilting TILT ride; pair with drinks at the bar.",
+   "duration": "1 hour",
+   "cost": "~$30-40/adult",
+   "kids": true,
+   "url": "https://360chicago.com",
+   "lux": false
+  },
+  {
+   "name": "Millennium Park, Cloud Gate & Crown Fountain",
+   "category": "parks",
+   "why": "The Bean, Pritzker Pavilion and Lurie Garden in the heart of downtown.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html",
+   "lux": false
+  },
+  {
+   "name": "Chicago Riverwalk",
+   "category": "outdoors",
+   "why": "The one easy outdoor outing: a stroll along the river with wine bars and patios.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Lyric Opera of Chicago",
+   "category": "shows",
+   "why": "World-class opera in the art deco Civic Opera House; season runs fall to spring.",
+   "duration": "3 hours",
+   "cost": "~$60-300/seat",
+   "kids": false,
+   "url": "https://www.lyricopera.org",
+   "lux": true
+  },
+  {
+   "name": "Chicago Symphony Orchestra at Symphony Center",
+   "category": "shows",
+   "why": "One of the world's great orchestras; box seats make it a special night.",
+   "duration": "2 hours",
+   "cost": "~$50-250/seat",
+   "kids": true,
+   "url": "https://cso.org",
+   "lux": true
+  },
+  {
+   "name": "Broadway in Chicago in premium seats",
+   "category": "shows",
+   "why": "Touring and pre-Broadway shows in historic Loop theaters; book orchestra seats.",
+   "duration": "2.5-3 hours",
+   "cost": "~$100-300/seat",
+   "kids": true,
+   "url": "https://www.broadwayinchicago.com",
+   "lux": true
+  },
+  {
+   "name": "The Second City",
+   "category": "shows",
+   "why": "The legendary improv and sketch theater where Belushi, Fey and Colbert started.",
+   "duration": "2 hours",
+   "cost": "~$40-90/person",
+   "kids": false,
+   "url": "https://www.secondcity.com",
+   "lux": false
+  },
+  {
+   "name": "Green Mill Cocktail Lounge",
+   "category": "shows",
+   "why": "Century-old Uptown jazz lounge with nightly shows (once a Capone haunt).",
+   "duration": "2-3 hours",
+   "cost": "~$10-25 cover",
+   "kids": false,
+   "url": "https://greenmilljazz.com",
+   "lux": false
+  },
+  {
+   "name": "Kingston Mines",
+   "category": "shows",
+   "why": "Chicago blues on two stages until the early morning, an iconic Lincoln Park night out.",
+   "duration": "2-3 hours",
+   "cost": "~$15-25 cover",
+   "kids": false,
+   "url": "https://kingstonmines.com",
+   "lux": false
+  },
+  {
+   "name": "World-class cocktail night: Kumiko and The Aviary",
+   "category": "food",
+   "why": "Kumiko ranks among North America's 50 Best Bars for 2026; The Aviary turns cocktails into theater. Reserve the omakase or kitchen table.",
+   "duration": "2-3 hours",
+   "cost": "~$100-250/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "The Peninsula Spa day",
+   "category": "relax",
+   "why": "Treatments plus the glass-roofed pool and sun terrace on the 20th floor.",
+   "duration": "half day",
+   "cost": "~$250-450 per treatment",
+   "kids": false,
+   "url": "https://www.peninsula.com/en/chicago",
+   "lux": true
+  },
+  {
+   "name": "Private Chicago food and history tour",
+   "category": "food",
+   "why": "Private guided walk through the West Loop or Gold Coast tasting signature bites and hearing Prohibition-era history.",
+   "duration": "3 hours",
+   "cost": "~$150-300/person private",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Cubs game at Wrigley Field (club seats or rooftop)",
+   "category": "sports",
+   "why": "Baseball at the 1914 ballpark; the American Airlines 1914 Club or a Wrigleyville rooftop makes it VIP.",
+   "duration": "3-4 hours",
+   "cost": "~$30-150/seat; club and rooftops ~$200-500",
+   "kids": true,
+   "url": "https://www.mlb.com/cubs",
+   "lux": false
+  },
+  {
+   "name": "Magnificent Mile & Oak Street shopping",
+   "category": "shopping",
+   "why": "Flagship stores on Michigan Avenue and designer boutiques on Oak Street.",
+   "duration": "half day",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Navy Pier & Centennial Wheel",
+   "category": "sights",
+   "why": "Lakefront pier with the big wheel and summer fireworks; quick skyline views.",
+   "duration": "1-2 hours",
+   "cost": "Free; wheel ~$20/person",
+   "kids": true,
+   "url": "https://navypier.org",
+   "lux": false
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Private luxury yacht to El Arco with snorkeling",
+   "category": "water",
+   "why": "Cabo San Lucas: your own crewed 42-51 ft yacht past the Arch and Lover's Beach to snorkel Santa Maria or Chileno Bay, open bar and lunch included.",
+   "duration": "3-4 hours",
+   "cost": "$1,000-1,900 per boat",
+   "kids": true,
+   "url": "https://www.cabosailing.com/luxury-yachts/",
+   "lux": true
+  },
+  {
+   "name": "Private yacht whale watching (Dec-Apr)",
+   "category": "animals",
+   "why": "Cabo San Lucas: humpbacks breach close to shore in winter; a private boat means no crowds and your own pace.",
+   "duration": "2-3 hours",
+   "cost": "$600-1,500 per boat",
+   "kids": true,
+   "url": "https://www.cabosailing.com/luxury-yachts/",
+   "lux": true
+  },
+  {
+   "name": "Spa or beach day at One&Only Palmilla",
+   "category": "relax",
+   "why": "Cabo San Lucas: book treatments at one of Mexico's best resort spas on a port day and stay for lunch by the sea (reserve ahead; access is by spa or dining booking).",
+   "duration": "4-5 hours",
+   "cost": "$300-600/person",
+   "kids": false,
+   "url": "https://www.oneandonlyresorts.com/palmilla",
+   "lux": true
+  },
+  {
+   "name": "Médano Beach club cabana",
+   "category": "relax",
+   "why": "Cabo San Lucas: rent a cabana or daybed at a beach club on Cabo's calm swimming beach with views of the Arch.",
+   "duration": "3 hours",
+   "cost": "$100-300 per cabana plus minimum spend",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Cabo Dolphins swim",
+   "category": "animals",
+   "why": "Cabo San Lucas: swim with dolphins at an accredited center by the marina; the Trainer or Royal swims are the premium options.",
+   "duration": "1-2 hours",
+   "cost": "$150-300/person",
+   "kids": true,
+   "url": "https://www.cabodolphins.com/",
+   "lux": false
+  },
+  {
+   "name": "Mazatlán Malecón and pulmonía ride",
+   "category": "sights",
+   "why": "Mazatlán: ride the open-air pulmonía taxis along one of the longest boardwalks in Mexico.",
+   "duration": "1-2 hours",
+   "cost": "$15-30 per ride",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Old Mazatlán: Plaza Machado and cathedral",
+   "category": "sights",
+   "why": "Mazatlán: restored historic center with the Teatro Ángela Peralta, cafés and the gold-lined cathedral; best with a private guide.",
+   "duration": "2-3 hours",
+   "cost": "Free, or $150-250 for a private guide",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Gran Acuario Mazatlán (MAZ)",
+   "category": "animals",
+   "why": "Mazatlán: Mexico's newest major aquarium, with a huge ocean tank and striking architecture.",
+   "duration": "2 hours",
+   "cost": "~$25/person",
+   "kids": true,
+   "url": "https://granacuariomazatlan.mx/",
+   "lux": false
+  },
+  {
+   "name": "Deer Island (Isla de Venados) kayak and snorkel",
+   "category": "water",
+   "why": "Mazatlán: short boat ride to a protected island with clear coves for kayaking and snorkeling.",
+   "duration": "3-4 hours",
+   "cost": "$50-80/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private yacht or catamaran to the Marietas Islands",
+   "category": "water",
+   "why": "Puerto Vallarta: Vallarta Adventures' private yachts and premium catamarans visit the Marietas, Los Arcos or Majahuitas with crew, snorkel gear and open bar.",
+   "duration": "5-7 hours",
+   "cost": "from ~$880 per boat (larger boats $1,500+)",
+   "kids": true,
+   "url": "https://www.vallarta-adventures.com/en/tour/private-sailboat-and-yacht-charter-in-puerto-vallarta",
+   "lux": true
+  },
+  {
+   "name": "Las Caletas Beach Hideaway",
+   "category": "relax",
+   "why": "Puerto Vallarta: John Huston's former private cove, reachable only by boat, with snorkeling, kayaks, spa massages and open bar.",
+   "duration": "6-7 hours",
+   "cost": "$150-200/person",
+   "kids": true,
+   "url": "https://www.vallarta-adventures.com/",
+   "lux": true
+  },
+  {
+   "name": "Puerto Vallarta Malecón sculpture walk",
+   "category": "sights",
+   "why": "Puerto Vallarta: seafront promenade lined with bronze sculptures, galleries and the Our Lady of Guadalupe church.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Tequila tasting and Mexican cooking class",
+   "category": "food",
+   "why": "Puerto Vallarta: guided tequila and mezcal tasting paired with a hands-on class cooking regional dishes.",
+   "duration": "3-4 hours",
+   "cost": "$80-150/person",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Vallarta Adventures canopy tour",
+   "category": "adventure",
+   "why": "Puerto Vallarta: zip lines and rappels over the jungle above the bay.",
+   "duration": "3-4 hours",
+   "cost": "$100-150/person",
+   "kids": true,
+   "url": "https://www.vallarta-adventures.com/",
+   "lux": false
+  },
+  {
+   "name": "Private Valle de Guadalupe wine tour",
+   "category": "food",
+   "why": "Ensenada: private driver and guide to three to five top wineries in Mexico's wine country, 25-40 min from the cruise pier.",
+   "duration": "5-6 hours",
+   "cost": "$150-250/person private",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "La Bufadora sea geyser",
+   "category": "sights",
+   "why": "Ensenada: one of the largest marine blowholes in the world, shooting water up to 100 feet.",
+   "duration": "3 hours with transfer",
+   "cost": "$30-60/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Riviera del Pacífico Cultural Center",
+   "category": "museums",
+   "why": "Ensenada: 1930s casino-hotel turned cultural center, with gardens and a small history museum.",
+   "duration": "1 hour",
+   "cost": "~$3/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Espíritu Santo sea lions by private panga",
+   "category": "water",
+   "why": "La Paz: private boat to the Espíritu Santo UNESCO islands to snorkel with playful sea lions at Los Islotes.",
+   "duration": "6-7 hours",
+   "cost": "$150-250/person; private boat $900+",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Descanso Beach Club cabana, Catalina Island",
+   "category": "relax",
+   "why": "Avalon: reserve a private cabana with service at Catalina's only beach club on a sea day stop.",
+   "duration": "3-4 hours",
+   "cost": "$200-500 per cabana",
+   "kids": true,
+   "url": "https://www.visitcatalinaisland.com/",
+   "lux": true
+  },
+  {
+   "name": "Catalina Island walk or golf-cart tour of Avalon",
+   "category": "outdoors",
+   "why": "Avalon: easy walk or private golf-cart loop with views over the harbor and the Casino.",
+   "duration": "2 hours",
+   "cost": "$60-100 per cart",
+   "kids": true,
+   "url": "https://www.visitcatalinaisland.com/",
+   "lux": false
+  },
+  {
+   "name": "Aquarium of the Pacific behind-the-scenes tour",
+   "category": "animals",
+   "why": "Long Beach: guided behind-the-scenes and animal-encounter tours (e.g. penguins) before or after the cruise.",
+   "duration": "1.5-2 hours",
+   "cost": "$50-150/person plus admission",
+   "kids": true,
+   "url": "https://www.aquariumofpacific.org/",
+   "lux": true
+  },
+  {
+   "name": "Battleship USS Iowa Museum",
+   "category": "museums",
+   "why": "San Pedro: walk the decks of the WWII battleship next to the cruise terminal; VIP tours go below deck.",
+   "duration": "2 hours",
+   "cost": "$25-50/person",
+   "kids": true,
+   "url": "https://www.pacificbattleship.com/",
+   "lux": false
+  },
+  {
+   "name": "Queen Mary tours",
+   "category": "sights",
+   "why": "Long Beach: historic 1936 ocean liner with guided history and haunted tours.",
+   "duration": "1-2 hours",
+   "cost": "$30-60/person",
+   "kids": true,
+   "url": "https://www.queenmary.com/",
+   "lux": false
+  },
+  {
+   "name": "Shipboard thermal suite and spa day",
+   "category": "relax",
+   "why": "Onboard: buy a thermal suite pass (heated loungers, steam, saunas) and book a treatment on the sea day.",
+   "duration": "Half day",
+   "cost": "$100-300/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  }
+ ]
+}

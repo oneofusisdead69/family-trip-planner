@@ -1,0 +1,111 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "fraise cafe": {
+   "google": 4.8,
+   "googleN": 567,
+   "one": 11,
+   "wl": "Fraise Café",
+   "addr": "2504 E Chapman Ave, Fullerton, CA 92831, USA",
+   "status": "open"
+  },
+  "tacos los cholos": {
+   "google": 4.5,
+   "googleN": 3685,
+   "one": 190,
+   "wl": "Tacos Los Cholos",
+   "addr": "821 S State College Blvd, Anaheim, CA 92806",
+   "status": "open"
+  },
+  "joe's italian ice": {
+   "google": 4.7,
+   "googleN": 5643,
+   "one": 130,
+   "wl": "Joe's Italian Ice",
+   "addr": "2201 S Harbor Blvd, Anaheim, CA 92802",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Anaheim White House",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Anaheim",
+   "why": "Anaheim White House is a high-end restaurant located in a historic old home, offering formal Italian dining in a regal setting.",
+   "diet": "",
+   "kids": false,
+   "url": "https://anaheimwhitehouse.com/",
+   "google": 4.8,
+   "googleN": 2639,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 2639.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Anaheim Packing District",
+   "cuisine": "Food court",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Anaheim",
+   "why": "The Anaheim Packing District is a trendy food court located just a short distance from Disneyland.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.anaheimpackingdistrict.com/",
+   "google": 4.6,
+   "googleN": 14724,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 14724.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Medieval Times Dinner & Tournament",
+   "cuisine": "Dinner theater",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Anaheim",
+   "why": "Step into a world of chivalry and excitement at Medieval Times Dinner & Tournament, where the spirit of the eleventh century comes alive!",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.medievaltimes.com/",
+   "google": 4.6,
+   "googleN": 15056,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 15056.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Cortina's Italian Market & Pizzeria",
+   "cuisine": "Italian",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Anaheim",
+   "why": "Cortina's Italian Market & Pizzeria is a beloved establishment that has been serving the community since 1963, offering a delightful array of authentic Italian cuisine.",
+   "diet": "",
+   "kids": false,
+   "url": "https://cortinasitalianfood.com/anaheim",
+   "google": 4.7,
+   "googleN": 3966,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 3966.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Trail Ridge Road drive",
+   "category": "sights",
+   "why": "The highest continuous paved road in the US crosses tundra at 12,000 feet to the Alpine Visitor Center (late May-Oct).",
+   "duration": "Half day",
+   "cost": "Park pass $35/car + timed entry",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/planyourvisit/trail-ridge-road.htm",
+   "lux": false
+  },
+  {
+   "name": "Private guided RMNP driving tour",
+   "category": "sights",
+   "why": "Your own guide and vehicle handle timed entry and parking and stop at the best viewpoints and wildlife spots; not a hiking tour.",
+   "duration": "4-5 hours",
+   "cost": "~$340/adult (less for larger groups)",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private wildlife and elk-rut photography tour",
+   "category": "animals",
+   "why": "Pro photographer-guide takes you to Moraine Park and Horseshoe Park at golden hour for elk, bighorn and moose; bugling season Sept-Oct.",
+   "duration": "3-4 hours",
+   "cost": "~$300-600/group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private 4x4 tour of Old Fall River Road",
+   "category": "adventure",
+   "why": "Guide drives the historic one-way dirt road to the Alpine Visitor Center past waterfalls and tundra (July-Sept).",
+   "duration": "3-4 hours",
+   "cost": "~$150-250/person private",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/",
+   "lux": true
+  },
+  {
+   "name": "Bear Lake and Nymph Lake",
+   "category": "outdoors",
+   "why": "Easy walk around a subalpine lake with an optional short climb to lily-padded Nymph Lake.",
+   "duration": "1-2 hours",
+   "cost": "Park pass + timed entry",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/",
+   "lux": false
+  },
+  {
+   "name": "Sprague Lake loop",
+   "category": "outdoors",
+   "why": "Flat half-mile loop with mirror reflections of the Continental Divide.",
+   "duration": "45 min",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/",
+   "lux": false
+  },
+  {
+   "name": "Moraine Park Discovery Center",
+   "category": "museums",
+   "why": "Small museum on the park's geology and wildlife in a historic lodge.",
+   "duration": "1 hour",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/",
+   "lux": false
+  },
+  {
+   "name": "Estes Park Aerial Tramway",
+   "category": "sights",
+   "why": "Short tram ride up Prospect Mountain for valley and peak views (summer).",
+   "duration": "1-1.5 hours",
+   "cost": "~$20-30/adult",
+   "kids": true,
+   "url": "https://estestram.com/",
+   "lux": false
+  },
+  {
+   "name": "Stanley Hotel night ghost tour",
+   "category": "sights",
+   "why": "Evening tour of the hotel that inspired The Shining, with its spirited history and haunted rooms.",
+   "duration": "1.5 hours",
+   "cost": "~$30-40/adult",
+   "kids": false,
+   "url": "https://www.stanleyhotel.com/",
+   "lux": false
+  },
+  {
+   "name": "Private fly-fishing guide",
+   "category": "sports",
+   "why": "Guided wade-fishing on the Big Thompson or Fall River, gear and instruction included.",
+   "duration": "Half day",
+   "cost": "~$300-500/group",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Sunrise hot-air balloon over Boulder",
+   "category": "adventure",
+   "why": "Dawn flight along the Front Range foothills with a champagne toast; an easy add on a Boulder day.",
+   "duration": "3-4 hours",
+   "cost": "~$300-400/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Spa day at St Julien Hotel & Spa",
+   "category": "relax",
+   "why": "Treatments and pool time at Boulder's Forbes four-star spa.",
+   "duration": "Half day",
+   "cost": "~$200-350/treatment",
+   "kids": false,
+   "url": "https://www.stjulien.com",
+   "lux": true
+  },
+  {
+   "name": "Devil's Thumb Ranch spa and sleigh ride",
+   "category": "relax",
+   "why": "Spa treatments plus a horse-drawn sleigh ride or Nordic skiing on the ranch in winter.",
+   "duration": "Full day",
+   "cost": "~$200-400/person",
+   "kids": true,
+   "url": "https://www.devilsthumbranch.com",
+   "lux": true
+  },
+  {
+   "name": "Private chef dinner at your mountain home",
+   "category": "food",
+   "why": "Multi-course dinner with wine pairings cooked by a private chef at your rental.",
+   "duration": "3 hours",
+   "cost": "~$150-250/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Snowy Peaks Winery tasting",
+   "category": "food",
+   "why": "Colorado wine flights in a downtown tasting room.",
+   "duration": "1 hour",
+   "cost": "~$15-20/flight",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Elkins Distilling Co. tasting",
+   "category": "food",
+   "why": "Small-batch Colorado whiskey tastings and cocktails in Estes Park.",
+   "duration": "1 hour",
+   "cost": "~$15-25/tasting",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Horseback ride in Rocky Mountain National Park",
+   "category": "adventure",
+   "why": "Guided ride on park trails with mountain views and no hiking.",
+   "duration": "2 hours",
+   "cost": "~$70-120/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Grand Lake day trip",
+   "category": "sights",
+   "why": "Cross Trail Ridge Road to Colorado's largest natural lake and its boardwalk village.",
+   "duration": "Full day",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Lake Estes Marina pontoon cruise",
+   "category": "water",
+   "why": "Rent a pontoon boat on Lake Estes with views of Longs Peak.",
+   "duration": "2 hours",
+   "cost": "~$100-150/hour",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Rooftop Rodeo",
+   "category": "shows",
+   "why": "Professional rodeo each July at the Estes Park fairgrounds.",
+   "duration": "3 hours",
+   "cost": "~$20-40/person",
+   "kids": true,
+   "url": "https://www.rooftoprodeo.com/",
+   "lux": false
+  },
+  {
+   "name": "Performance Park summer concerts",
+   "category": "shows",
+   "why": "Free outdoor concerts in a riverside amphitheater.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Golf at Estes Park Golf Course",
+   "category": "sports",
+   "why": "Scenic 18 holes with elk often on the fairways.",
+   "duration": "4 hours",
+   "cost": "~$60-90/round",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Elkhorn Avenue and Riverwalk",
+   "category": "shopping",
+   "why": "Galleries, outfitters and sweet shops along the river downtown.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Boulder Pearl Street Mall",
+   "category": "shopping",
+   "why": "Pedestrian street of boutiques, galleries and street performers below the Flatirons.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

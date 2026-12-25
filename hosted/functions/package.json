@@ -1,0 +1,12 @@
+{
+  "name": "family-trip-functions",
+  "private": true,
+  "description": "Callable Cloud Function `claude` for the hosted family vacation planner",
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "firebase-admin": "^14.7.0",
+    "firebase-functions": "^7.4.1"
+  }
+}

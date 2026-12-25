@@ -1,0 +1,12 @@
+{
+  "firestore": { "rules": "build/firestore.rules" },
+  "storage": { "rules": "build/storage.rules" },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "runtime": "nodejs22",
+      "ignore": ["node_modules", ".git", "*.local"]
+    }
+  ]
+}

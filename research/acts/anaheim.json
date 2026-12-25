@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Disneyland Park with Lightning Lane Premier Pass",
+   "category": "parks",
+   "why": "The original Disney park; Premier Pass gives one skip-the-line ride on each major attraction without booking windows.",
+   "duration": "full day",
+   "cost": "$104-224 ticket + Premier Pass ~$300-449/person",
+   "kids": true,
+   "url": "https://disneyland.disney.go.com/destinations/disneyland/",
+   "lux": true
+  },
+  {
+   "name": "Disney California Adventure",
+   "category": "parks",
+   "why": "Cars Land, Avengers Campus, Pixar Pier and the craft-beer and wine stands; Premier Pass works here too.",
+   "duration": "full day",
+   "cost": "$104-224/person (date-tiered)",
+   "kids": true,
+   "url": "https://disneyland.disney.go.com/destinations/disney-california-adventure/",
+   "lux": false
+  },
+  {
+   "name": "Disneyland VIP Tour",
+   "category": "parks",
+   "why": "Private guide, custom schedule, backstage transport and preferred show seating for up to 10.",
+   "duration": "7+ hours",
+   "cost": "~$500-800/hour (7-hour minimum) plus tickets",
+   "kids": true,
+   "url": "https://disneyland.disney.go.com/faq/vip-tours/",
+   "lux": true
+  },
+  {
+   "name": "World of Color with dining package",
+   "category": "shows",
+   "why": "Reserved viewing for the Pixar Pier water-and-light show via a dining package or premium spot.",
+   "duration": "1-3 hours",
+   "cost": "~$50-100/person package",
+   "kids": true,
+   "url": "https://disneyland.disney.go.com/entertainment/disney-california-adventure/world-of-color/",
+   "lux": false
+  },
+  {
+   "name": "Oga's Cantina at Star Wars: Galaxy's Edge",
+   "category": "food",
+   "why": "Themed bar with signature cocktails and a droid DJ; reserve ahead.",
+   "duration": "45 min",
+   "cost": "~$20-30/drink",
+   "kids": false,
+   "url": "https://disneyland.disney.go.com/dining/disneyland/ogas-cantina/",
+   "lux": false
+  },
+  {
+   "name": "Private yacht charter in Newport Harbor",
+   "category": "water",
+   "why": "A crewed luxury yacht (e.g. Charter Yachts of Newport Beach) cruising past harbor mansions to the Wedge at sunset.",
+   "duration": "2-3 hours",
+   "cost": "~$450-1,500/hour",
+   "kids": true,
+   "url": "https://visitnewportbeach.com/boating/article/yacht-charters-coastal-tours/",
+   "lux": true
+  },
+  {
+   "name": "Private helicopter tour of the OC coast",
+   "category": "adventure",
+   "why": "Bespoke flights from John Wayne Airport (OC Helicopters) over Newport, Laguna and Crystal Cove.",
+   "duration": "30-60 min",
+   "cost": "~$600-1,500 per flight",
+   "kids": true,
+   "url": "https://visitnewportbeach.com/",
+   "lux": true
+  },
+  {
+   "name": "Private whale-watching charter",
+   "category": "animals",
+   "why": "Your own boat out of Dana Point or Newport for gray whales (Dec-Apr) and year-round dolphins.",
+   "duration": "2-3 hours",
+   "cost": "~$1,000-2,500 per boat",
+   "kids": true,
+   "url": "https://www.danawharf.com/",
+   "lux": true
+  },
+  {
+   "name": "Montage Laguna Beach spa day",
+   "category": "relax",
+   "why": "Ocean-view treatments, lap pool and fitness at the OC's top resort spa.",
+   "duration": "3-4 hours",
+   "cost": "~$300-600/person",
+   "kids": false,
+   "url": "https://www.montage.com/lagunabeach/",
+   "lux": true
+  },
+  {
+   "name": "Temecula private wine tour",
+   "category": "food",
+   "why": "Chauffeured day of tastings at top Temecula wineries, about an hour south.",
+   "duration": "6-8 hours",
+   "cost": "~$800-1,500 per vehicle plus tastings",
+   "kids": false,
+   "url": "https://www.temeculawines.org/",
+   "lux": true
+  },
+  {
+   "name": "Golf at Pelican Hill",
+   "category": "sports",
+   "why": "36 holes of Tom Fazio ocean golf at Newport Coast (renovations underway; check course status).",
+   "duration": "4-5 hours",
+   "cost": "~$350-500/round",
+   "kids": false,
+   "url": "https://www.pelicanhill.com/",
+   "lux": true
+  },
+  {
+   "name": "South Coast Plaza with personal shopper",
+   "category": "shopping",
+   "why": "One of the country's top luxury malls; book complimentary personal shopping and concierge.",
+   "duration": "3 hours",
+   "cost": "Free service",
+   "kids": true,
+   "url": "https://www.southcoastplaza.com",
+   "lux": true
+  },
+  {
+   "name": "Segerstrom Center for the Arts",
+   "category": "shows",
+   "why": "Touring Broadway shows and Pacific Symphony; book orchestra seats.",
+   "duration": "3 hours",
+   "cost": "~$80-250/seat",
+   "kids": true,
+   "url": "https://www.scfta.org",
+   "lux": false
+  },
+  {
+   "name": "Private surf lesson in Huntington Beach",
+   "category": "adventure",
+   "why": "One-on-one or small-group lessons in Surf City USA.",
+   "duration": "2 hours",
+   "cost": "~$150-250/person private",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Duffy electric boat with captain in Newport Harbor",
+   "category": "water",
+   "why": "Cruise the harbor and Balboa Island with drinks and snacks aboard; driver included.",
+   "duration": "2 hours",
+   "cost": "~$195/hour (up to 10)",
+   "kids": true,
+   "url": "https://visitnewportbeach.com/boat-and-yacht-charters/duffy-electric-boat-company/",
+   "lux": false
+  },
+  {
+   "name": "Laguna Beach galleries and village",
+   "category": "shopping",
+   "why": "Art galleries, boutiques and Main Beach; First Thursdays Art Walk monthly.",
+   "duration": "3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.visitlagunabeach.com/",
+   "lux": false
+  },
+  {
+   "name": "Balboa Island and ferry",
+   "category": "sights",
+   "why": "Stroll the island, try a Balboa Bar, and take the tiny car ferry to the peninsula.",
+   "duration": "2 hours",
+   "cost": "Ferry ~$2-3",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Lido Marina Village",
+   "category": "shopping",
+   "why": "Waterfront boutiques, cafes and wine bars in Newport.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://lidomarinavillage.com/",
+   "lux": false
+  },
+  {
+   "name": "Downtown Disney District",
+   "category": "shopping",
+   "why": "Shops, bars and restaurants between the Disney hotels and parks.",
+   "duration": "2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "https://disneyland.disney.go.com/destinations/downtown-disney-district/",
+   "lux": false
+  },
+  {
+   "name": "Bowers Museum",
+   "category": "museums",
+   "why": "Blockbuster world-culture exhibitions in Santa Ana.",
+   "duration": "2 hours",
+   "cost": "~$15-30/adult",
+   "kids": true,
+   "url": "https://www.bowers.org",
+   "lux": false
+  },
+  {
+   "name": "Anaheim Ducks game in a suite or club seats",
+   "category": "sports",
+   "why": "NHL hockey at Honda Center; club seats include lounge access.",
+   "duration": "3 hours",
+   "cost": "~$100-300/person club",
+   "kids": true,
+   "url": "https://www.nhl.com/ducks",
+   "lux": false
+  },
+  {
+   "name": "Los Angeles Angels game, field-level seats",
+   "category": "sports",
+   "why": "Spring-to-fall baseball at Angel Stadium near the resort.",
+   "duration": "3 hours",
+   "cost": "~$60-200/seat premium",
+   "kids": true,
+   "url": "https://www.mlb.com/angels",
+   "lux": false
+  },
+  {
+   "name": "Huntington Beach pier and beach day",
+   "category": "relax",
+   "why": "Classic SoCal beach, pier and Main Street.",
+   "duration": "half day",
+   "cost": "Free; parking ~$15-20",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Crystal Cove State Park beach walk",
+   "category": "outdoors",
+   "why": "The one easy nature outing: historic cottages, tide pools and the Beachcomber cafe.",
+   "duration": "2-3 hours",
+   "cost": "~$15 parking",
+   "kids": true,
+   "url": "https://www.crystalcovestatepark.org",
+   "lux": false
+  }
+ ]
+}

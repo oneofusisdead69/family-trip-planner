@@ -1,0 +1,149 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "the crumpet shop": {
+   "google": 4.7,
+   "googleN": 1584,
+   "one": 16,
+   "wl": "The Crumpet Shop",
+   "addr": "1503 1st Ave, Seattle, WA 98101",
+   "status": "open"
+  },
+  "ludi's restaurant & lounge": {
+   "google": 4.6,
+   "googleN": 2538,
+   "one": 58,
+   "wl": "Ludi's Restaurant",
+   "addr": "120 Stewart St, Seattle, WA 98101",
+   "status": "open"
+  },
+  "alaskan crepe escape": {
+   "google": 4.5,
+   "googleN": 36,
+   "one": 2,
+   "wl": "Alaskan crepe escape",
+   "addr": "139 S Franklin St, Juneau, AK 99801",
+   "status": "open"
+  },
+  "island brew cafe": {
+   "google": 4.8,
+   "googleN": 484,
+   "one": 8,
+   "wl": "Island Brew Cafe",
+   "addr": "602 Dock St Apt 102, Ketchikan, AK 99901",
+   "status": "open"
+  },
+  "deckhand dave's fish tacos": {
+   "google": 4.8,
+   "googleN": 1447,
+   "one": 10,
+   "wl": "Deckhand Dave's Fish Tacos",
+   "addr": "139 S Franklin St, Juneau, AK 99801",
+   "status": "temp"
+  },
+  "ketchikan crab & go": {
+   "google": 4.7,
+   "googleN": 1158,
+   "one": 25,
+   "wl": "Ketchikan Crab & Go",
+   "addr": "5 Salmon Landing, Ketchikan, AK 99901",
+   "status": "temp"
+  },
+  "alava's fish-n-chowder": {
+   "google": 4.8,
+   "googleN": 114,
+   "one": 2,
+   "wl": "Alava's Fish-n-Chowder",
+   "addr": "2417 Tongass Ave, Ketchikan, AK 99901",
+   "status": "open"
+  },
+  "skagway brewing company": {
+   "google": 4.6,
+   "googleN": 2492,
+   "one": 55,
+   "wl": "Skagway Brewing Company",
+   "addr": "204 4th Ave, Skagway, AK 99840",
+   "status": "open"
+  },
+  "the hangar on the wharf": {
+   "google": 4.5,
+   "googleN": 3095,
+   "one": 94,
+   "wl": "The Hangar On The Wharf",
+   "addr": "2 Marine Way #106, Juneau, AK 99801",
+   "status": "open"
+  },
+  "coppa": {
+   "google": 4.7,
+   "googleN": 270,
+   "one": 6,
+   "wl": "Coppa",
+   "addr": "917 Glacier Ave #102, Juneau, AK 99801",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Dimitriou's Jazz Alley",
+   "cuisine": "Live music venue",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Seattle",
+   "why": "Dimitriou's Jazz Alley is a renowned jazz club in Seattle that has been entertaining music lovers for over 30 years.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.jazzalley.com/www-home/",
+   "google": 4.8,
+   "googleN": 3457,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 3457.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Bakery Nouveau",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Seattle",
+   "why": "Bakery Nouveau is a charming bakery and cafe known for its French breads, sandwiches, quiches, and pastries.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 1891,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1891.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Pink Door",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Seattle",
+   "why": "The Pink Door is an Italian restaurant located in Seattle, Washington.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.thepinkdoor.net/",
+   "google": 4.6,
+   "googleN": 7559,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 7559.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 8,
+  "dinner": 9,
+  "treats": 3
+ }
+}

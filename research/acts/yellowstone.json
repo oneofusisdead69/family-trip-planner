@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Old Faithful & Upper Geyser Basin",
+   "category": "sights",
+   "why": "Watch Old Faithful erupt, then stroll boardwalks past Castle and Grand geysers and Morning Glory Pool.",
+   "duration": "Half day",
+   "cost": "Free with $35/vehicle park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/planyourvisit/placestogo.htm",
+   "lux": false
+  },
+  {
+   "name": "Grand Prismatic Overlook Trail",
+   "category": "outdoors",
+   "why": "Short, easy climb to the classic view over the rainbow-colored Grand Prismatic Spring.",
+   "duration": "1-1.5 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/thingstodo/yell-trail-grand-prismatic-overlook.htm",
+   "lux": false
+  },
+  {
+   "name": "Artist Point, Grand Canyon of the Yellowstone",
+   "category": "sights",
+   "why": "Paved viewpoint over the Lower Falls and the yellow canyon walls.",
+   "duration": "1 hour",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/places/000/grand-canyon-of-the-yellowstone-artist-point.htm",
+   "lux": false
+  },
+  {
+   "name": "Mammoth Hot Springs Terraces",
+   "category": "sights",
+   "why": "Boardwalks over steaming travertine terraces, often with elk on the lawns.",
+   "duration": "1-2 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/planyourvisit/placestogo.htm",
+   "lux": false
+  },
+  {
+   "name": "Private Yellowstone wildlife safari",
+   "category": "animals",
+   "why": "Naturalist-guided private day in Lamar or Hayden Valley with spotting scopes, snacks and picnic lunch for wolves, bears and bison.",
+   "duration": "10-12 hours",
+   "cost": "From ~$1,195/group (up to 8)",
+   "kids": true,
+   "url": "https://jacksonholewildlifesafaris.com/summer-safaris/yellowstone-wildlife-safari/",
+   "lux": true
+  },
+  {
+   "name": "Four Seasons private flight and Yellowstone safari",
+   "category": "adventure",
+   "why": "Private plane for up to eight from Jackson into northern Yellowstone, met by expert wildlife guides for a full-day safari.",
+   "duration": "Full day",
+   "cost": "From ~$2,950+",
+   "kids": true,
+   "url": "https://www.fourseasons.com/jacksonhole/landing-pages/property/into-the-wild/",
+   "lux": true
+  },
+  {
+   "name": "Private Grand Teton safari and Elk Refuge sleigh ride",
+   "category": "animals",
+   "why": "Winter private safari with hot lunch plus a horse-drawn sleigh among thousands of elk (Dec 20-Apr 4).",
+   "duration": "Full day",
+   "cost": "~$1,000-1,550/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private snowcoach tour to Old Faithful",
+   "category": "sights",
+   "why": "In winter, a heated private snowcoach takes you through snowbound geyser basins to Old Faithful when roads are closed to cars.",
+   "duration": "Full day",
+   "cost": "~$2,000-3,500/coach",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private guided Yellowstone Lake boat or fishing charter",
+   "category": "water",
+   "why": "Captained boat outing from Bridge Bay for lake scenery or trout fishing with a guide.",
+   "duration": "2-4 hours",
+   "cost": "~$300-700/boat",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/adventure/water-adventures/",
+   "lux": true
+  },
+  {
+   "name": "Private Snake River scenic float",
+   "category": "water",
+   "why": "Private raft with a guide drifting beneath the Tetons, watching for eagles, moose and beaver.",
+   "duration": "2-3 hours",
+   "cost": "~$100+/person; private boat ~$800+",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private fly-fishing guide",
+   "category": "sports",
+   "why": "Drift-boat day on the Snake, Madison or Yellowstone rivers with a top local outfitter, gear included.",
+   "duration": "Half or full day",
+   "cost": "~$650-900/boat (2 anglers)",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Skiing Jackson Hole with a private instructor",
+   "category": "sports",
+   "why": "Ski or ride legendary terrain with a private instructor who skips lift lines; waffles at Corbet's Cabin at the top.",
+   "duration": "Full day",
+   "cost": "~$1,200-1,800/day private lesson + lift",
+   "kids": true,
+   "url": "https://www.jacksonhole.com",
+   "lux": true
+  },
+  {
+   "name": "Spa day at Four Seasons or Sage Lodge",
+   "category": "relax",
+   "why": "Treatments, hot tubs and heated pools at a five-star mountain spa.",
+   "duration": "Half day",
+   "cost": "~$250-400/treatment",
+   "kids": false,
+   "url": "https://www.fourseasons.com/jacksonhole/",
+   "lux": true
+  },
+  {
+   "name": "Jackson Hole Aerial Tram",
+   "category": "sights",
+   "why": "Ride 4,139 feet up Rendezvous Mountain for huge Teton views and waffles at Corbet's Cabin.",
+   "duration": "2 hours",
+   "cost": "$44-67/person",
+   "kids": true,
+   "url": "https://www.jacksonhole.com/summer-activities/summer-tram",
+   "lux": false
+  },
+  {
+   "name": "Jenny Lake shuttle boat to Hidden Falls",
+   "category": "water",
+   "why": "Boat across Jenny Lake to a short walk to Hidden Falls and Inspiration Point.",
+   "duration": "2-3 hours",
+   "cost": "~$20 round trip",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/jennylakeplan.htm",
+   "lux": false
+  },
+  {
+   "name": "Mormon Row barns",
+   "category": "sights",
+   "why": "Historic homestead barns framed by the Tetons, the area's most famous photo stop.",
+   "duration": "1 hour",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Roosevelt Old West Dinner Cookout",
+   "category": "food",
+   "why": "Wagon or horseback ride to a steak cookout with cowboy entertainment in the Lamar area.",
+   "duration": "3 hours",
+   "cost": "~$100+/person",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/adventure/wild-west-adventures/old-west-dinner-cookout",
+   "lux": false
+  },
+  {
+   "name": "Horseback trail ride (Roosevelt or Canyon)",
+   "category": "adventure",
+   "why": "Guided ride through Yellowstone meadows and forest.",
+   "duration": "1-2 hours",
+   "cost": "$100-158/person",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/adventure/wild-west-adventures/saddle-up/",
+   "lux": false
+  },
+  {
+   "name": "Snake River whitewater rafting",
+   "category": "adventure",
+   "why": "Fun Class II-III rapids through Snake River Canyon south of Jackson.",
+   "duration": "3-4 hours",
+   "cost": "~$100-130/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Dogsled tour",
+   "category": "adventure",
+   "why": "Mush your own team through snowy forest near Jackson in winter.",
+   "duration": "Half day",
+   "cost": "~$300-400/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Jackson Hole Rodeo",
+   "category": "shows",
+   "why": "Summer evening rodeo with bull riding and barrel racing.",
+   "duration": "2 hours",
+   "cost": "~$38-50/person",
+   "kids": true,
+   "url": "https://visitjacksonhole.com/activities/rodeo",
+   "lux": false
+  },
+  {
+   "name": "National Museum of Wildlife Art",
+   "category": "museums",
+   "why": "World-class wildlife art in a stone building overlooking the National Elk Refuge.",
+   "duration": "1.5-2 hours",
+   "cost": "~$18/adult",
+   "kids": true,
+   "url": "https://www.wildlifeart.org/visit/plan",
+   "lux": false
+  },
+  {
+   "name": "Buffalo Bill Center of the West",
+   "category": "museums",
+   "why": "Five museums in one in Cody: Western art, firearms, Plains Indians and Yellowstone natural history.",
+   "duration": "Half day",
+   "cost": "~$23/adult",
+   "kids": true,
+   "url": "https://centerofthewest.org/plan-your-visit/",
+   "lux": false
+  },
+  {
+   "name": "Jackson Town Square galleries and shopping",
+   "category": "shopping",
+   "why": "Elk-antler arches, Western galleries and boutiques around the Town Square.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

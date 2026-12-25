@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Monterey Bay Aquarium",
+   "category": "animals",
+   "why": "World-class aquarium with sea otters and the kelp forest; book a private guided VIP visit with behind-the-scenes access.",
+   "duration": "full day",
+   "cost": "~$65/adult; private guided tour extra (ask the aquarium)",
+   "kids": true,
+   "url": "https://www.montereybayaquarium.org",
+   "lux": true
+  },
+  {
+   "name": "Monterey Whale Watching",
+   "category": "animals",
+   "why": "Gray whales migrate Dec-April; charter a private boat from Fisherman's Wharf for just your group.",
+   "duration": "half day",
+   "cost": "~$60/person shared; private charter ~$1,000+",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Elkhorn Slough Kayaking",
+   "category": "water",
+   "why": "Paddle among sea otters and seals in calm water at Moss Landing.",
+   "duration": "half day",
+   "cost": "~$50-90/person",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "17-Mile Drive",
+   "category": "sights",
+   "why": "Scenic toll road past Lone Cypress and Pebble Beach.",
+   "duration": "2 hours",
+   "cost": "~$12/car",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Point Lobos State Natural Reserve",
+   "category": "outdoors",
+   "why": "The one easy outing: short, flat coastal trails with seals, tidepools and coves.",
+   "duration": "half day",
+   "cost": "~$10/car",
+   "kids": true,
+   "url": "https://www.parks.ca.gov",
+   "lux": false
+  },
+  {
+   "name": "Bixby Creek Bridge",
+   "category": "sights",
+   "why": "The famous Big Sur photo stop; check Highway 1 status, as storms closed the Big Sur coast in Nov 2026.",
+   "duration": "30 min",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Elephant Seal Vista Point (Piedras Blancas)",
+   "category": "animals",
+   "why": "Free boardwalk overlooking hundreds of elephant seals; pups born Dec-Feb.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Hearst Castle",
+   "category": "museums",
+   "why": "Hilltop mansion with famous pools; the Holiday Twilight Tour (late Nov-end Dec, select nights) shows the castle candlelit with docents in period dress.",
+   "duration": "half day",
+   "cost": "~$35/person daytime; twilight tour pricier, reserve early",
+   "kids": true,
+   "url": "https://hearstcastle.org",
+   "lux": true
+  },
+  {
+   "name": "Morro Rock",
+   "category": "sights",
+   "why": "Giant volcanic plug on a beach with otters in the bay.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Pismo Beach Monarch Butterfly Grove",
+   "category": "animals",
+   "why": "Thousands of monarchs cluster in eucalyptus late Oct-Feb.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Madonna Inn Stop",
+   "category": "food",
+   "why": "Wildly decorated inn; peek at the rooms and grab pink champagne cake.",
+   "duration": "1 hour",
+   "cost": "Free to visit",
+   "kids": true,
+   "url": "https://madonnainn.com",
+   "lux": false
+  },
+  {
+   "name": "Old Mission Santa Barbara",
+   "category": "sights",
+   "why": "Queen of the Missions with gardens and a museum.",
+   "duration": "1-2 hours",
+   "cost": "~$15/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Channel Islands Day Trip",
+   "category": "outdoors",
+   "why": "Boat to a national park island with dolphins on the crossing (from Ventura); a second easy outdoor option.",
+   "duration": "full day",
+   "cost": "~$80/adult, ~$60/child",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private Big Sur helicopter tour",
+   "category": "adventure",
+   "why": "Fly down the coast past Point Sur Lighthouse and Bixby Bridge with Specialized Aviation from Watsonville (Monterey pickup extra); great while the road is closed.",
+   "duration": "1 hour",
+   "cost": "~$450/person or ~$3,500 private for up to 6",
+   "kids": true,
+   "url": "https://www.specializedheli.com/",
+   "lux": true
+  },
+  {
+   "name": "Sierra Mar tasting dinner at Post Ranch Inn",
+   "category": "food",
+   "why": "Multi-course tasting menu in a glass dining room 1,200 feet above the Pacific; one of the most famous restaurant views in California.",
+   "duration": "2-3 hours",
+   "cost": "~$185/person plus wine",
+   "kids": false,
+   "url": "https://www.postranchinn.com/dining/",
+   "lux": true
+  },
+  {
+   "name": "Golf at Pebble Beach Golf Links",
+   "category": "sports",
+   "why": "Play the most famous public course in America with a caddie; tee times are easiest when staying at the Lodge or the Inn.",
+   "duration": "5 hours",
+   "cost": "$695 green fee (2026-27) plus caddie",
+   "kids": false,
+   "url": "https://www.pebblebeach.com/golf/pebble-beach-golf-links/",
+   "lux": true
+  },
+  {
+   "name": "Carmel Valley wine tasting with a private driver",
+   "category": "food",
+   "why": "Village tasting rooms and estates in sunny Carmel Valley, or tastings at Carmel Valley Ranch's own vineyard.",
+   "duration": "half day",
+   "cost": "~$30-75/tasting; driver ~$100+/hour",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private Santa Ynez Valley wine tour",
+   "category": "food",
+   "why": "Chauffeured luxury-SUV tour of Santa Ynez and Los Olivos wineries, some with private estate tastings closed to the public.",
+   "duration": "6 hours",
+   "cost": "~$500-850+",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private sunset sail, Santa Barbara",
+   "category": "water",
+   "why": "Charter the Sunset Kidd (up to 16), SunSwept's Kelpie (up to 6) or the Double Dolphin catamaran for a sunset sail along the coast.",
+   "duration": "2 hours",
+   "cost": "~$800-2,000 private charter",
+   "kids": true,
+   "url": "https://sbsail.com/",
+   "lux": true
+  },
+  {
+   "name": "Resort spa day",
+   "category": "relax",
+   "why": "Treatments at the Post Ranch Spa, Carmel Valley Ranch, Monterey Plaza's rooftop spa or Rosewood Miramar's Sense spa.",
+   "duration": "half day",
+   "cost": "~$250-400 per treatment",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Santa Barbara Urban Wine Trail and Funk Zone",
+   "category": "food",
+   "why": "Walkable cluster of tasting rooms, galleries and cocktail bars by the beach.",
+   "duration": "3 hours",
+   "cost": "~$20-40 per flight",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Carmel-by-the-Sea galleries and boutiques",
+   "category": "shopping",
+   "why": "Storybook village of art galleries, boutiques and wine rooms a few blocks above Carmel Beach.",
+   "duration": "2-3 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Montecito's Coast Village Road and Butterfly Beach",
+   "category": "shopping",
+   "why": "Upscale boutiques and cafes, then sunset on Butterfly Beach across from the Biltmore.",
+   "duration": "2 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "best bagel & coffee": {
+   "google": 4.6,
+   "googleN": 6940,
+   "one": 167,
+   "wl": "Best Bagel & Coffee",
+   "addr": "225 W 35th St A, New York, NY 10001",
+   "status": "open"
+  },
+  "breads bakery": {
+   "google": 4.6,
+   "googleN": 2562,
+   "one": 0,
+   "wl": "Breads Bakery",
+   "addr": "18 E 16th St, New York, NY 10003",
+   "status": "open"
+  },
+  "russ & daughters cafe": {
+   "google": 4.6,
+   "googleN": 3728,
+   "one": 82,
+   "wl": "Russ & Daughters Cafe",
+   "addr": "127 Orchard St, New York, NY 10002",
+   "status": "open"
+  },
+  "los tacos no. 1": {
+   "google": 4.8,
+   "googleN": 16501,
+   "one": 180,
+   "wl": "LOS TACOS No.1",
+   "addr": "229 W 43rd St, New York, NY 10036",
+   "status": "open"
+  },
+  "los mariscos": {
+   "google": 4.7,
+   "googleN": 3208,
+   "one": 25,
+   "wl": "Los Mariscos",
+   "addr": "409 W 15th St, New York, NY 10011",
+   "status": "open"
+  },
+  "shu jiao fu zhou": {
+   "google": 4.6,
+   "googleN": 3404,
+   "one": 102,
+   "wl": "Shu Jiao Fu Zhou",
+   "addr": "295 Grand St, New York, NY 10002",
+   "status": "open"
+  },
+  "raku": {
+   "google": 4.5,
+   "googleN": 1940,
+   "one": 90,
+   "wl": "Raku",
+   "addr": "48 MacDougal St, New York, NY 10012",
+   "status": "open"
+  },
+  "le bernardin": {
+   "google": 4.6,
+   "googleN": 4709,
+   "one": 155,
+   "wl": "Le Bernardin",
+   "addr": "155 W 51st St, New York, NY 10019",
+   "status": "open"
+  },
+  "daniel": {
+   "google": 4.7,
+   "googleN": 2667,
+   "one": 0,
+   "wl": "Daniel",
+   "addr": "60 E 65th St, New York, NY 10065",
+   "status": "open"
+  },
+  "gramercy tavern": {
+   "google": 4.6,
+   "googleN": 5073,
+   "one": 102,
+   "wl": "Gramercy Tavern",
+   "addr": "42 E 20th St, New York, NY 10003",
+   "status": "open"
+  },
+  "levain bakery": {
+   "google": 4.7,
+   "googleN": 7497,
+   "one": 75,
+   "wl": "Levain Bakery",
+   "addr": "167 W 74th St, New York, NY 10023",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "New York Public Library",
+   "cuisine": "Public library",
+   "meal": "dinner",
+   "price": "",
+   "area": "New York City",
+   "why": "The New York Public Library - Stephen A. Schwarzman Building, located on Fifth Avenue and 42nd Street, is a magnificent Beaux-Arts masterpiece that has been an iconic landmark since its dedication in 1911.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.nypl.org/locations/schwarzman",
+   "google": 4.7,
+   "googleN": 8919,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 8919.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Mille-Feuille Bakery Cafe",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$$",
+   "area": "New York City",
+   "why": "Mille-Feuille Bakery is a charming French bakery and cafe that brings the essence of Paris to New York City.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.millefeuille-nyc.com/",
+   "google": 4.8,
+   "googleN": 1929,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1929.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Keens Steakhouse",
+   "cuisine": "Steak house",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "New York City",
+   "why": "Keens Steakhouse, a classic Midtown establishment, has been serving up enormous steaks and signature mutton chops since 1885.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 10027,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 10027.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

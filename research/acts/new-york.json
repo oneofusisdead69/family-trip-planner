@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Private tour of The Metropolitan Museum of Art",
+   "category": "museums",
+   "why": "A private art historian takes you through the highlights, skipping lines; ask about early-access options.",
+   "duration": "2-3 hours",
+   "cost": "~$400-800 per group; museum ~$30/adult",
+   "kids": true,
+   "url": "https://www.metmuseum.org",
+   "lux": true
+  },
+  {
+   "name": "The Frick Collection",
+   "category": "museums",
+   "why": "Old masters in a Gilded Age mansion, reopened in 2025 after a major renovation.",
+   "duration": "1.5-2 hours",
+   "cost": "~$30/adult",
+   "kids": false,
+   "url": "https://www.frick.org",
+   "lux": false
+  },
+  {
+   "name": "Museum of Modern Art (MoMA)",
+   "category": "museums",
+   "why": "Van Gogh's Starry Night, Monet's Water Lilies and the best modern collection anywhere.",
+   "duration": "2-3 hours",
+   "cost": "~$30/adult",
+   "kids": true,
+   "url": "https://www.moma.org",
+   "lux": false
+  },
+  {
+   "name": "American Museum of Natural History",
+   "category": "museums",
+   "why": "Dinosaurs, the blue whale and the new Gilder Center.",
+   "duration": "half day",
+   "cost": "~$28/adult",
+   "kids": true,
+   "url": "https://www.amnh.org",
+   "lux": false
+  },
+  {
+   "name": "Guggenheim Museum",
+   "category": "museums",
+   "why": "Frank Lloyd Wright's spiral and rotating exhibitions.",
+   "duration": "1.5 hours",
+   "cost": "~$30/adult",
+   "kids": true,
+   "url": "https://www.guggenheim.org",
+   "lux": false
+  },
+  {
+   "name": "9/11 Memorial & Museum",
+   "category": "sights",
+   "why": "Moving memorial pools and museum; consider a guided tour.",
+   "duration": "2-3 hours",
+   "cost": "~$33/adult",
+   "kids": true,
+   "url": "https://www.911memorial.org",
+   "lux": false
+  },
+  {
+   "name": "Statue of Liberty & Ellis Island (Crown or Reserve tickets)",
+   "category": "sights",
+   "why": "Book crown access or a private guided tour for the best way to see Lady Liberty.",
+   "duration": "half day",
+   "cost": "~$26/adult ferry; private tours ~$500+",
+   "kids": true,
+   "url": "https://www.nps.gov/stli/",
+   "lux": false
+  },
+  {
+   "name": "Private helicopter tour over Manhattan",
+   "category": "adventure",
+   "why": "Private doors-on flight around the Statue of Liberty, Central Park and the skyline for up to five.",
+   "duration": "20-45 minutes",
+   "cost": "~$1,900-2,900 per flight",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private sunset yacht charter on the Hudson",
+   "category": "water",
+   "why": "Private yacht with captain and crew past the Statue of Liberty and the lit-up skyline, drinks aboard.",
+   "duration": "2-3 hours",
+   "cost": "~$1,500-4,000 per charter",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "SUMMIT One Vanderbilt",
+   "category": "sights",
+   "why": "Mirrored, immersive observation deck high above Grand Central; book sunset.",
+   "duration": "1-1.5 hours",
+   "cost": "~$45-50/person",
+   "kids": true,
+   "url": "https://summitov.com",
+   "lux": false
+  },
+  {
+   "name": "Top of the Rock",
+   "category": "sights",
+   "why": "The classic view of the Empire State Building and Central Park.",
+   "duration": "1 hour",
+   "cost": "~$40-45/adult",
+   "kids": true,
+   "url": "https://www.rockefellercenter.com",
+   "lux": false
+  },
+  {
+   "name": "Broadway show in premium orchestra seats",
+   "category": "shows",
+   "why": "The best musicals and plays from premium seats; ask the hotel concierge for house seats.",
+   "duration": "2.5-3 hours",
+   "cost": "~$250-500/seat premium",
+   "kids": true,
+   "url": "https://www.broadway.org",
+   "lux": true
+  },
+  {
+   "name": "Metropolitan Opera at Lincoln Center",
+   "category": "shows",
+   "why": "World-class opera under the famous chandeliers; book a box or orchestra seats.",
+   "duration": "3-4 hours",
+   "cost": "~$100-400/seat",
+   "kids": false,
+   "url": "https://www.metopera.org",
+   "lux": true
+  },
+  {
+   "name": "Village Vanguard",
+   "category": "shows",
+   "why": "The world's most famous jazz basement, open since 1935.",
+   "duration": "2 hours",
+   "cost": "~$40-50 plus one drink",
+   "kids": false,
+   "url": "https://villagevanguard.com",
+   "lux": false
+  },
+  {
+   "name": "Dizzy's Club at Jazz at Lincoln Center",
+   "category": "shows",
+   "why": "Jazz with a wall of glass over Central Park and Columbus Circle.",
+   "duration": "2 hours",
+   "cost": "~$40-60 plus minimum",
+   "kids": false,
+   "url": "https://www.jazz.org/dizzys",
+   "lux": true
+  },
+  {
+   "name": "Bemelmans Bar and Café Carlyle",
+   "category": "food",
+   "why": "Martinis and live piano under Ludwig Bemelmans' murals, or cabaret at Café Carlyle next door.",
+   "duration": "2 hours",
+   "cost": "~$50-150/person; cover extra",
+   "kids": false,
+   "url": "https://www.rosewoodhotels.com/en/the-carlyle-new-york",
+   "lux": true
+  },
+  {
+   "name": "Aman Spa day",
+   "category": "relax",
+   "why": "Treatments plus the indoor pool and spa garden at Aman New York.",
+   "duration": "half day",
+   "cost": "~$400-700 per treatment",
+   "kids": false,
+   "url": "https://www.aman.com/hotels/aman-new-york",
+   "lux": true
+  },
+  {
+   "name": "Private personal shopping on Madison and Fifth Avenue",
+   "category": "shopping",
+   "why": "Bergdorf Goodman and Saks personal shoppers, or a private stylist-led boutique tour.",
+   "duration": "half day",
+   "cost": "Free personal shopping; stylist ~$300+/hour",
+   "kids": false,
+   "url": "https://www.bergdorfgoodman.com",
+   "lux": true
+  },
+  {
+   "name": "Central Park",
+   "category": "parks",
+   "why": "Bethesda Terrace, the Mall and Bow Bridge; take a private pedicab or carriage tour.",
+   "duration": "1-3 hours",
+   "cost": "Free; private tours ~$100-200",
+   "kids": true,
+   "url": "https://www.centralparknyc.org",
+   "lux": false
+  },
+  {
+   "name": "The High Line",
+   "category": "outdoors",
+   "why": "The one easy outdoor walk: elevated park from Hudson Yards to the Meatpacking District.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.thehighline.org",
+   "lux": false
+  },
+  {
+   "name": "Brooklyn Bridge walk & DUMBO",
+   "category": "sights",
+   "why": "Walk the bridge to DUMBO for skyline views and Brooklyn Bridge Park.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.brooklynbridgepark.org",
+   "lux": false
+  },
+  {
+   "name": "Knicks game at Madison Square Garden (premium seats)",
+   "category": "sports",
+   "why": "NBA at the world's most famous arena; club seats include lounge access.",
+   "duration": "3 hours",
+   "cost": "~$150-600+/seat premium",
+   "kids": true,
+   "url": "https://www.msg.com",
+   "lux": true
+  },
+  {
+   "name": "Chelsea Market",
+   "category": "food",
+   "why": "Food hall for tasting your way through New York in a former Nabisco factory.",
+   "duration": "1-2 hours",
+   "cost": "Pay as you go",
+   "kids": true,
+   "url": "https://www.chelseamarket.com",
+   "lux": false
+  }
+ ]
+}

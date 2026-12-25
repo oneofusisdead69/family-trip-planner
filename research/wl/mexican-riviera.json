@@ -1,0 +1,251 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "country kitchen": {
+   "google": 4.7,
+   "googleN": 2339,
+   "one": 21,
+   "wl": "Restaurante La Casa Country",
+   "addr": "Av Camarón Sábalo S/N, Sábalo Country, 82100 Mazatlán, Sin.,",
+   "status": "open"
+  },
+  "casasola cafe & brunch": {
+   "google": 4.7,
+   "googleN": 1470,
+   "one": 16,
+   "wl": "Casasola Cafe & Brunch",
+   "addr": "y, Miguel Hidalgo, Revolución de 1910 entre 20 de Noviembre,",
+   "status": "open"
+  },
+  "casa marcelo": {
+   "google": 4.5,
+   "googleN": 1497,
+   "one": 59,
+   "wl": "Casa Marcelo",
+   "addr": "Av. Riveroll 771, Zona Centro, 22800 Ensenada, B.C., Mexico",
+   "status": "open"
+  },
+  "tacos gardenias": {
+   "google": 4.6,
+   "googleN": 2531,
+   "one": 55,
+   "wl": "Tacos Gardenias",
+   "addr": "P.º de La Marina L31, El Medano Ejidal, El Medano, 23453 Cab",
+   "status": "open"
+  },
+  "1 & only taco": {
+   "google": 4.6,
+   "googleN": 411,
+   "one": 18,
+   "wl": "1 & Only Taco",
+   "addr": "Cam. Viejo a San Jose s/n, El Medano Ejidal, El Mélano, 2347",
+   "status": "open"
+  },
+  "pancho's restaurant": {
+   "google": 4.6,
+   "googleN": 6026,
+   "one": 110,
+   "wl": "Pancho's Restaurant",
+   "addr": "Av. Gaviotas 408, Zona Dorada, 82110 Mazatlán, Sin., Mexico",
+   "status": "open"
+  },
+  "joe jack's fish shack": {
+   "google": 4.6,
+   "googleN": 2877,
+   "one": 52,
+   "wl": "Joe Jack's Fish Shack",
+   "addr": "Basilio Badillo 212, Zona Romántica, Emiliano Zapata, 48380 ",
+   "status": "open"
+  },
+  "marisma fish taco": {
+   "google": 4.5,
+   "googleN": 1276,
+   "one": 39,
+   "wl": "MARISMA FISH TACO zona romantica",
+   "addr": "Naranjo 320, Zona Romántica, Emiliano Zapata, 48380 Puerto V",
+   "status": "open"
+  },
+  "tacos fénix": {
+   "google": 4.5,
+   "googleN": 4279,
+   "one": 173,
+   "wl": "Tacos Fenix (Fish & Shrimp)",
+   "addr": "Av. Espinoza 451, Obrera, 22830 Ensenada, B.C., Mexico",
+   "status": "open"
+  },
+  "birrieria la guadalajara": {
+   "google": 4.6,
+   "googleN": 5102,
+   "one": 75,
+   "wl": "Birrieria La Guadalajara",
+   "addr": "Av. Macheros 154, Zona Centro, 22800 Ensenada, B.C., Mexico",
+   "status": "open"
+  },
+  "muelle 3": {
+   "google": 4.7,
+   "googleN": 594,
+   "one": 27,
+   "wl": "Muelle 3",
+   "addr": "Sobre el malecon, Paseo del Náutico, Paseo Olas Altas 187, C",
+   "status": "open"
+  },
+  "metate": {
+   "google": 4.6,
+   "googleN": 1387,
+   "one": 51,
+   "wl": "Metate Cabo",
+   "addr": "Av. Crispin Ceseña S/N El Tezal, México 1 S/N, El Tezal, 234",
+   "status": "open"
+  },
+  "casa martín": {
+   "google": 4.8,
+   "googleN": 636,
+   "one": 6,
+   "wl": "Casa Martín Restaurante",
+   "addr": "Lienzo Charro, 23470 Cabo San Lucas, B.C.S., Mexico",
+   "status": "open"
+  },
+  "el presidio cocina de méxico": {
+   "google": 4.6,
+   "googleN": 2601,
+   "one": 84,
+   "wl": "El Presidio Cocina de México",
+   "addr": "Blvd. Niños Héroes 1511, Centro, 82000 Mazatlán, Sin., Mexic",
+   "status": "open"
+  },
+  "la cappella": {
+   "google": 4.7,
+   "googleN": 1707,
+   "one": 46,
+   "wl": "La Cappella Restaurante",
+   "addr": "C. Miramar 363 B, Centro, 48300 Puerto Vallarta, Jal., Mexic",
+   "status": "open"
+  },
+  "barcelona tapas": {
+   "google": 4.7,
+   "googleN": 2803,
+   "one": 47,
+   "wl": "Restaurante Barcelona Tapas Puerto Vallarta",
+   "addr": "C. Matamoros 906, Centro, 48300 Puerto Vallarta, Jal., Mexic",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Bean and Brick",
+   "cuisine": "Coffee shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Puerto Vallarta",
+   "why": "Nestled in the heart of Puerto Vallarta, Bean and Brick is a charming café that perfectly blends exceptional coffee with mouthwatering pastries.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 329,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 329.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Artesanos Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "",
+   "area": "Mazatlan",
+   "why": "Bakery in Mazatlan.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 221,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 221.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Monzón Brewing Co",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Puerto Vallarta",
+   "why": "Monzón Brewing Co is a trendy and laid-back brew pub located in Zona Romantica, offering a variety of creatively crafted beers such as IPAs, Stouts, Pale Ale, and seasonal specials made with local ingredients.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 1263,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 1263.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "TRIO RESTAURANT",
+   "cuisine": "Mediterranean",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Puerto Vallarta",
+   "why": "Nestled in the heart of Puerto Vallarta, Trio Restaurant exudes an enchanting old-world European charm with its art-lined walls and faux columns.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 649,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 649.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Café des Artistes",
+   "cuisine": "French",
+   "meal": "dinner",
+   "price": "",
+   "area": "Puerto Vallarta",
+   "why": "Café des Artistes is a fine dining venue located in Puerto Vallarta, offering elegant tasting menus with a vegetarian option.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 2517,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 2517.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "555 East American Steakhouse",
+   "cuisine": "Steak house",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Long Beach",
+   "why": "555 East American Steakhouse is a top destination for steak lovers, offering a classic steakhouse experience with traditional wood-and-leather decor and an extensive wine list.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 2284,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 2284.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 10,
+  "dinner": 9,
+  "treats": 3
+ }
+}

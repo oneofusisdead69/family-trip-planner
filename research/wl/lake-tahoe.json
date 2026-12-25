@@ -1,0 +1,221 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "the getaway cafe": {
+   "google": 4.7,
+   "googleN": 1429,
+   "one": 26,
+   "wl": "The Getaway Cafe",
+   "addr": "3140 US-50, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "bert's cafe": {
+   "google": 4.7,
+   "googleN": 1985,
+   "one": 0,
+   "wl": "Bert's Café",
+   "addr": "1146 Emerald Bay Rd, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "cuppa tahoe": {
+   "google": 4.7,
+   "googleN": 1083,
+   "one": 26,
+   "wl": "Cuppa Tahoe",
+   "addr": "2054 Lake Tahoe Blvd, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "empanash": {
+   "google": 4.8,
+   "googleN": 946,
+   "one": 13,
+   "wl": "Empanash",
+   "addr": "900 Ski Run Blvd #106, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "spoon": {
+   "google": 4.8,
+   "googleN": 451,
+   "one": 8,
+   "wl": "Spoon",
+   "addr": "behind Westshore Sports, 1785 West Lake Boulevard, Fir Ave 5",
+   "status": "open"
+  },
+  "incline bak'd": {
+   "google": 4.8,
+   "googleN": 135,
+   "one": 4,
+   "wl": "Incline Bàk'd",
+   "addr": "120 Country Club Dr #28, Incline Village, NV 89451",
+   "status": "open"
+  },
+  "evan's american gourmet cafe": {
+   "google": 4.6,
+   "googleN": 269,
+   "one": 8,
+   "wl": "Evan's American Gourmet Café",
+   "addr": "536 Emerald Bay Rd, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "rosewood tahoe": {
+   "google": 4.5,
+   "googleN": 199,
+   "one": 15,
+   "wl": "Rosewood Tahoe",
+   "addr": "930 Tahoe Blvd Ste 901, Incline Village, NV 89451",
+   "status": "open"
+  },
+  "fire sign cafe": {
+   "google": 4.6,
+   "googleN": 1480,
+   "one": 41,
+   "wl": "Fire Sign Café",
+   "addr": "1785 W Lake Blvd, Tahoe City, CA 96145",
+   "status": "open"
+  },
+  "tahoe house bakery & gourmet": {
+   "google": 4.6,
+   "googleN": 967,
+   "one": 31,
+   "wl": "Tahoe House Bakery & Gourmet",
+   "addr": "625 W Lake Blvd, Tahoe City, CA 96145",
+   "status": "open"
+  },
+  "ernie's coffee shop": {
+   "google": 4.7,
+   "googleN": 2433,
+   "one": 42,
+   "wl": "Ernie's Coffee Shop",
+   "addr": "1207 Emerald Bay Rd, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "sprouts natural foods cafe": {
+   "google": 4.5,
+   "googleN": 2011,
+   "one": 73,
+   "wl": "Sprouts Natural Foods Café",
+   "addr": "3123 Harrison Ave, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "t's mesquite rotisserie": {
+   "google": 4.5,
+   "googleN": 1013,
+   "one": 36,
+   "wl": "T's Mesquite Rotisserie",
+   "addr": "901 Tahoe Blvd, Incline Village, NV 89451",
+   "status": "open"
+  },
+  "tunnel creek cafe": {
+   "google": 4.4,
+   "googleN": 991,
+   "one": 36,
+   "wl": "Tunnel Creek Café",
+   "addr": "1115 Tunnel Creek Rd suite a, Incline Village, NV 89451",
+   "status": "open"
+  },
+  "kalani's": {
+   "google": 4.3,
+   "googleN": 912,
+   "one": 52,
+   "wl": "Kalani's",
+   "addr": "1001 Heavenly Village Way #26, South Lake Tahoe, CA 96150",
+   "status": "open"
+  },
+  "christy hill": {
+   "google": 4.5,
+   "googleN": 549,
+   "one": 29,
+   "wl": "Christy Hill - California & Global Fusion",
+   "addr": "115 Grove St, Tahoe City, CA 96145",
+   "status": "open"
+  },
+  "wolfdale's cuisine unique": {
+   "google": 4.6,
+   "googleN": 321,
+   "one": 9,
+   "wl": "Wolfdale's Cuisine Unique",
+   "addr": "640 N Lake Blvd, Tahoe City, CA 96145",
+   "status": "open"
+  },
+  "the edge restaurant & lounge": {
+   "google": 4.4,
+   "googleN": 1204,
+   "one": 56,
+   "wl": "Edge Restaurant & Lounge",
+   "addr": "180 Lake Pkwy, Stateline, NV 89449",
+   "status": "open"
+  },
+  "the baked bear": {
+   "google": 4.5,
+   "googleN": 697,
+   "one": 28,
+   "wl": "The Baked Bear",
+   "addr": "4118 Lake Tahoe Blvd #5, South Lake Tahoe, CA 96150",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Scusa Italian Ristorante",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "South Lake Tahoe",
+   "why": "Scusa Italian Ristorante is a traditional Italian eatery located in South Lake Tahoe, California.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 1328,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1328.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Chart House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "South Lake Tahoe",
+   "why": "Chart House is a high-end restaurant chain known for its seafood and steakhouse offerings, set in an elegant environment with scenic views.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.chart-house.com/location/chart-house-lake-tahoe-nv/",
+   "google": 4.5,
+   "googleN": 2551,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 5% of 2551.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Fridays Station Steak & Seafood Grill",
+   "cuisine": "Steak house",
+   "meal": "dinner",
+   "price": "",
+   "area": "South Lake Tahoe",
+   "why": "Perched on the top floor of Harrahs Lake Tahoe, Fridays Station Steak & Seafood Grill offers a blend of casual and upscale dining with stunning views of Lake Tahoe and the Sierra Nevada mountains.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.caesars.com/harrahs-tahoe/restaurants/fridays-station-steak-and-seafood-grill",
+   "google": 4.5,
+   "googleN": 780,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 5% of 780.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

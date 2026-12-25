@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Monterey Bay Aquarium with a behind-the-scenes tour",
+   "category": "animals",
+   "why": "World-class aquarium on Cannery Row; add a behind-the-scenes or private guided tour to see the kelp forest and feeding areas up close.",
+   "duration": "3-4 hours",
+   "cost": "~$65 admission plus tour add-on",
+   "kids": true,
+   "url": "https://www.montereybayaquarium.org/",
+   "lux": true
+  },
+  {
+   "name": "Private whale-watching charter",
+   "category": "animals",
+   "why": "Monterey: humpbacks most of the year and gray whales in winter; a private boat avoids crowded decks.",
+   "duration": "3-4 hours",
+   "cost": "$1,500-3,000 per boat; ~$60-80/person shared",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Golf at Pebble Beach Golf Links",
+   "category": "sports",
+   "why": "America's most famous public course along Carmel Bay; tee times are easiest with a resort stay (U.S. Open here June 2027).",
+   "duration": "4-5 hours",
+   "cost": "~$700+/person plus caddie",
+   "kids": false,
+   "url": "https://www.pebblebeach.com/",
+   "lux": true
+  },
+  {
+   "name": "Private guided 17-Mile Drive and Carmel tour",
+   "category": "sights",
+   "why": "Private driver-guide past the Lone Cypress, Bird Rock and Pebble Beach estates, ending in Carmel village.",
+   "duration": "3-4 hours",
+   "cost": "$400-800 private",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Carmel Valley wine tasting with a private driver",
+   "category": "food",
+   "why": "Tasting rooms in Carmel Valley Village and estate wineries such as Bernardus and Holman Ranch.",
+   "duration": "4-5 hours",
+   "cost": "$40-80 tastings; driver $400-700",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Spa day at The Spa at Pebble Beach or Bernardus",
+   "category": "relax",
+   "why": "Two of the region's best resort spas; book treatments and pool time.",
+   "duration": "3-4 hours",
+   "cost": "$300-600/person",
+   "kids": false,
+   "url": "https://www.pebblebeach.com/",
+   "lux": true
+  },
+  {
+   "name": "Private sailing charter on Monterey Bay",
+   "category": "water",
+   "why": "Santa Cruz or Monterey: captained sail with drinks and sea lions, sunset is best.",
+   "duration": "2-3 hours",
+   "cost": "$800-1,500 per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Big Sur drive to Bixby Bridge and McWay Falls",
+   "category": "sights",
+   "why": "Scenic Highway 1 drive past Bixby Bridge to McWay Falls, with lunch at a clifftop restaurant (check Highway 1 closures).",
+   "duration": "Half to full day",
+   "cost": "Free; private tour $600+",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Point Lobos State Natural Reserve",
+   "category": "outdoors",
+   "why": "Easy coastal trails with sea otters, seals and coves; the best short nature walk on the coast.",
+   "duration": "2 hours",
+   "cost": "$10/vehicle",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=571",
+   "lux": false
+  },
+  {
+   "name": "Carmel Beach and village",
+   "category": "shopping",
+   "why": "White-sand beach and fairy-tale village of galleries, boutiques and wine tasting rooms.",
+   "duration": "Half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Cannery Row and Fisherman's Wharf",
+   "category": "sights",
+   "why": "Steinbeck's waterfront, now shops and tasting rooms, with sea lions on the wharf.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Elkhorn Slough Safari boat",
+   "category": "animals",
+   "why": "Pontoon tour through a wildlife-rich estuary full of sea otters, seals and birds.",
+   "duration": "2 hours",
+   "cost": "~$60/person",
+   "kids": true,
+   "url": "https://www.elkhornslough.com/",
+   "lux": false
+  },
+  {
+   "name": "Santa Cruz Beach Boardwalk",
+   "category": "parks",
+   "why": "Classic seaside amusement park with the 1924 Giant Dipper coaster.",
+   "duration": "3-4 hours",
+   "cost": "$50-80/person unlimited rides",
+   "kids": true,
+   "url": "https://beachboardwalk.com/",
+   "lux": false
+  },
+  {
+   "name": "Santa Cruz Wharf sea lions",
+   "category": "animals",
+   "why": "Walk the wharf to see sea lions on the pilings below.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Roaring Camp Railroads",
+   "category": "sights",
+   "why": "Steam train ride through old-growth redwoods in Felton.",
+   "duration": "1.5-2 hours",
+   "cost": "~$40/person",
+   "kids": true,
+   "url": "https://www.roaringcamp.com/",
+   "lux": false
+  },
+  {
+   "name": "Henry Cowell Redwoods State Park",
+   "category": "outdoors",
+   "why": "Flat Redwood Grove Loop among giant redwoods near Roaring Camp.",
+   "duration": "1 hour",
+   "cost": "$10/vehicle",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=546",
+   "lux": false
+  },
+  {
+   "name": "Capitola Village and beach",
+   "category": "relax",
+   "why": "Pastel seaside village with cafés and a small beach.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Santa Cruz Mountains winery tour",
+   "category": "food",
+   "why": "Private tour of top Santa Cruz Mountains wineries such as Ridge or Bonny Doon.",
+   "duration": "4-5 hours",
+   "cost": "$40-60 tastings; driver $400+",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Surf lesson at Cowell Beach",
+   "category": "sports",
+   "why": "Gentle waves for private beginner surf lessons in Surf City.",
+   "duration": "2 hours",
+   "cost": "$100-200/person private",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Mount Hermon zip lines",
+   "category": "adventure",
+   "why": "Redwood canopy zip line tour.",
+   "duration": "2.5 hours",
+   "cost": "~$100-120/person",
+   "kids": true,
+   "url": "https://www.mounthermonadventures.com/",
+   "lux": false
+  },
+  {
+   "name": "Monterey Bay kayaking from Cannery Row",
+   "category": "water",
+   "why": "Paddle the kelp beds with sea otters a few feet away.",
+   "duration": "2 hours",
+   "cost": "$40-80/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Seymour Marine Discovery Center",
+   "category": "museums",
+   "why": "UC Santa Cruz marine lab with a blue whale skeleton and touch tanks.",
+   "duration": "1-1.5 hours",
+   "cost": "~$10/person",
+   "kids": true,
+   "url": "https://seymourcenter.ucsc.edu/",
+   "lux": false
+  },
+  {
+   "name": "Mystery Spot",
+   "category": "sights",
+   "why": "Quirky roadside gravity-illusion attraction in the redwoods.",
+   "duration": "1 hour",
+   "cost": "~$10/person",
+   "kids": true,
+   "url": "https://www.mysteryspot.com/",
+   "lux": false
+  }
+ ]
+}

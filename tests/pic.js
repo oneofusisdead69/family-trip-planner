@@ -1,0 +1,31 @@
+const {chromium}=require('playwright');
+const mock=(role)=>`(()=>{const ROLE=${JSON.stringify(role)};const K='mockdb';const load=()=>JSON.parse(localStorage.getItem(K)||'{}');const store=()=>localStorage.setItem(K,JSON.stringify(DB));let DB=load();const subs={};
+const snap=c=>({docs:Object.entries(DB[c]||{}).map(([id,d])=>({id,exists:true,data:()=>JSON.parse(JSON.stringify(d))})),metadata:{fromCache:false}});
+const fire=c=>(subs[c]||[]).forEach(f=>setTimeout(()=>f(snap(c)),5));
+const db={collection:c=>({onSnapshot:(f)=>{(subs[c]=subs[c]||[]).push(f);setTimeout(()=>f(snap(c)),10);return()=>{}}}),doc:path=>{const[c,id]=path.split('/');return{get:async()=>({exists:!!(DB[c]||{})[id],data:()=>JSON.parse(JSON.stringify(DB[c][id]))}),set:async d=>{(DB[c]=DB[c]||{})[id]=d;store();fire(c)},update:async d=>{if(!(DB[c]||{})[id])throw{code:"not_found"};DB[c][id]={...DB[c][id],...d};store();fire(c)},delete:async()=>{if(DB[c])delete DB[c][id];store();fire(c)}}}};
+const user={id:async()=>ROLE.id,isOwner:async()=>ROLE.owner,profiles:async ids=>Object.fromEntries(ids.map(i=>[i,{name:i==='mom'?'Mom':i==='kid'?'Sam':''}])),can:async()=>true};
+const sample=ROLE.sample?Object.assign(async()=>({text:''}),{limits:async()=>({webSearch:true}),json:async(p)=>{const n=+(localStorage.getItem('calls')||0)+1;localStorage.setItem('calls',n);window.__p=p;return{items:Array.from({length:6},(_,i)=>({name:'Act '+n+'-'+i,category:'sights',why:'fun'}))}}}):null;
+self.claude={use:async n=>n==='db'?db:n==='user'?user:n==='sample'?sample:n==='assets'&&ROLE.id==='mom'?{upload:async b=>{window.__up=(window.__up||0)+1;window.__upType=b.type;window.__upSize=b.size;return{id:'asset_'+window.__up,url:'/_blob/asset_'+window.__up}}}:null}})()`;
+(async()=>{const b=await chromium.launch();const errs=[];const ctx=await b.newContext({viewport:{width:390,height:844}});
+const seed=require('fs').readFileSync('tests/seed.json','utf8');
+async function as(role,hash){const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push('console: '+m.text())});await p.addInitScript(mock(role));await p.addInitScript(()=>localStorage.setItem('fvp-welcome','1'));await p.goto('file://'+require('path').resolve('index.html')+hash);await p.waitForTimeout(900);return p}
+await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s},seed);
+const o=await as({id:'mom',owner:true,sample:true},'#destination');await o.waitForTimeout(500);
+console.log('place pics',await o.$$eval('#places .pic.pc img',l=>l.map(i=>i.getAttribute('src')+' '+i.naturalWidth)));
+await o.click('#browse summary');await o.waitForTimeout(300);
+console.log('browse thumbs',await o.$$eval('#bList .bth',l=>l.length),'loaded',await o.$$eval('#bList .bth',l=>l.filter(i=>i.complete&&i.naturalWidth>0).length));
+await o.screenshot({path:'tests/out/pics-dest.png'});
+await o.click('text=Make this our destination');await o.waitForTimeout(300);
+await o.evaluate(()=>location.hash='stay');await o.waitForTimeout(300);await o.click('#suggestStays');await o.waitForTimeout(1200);
+const btns=await o.$$eval('#stays [data-photo]',l=>l.map(b=>b.textContent));console.log('stay photo buttons',btns.length,btns[0]);
+// make a test JPEG via canvas and upload it
+const [fc]=await Promise.all([o.waitForEvent('filechooser'),o.click('#stays [data-photo] >> nth=0')]);
+const png=Buffer.from(await o.evaluate(async()=>{const c=document.createElement('canvas');c.width=3000;c.height=2000;const x=c.getContext('2d');x.fillStyle='#39f';x.fillRect(0,0,3000,2000);const b=await new Promise(r=>c.toBlob(r,'image/png'));return [...new Uint8Array(await b.arrayBuffer())]}));
+await fc.setFiles({name:'beach.png',mimeType:'image/png',buffer:png});await o.waitForTimeout(1200);
+console.log('uploaded',await o.evaluate(()=>[window.__up,window.__upType,window.__upSize]),'toast',await o.textContent('#toast'));
+const st=await o.evaluate(()=>Object.values(JSON.parse(localStorage.mockdb).stays).filter(x=>x.photo).map(x=>x.name+' '+x.photo));console.log('stay with photo',st);
+console.log('img src',await o.$$eval('#stays .pic img',l=>l.map(i=>i.getAttribute('src'))));
+await o.click('#stays [data-unphoto] >> nth=0');await o.waitForTimeout(400);
+console.log('after remove',await o.evaluate(()=>Object.values(JSON.parse(localStorage.mockdb).stays).filter(x=>x.photo).length));
+const k=await as({id:'kid',owner:false,sample:false},'#stay');console.log('kid photo buttons (no assets)',await k.$$eval('[data-photo]',l=>l.length));
+console.log('errs',errs);await b.close()})();

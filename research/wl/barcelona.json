@@ -1,0 +1,161 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "el quim de la boqueria": {
+   "google": 4.5,
+   "googleN": 2844,
+   "one": 71,
+   "wl": "El Quim de la Boqueria",
+   "addr": "Mercado de La Boqueria, La Rambla, 91, 08001 Barcelona, Spai",
+   "status": "open"
+  },
+  "bar cañete": {
+   "google": 4.6,
+   "googleN": 8567,
+   "one": 0,
+   "wl": "Bar Cañete",
+   "addr": "Carrer de la Unió, 17, Ciutat Vella, 08001 Barcelona, Spain",
+   "status": "open"
+  },
+  "quimet & quimet": {
+   "google": 4.6,
+   "googleN": 5701,
+   "one": 179,
+   "wl": "Quimet & Quimet",
+   "addr": "Carrer del Poeta Cabanyes, 25, Sants-Montjuïc, 08004 Barcelo",
+   "status": "open"
+  },
+  "el xampanyet": {
+   "google": 4.7,
+   "googleN": 6608,
+   "one": 154,
+   "wl": "El Xampanyet",
+   "addr": "Carrer de Montcada, 22, Ciutat Vella, 08003 Barcelona, Spain",
+   "status": "open"
+  },
+  "la pepita": {
+   "google": 4.5,
+   "googleN": 8293,
+   "one": 236,
+   "wl": "La Pepita",
+   "addr": "Carrer de Còrsega, 343, Gràcia, 08037 Barcelona, Spain",
+   "status": "open"
+  },
+  "bodega la peninsular": {
+   "google": 4.7,
+   "googleN": 2220,
+   "one": 73,
+   "wl": "Bodega La Peninsular",
+   "addr": "Carrer del Mar, 29, Ciutat Vella, 08003 Barcelona, Spain",
+   "status": "open"
+  },
+  "paco meralgo": {
+   "google": 4.5,
+   "googleN": 6348,
+   "one": 207,
+   "wl": "Paco Meralgo Restaurante",
+   "addr": "Carrer de Muntaner, 171, Eixample, 08036 Barcelona, Spain",
+   "status": "open"
+  },
+  "disfrutar": {
+   "google": 4.8,
+   "googleN": 3879,
+   "one": 0,
+   "wl": "Disfrutar",
+   "addr": "Carrer de Villarroel, 163, Eixample, 08036 Barcelona, Spain",
+   "status": "open"
+  },
+  "lasarte": {
+   "google": 4.7,
+   "googleN": 1466,
+   "one": 29,
+   "wl": "Lasarte",
+   "addr": "Carrer de Mallorca, 259, Eixample, 08008 Barcelona, Spain",
+   "status": "open"
+  },
+  "cinc sentits": {
+   "google": 4.7,
+   "googleN": 934,
+   "one": 18,
+   "wl": "Cinc Sentits",
+   "addr": "Carrer d'Entença, 60, Eixample, 08015 Barcelona, Spain",
+   "status": "open"
+  },
+  "enigma": {
+   "google": 4.5,
+   "googleN": 841,
+   "one": 0,
+   "wl": "Enigma",
+   "addr": "Carrer de Sepúlveda, 38, 40, Eixample, 08015 Barcelona, Spai",
+   "status": "open"
+  },
+  "mont bar": {
+   "google": 4.5,
+   "googleN": 1658,
+   "one": 61,
+   "wl": "Mont Bar",
+   "addr": "Carrer de la Diputació, 220, Eixample, 08011 Barcelona, Spai",
+   "status": "open"
+  },
+  "besta": {
+   "google": 4.6,
+   "googleN": 833,
+   "one": 39,
+   "wl": "Besta Barcelona",
+   "addr": "Carrer d'Aribau, 106, Eixample, 08036 Barcelona, Spain",
+   "status": "open"
+  },
+  "alkimia": {
+   "google": 4.5,
+   "googleN": 705,
+   "one": 33,
+   "wl": "Alkimia",
+   "addr": "Rda. de Sant Antoni, 41, Eixample, 08011 Barcelona, Spain",
+   "status": "open"
+  },
+  "caelis": {
+   "google": 4.5,
+   "googleN": 1504,
+   "one": 52,
+   "wl": "Caelis",
+   "addr": "Via Laietana, 49, Ciutat Vella, 08003 Barcelona, Spain",
+   "status": "open"
+  },
+  "tunateca balfegó": {
+   "google": 4.6,
+   "googleN": 1485,
+   "one": 35,
+   "wl": "Tunateca Balfegó Espai Gastronòmic",
+   "addr": "Av. Diagonal, 439, Eixample, 08036 Barcelona, Spain",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "La Cala brunch/cafe",
+   "cuisine": "Brunch",
+   "meal": "treats",
+   "price": "$",
+   "area": "Barcelona",
+   "why": "La Cala Barceloneta brunch is a hidden gem near the old coworking space, One Cowork.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 3504,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 3504.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 10,
+  "treats": 3
+ }
+}

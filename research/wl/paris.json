@@ -1,0 +1,105 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "holybelly": {
+   "google": 4.7,
+   "googleN": 7526,
+   "one": 137,
+   "wl": "HolyBelly",
+   "addr": "5 Rue Lucien Sampaix, 75010 Paris, France",
+   "status": "open"
+  },
+  "kozy bosquet": {
+   "google": 4.7,
+   "googleN": 15236,
+   "one": 287,
+   "wl": "Kozy Bosquet",
+   "addr": "79 Av. Bosquet, 75007 Paris, France",
+   "status": "open"
+  },
+  "happy caffé": {
+   "google": 4.9,
+   "googleN": 11773,
+   "one": 165,
+   "wl": "Happy Caffé",
+   "addr": "214 Rue de Rivoli, 75001 Paris, France",
+   "status": "open"
+  },
+  "les antiquaires": {
+   "google": 4.6,
+   "googleN": 13676,
+   "one": 436,
+   "wl": "Les Antiquaires",
+   "addr": "13 Rue du Bac, 75007 Paris, France",
+   "status": "open"
+  },
+  "mokonuts": {
+   "google": 4.7,
+   "googleN": 625,
+   "one": 8,
+   "wl": "Mokonuts",
+   "addr": "5 Rue Saint-Bernard, 75011 Paris, France",
+   "status": "open"
+  },
+  "le clarence": {
+   "google": 4.6,
+   "googleN": 868,
+   "one": 0,
+   "wl": "Le Clarence",
+   "addr": "31 Av. Franklin Delano Roosevelt, 75008 Paris, France",
+   "status": "open"
+  },
+  "arpège": {
+   "google": 4.6,
+   "googleN": 2714,
+   "one": 129,
+   "wl": "Arpège",
+   "addr": "84 Rue de Varenne, 75007 Paris, France",
+   "status": "open"
+  },
+  "mamiche": {
+   "google": 4.6,
+   "googleN": 2857,
+   "one": 0,
+   "wl": "Mamiche",
+   "addr": "45 Rue Condorcet, 75009 Paris, France",
+   "status": "open"
+  },
+  "boot café": {
+   "google": 4.6,
+   "googleN": 694,
+   "one": 17,
+   "wl": "Boot Café",
+   "addr": "19 Rue du Pont aux Choux, 75003 Paris, France",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Kozy",
+   "cuisine": "Brunch",
+   "meal": "treats",
+   "price": "",
+   "area": "Paris",
+   "why": "Kozy Kanopé is a popular brunch spot in Paris with savory and sweet items for breakfast, lunch, and dinner.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.kozy.fr/",
+   "google": 4.8,
+   "googleN": 16334,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 16334.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "acts": [
+  {
+   "name": "Ski or Ride Mammoth Mountain",
+   "category": "sports",
+   "why": "3,500 acres of terrain with long, sunny groomers; buy online ahead for big savings.",
+   "duration": "full day",
+   "cost": "~$209-269/adult day (peak); kids 4 and under free",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/plan-your-trip/lift-tickets",
+   "lux": false
+  },
+  {
+   "name": "June Mountain",
+   "category": "sports",
+   "why": "Smaller, quieter sister mountain 30 min north; great for beginners.",
+   "duration": "full day",
+   "cost": "Cheaper than Mammoth; Ikon valid",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Woolly's Tube Park",
+   "category": "adventure",
+   "why": "Two 512-ft lanes with a conveyor back up; often open even when skiing is closed.",
+   "duration": "2 hours",
+   "cost": "~$45-60/session",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/winter-activities/woolly's-tube-park",
+   "lux": false
+  },
+  {
+   "name": "Mountain Coaster",
+   "category": "adventure",
+   "why": "Twisting coaster ride at Woolly's Adventure Summit.",
+   "duration": "1 hour",
+   "cost": "~$30/ride",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/things-to-do/activities/mountain-coaster",
+   "lux": false
+  },
+  {
+   "name": "Scenic Gondola to the Summit",
+   "category": "sights",
+   "why": "Gondola to 11,053 ft with views of the Minarets and the Eastern Sierra.",
+   "duration": "2 hours",
+   "cost": "~$40-60/adult",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/things-to-do/winter-activities",
+   "lux": false
+  },
+  {
+   "name": "Guided Snowmobile Tour",
+   "category": "adventure",
+   "why": "Guided forest rides; book a private guide for your group.",
+   "duration": "2 hours",
+   "cost": "~$150-300/sled",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Sno-Go Bike Rides",
+   "category": "adventure",
+   "why": "Ski-bikes on the mountain, a fun alternative to skiing.",
+   "duration": "2 hours",
+   "cost": "~$100+",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Mammoth Dog Teams Sled Ride",
+   "category": "animals",
+   "why": "Husky-pulled sled rides through the forest; book a private sled for a more exclusive outing.",
+   "duration": "1 hour",
+   "cost": "~$150/adult, less for kids",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Tamarack Cross-Country Ski Center",
+   "category": "outdoors",
+   "why": "Groomed trails around the Lakes Basin; an easy outdoor option with lessons and rentals.",
+   "duration": "half day",
+   "cost": "Trail pass ~$40; rentals extra",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Full-Moon Snowshoe Tour",
+   "category": "outdoors",
+   "why": "Guided night snowshoe from Tamarack Lodge with cocoa by the fire after; the second outdoor option.",
+   "duration": "2 hours",
+   "cost": "~$50-80",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Hot Creek Geologic Site",
+   "category": "sights",
+   "why": "Steaming blue pools in a canyon; viewing only, no soaking. Winter access by snowshoe.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.fs.usda.gov/r05/inyo/recreation/hot-creek-geologic-site",
+   "lux": false
+  },
+  {
+   "name": "Wild Willy's Hot Spring",
+   "category": "relax",
+   "why": "Natural soaking pools off Benton Crossing Rd; road may close in winter, then walk 1.5 miles.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "LA Kings Ice at Mammoth Lakes",
+   "category": "sports",
+   "why": "Indoor Olympic-size rink at Mammoth Creek Park, good for storm days.",
+   "duration": "2 hours",
+   "cost": "~$15-20 incl. skates",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "The Village at Mammoth",
+   "category": "shopping",
+   "why": "Heated plaza with shops, restaurants and the gondola; town's social hub.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Mono Lake in Winter",
+   "category": "sights",
+   "why": "Tufa towers on a frozen-shore lake 30 min north on US-395.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Shelter Distilling apres",
+   "category": "relax",
+   "why": "Village apres spot with house spirits, cocktails and small plates.",
+   "duration": "1-2 hours",
+   "cost": "$$",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private ski or snowboard lesson",
+   "category": "sports",
+   "why": "Five-hour private with a Mammoth instructor for all levels; midweek is best value and top instructors book up fast.",
+   "duration": "5 hours",
+   "cost": "~$700-1,000+ plus lift tickets",
+   "kids": true,
+   "url": "https://www.mammothmountain.com/lessons",
+   "lux": true
+  },
+  {
+   "name": "VIP Apres at Lincoln Bar, Canyon Lodge",
+   "category": "food",
+   "why": "Reserved apres for up to 12 with champagne service at Canyon Lodge, Fri-Sat 2-5 pm, ages 21+.",
+   "duration": "3 hours",
+   "cost": "$700 bar minimum",
+   "kids": false,
+   "url": "https://www.mammothmountain.com/things-to-do/restaurants/lincoln-bar/vip-apres",
+   "lux": true
+  },
+  {
+   "name": "Fine dining at Lakefront or Convict Lake",
+   "category": "food",
+   "why": "Mammoth's top dinners: Tamarack's AAA three-diamond Lakefront Restaurant (elk, lamb, game) or the Restaurant at Convict Lake.",
+   "duration": "2-3 hours",
+   "cost": "~$100-150/person",
+   "kids": false,
+   "url": "https://visitmammoth.com/directory/lakefront-restaurant",
+   "lux": true
+  },
+  {
+   "name": "Private helicopter tour of the Eastern Sierra",
+   "category": "adventure",
+   "why": "SkyTime Helicopter Tours flies from Mammoth Yosemite Airport over the Lakes Basin, June Lake and Mono Lake's tufa towers.",
+   "duration": "30-60 min",
+   "cost": "By quote",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Spa day",
+   "category": "relax",
+   "why": "Massages and hot tubs at the Westin Monache's spa or the full spa at Double Eagle in June Lake.",
+   "duration": "half day",
+   "cost": "~$180-300 per treatment",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private chef dinner at your rental",
+   "category": "food",
+   "why": "Local private chefs cook multi-course dinners at your Snowcreek or ski-in home; ideal after a ski day for two households.",
+   "duration": "3 hours",
+   "cost": "~$150-250/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  }
+ ]
+}

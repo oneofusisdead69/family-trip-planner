@@ -1,0 +1,224 @@
+{
+ "acts": [
+  {
+   "name": "Private yacht charter in Papagayo Bay",
+   "category": "water",
+   "why": "Crewed 40-60 ft yacht boarding at your resort beach, with snorkeling, open bar and sunset.",
+   "duration": "4-8 hours",
+   "cost": "~$2,000-5,000/boat",
+   "kids": true,
+   "url": "https://isleblue.co/costa-rica",
+   "lux": true
+  },
+  {
+   "name": "Arenal Volcano helicopter flight",
+   "category": "sights",
+   "why": "Scenic flight over the volcano, lake and rainforest; also used for Guanacaste-Arenal transfers.",
+   "duration": "30-60 minutes",
+   "cost": "~$300-600/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private Arenal naturalist tour",
+   "category": "animals",
+   "why": "Private guide and driver for sloths, toucans and the volcano trails with lunch, at your pace.",
+   "duration": "full day",
+   "cost": "~$185-620/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Nayara Springs spa day",
+   "category": "relax",
+   "why": "Jungle-side spa treatments and volcano-view hot springs at Arenal's top resort.",
+   "duration": "half day",
+   "cost": "~$200-400/treatment",
+   "kids": false,
+   "url": "https://nayarasprings.com",
+   "lux": true
+  },
+  {
+   "name": "Tabac\u00f3n Hot Springs day pass with dinner",
+   "category": "relax",
+   "why": "Terraced natural hot river pools in the rainforest, best at dusk with dinner.",
+   "duration": "4 hours",
+   "cost": "~$115-197/adult",
+   "kids": true,
+   "url": "https://www.tabacon.com/day-pass/",
+   "lux": false
+  },
+  {
+   "name": "R\u00edo Perdido thermal river",
+   "category": "relax",
+   "why": "Upscale thermal-river and canyon park with suspension bridges and a bar in the pools.",
+   "duration": "half day",
+   "cost": "~$80-150/person",
+   "kids": true,
+   "url": "https://www.rioperdido.com",
+   "lux": false
+  },
+  {
+   "name": "Sky Adventures zip line and tram",
+   "category": "adventure",
+   "why": "Aerial tram and zip lines over the Arenal rainforest canopy.",
+   "duration": "3 hours",
+   "cost": "~$100-130/adult",
+   "kids": true,
+   "url": "https://skyadventures.travel/skytrek/",
+   "lux": false
+  },
+  {
+   "name": "M\u00edstico Arenal Hanging Bridges",
+   "category": "outdoors",
+   "why": "Easy paved trail with 15 bridges in the canopy; the one nature walk, best with a private guide.",
+   "duration": "2-3 hours",
+   "cost": "$39/adult",
+   "kids": true,
+   "url": "https://www.misticopark.com",
+   "lux": false
+  },
+  {
+   "name": "Pe\u00f1as Blancas safari float",
+   "category": "animals",
+   "why": "Gentle river float spotting crocodiles, monkeys and birds.",
+   "duration": "3 hours",
+   "cost": "$53-83/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Don Juan coffee, chocolate and sugarcane tour",
+   "category": "food",
+   "why": "Hands-on tour of how Costa Rica's coffee and chocolate are made.",
+   "duration": "2 hours",
+   "cost": "~$40-55",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Catalina Islands dive or snorkel",
+   "category": "water",
+   "why": "Boat trip to see giant manta rays and reef fish off Guanacaste.",
+   "duration": "half day",
+   "cost": "$99-115/adult; private charters available",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Palo Verde river safari",
+   "category": "animals",
+   "why": "Boat safari through wetlands with crocodiles and huge bird colonies.",
+   "duration": "full day",
+   "cost": "~$100-140",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Hacienda Guachipel\u00edn adventure combo",
+   "category": "adventure",
+   "why": "Ziplines, river tubing, horseback and hot-spring mud baths at a working ranch near Rinc\u00f3n de la Vieja.",
+   "duration": "full day",
+   "cost": "~$148/adult",
+   "kids": true,
+   "url": "https://www.guachipelin.com",
+   "lux": false
+  },
+  {
+   "name": "Diamante Adventure Park",
+   "category": "adventure",
+   "why": "Superman zipline over the ocean, animal sanctuary and beach club.",
+   "duration": "half day",
+   "cost": "~$145/adult",
+   "kids": true,
+   "url": "https://www.diamanteecoadventurepark.com",
+   "lux": false
+  },
+  {
+   "name": "Papagayo sportfishing charter",
+   "category": "sports",
+   "why": "Private sportfisher for sailfish and roosterfish out of Marina Papagayo.",
+   "duration": "half or full day",
+   "cost": "~$1,000-2,500/boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Arnold Palmer golf at Four Seasons Papagayo",
+   "category": "sports",
+   "why": "Clifftop course rated among Central America's best, with Pacific views from every hole.",
+   "duration": "5 hours",
+   "cost": "~$300-400/round",
+   "kids": false,
+   "url": "https://www.fourseasons.com/costarica/golf/",
+   "lux": true
+  },
+  {
+   "name": "Private surf lesson in Tamarindo",
+   "category": "sports",
+   "why": "One-on-one or small-group lesson on Tamarindo's mellow waves.",
+   "duration": "2 hours",
+   "cost": "~$80-150/person",
+   "kids": true,
+   "url": "https://witchsrocksurfcamp.com",
+   "lux": false
+  },
+  {
+   "name": "Rinc\u00f3n de la Vieja Las Pailas trail",
+   "category": "outdoors",
+   "why": "Easy loop past bubbling mud pots and fumaroles at a volcano park.",
+   "duration": "2-3 hours",
+   "cost": "~$10-17 park fee",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Manuel Antonio National Park private tour",
+   "category": "animals",
+   "why": "Private naturalist for sloths, monkeys and beaches in Costa Rica's most famous park.",
+   "duration": "half day",
+   "cost": "~$20 entry + ~$150 private guide",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Manuel Antonio catamaran sunset cruise",
+   "category": "water",
+   "why": "Snorkel and sunset sail along the Manuel Antonio coast; private boats available.",
+   "duration": "4 hours",
+   "cost": "~$100-150/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Farm-to-table cooking class",
+   "category": "food",
+   "why": "Private Costa Rican cooking class with market produce, often arranged through Nayara or Four Seasons.",
+   "duration": "3 hours",
+   "cost": "~$150-250/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Tamarindo nightlife and beach bars",
+   "category": "shows",
+   "why": "Sunset cocktails and live music along Tamarindo's beachfront.",
+   "duration": "evening",
+   "cost": "Varies",
+   "kids": false,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

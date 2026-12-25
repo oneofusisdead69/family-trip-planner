@@ -1,0 +1,169 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "farmhouse victoria": {
+   "google": 4.8,
+   "googleN": 563,
+   "one": 6,
+   "wl": "Farmhouse Victoria",
+   "addr": "10 Bastion Square, Victoria, BC V8W 1H9, Canada",
+   "status": "open"
+  },
+  "blue fox cafe": {
+   "google": 4.6,
+   "googleN": 2824,
+   "one": 69,
+   "wl": "Blue Fox Cafe",
+   "addr": "919 Fort St, Victoria, BC V8V 3K3, Canada",
+   "status": "open"
+  },
+  "john's place": {
+   "google": 4.6,
+   "googleN": 3616,
+   "one": 51,
+   "wl": "John's Place Restaurant",
+   "addr": "723 Pandora Ave, Victoria, BC V8W 1N8, Canada",
+   "status": "open"
+  },
+  "tacofino": {
+   "google": 4.5,
+   "googleN": 5487,
+   "one": 220,
+   "wl": "Tacofino Tofino (Original Truck)",
+   "addr": "1184 Pacific Rim Hwy, Tofino, BC V0R 2Z0, Canada",
+   "status": "open"
+  },
+  "wildside grill": {
+   "google": 4.6,
+   "googleN": 1278,
+   "one": 22,
+   "wl": "Wildside Grill",
+   "addr": "1180 BC-4, Tofino, BC V0R 3A0, Canada",
+   "status": "open"
+  },
+  "red fish blue fish": {
+   "google": 4.7,
+   "googleN": 6804,
+   "one": 82,
+   "wl": "Red Fish Blue Fish",
+   "addr": "1006 Wharf St, Victoria, BC V8W 1N8, Canada",
+   "status": "mixed"
+  },
+  "part and parcel": {
+   "google": 4.7,
+   "googleN": 1081,
+   "one": 21,
+   "wl": "Part and Parcel",
+   "addr": "2656 Quadra St, Victoria, BC V8T 4E4, Canada",
+   "status": "open"
+  },
+  "fishhook": {
+   "google": 4.6,
+   "googleN": 1780,
+   "one": 36,
+   "wl": "Fishhook",
+   "addr": "805 Fort St, Victoria, BC V8W 1H6, Canada",
+   "status": "open"
+  },
+  "shelter restaurant": {
+   "google": 4.5,
+   "googleN": 4389,
+   "one": 127,
+   "wl": "Shelter Restaurant",
+   "addr": "634 Campbell St slip A12, Tofino, BC V0R 3A0, Canada",
+   "status": "open"
+  },
+  "the pointe restaurant": {
+   "google": 4.5,
+   "googleN": 811,
+   "one": 42,
+   "wl": "The Pointe Restaurant",
+   "addr": "500 Osprey Ln, Tofino, BC V0R 3A0, Canada",
+   "status": "open"
+  },
+  "the schooner restaurant": {
+   "google": 4.6,
+   "googleN": 1458,
+   "one": 44,
+   "wl": "The Schooner Restaurant",
+   "addr": "331 Campbell St, Tofino, BC V0R 2Z0, Canada",
+   "status": "open"
+  },
+  "finn's seafood chops cocktails": {
+   "google": 4.6,
+   "googleN": 3246,
+   "one": 76,
+   "wl": "Finn's Seafood Chops Cocktails",
+   "addr": "1208 Wharf St, Victoria, BC V8W 3B9, Canada",
+   "status": "open"
+  },
+  "brasserie l'ecole": {
+   "google": 4.7,
+   "googleN": 808,
+   "one": 16,
+   "wl": "Brasserie L'Ecole",
+   "addr": "1715 Government St, Victoria, BC V8W 1Z4, Canada",
+   "status": "open"
+  },
+  "cafe brio": {
+   "google": 4.6,
+   "googleN": 748,
+   "one": 13,
+   "wl": "Cafe Brio",
+   "addr": "944 Fort St, Victoria, BC V8V 3K2, Canada",
+   "status": "open"
+  },
+  "chocolate tofino": {
+   "google": 4.8,
+   "googleN": 816,
+   "one": 7,
+   "wl": "Chocolate Tofino",
+   "addr": "1180A Pacific Rim Hwy, Tofino, BC V0R 3A0, Canada",
+   "status": "open"
+  },
+  "crust bakery": {
+   "google": 4.7,
+   "googleN": 1556,
+   "one": 40,
+   "wl": "Crust Bakery",
+   "addr": "730 Fort St, Victoria, BC V8W 1H2, Canada",
+   "status": "open"
+  },
+  "hey happy": {
+   "google": 4.6,
+   "googleN": 1184,
+   "one": 47,
+   "wl": "Hey Happy",
+   "addr": "560 Johnson St #122, Victoria, BC V8W 3C6, Canada",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "IL Covo Trattoria",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Victoria",
+   "why": "Il Covo Trattoria is a charming Italian restaurant located in Victoria's historic James Bay neighborhood, just a short walk from the Inner Harbour.",
+   "diet": "",
+   "kids": false,
+   "url": "https://ilcovotrattoria.ca/",
+   "google": 4.6,
+   "googleN": 1623,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1623.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

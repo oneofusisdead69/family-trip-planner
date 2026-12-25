@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Tower of London VIP early access & Opening Ceremony",
+   "category": "sights",
+   "why": "Enter before the public with a Yeoman Warder for the Opening Ceremony and see the Crown Jewels without queues; private Blue Badge options for up to 6.",
+   "duration": "2.5-3 hours",
+   "cost": "~$90-150/person; private ~$600-900 per group",
+   "kids": true,
+   "url": "https://www.hrp.org.uk/tower-of-london/",
+   "lux": true
+  },
+  {
+   "name": "British Museum private guided tour",
+   "category": "museums",
+   "why": "A private Blue Badge guide covers the Rosetta Stone, Parthenon sculptures and Egyptian mummies efficiently.",
+   "duration": "2-3 hours",
+   "cost": "Free entry; private guide ~$350-600",
+   "kids": true,
+   "url": "https://www.britishmuseum.org",
+   "lux": true
+  },
+  {
+   "name": "Natural History Museum",
+   "category": "museums",
+   "why": "Cathedral-like halls, the blue whale and dinosaur gallery.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nhm.ac.uk",
+   "lux": false
+  },
+  {
+   "name": "National Gallery",
+   "category": "museums",
+   "why": "Van Gogh's Sunflowers and Turner on Trafalgar Square.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nationalgallery.org.uk",
+   "lux": false
+  },
+  {
+   "name": "Victoria and Albert Museum",
+   "category": "museums",
+   "why": "The world's greatest museum of art and design, with jewellery and fashion galleries.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.vam.ac.uk",
+   "lux": false
+  },
+  {
+   "name": "Warner Bros. Studio Tour London - The Making of Harry Potter",
+   "category": "sights",
+   "why": "The real sets, props and the Hogwarts model; book private chauffeur transfers.",
+   "duration": "4 hours plus travel",
+   "cost": "~$75/adult; private car ~$300-500",
+   "kids": true,
+   "url": "https://www.wbstudiotour.co.uk",
+   "lux": false
+  },
+  {
+   "name": "Westminster Abbey",
+   "category": "sights",
+   "why": "Coronation church with royal tombs and Poets' Corner; add a verger-led tour.",
+   "duration": "1.5-2 hours",
+   "cost": "~$40/adult",
+   "kids": true,
+   "url": "https://www.westminster-abbey.org",
+   "lux": false
+  },
+  {
+   "name": "Buckingham Palace State Rooms (summer) or Royal Mews",
+   "category": "sights",
+   "why": "See the palace interiors in summer; the Royal Day Out ticket adds the King's Gallery and Mews.",
+   "duration": "2-3 hours",
+   "cost": "~$45-80/adult",
+   "kids": true,
+   "url": "https://www.rct.uk",
+   "lux": false
+  },
+  {
+   "name": "Private Thames boat charter",
+   "category": "water",
+   "why": "Private RIB or launch past Parliament, Tower Bridge and Canary Wharf, or a champagne cruise.",
+   "duration": "1-3 hours",
+   "cost": "~$600-2,000 per charter",
+   "kids": true,
+   "url": "https://www.thamesribexperience.com",
+   "lux": true
+  },
+  {
+   "name": "West End show in premium stalls seats",
+   "category": "shows",
+   "why": "The Lion King, Wicked or Cursed Child from premium stalls or a box.",
+   "duration": "2.5-3 hours",
+   "cost": "~$150-300/seat premium",
+   "kids": true,
+   "url": "https://officiallondontheatre.com",
+   "lux": true
+  },
+  {
+   "name": "Royal Opera House or Royal Ballet",
+   "category": "shows",
+   "why": "World-class opera and ballet in Covent Garden; book a box or front stalls.",
+   "duration": "3 hours",
+   "cost": "~$100-350/seat",
+   "kids": false,
+   "url": "https://www.rbo.org.uk",
+   "lux": true
+  },
+  {
+   "name": "Ronnie Scott's Jazz Club",
+   "category": "shows",
+   "why": "Soho's legendary jazz club since 1959; book a table near the stage.",
+   "duration": "2-3 hours",
+   "cost": "~$40-100/person",
+   "kids": false,
+   "url": "https://www.ronniescotts.co.uk",
+   "lux": false
+  },
+  {
+   "name": "Afternoon tea at a grand hotel",
+   "category": "food",
+   "why": "The full ritual at The Ritz, Claridge's or The Dorchester's Promenade.",
+   "duration": "2 hours",
+   "cost": "~$100-150/person",
+   "kids": true,
+   "url": "https://www.theritzlondon.com",
+   "lux": true
+  },
+  {
+   "name": "Cocktails at the Connaught Bar and American Bar",
+   "category": "food",
+   "why": "Martini trolley at the Connaught Bar and classic cocktails at the Savoy's American Bar, both World's 50 Best regulars.",
+   "duration": "2 hours",
+   "cost": "~$40-50/cocktail",
+   "kids": false,
+   "url": "https://www.the-connaught.co.uk",
+   "lux": true
+  },
+  {
+   "name": "Borough Market private food tour",
+   "category": "food",
+   "why": "Guided tasting through London's historic food market.",
+   "duration": "2.5-3 hours",
+   "cost": "~$90/person; private more",
+   "kids": true,
+   "url": "https://boroughmarket.org.uk",
+   "lux": false
+  },
+  {
+   "name": "Private chauffeured Cotswolds day trip",
+   "category": "sights",
+   "why": "Mercedes and driver-guide through honey-stone villages with lunch in a country pub or a visit to the Cotswolds Distillery.",
+   "duration": "10 hours",
+   "cost": "~$1,000-2,500 per group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Spa day at a Mayfair hotel",
+   "category": "relax",
+   "why": "Treatments and pool at the Aman spa at The Connaught or the Claridge's spa.",
+   "duration": "half day",
+   "cost": "~$300-500 per treatment",
+   "kids": false,
+   "url": "https://www.the-connaught.co.uk",
+   "lux": true
+  },
+  {
+   "name": "Harrods & Bond Street personal shopping",
+   "category": "shopping",
+   "why": "Personal shopper at Harrods or a private Bond Street and Mount Street boutique tour.",
+   "duration": "half day",
+   "cost": "Free personal shopping; stylist extra",
+   "kids": false,
+   "url": "https://www.harrods.com",
+   "lux": true
+  },
+  {
+   "name": "Sky Garden",
+   "category": "sights",
+   "why": "Free glass-domed garden with views over the City; reserve ahead or book a drink at the bar.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://skygarden.london",
+   "lux": false
+  },
+  {
+   "name": "London Eye (Fast Track or private capsule)",
+   "category": "sights",
+   "why": "The best view of Westminster; Fast Track or a private capsule skip the queues.",
+   "duration": "1 hour",
+   "cost": "~$37+/person; private capsule ~$1,000+",
+   "kids": true,
+   "url": "https://www.londoneye.com",
+   "lux": false
+  },
+  {
+   "name": "Royal Botanic Gardens, Kew",
+   "category": "outdoors",
+   "why": "The one nature outing: glasshouses and treetop walkway, reachable by river boat in summer.",
+   "duration": "half day",
+   "cost": "~$30/adult",
+   "kids": true,
+   "url": "https://www.kew.org",
+   "lux": false
+  },
+  {
+   "name": "Hyde Park Winter Wonderland",
+   "category": "parks",
+   "why": "Seasonal fair with an ice rink and Christmas markets (mid-Nov to early Jan).",
+   "duration": "2-3 hours",
+   "cost": "Free entry; rides and rink extra",
+   "kids": true,
+   "url": "https://hydeparkwinterwonderland.com",
+   "lux": false
+  },
+  {
+   "name": "Premier League match in hospitality",
+   "category": "sports",
+   "why": "Arsenal, Chelsea or Tottenham with a hospitality package (lounge and padded seats).",
+   "duration": "3-4 hours",
+   "cost": "~$300-800+/person",
+   "kids": true,
+   "url": "https://www.premierleague.com",
+   "lux": true
+  },
+  {
+   "name": "Shakespeare's Globe tour or performance",
+   "category": "shows",
+   "why": "Tour or see a play at the reconstructed Elizabethan theatre on the South Bank.",
+   "duration": "1-3 hours",
+   "cost": "~$35/adult tour",
+   "kids": true,
+   "url": "https://www.shakespearesglobe.com",
+   "lux": false
+  }
+ ]
+}

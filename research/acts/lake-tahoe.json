@@ -1,0 +1,224 @@
+{
+ "acts": [
+  {
+   "name": "Emerald Bay State Park & Vikingsholm",
+   "category": "sights",
+   "why": "Iconic bay with a 1929 Scandinavian mansion; 30-min house tours in summer. Steep 1-mile trail down; park early or shuttle.",
+   "duration": "half day",
+   "cost": "Tour ~$15/adult, $10/child; parking fee",
+   "kids": true,
+   "url": "https://www.parks.ca.gov/?page_id=506",
+   "lux": false
+  },
+  {
+   "name": "Eagle Falls Trail",
+   "category": "outdoors",
+   "why": "The one easy outing: short climb to a waterfall above Emerald Bay.",
+   "duration": "1-2 hours",
+   "cost": "Parking fee",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Sand Harbor",
+   "category": "water",
+   "why": "Turquoise coves and boulders with gentle swimming; lot fills early in summer.",
+   "duration": "full day",
+   "cost": "~$10-15/car",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Lake Tahoe Shakespeare Festival",
+   "category": "shows",
+   "why": "Evening shows on the Sand Harbor beach stage, July to late August; book premium seats with a picnic.",
+   "duration": "evening",
+   "cost": "$20-120/ticket",
+   "kids": false,
+   "url": "https://laketahoeshakespeare.com",
+   "lux": false
+  },
+  {
+   "name": "Zephyr Cove Beach & Parasailing",
+   "category": "adventure",
+   "why": "Busy beach with parasail flights, jet skis and boat rentals.",
+   "duration": "half day",
+   "cost": "Parasail ~$100+/person",
+   "kids": false,
+   "url": "https://www.zephyrcove.com",
+   "lux": false
+  },
+  {
+   "name": "Clearly Tahoe Clear Kayaks",
+   "category": "water",
+   "why": "See-through kayaks and pedal kayaks; kids love seeing the lakebed.",
+   "duration": "2 hours",
+   "cost": "~$100+/boat",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Heavenly Gondola & Epic Discovery",
+   "category": "adventure",
+   "why": "Gondola to big views plus ropes course, zip line and mountain coaster (summer).",
+   "duration": "half day",
+   "cost": "Gondola ~$60+, passes ~$100",
+   "kids": true,
+   "url": "https://www.skiheavenly.com",
+   "lux": false
+  },
+  {
+   "name": "Palisades Tahoe Aerial Tram",
+   "category": "sights",
+   "why": "Tram to High Camp with views, a pool and hiking in summer.",
+   "duration": "half day",
+   "cost": "~$60/adult",
+   "kids": true,
+   "url": "https://www.palisadestahoe.com",
+   "lux": false
+  },
+  {
+   "name": "Thunderbird Lodge Tour",
+   "category": "sights",
+   "why": "Historic 1939 lakeside estate with an underground tunnel and the yacht Thunderbird; reservations only, with boat-arrival tours from Incline in summer.",
+   "duration": "2 hours",
+   "cost": "~$75/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Tallac Historic Site",
+   "category": "museums",
+   "why": "Old-Tahoe summer estates on the shore with grounds to wander.",
+   "duration": "1-2 hours",
+   "cost": "Free grounds",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Tahoe East Shore Trail",
+   "category": "outdoors",
+   "why": "Easy paved path from Incline Village to Sand Harbor with lake views; a second outdoor option.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Heavenly Village",
+   "category": "shopping",
+   "why": "Walkable shops, ice cream and summer outdoor movies by the gondola.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private Emerald Bay yacht charter",
+   "category": "water",
+   "why": "Captained luxury boat to Emerald Bay and the West Shore, with wine and cheese at sunset; up to 12 guests (summer).",
+   "duration": "2-4 hours",
+   "cost": "~$725-1,300 private charter",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private ski or snowboard lesson",
+   "category": "sports",
+   "why": "Private instructor for up to five at Palisades Tahoe, Northstar or Heavenly, with line-skipping on many mountains.",
+   "duration": "half or full day",
+   "cost": "~$500-800+ full day plus lift tickets",
+   "kids": true,
+   "url": "https://www.palisadestahoe.com/plan-your-visit/lessons/adult-ski-private-lessons",
+   "lux": true
+  },
+  {
+   "name": "Resort spa day",
+   "category": "relax",
+   "why": "Treatments, pools and hot tubs at the Ritz-Carlton's spa, Edgewood or the Hyatt's Stillwater Spa.",
+   "duration": "half day",
+   "cost": "~$250-400 per treatment",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Golf at Edgewood Tahoe",
+   "category": "sports",
+   "why": "Lakefront championship course that hosts the annual celebrity golf tournament (summer).",
+   "duration": "5 hours",
+   "cost": "~$250-350+ green fee",
+   "kids": false,
+   "url": "https://www.edgewoodtahoe.com/",
+   "lux": true
+  },
+  {
+   "name": "Private horse-drawn sleigh ride",
+   "category": "animals",
+   "why": "Borges Family sleigh rides through snowy meadows near Stateline; book a private sleigh for your group (winter).",
+   "duration": "30-45 min",
+   "cost": "~$40-60/person; private sleighs extra",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Guided snowmobile tour",
+   "category": "adventure",
+   "why": "Ride to high viewpoints over the lake from Zephyr Cove or Northstar; book a private guide (winter).",
+   "duration": "2 hours",
+   "cost": "~$150-250/sled",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private chef dinner at your rental",
+   "category": "food",
+   "why": "Local private chefs cook multi-course dinners with wine pairings at your estate or condo; a great night in for two households.",
+   "duration": "3 hours",
+   "cost": "~$150-250/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Stateline casino shows and nightlife",
+   "category": "shows",
+   "why": "Headliner concerts and comedy at the South Shore casino showrooms, plus lounges and late-night bars.",
+   "duration": "evening",
+   "cost": "~$50-200/ticket",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Northstar Village ice rink and s'mores",
+   "category": "sights",
+   "why": "Outdoor rink in the heart of the village with fire pits and apres bars around it (winter).",
+   "duration": "1-2 hours",
+   "cost": "~$30-40 incl. skates",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Historic downtown Truckee",
+   "category": "shopping",
+   "why": "Old West main street with boutiques, galleries, wine bars and some of the region's best restaurants.",
+   "duration": "2-3 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

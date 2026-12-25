@@ -1,0 +1,171 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "blue scorcher bakery & café": {
+   "google": 4.5,
+   "googleN": 1224,
+   "one": 41,
+   "wl": "Blue Scorcher Bakery & Cafe",
+   "addr": "1493 Duane St, Astoria, OR 97103",
+   "status": "open"
+  },
+  "lazy susan cafe": {
+   "google": 4.6,
+   "googleN": 1495,
+   "one": 39,
+   "wl": "Lazy Susan Cafe",
+   "addr": "126 N Hemlock St, Cannon Beach, OR 97110",
+   "status": "open"
+  },
+  "otis cafe": {
+   "google": 4.7,
+   "googleN": 3092,
+   "one": 51,
+   "wl": "Otis Cafe",
+   "addr": "4618 SE Hwy 101, Lincoln City, OR 97367",
+   "status": "open"
+  },
+  "nelscott breakfast house": {
+   "google": 4.6,
+   "googleN": 1681,
+   "one": 62,
+   "wl": "Nelscott Breakfast House",
+   "addr": "3237 SE Hwy 101, Lincoln City, OR 97367",
+   "status": "open"
+  },
+  "nye beach cafe": {
+   "google": 4.6,
+   "googleN": 1311,
+   "one": 45,
+   "wl": "Nye Beach Cafe",
+   "addr": "526 NW Coast St, Newport, OR 97365",
+   "status": "open"
+  },
+  "bowpicker fish & chips": {
+   "google": 4.7,
+   "googleN": 3716,
+   "one": 60,
+   "wl": "Bowpicker Fish and Chips",
+   "addr": "1634 Duane St, Astoria, OR 97103",
+   "status": "open"
+  },
+  "south bay wild fish house": {
+   "google": 4.6,
+   "googleN": 1180,
+   "one": 41,
+   "wl": "South Bay Wild Fish House",
+   "addr": "262 9th St, Astoria, OR 97103",
+   "status": "open"
+  },
+  "cannon beach smokehouse and charcuterie": {
+   "google": 4.5,
+   "googleN": 966,
+   "one": 65,
+   "wl": "Cannon Beach Smokehouse",
+   "addr": "131 W 2nd St, Cannon Beach, OR 97110",
+   "status": "open"
+  },
+  "hwy 101 burger": {
+   "google": 4.6,
+   "googleN": 3171,
+   "one": 102,
+   "wl": "HWY 101 Burger",
+   "addr": "5045 US-101, Lincoln City, OR 97367",
+   "status": "open"
+  },
+  "pub fish & chips": {
+   "google": 4.5,
+   "googleN": 2202,
+   "one": 100,
+   "wl": "Pub Fish & Chips",
+   "addr": "4157 NW U.S. 101 #137, Lincoln City, OR 97367",
+   "status": "open"
+  },
+  "bridgewater bistro": {
+   "google": 4.4,
+   "googleN": 2924,
+   "one": 132,
+   "wl": "Bridgewater Bistro",
+   "addr": "20 Basin St Ste A, Astoria, OR 97103",
+   "status": "open"
+  },
+  "oros fireside restaurant": {
+   "google": 4.2,
+   "googleN": 921,
+   "one": 70,
+   "wl": "Oros Fireside Restaurant",
+   "addr": "100 E 2nd St Unit A, Cannon Beach, OR 97110",
+   "status": "open"
+  },
+  "clearwater restaurant": {
+   "google": 4.5,
+   "googleN": 4649,
+   "one": 160,
+   "wl": "Clearwater Restaurant",
+   "addr": "325 SW Bay Blvd., Newport, OR 97365",
+   "status": "open"
+  },
+  "local ocean seafoods": {
+   "google": 4.6,
+   "googleN": 5475,
+   "one": 169,
+   "wl": "Local Ocean Seafoods",
+   "addr": "213 SE Bay Blvd., Newport, OR 97365",
+   "status": "open"
+  },
+  "suzy's scoops": {
+   "google": 4.8,
+   "googleN": 351,
+   "one": 2,
+   "wl": "Suzy's Scoops",
+   "addr": "231 N Hemlock St #117, Cannon Beach, OR 97110",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Kyllo’s Seafood & Grill",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Lincoln City",
+   "why": "Kyllo’s Seafood & Grill in Lincoln City, OR is a spacious and lively American fish house offering oceanfront dining with picturesque views of the ocean and D River.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 6924,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 4% of 6924.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Zach's Bistro",
+   "cuisine": "Restaurant",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Newport",
+   "why": "Zach's Bistro, located in the Nye Beach neighborhood, offers a cozy and intimate dining experience with a French influence on American dishes.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 306,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 5% of 306.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 8,
+  "dinner": 8,
+  "treats": 3
+ }
+}

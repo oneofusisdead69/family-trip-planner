@@ -1,0 +1,699 @@
+{
+ "name": "Oregon Coast",
+ "region": "Oregon",
+ "theme": "road",
+ "asof": "2026-12-24",
+ "why": "US-101 strings together tidepools, lighthouses, a top aquarium, a cheese factory and giant sand dunes in short daily drives. Best Jul-Sep for dry weather; winter is stormy but great for storm-watching and cheap rooms.",
+ "bestFor": "Tidepools, lighthouses and dunes by car",
+ "travel": "Seattle household: drive ~3h to Astoria or ~3h30 to Cannon Beach. LA household: nonstop LAX-Portland ~2h20, then ~1h30 drive to Cannon Beach; fly home from Eugene, ~1h15 from Florence. Route Astoria to Florence is ~200 miles, about 5h of driving spread over several days.",
+ "stays": [
+  {
+   "name": "Cannery Pier Hotel & Spa",
+   "kind": "hotel",
+   "area": "Astoria",
+   "price": "$300-500/night",
+   "why": "Built on a Columbia River pier under the Astoria-Megler Bridge; watch ships from the room, free bikes.",
+   "goodFor": "First night in Astoria",
+   "url": "https://www.cannerypierhotel.com/"
+  },
+  {
+   "name": "Surfsand Resort",
+   "kind": "hotel",
+   "area": "Cannon Beach",
+   "price": "$300-550/night",
+   "why": "Oceanfront with Haystack Rock views, indoor pool and family suites with fireplaces.",
+   "goodFor": "Haystack Rock base",
+   "url": "https://www.surfsand.com/"
+  },
+  {
+   "name": "Hallmark Resort Cannon Beach",
+   "kind": "hotel",
+   "area": "Cannon Beach",
+   "price": "$200-450/night",
+   "why": "Oceanfront rooms and suites with indoor pools; short walk to Haystack Rock tidepools.",
+   "goodFor": "Pools and suites",
+   "url": ""
+  },
+  {
+   "name": "Tolovana Inn",
+   "kind": "hotel",
+   "area": "Tolovana Park, Cannon Beach",
+   "price": "$180-400/night",
+   "why": "Oceanfront condo-style suites with kitchens and an indoor pool on a quieter beach.",
+   "goodFor": "Suites with kitchens",
+   "url": ""
+  },
+  {
+   "name": "Elizabeth Oceanfront Suites",
+   "kind": "hotel",
+   "area": "Cannon Beach",
+   "price": "$250-450/night",
+   "why": "All-suite oceanfront hotel with fireplaces and breakfast.",
+   "goodFor": "Oceanfront suites",
+   "url": ""
+  },
+  {
+   "name": "Embarcadero Resort Hotel & Marina",
+   "kind": "hotel",
+   "area": "Newport (Yaquina Bay)",
+   "price": "$180-350/night",
+   "why": "Bayfront suites with kitchens, indoor pool and crabbing off the private dock; reviews mixed.",
+   "goodFor": "Crabbing and kitchens",
+   "url": ""
+  },
+  {
+   "name": "Hallmark Resort Newport",
+   "kind": "hotel",
+   "area": "Newport (Agate Beach)",
+   "price": "$170-350/night",
+   "why": "Oceanfront rooms with beach access near Yaquina Head Lighthouse.",
+   "goodFor": "Oceanfront in Newport",
+   "url": ""
+  },
+  {
+   "name": "Best Western Plus Agate Beach Inn",
+   "kind": "hotel",
+   "area": "Newport",
+   "price": "$150-300/night",
+   "why": "Highly rated ocean-view hotel with indoor pool and easy parking.",
+   "goodFor": "Value with pool",
+   "url": "https://www.bestwestern.com/"
+  },
+  {
+   "name": "Inn at Spanish Head",
+   "kind": "hotel",
+   "area": "Lincoln City",
+   "price": "$200-400/night",
+   "why": "Condo-hotel built into the cliff with oceanfront studios and suites, pool and beach access.",
+   "goodFor": "Midway stop with ocean rooms",
+   "url": ""
+  },
+  {
+   "name": "Driftwood Shores Resort",
+   "kind": "hotel",
+   "area": "Florence (Heceta Beach)",
+   "price": "$180-400/night",
+   "why": "Every room oceanfront; aquatic center with kiddie pool and suites with full kitchens.",
+   "goodFor": "Family pool near the dunes",
+   "url": "https://www.driftwoodshores.com/"
+  },
+  {
+   "name": "River House Inn",
+   "kind": "hotel",
+   "area": "Old Town Florence",
+   "price": "$150-300/night",
+   "why": "Riverfront rooms with balconies, breakfast and walk to Old Town restaurants.",
+   "goodFor": "Walk to Old Town Florence",
+   "url": ""
+  },
+  {
+   "name": "Cannon Beach vacation homes",
+   "kind": "rental",
+   "area": "Cannon Beach",
+   "price": "$300-800/night",
+   "why": "Many 3-5 bedroom cottages near Haystack Rock, managed by local agencies and Vrbo/Airbnb.",
+   "goodFor": "Big house for two families",
+   "url": ""
+  },
+  {
+   "name": "Manzanita beach houses",
+   "kind": "rental",
+   "area": "Manzanita",
+   "price": "$250-700/night",
+   "why": "Quiet town with a long flat beach; local managers like Manzanita Beach Getaway list family homes.",
+   "goodFor": "Quiet beach town",
+   "url": "https://www.manzanitabeachgetaway.com/"
+  },
+  {
+   "name": "Seaside and Gearhart rentals",
+   "kind": "rental",
+   "area": "Seaside / Gearhart",
+   "price": "$200-600/night",
+   "why": "Seaside is lively and kid-centric with a promenade; Gearhart is calm and residential.",
+   "goodFor": "Kid-friendly town, lots of supply",
+   "url": "https://www.vacasa.com/usa/Northern-Oregon-Coast"
+  },
+  {
+   "name": "Pacific City homes",
+   "kind": "rental",
+   "area": "Pacific City",
+   "price": "$250-700/night",
+   "why": "Homes near Cape Kiwanda's dune and Pelican Brewing; some fit two families.",
+   "goodFor": "Dune and dory-boat beach",
+   "url": "https://www.meredithlodging.com/"
+  },
+  {
+   "name": "Depoe Bay and Otter Rock rentals",
+   "kind": "rental",
+   "area": "Depoe Bay",
+   "price": "$250-600/night",
+   "why": "Cliffside homes near the world's smallest harbor and a whale-watching center.",
+   "goodFor": "Whale watching from home",
+   "url": "https://www.meredithlodging.com/"
+  },
+  {
+   "name": "Yachats cottages",
+   "kind": "rental",
+   "area": "Yachats",
+   "price": "$200-500/night",
+   "why": "Cozy cottages near Cape Perpetua tidepools; quiet village between Newport and Florence.",
+   "goodFor": "Base for Cape Perpetua",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Haystack Rock tidepools",
+   "category": "animals",
+   "why": "Low-tide pools with sea stars and anemones; puffins April-mid-July; volunteers Mar-Oct.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ecola State Park",
+   "category": "outdoors",
+   "why": "Viewpoints, trails and picnic spots just north of Cannon Beach.",
+   "duration": "2-3 hours",
+   "cost": "$10 day-use",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/"
+  },
+  {
+   "name": "Astoria Column",
+   "category": "sights",
+   "why": "Climb 164 steps for 360-degree views and toss balsa gliders from the top.",
+   "duration": "1 hour",
+   "cost": "$5 parking",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Columbia River Maritime Museum",
+   "category": "museums",
+   "why": "Ships, Coast Guard rescue exhibits and a lightship to tour on the river.",
+   "duration": "2 hours",
+   "cost": "~$18/adult, ~$8/child",
+   "kids": true,
+   "url": "https://www.crmm.org/"
+  },
+  {
+   "name": "Fort Stevens State Park",
+   "category": "outdoors",
+   "why": "Peter Iredale shipwreck on the beach, bike paths and old military batteries.",
+   "duration": "half day",
+   "cost": "$10 day-use",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/"
+  },
+  {
+   "name": "Seaside Promenade and Aquarium",
+   "category": "animals",
+   "why": "Feed seals at the small Seaside Aquarium, then ride surreys on the Prom.",
+   "duration": "2-3 hours",
+   "cost": "~$10/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tillamook Creamery",
+   "category": "food",
+   "why": "Self-guided factory viewing, cheese samples and huge ice cream scoops.",
+   "duration": "1-2 hours",
+   "cost": "Free (ice cream extra)",
+   "kids": true,
+   "url": "https://www.tillamook.com/creamery"
+  },
+  {
+   "name": "Three Capes Scenic Route",
+   "category": "sights",
+   "why": "Loop past Cape Meares Lighthouse and Cape Lookout; huge views.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cape Kiwanda dune",
+   "category": "adventure",
+   "why": "Kids love racing up and rolling down the giant sand dune at Pacific City; stay behind fences on top.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Oregon Coast Aquarium",
+   "category": "animals",
+   "why": "The coast's top attraction: otters, seals, shark tunnel and giant octopus.",
+   "duration": "half day",
+   "cost": "~$30/adult, ~$20/child",
+   "kids": true,
+   "url": "https://aquarium.org/"
+  },
+  {
+   "name": "Hatfield Marine Science Center",
+   "category": "museums",
+   "why": "OSU visitor center with a touch pool and octopus tank; small and kid-friendly.",
+   "duration": "1-2 hours",
+   "cost": "By donation",
+   "kids": true,
+   "url": "https://hmsc.oregonstate.edu/"
+  },
+  {
+   "name": "Yaquina Head Lighthouse",
+   "category": "sights",
+   "why": "Oregon's tallest lighthouse with ranger-led tidepooling; tower tours need kids 42 in+.",
+   "duration": "2-3 hours",
+   "cost": "$7/vehicle",
+   "kids": true,
+   "url": "https://www.blm.gov/visit/yaquina-head"
+  },
+  {
+   "name": "Newport Bayfront sea lions",
+   "category": "animals",
+   "why": "Barking sea lions on the docks plus shops and saltwater taffy.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Crabbing off a Newport dock",
+   "category": "water",
+   "why": "Rent rings and bait and crab off the public pier on Yaquina Bay.",
+   "duration": "2-3 hours",
+   "cost": "~$20-40 gear",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Depoe Bay whale watching",
+   "category": "animals",
+   "why": "Resident gray whales spring to fall; migrating grays Dec-Jan and Mar-Jun.",
+   "duration": "1-2 hours",
+   "cost": "Free from shore; boats ~$50",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Devils Punchbowl at Otter Rock",
+   "category": "outdoors",
+   "why": "Collapsed sea cave that churns at high tide, tidepools at low tide.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cape Perpetua Scenic Area",
+   "category": "outdoors",
+   "why": "Highest car-accessible viewpoint; Thor's Well and Devils Churn, tidepools at low tide.",
+   "duration": "2-3 hours",
+   "cost": "$5 day-use",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Heceta Head Lighthouse",
+   "category": "sights",
+   "why": "Photogenic lighthouse above a sandy cove with caves and tidepools.",
+   "duration": "1-2 hours",
+   "cost": "$5 day-use",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sea Lion Caves",
+   "category": "animals",
+   "why": "Elevator down to a huge sea cave where Steller sea lions gather, especially in winter.",
+   "duration": "1 hour",
+   "cost": "~$18/adult, ~$12/child",
+   "kids": true,
+   "url": "https://www.sealioncaves.com/"
+  },
+  {
+   "name": "Sandland Adventures dune buggy ride",
+   "category": "adventure",
+   "why": "Wild guided buggy rides over the Oregon Dunes, plus go-karts and bumper boats.",
+   "duration": "2 hours",
+   "cost": "~$30-45/person",
+   "kids": true,
+   "url": "https://sandland.com/"
+  },
+  {
+   "name": "Sandboarding at Sand Master Park",
+   "category": "adventure",
+   "why": "World's first sandboard park in Florence with lessons and rentals.",
+   "duration": "2 hours",
+   "cost": "~$20-40 rentals",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Oregon Dunes Overlook hike",
+   "category": "outdoors",
+   "why": "Short walk to view or play on towering dunes in the national recreation area.",
+   "duration": "1-2 hours",
+   "cost": "$5 day-use",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Town Florence",
+   "category": "shopping",
+   "why": "Riverfront historic strip with candy, books and fish-and-chips.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Storm watching",
+   "category": "relax",
+   "why": "Nov-Mar Pacific storms are a show from oceanfront rooms and viewpoints.",
+   "duration": "flexible",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bruce's Candy Kitchen",
+   "category": "shopping",
+   "why": "Since 1963; kids watch taffy being pulled and wrapped.",
+   "duration": "30 min",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Agate hunting on Newport beaches",
+   "category": "outdoors",
+   "why": "Search for agates on gravel beaches, best after winter storms.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Pig 'N Pancake",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Seaside, Cannon Beach and more",
+   "why": "Coast family institution since 1961; sand-dollar pancakes all day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Blue Scorcher Bakery & Café",
+   "cuisine": "Bakery café",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Astoria",
+   "why": "Scratch breads and breakfast with a kids' play area.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lazy Susan Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Cannon Beach",
+   "why": "Long-running downtown breakfast café; waffles and omelets.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Astoria Coffeehouse & Bistro",
+   "cuisine": "Café",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Astoria",
+   "why": "Popular Astoria breakfast and brunch spot downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Otis Cafe",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Otis, near Lincoln City",
+   "why": "Coast-legend diner for hash browns, pie and molasses bread; expect a line.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bowpicker Fish & Chips",
+   "cuisine": "Fish and chips",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Astoria",
+   "why": "Albacore fish and chips from a converted gillnet boat.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ecola Seafoods",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Cannon Beach",
+   "why": "Fish market with a big fish and chips menu.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tillamook Creamery café",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Tillamook",
+   "why": "Mac and cheese and grilled cheese at the factory stop.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.tillamook.com/creamery"
+  },
+  {
+   "name": "Pronto Pup",
+   "cuisine": "Corn dogs",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Rockaway Beach",
+   "why": "Giant corn dogs and fries with lots of dipping sauces.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mo's Original",
+   "cuisine": "Chowder and seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Newport Bayfront (also Cannon Beach, Lincoln City, Florence)",
+   "why": "Creamy clam chowder institution for 70+ years.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.moschowder.com/"
+  },
+  {
+   "name": "Bridgewater Ocean Fresh Fish House",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Old Town Florence",
+   "why": "Seafood in a Victorian-era storefront on Bay Street.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fort George Brewery",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Astoria",
+   "why": "River-view pub with wood-fired pizza, fish and chips and burgers.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.fortgeorgebrewery.com/"
+  },
+  {
+   "name": "Bridgewater Bistro",
+   "cuisine": "Northwest seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Astoria",
+   "why": "Casual-to-dressy riverfront seafood in an old cannery.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pelican Brewing Cannon Beach",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cannon Beach",
+   "why": "Brewpub with burgers and award-winning chowder.",
+   "diet": "",
+   "kids": true,
+   "url": "https://pelicanbrewing.com/"
+  },
+  {
+   "name": "Pelican Brewing Pacific City",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Pacific City",
+   "why": "Beachfront brewpub at the foot of Cape Kiwanda's dune.",
+   "diet": "",
+   "kids": true,
+   "url": "https://pelicanbrewing.com/"
+  },
+  {
+   "name": "Local Ocean Seafoods",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Newport Bayfront",
+   "why": "Open kitchen, fish from boats across the street; Dungeness crab soup.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rogue Ales Public House",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Newport Bayfront",
+   "why": "Riverside outpost of an Oregon craft brewery; check kids policy.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.rogue.com/"
+  },
+  {
+   "name": "Luna Sea Fish House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Yachats",
+   "why": "Casual fish house with fish and chips and chowder.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ona Restaurant",
+   "cuisine": "Modern American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Yachats",
+   "why": "Riverside dinner spot in Yachats.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "ICM Restaurant",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Old Town Florence",
+   "why": "Overlooks the Siuslaw; famous for all-you-can-eat Dungeness crab.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mo's Florence",
+   "cuisine": "Chowder and seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Old Town Florence",
+   "why": "Chowder and cod fish and chips with river views.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.moschowder.com/"
+  },
+  {
+   "name": "Bay Street Grille",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Old Town Florence",
+   "why": "Florence's nicer dinner option in Old Town.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Public Coast Brewing",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cannon Beach",
+   "why": "Cannon Beach's other brewpub, laid back and family-friendly.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bruce's Candy Kitchen",
+   "cuisine": "Candy and taffy",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cannon Beach",
+   "why": "Watch saltwater taffy made since 1963.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tillamook Creamery ice cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Tillamook",
+   "why": "Giant scoops at the source.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cannon Beach Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cannon Beach",
+   "why": "Longtime downtown bakery for haystack bread and doughnuts.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Crepe Neptune",
+   "cuisine": "Crepes",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cannon Beach",
+   "why": "Sweet and savory crepes, an easy snack stop downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

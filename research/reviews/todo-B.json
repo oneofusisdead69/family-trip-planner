@@ -1,0 +1,418 @@
+[
+{
+"slug": "banff",
+"name": "Farm & Fire",
+"area": "Banff Avenue (Elk + Avenue Hotel)",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 250
+},
+{
+"slug": "banff",
+"name": "Whitebark Cafe",
+"area": "Downtown Banff (Banff Aspen Lodge)",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 245
+},
+{
+"slug": "banff",
+"name": "Wild Flour Bakery Cafe",
+"area": "Bear Street, Banff",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 440
+},
+{
+"slug": "banff",
+"name": "The Summit Cafe",
+"area": "Canmore",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 171
+},
+{
+"slug": "banff",
+"name": "Rocky Mountain Bagel Company",
+"area": "Main Street, Canmore",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 168
+},
+{
+"slug": "banff",
+"name": "Park Distillery",
+"area": "Banff Avenue",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 872
+},
+{
+"slug": "banff",
+"name": "Ramen Arashi",
+"area": "Downtown Banff",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 340
+},
+{
+"slug": "banff",
+"name": "Bear Street Tavern",
+"area": "Bear Street, Banff",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 550
+},
+{
+"slug": "banff",
+"name": "BLAKE Brewhouse & Distillery",
+"area": "Canmore",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 250
+},
+{
+"slug": "banff",
+"name": "Brazen",
+"area": "Banff Avenue",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 203
+},
+{
+"slug": "banff",
+"name": "Lupo",
+"area": "Downtown Banff",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 219
+},
+{
+"slug": "banff",
+"name": "The Bison Restaurant",
+"area": "Bear Street, Banff",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 409
+},
+{
+"slug": "banff",
+"name": "Sky Bistro",
+"area": "Banff Gondola summit, Sulphur Mountain",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 313
+},
+{
+"slug": "banff",
+"name": "Crazyweed Kitchen",
+"area": "Canmore",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 283
+},
+{
+"slug": "banff",
+"name": "BeaverTails",
+"area": "Banff Avenue",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 140
+},
+{
+"slug": "coeur-d-alene",
+"name": "Michael D's Eatery",
+"area": "Coeur d'Alene",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 300
+},
+{
+"slug": "coeur-d-alene",
+"name": "Jimmy's Down the Street",
+"area": "Downtown",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 652
+},
+{
+"slug": "coeur-d-alene",
+"name": "The Breakfast Nook",
+"area": "Coeur d'Alene",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 180
+},
+{
+"slug": "coeur-d-alene",
+"name": "Hudson's Hamburgers",
+"area": "Sherman Ave",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 460
+},
+{
+"slug": "coeur-d-alene",
+"name": "The Surf Shack",
+"area": "Coeur d'Alene",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 130
+},
+{
+"slug": "coeur-d-alene",
+"name": "Midtown Bluebird",
+"area": "Midtown",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 343
+},
+{
+"slug": "coeur-d-alene",
+"name": "Treehouse CDA",
+"area": "Coeur d'Alene",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 110
+},
+{
+"slug": "coeur-d-alene",
+"name": "Beverly's",
+"area": "Coeur d'Alene Resort",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 488
+},
+{
+"slug": "coeur-d-alene",
+"name": "Tony's on the Lake",
+"area": "Coeur d'Alene Lake Drive",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 342
+},
+{
+"slug": "coeur-d-alene",
+"name": "315 Cuisine",
+"area": "Wallace Ave",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 305
+},
+{
+"slug": "coeur-d-alene",
+"name": "Parallel 47",
+"area": "Hayden",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 185
+},
+{
+"slug": "coeur-d-alene",
+"name": "Angelo's Ristorante",
+"area": "Coeur d'Alene",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 240
+},
+{
+"slug": "coeur-d-alene",
+"name": "The Barrel Steak & Seafood House",
+"area": "Hayden",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 339
+},
+{
+"slug": "coeur-d-alene",
+"name": "Coeur d'Alene Coffee Company",
+"area": "Coeur d'Alene",
+"meal": "treats",
+"yelp": 4.3,
+"yelpN": 143
+},
+{
+"slug": "estes-park",
+"name": "Notchtop Bakery & Cafe",
+"area": "Upper Stanley Village, Estes Park",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 1300
+},
+{
+"slug": "estes-park",
+"name": "The Egg Of Estes",
+"area": "Estes Park",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 382
+},
+{
+"slug": "estes-park",
+"name": "Mountain Home Cafe",
+"area": "Estes Park",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 659
+},
+{
+"slug": "estes-park",
+"name": "Coffee on the Rocks",
+"area": "Moraine Ave, Estes Park",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 367
+},
+{
+"slug": "estes-park",
+"name": "Sagebrush BBQ & Grill",
+"area": "Grand Lake (west side of RMNP)",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 840
+},
+{
+"slug": "estes-park",
+"name": "Cy's Deli",
+"area": "Grand Lake (west side of RMNP)",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 166
+},
+{
+"slug": "estes-park",
+"name": "Mojo Taqueria",
+"area": "Lyons (on the Hwy 36 drive in)",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 207
+},
+{
+"slug": "estes-park",
+"name": "Bird & Jim",
+"area": "Moraine Ave, Estes Park",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 1600
+},
+{
+"slug": "estes-park",
+"name": "The Rock Inn",
+"area": "Hwy 66, Estes Park (near Beaver Meadows)",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 1100
+},
+{
+"slug": "estes-park",
+"name": "The Historic Rapids Lodge and Restaurant",
+"area": "Grand Lake (west side of RMNP)",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 208
+},
+{
+"slug": "estes-park",
+"name": "One Love Rum Kitchen",
+"area": "Grand Lake (west side of RMNP)",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 222
+},
+{
+"slug": "flathead-glacier",
+"name": "Buffalo Cafe",
+"area": "Downtown Whitefish",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 534
+},
+{
+"slug": "flathead-glacier",
+"name": "Loula's Cafe",
+"area": "Downtown Whitefish",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 846
+},
+{
+"slug": "flathead-glacier",
+"name": "Swift Creek Cafe",
+"area": "Downtown Whitefish",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 254
+},
+{
+"slug": "flathead-glacier",
+"name": "Glacier Highland Restaurant",
+"area": "West Glacier",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 104
+},
+{
+"slug": "flathead-glacier",
+"name": "Backslope Brewing",
+"area": "Columbia Falls",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 641
+},
+{
+"slug": "flathead-glacier",
+"name": "Tamarack Alehouse & Grill",
+"area": "Lakeside (Flathead Lake west shore)",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 410
+},
+{
+"slug": "flathead-glacier",
+"name": "Tupelo Grille",
+"area": "Downtown Whitefish",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 621
+},
+{
+"slug": "flathead-glacier",
+"name": "Abruzzo Italian Kitchen",
+"area": "Downtown Whitefish",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 556
+},
+{
+"slug": "flathead-glacier",
+"name": "Whitefish Lake Restaurant",
+"area": "Whitefish (golf course clubhouse)",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 184
+},
+{
+"slug": "flathead-glacier",
+"name": "Mercantile Steak",
+"area": "Downtown Kalispell",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 167
+},
+{
+"slug": "flathead-glacier",
+"name": "Latitude 48 & Red Room",
+"area": "Downtown Whitefish",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 320
+},
+{
+"slug": "flathead-glacier",
+"name": "Split Rock Restaurant & Bar",
+"area": "Bigfork",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 211
+}
+]

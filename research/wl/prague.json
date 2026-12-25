@@ -1,0 +1,169 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "café louvre": {
+   "google": 4.5,
+   "googleN": 24617,
+   "one": 521,
+   "wl": "Café Louvre",
+   "addr": "Národní 22, 110 00 Nové Město, Czechia",
+   "status": "open"
+  },
+  "ema espresso bar": {
+   "google": 4.6,
+   "googleN": 3864,
+   "one": 73,
+   "wl": "EMA espresso bar",
+   "addr": "Na Florenci 1420/3, 110 00 Nové Město, Czechia",
+   "status": "open"
+  },
+  "artic bakehouse": {
+   "google": 4.7,
+   "googleN": 2029,
+   "one": 40,
+   "wl": "artic Bakehouse",
+   "addr": "Újezd 11, 150 00 Malá Strana, Czechia",
+   "status": "open"
+  },
+  "naše maso": {
+   "google": 4.6,
+   "googleN": 7084,
+   "one": 0,
+   "wl": "Naše maso",
+   "addr": "Dlouhá 727/39, 110 00 Staré Město, Czechia",
+   "status": "open"
+  },
+  "café imperial": {
+   "google": 4.6,
+   "googleN": 16086,
+   "one": 549,
+   "wl": "Café Imperial",
+   "addr": "Na Poříčí 1072/15, 110 00 Petrská čtvrť, Czechia",
+   "status": "open"
+  },
+  "u glaubiců": {
+   "google": 4.6,
+   "googleN": 21876,
+   "one": 555,
+   "wl": "U Glaubiců",
+   "addr": "Malostranské nám. 266/5, 118 00 Malá Strana, Czechia",
+   "status": "open"
+  },
+  "kuchyň": {
+   "google": 4.6,
+   "googleN": 4752,
+   "one": 145,
+   "wl": "Kuchyň",
+   "addr": "Hradčanské nám. 186/1, 118 00 Praha 1-Hradčany, Czechia",
+   "status": "open"
+  },
+  "field": {
+   "google": 4.6,
+   "googleN": 2218,
+   "one": 0,
+   "wl": "Field Restaurant",
+   "addr": "U Milosrdných 12, 110 00 Staré Město, Czechia",
+   "status": "open"
+  },
+  "la degustation bohême bourgeoise": {
+   "google": 4.6,
+   "googleN": 1735,
+   "one": 0,
+   "wl": "La Degustation Bohême Bourgeoise",
+   "addr": "Haštalská 18, 110 00 Staré Město, Czechia",
+   "status": "open"
+  },
+  "taro": {
+   "google": 4.8,
+   "googleN": 938,
+   "one": 6,
+   "wl": "Taro",
+   "addr": "Národní 10, 110 00 Nové Město, Czechia",
+   "status": "open"
+  },
+  "mlýnec": {
+   "google": 4.7,
+   "googleN": 5511,
+   "one": 106,
+   "wl": "Restaurant Mlýnec",
+   "addr": "Novotného lávka 9, 110 00 Staré Město, Czechia",
+   "status": "open"
+  },
+  "terasa u zlaté studně": {
+   "google": 4.7,
+   "googleN": 1056,
+   "one": 28,
+   "wl": "Terasa U Zlaté studně",
+   "addr": "U Zlaté studně 166 /4, 118 00 Malá Strana, Czechia",
+   "status": "open"
+  },
+  "v zátiší": {
+   "google": 4.7,
+   "googleN": 2602,
+   "one": 29,
+   "wl": "V Zátiší",
+   "addr": "Liliová 1, Liliová 216, Staré Město, 110 00 Praha 1, Czechia",
+   "status": "open"
+  },
+  "kampa park": {
+   "google": 4.5,
+   "googleN": 2680,
+   "one": 133,
+   "wl": "Kampa Park Restaurant",
+   "addr": "Na Kampě 523/8b, 118 00 Malá Strana, Czechia",
+   "status": "open"
+  },
+  "cottocrudo": {
+   "google": 4.6,
+   "googleN": 759,
+   "one": 20,
+   "wl": "CottoCrudo Restaurant & Bar",
+   "addr": "Veleslavínova 1098/2a, 110 00 Josefov, Czechia",
+   "status": "open"
+  },
+  "pekárna praktika": {
+   "google": 4.7,
+   "googleN": 661,
+   "one": 9,
+   "wl": "Pekárna Praktika",
+   "addr": "Sokolovská 6/85, 183 00 Praha 8-Karlín, Czechia",
+   "status": "open"
+  },
+  "ovocný světozor": {
+   "google": 4.5,
+   "googleN": 3098,
+   "one": 0,
+   "wl": "Ovocný Světozor",
+   "addr": "Vodičkova 39, 110 00 Nové Město, Czechia",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "BB Gelato",
+   "cuisine": "Bistro",
+   "meal": "treats",
+   "price": "",
+   "area": "Prague",
+   "why": "BB Gelato is a vibrant and popular ice cream shop located in the heart of Prague.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 1924,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1924.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "unconventional diner": {
+   "google": 4.7,
+   "googleN": 9945,
+   "one": 186,
+   "wl": "Unconventional Diner",
+   "addr": "1207 9th St NW, Washington, DC 20001",
+   "status": "open"
+  },
+  "founding farmers dc": {
+   "google": 4.5,
+   "googleN": 24170,
+   "one": 0,
+   "wl": "Founding Farmers DC",
+   "addr": "1924 Pennsylvania Ave NW #3607, Washington, DC 20006",
+   "status": "open"
+  },
+  "nino's bakery": {
+   "google": 4.8,
+   "googleN": 459,
+   "one": 2,
+   "wl": "Nino's Bakery",
+   "addr": "2101 L St NW, Washington, DC 20037",
+   "status": "open"
+  },
+  "tatte bakery & cafe": {
+   "google": 4.4,
+   "googleN": 1894,
+   "one": 131,
+   "wl": "Tatte Bakery & Cafe | City Center",
+   "addr": "1090 I St NW, Washington, DC 20001",
+   "status": "open"
+  },
+  "federalist pig": {
+   "google": 4.5,
+   "googleN": 2188,
+   "one": 90,
+   "wl": "Federalist Pig",
+   "addr": "1654 Columbia Rd NW, Washington, DC 20009",
+   "status": "open"
+  },
+  "taqueria habanero": {
+   "google": 4.5,
+   "googleN": 1841,
+   "one": 72,
+   "wl": "Taqueria Habanero",
+   "addr": "3710 14th St NW, Washington, DC 20010",
+   "status": "open"
+  },
+  "rose's luxury": {
+   "google": 4.7,
+   "googleN": 1934,
+   "one": 0,
+   "wl": "Rose's Luxury",
+   "addr": "717 8th St SE, Washington, DC 20003",
+   "status": "open"
+  },
+  "l'ardente": {
+   "google": 4.6,
+   "googleN": 2558,
+   "one": 83,
+   "wl": "L'Ardente",
+   "addr": "200 Massachusetts Ave NW, Washington, DC 20001",
+   "status": "open"
+  },
+  "le diplomate": {
+   "google": 4.6,
+   "googleN": 8251,
+   "one": 236,
+   "wl": "Le Diplomate",
+   "addr": "1601 14th St NW, Washington, DC 20009",
+   "status": "open"
+  },
+  "old ebbitt grill": {
+   "google": 4.6,
+   "googleN": 20824,
+   "one": 352,
+   "wl": "Old Ebbitt Grill",
+   "addr": "675 15th St NW, Washington, DC 20005",
+   "status": "open"
+  },
+  "rasika": {
+   "google": 4.3,
+   "googleN": 4071,
+   "one": 343,
+   "wl": "Rasika",
+   "addr": "633 D Street NW, Washington, DC 20004",
+   "status": "open"
+  },
+  "moon rabbit": {
+   "google": 4.4,
+   "googleN": 1133,
+   "one": 60,
+   "wl": "Moon Rabbit by Kevin Tien",
+   "addr": "927 F St NW, Washington, DC 20004",
+   "status": "open"
+  },
+  "ilili dc": {
+   "google": 4.5,
+   "googleN": 1956,
+   "one": 112,
+   "wl": "ilili DC",
+   "addr": "100 District Square SW, Washington, DC 20024",
+   "status": "open"
+  },
+  "baked & wired": {
+   "google": 4.5,
+   "googleN": 3848,
+   "one": 89,
+   "wl": "Baked & Wired",
+   "addr": "1052 Thomas Jefferson St NW, Washington, DC 20007",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "minibar",
+   "cuisine": "Restaurant",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Washington DC",
+   "why": "Located in Washington, DC, minibar by José Andrés is an intimate and innovative dining experience that offers a multi-course menu for up to six guests.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.minibarbyjoseandres.com/",
+   "google": 4.8,
+   "googleN": 443,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 443.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Pineapple and Pearls",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Washington DC",
+   "why": "Pineapple and Pearls is a lively dining spot in Capitol Hill, Washington, DC that offers an imaginative 4-course menu with wine and cocktails.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.pineappleandpearls.com/",
+   "google": 4.7,
+   "googleN": 564,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 564.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Maydan",
+   "cuisine": "Middle Eastern",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Washington DC",
+   "why": "Maydan, a renowned restaurant by Rose Previte, offers a unique dining experience with its diverse culinary influences from Caucasian, North African, and Middle Eastern cuisines.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.maydandc.com/",
+   "google": 4.6,
+   "googleN": 2328,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 2328.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

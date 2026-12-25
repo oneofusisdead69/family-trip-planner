@@ -1,0 +1,88 @@
+{
+  "park-city": [
+    {"town": "Park City", "url": "https://wanderlog.com/list/geoCategory/75080/where-to-eat-best-restaurants-in-park-city"},
+    {"town": "Park City", "url": "https://wanderlog.com/list/geoCategory/41167/nice-restaurants-and-fine-dining-in-park-city"}
+  ],
+  "pch": [
+    {"town": "Santa Barbara", "url": "https://wanderlog.com/list/geoCategory/75045/where-to-eat-best-restaurants-in-santa-barbara"},
+    {"town": "San Luis Obispo", "url": "https://wanderlog.com/list/geoCategory/203295/where-to-eat-best-restaurants-in-san-luis-obispo"},
+    {"town": "Big Sur", "url": "https://wanderlog.com/list/geoCategory/75265/where-to-eat-the-best-restaurants-in-big-sur"},
+    {"town": "Carmel-by-the-Sea", "url": "https://wanderlog.com/list/geoCategory/75099/where-to-eat-the-best-restaurants-in-carmel"},
+    {"town": "Monterey", "url": "https://wanderlog.com/list/geoCategory/75105/where-to-eat-best-restaurants-in-monterey"}
+  ],
+  "prague": [
+    {"town": "Prague", "url": "https://wanderlog.com/list/geoCategory/74220/where-to-eat-best-restaurants-in-prague"},
+    {"town": "Prague", "url": "https://wanderlog.com/list/geoCategory/40307/nice-restaurants-and-fine-dining-in-prague"}
+  ],
+  "rome": [
+    {"town": "Rome", "url": "https://wanderlog.com/list/geoCategory/74217/where-to-eat-best-restaurants-in-rome"},
+    {"town": "Rome", "url": "https://wanderlog.com/list/geoCategory/40304/nice-restaurants-and-fine-dining-in-rome"}
+  ],
+  "san-diego": [
+    {"town": "San Diego", "url": "https://wanderlog.com/list/geoCategory/74993/where-to-eat-best-restaurants-in-san-diego"},
+    {"town": "San Diego", "url": "https://wanderlog.com/list/geoCategory/41080/nice-restaurants-and-fine-dining-in-san-diego"}
+  ],
+  "santa-cruz-monterey": [
+    {"town": "Santa Cruz", "url": "https://wanderlog.com/list/geoCategory/75129/where-to-eat-the-best-restaurants-in-santa-cruz"},
+    {"town": "Monterey", "url": "https://wanderlog.com/list/geoCategory/75105/where-to-eat-best-restaurants-in-monterey"},
+    {"town": "Carmel-by-the-Sea", "url": "https://wanderlog.com/list/geoCategory/75099/where-to-eat-the-best-restaurants-in-carmel"}
+  ],
+  "santiago": [
+    {"town": "Santiago", "url": "https://wanderlog.com/list/geoCategory/75530/where-to-eat-best-restaurants-in-santiago"},
+    {"town": "Santiago", "url": "https://wanderlog.com/list/geoCategory/41617/nice-restaurants-and-fine-dining-in-santiago"}
+  ],
+  "scotland": [
+    {"town": "Edinburgh", "url": "https://wanderlog.com/list/geoCategory/74233/where-to-eat-best-restaurants-in-edinburgh"},
+    {"town": "Edinburgh", "url": "https://wanderlog.com/list/geoCategory/1568171/best-scottish-restaurants-in-edinburgh"}
+  ],
+  "south-africa-safari": [
+    {"town": "Cape Town", "url": "https://wanderlog.com/list/geoCategory/208500/where-to-eat-best-restaurants-in-cape-town"},
+    {"town": "Stellenbosch", "url": "https://wanderlog.com/list/geoCategory/75340/where-to-eat-best-restaurants-in-stellenbosch"},
+    {"town": "Franschhoek", "url": "https://wanderlog.com/list/geoCategory/75349/where-to-eat-best-restaurants-in-franschhoek"}
+  ],
+  "tofino": [
+    {"town": "Tofino", "url": "https://wanderlog.com/list/geoCategory/74984/where-to-eat-best-restaurants-in-tofino"},
+    {"town": "Victoria", "url": "https://wanderlog.com/list/geoCategory/74969/where-to-eat-best-restaurants-in-victoria"}
+  ],
+  "tokyo": [
+    {"town": "Tokyo", "url": "https://wanderlog.com/list/geoCategory/1/where-to-eat-best-restaurants-in-tokyo"},
+    {"town": "Tokyo", "url": "https://wanderlog.com/list/geoCategory/23/nice-restaurants-and-fine-dining-in-tokyo"}
+  ],
+  "twin-farms": [
+    {"town": "Woodstock", "url": "https://wanderlog.com/list/geoCategory/203980/where-to-eat-best-restaurants-in-woodstock"},
+    {"town": "Stowe", "url": "https://wanderlog.com/list/geoCategory/75217/where-to-eat-best-restaurants-in-stowe"},
+    {"town": "Waterbury", "url": "https://wanderlog.com/list/geoCategory/204610/where-to-eat-best-restaurants-in-waterbury"},
+    {"town": "Waterbury Center", "url": "https://wanderlog.com/list/geoCategory/204844/where-to-eat-best-restaurants-in-waterbury-center"}
+  ],
+  "vancouver-victoria": [
+    {"town": "Vancouver", "url": "https://wanderlog.com/list/geoCategory/74966/where-to-eat-best-restaurants-in-vancouver"},
+    {"town": "Victoria", "url": "https://wanderlog.com/list/geoCategory/74969/where-to-eat-best-restaurants-in-victoria"}
+  ],
+  "venice": [
+    {"town": "Venice", "url": "https://wanderlog.com/list/geoCategory/74231/where-to-eat-best-restaurants-in-venice"},
+    {"town": "Venice", "url": "https://wanderlog.com/list/geoCategory/76016/best-restaurants-with-a-view-in-venice"}
+  ],
+  "vienna": [
+    {"town": "Vienna", "url": "https://wanderlog.com/list/geoCategory/74229/where-to-eat-best-restaurants-in-vienna"},
+    {"town": "Vienna", "url": "https://wanderlog.com/list/geoCategory/40316/nice-restaurants-and-fine-dining-in-vienna"}
+  ],
+  "washington-dc": [
+    {"town": "Washington DC", "url": "https://wanderlog.com/list/geoCategory/75000/where-to-eat-best-restaurants-in-washington-dc"},
+    {"town": "Washington DC", "url": "https://wanderlog.com/list/geoCategory/1563142/best-upscale-restaurants-in-washington-dc"}
+  ],
+  "whistler": [
+    {"town": "Whistler", "url": "https://wanderlog.com/list/geoCategory/74978/where-to-eat-best-restaurants-in-whistler"},
+    {"town": "Whistler", "url": "https://wanderlog.com/list/geoCategory/41065/nice-restaurants-and-fine-dining-in-whistler"}
+  ],
+  "yellowstone": [
+    {"town": "Jackson", "url": "https://wanderlog.com/list/geoCategory/75081/where-to-eat-best-restaurants-in-jackson"},
+    {"town": "Cody", "url": "https://wanderlog.com/list/geoCategory/75218/where-to-eat-best-restaurants-in-cody"},
+    {"town": "West Yellowstone", "url": "https://wanderlog.com/list/geoCategory/75244/where-to-eat-best-restaurants-in-west-yellowstone"},
+    {"town": "Yellowstone National Park (incl. Gardiner)", "url": "https://wanderlog.com/list/geoCategory/75126/where-to-eat-the-best-restaurants-in-yellowstone-national-park"}
+  ],
+  "zion-bryce": [
+    {"town": "Springdale", "url": "https://wanderlog.com/list/geoCategory/203863/where-to-eat-best-restaurants-in-springdale"},
+    {"town": "Zion National Park", "url": "https://wanderlog.com/list/geoCategory/75260/where-to-eat-best-restaurants-in-zion-national-park"},
+    {"town": "Kanab", "url": "https://wanderlog.com/list/geoCategory/203491/where-to-eat-best-restaurants-in-kanab"}
+  ]
+}

@@ -1,0 +1,171 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "bearcat cafe": {
+   "google": 4.5,
+   "googleN": 2565,
+   "one": 117,
+   "wl": "BEARCAT CBD",
+   "addr": "845 Carondelet St, New Orleans, LA 70130",
+   "status": "open"
+  },
+  "surrey's café & juice bar": {
+   "google": 4.7,
+   "googleN": 2646,
+   "one": 50,
+   "wl": "Surrey's Café & Juice Bar",
+   "addr": "1418 Magazine St, New Orleans, LA 70130",
+   "status": "open"
+  },
+  "petite clouet café": {
+   "google": 4.7,
+   "googleN": 267,
+   "one": 8,
+   "wl": "Petite Clouet Café",
+   "addr": "3100 Royal St, New Orleans, LA 70117",
+   "status": "open"
+  },
+  "who dat coffee cafe": {
+   "google": 4.7,
+   "googleN": 2087,
+   "one": 55,
+   "wl": "Who Dat Coffee Cafe",
+   "addr": "2401 Burgundy St, New Orleans, LA 70117",
+   "status": "open"
+  },
+  "majoria's commerce restaurant": {
+   "google": 4.6,
+   "googleN": 1473,
+   "one": 32,
+   "wl": "Majoria's Commerce Restaurant",
+   "addr": "300 Camp St, New Orleans, LA 70130",
+   "status": "open"
+  },
+  "parkway bakery & tavern": {
+   "google": 4.7,
+   "googleN": 6046,
+   "one": 79,
+   "wl": "Parkway Bakery & Tavern",
+   "addr": "538 Hagan Ave, New Orleans, LA 70119",
+   "status": "open"
+  },
+  "cochon butcher": {
+   "google": 4.6,
+   "googleN": 10869,
+   "one": 208,
+   "wl": "Cochon RESTAURANT",
+   "addr": "930 Tchoupitoulas St Ste A, New Orleans, LA 70130",
+   "status": "open"
+  },
+  "gw fins": {
+   "google": 4.8,
+   "googleN": 5634,
+   "one": 104,
+   "wl": "GW Fins",
+   "addr": "808 Bienville St, New Orleans, LA 70112",
+   "status": "open"
+  },
+  "mamou": {
+   "google": 4.7,
+   "googleN": 461,
+   "one": 12,
+   "wl": "MaMou",
+   "addr": "942 N Rampart St, New Orleans, LA 70116",
+   "status": "open"
+  },
+  "jewel of the south": {
+   "google": 4.6,
+   "googleN": 919,
+   "one": 0,
+   "wl": "Jewel of the South",
+   "addr": "1026 St Louis St, New Orleans, LA 70112",
+   "status": "open"
+  },
+  "atchafalaya": {
+   "google": 4.7,
+   "googleN": 3404,
+   "one": 53,
+   "wl": "Atchafalaya Restaurant",
+   "addr": "901 Louisiana Ave, New Orleans, LA 70115",
+   "status": "open"
+  },
+  "dakar nola": {
+   "google": 4.8,
+   "googleN": 306,
+   "one": 7,
+   "wl": "Dakar NOLA",
+   "addr": "937 Leonidas St, New Orleans, LA 70118",
+   "status": "open"
+  },
+  "pigeon & whale": {
+   "google": 4.7,
+   "googleN": 264,
+   "one": 7,
+   "wl": "Pigeon & Whale",
+   "addr": "4525 Freret St Ste 107, New Orleans, LA 70115",
+   "status": "open"
+  },
+  "angelo brocato": {
+   "google": 4.8,
+   "googleN": 2288,
+   "one": 25,
+   "wl": "Angelo Brocato",
+   "addr": "214 N Carrollton Ave, New Orleans, LA 70119",
+   "status": "open"
+  },
+  "hansen's sno-bliz": {
+   "google": 4.8,
+   "googleN": 1507,
+   "one": 19,
+   "wl": "Hansen's Sno-Bliz",
+   "addr": "4801 Tchoupitoulas St, New Orleans, LA 70115",
+   "status": "mixed"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Cafe Du Monde",
+   "cuisine": "Cafe",
+   "meal": "treats",
+   "price": "$",
+   "area": "New Orleans",
+   "why": "Cafe Du Monde is a must-visit destination in New Orleans, renowned for its delicious café au laits and iconic beignets since 1862.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 46622,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 46622.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Commander's Palace",
+   "cuisine": "Creole",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "New Orleans",
+   "why": "Commander's Palace is a must-visit culinary gem nestled in New Orleans' picturesque Garden District.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 8800,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 8800.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

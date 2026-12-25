@@ -1,0 +1,203 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "mckay cottage": {
+   "google": 4.7,
+   "googleN": 3538,
+   "one": 56,
+   "wl": "McKay Cottage Restaurant",
+   "addr": "62910 O. B. Riley Rd #340, Bend, OR 97703",
+   "status": "open"
+  },
+  "the lemon tree": {
+   "google": 4.7,
+   "googleN": 920,
+   "one": 25,
+   "wl": "The Lemon Tree",
+   "addr": "718 NW Franklin Ave, Bend, OR 97703",
+   "status": "open"
+  },
+  "active culture": {
+   "google": 4.6,
+   "googleN": 596,
+   "one": 23,
+   "wl": "Active Culture",
+   "addr": "285 NW Riverside Blvd, Bend, OR 97701",
+   "status": "open"
+  },
+  "the sparrow bakery": {
+   "google": 4.7,
+   "googleN": 1936,
+   "one": 0,
+   "wl": "The Sparrow Bakery Northwest",
+   "addr": "2748 NW Crossing Dr #110, Bend, OR 97701",
+   "status": "open"
+  },
+  "chow": {
+   "google": 4.3,
+   "googleN": 1182,
+   "one": 80,
+   "wl": "CHOW",
+   "addr": "1110 NW Newport Ave, Bend, OR 97701",
+   "status": "open"
+  },
+  "victorian cafe": {
+   "google": 4.6,
+   "googleN": 1864,
+   "one": 54,
+   "wl": "The Victorian Café",
+   "addr": "1404 NW Galveston Ave, Bend, OR 97701",
+   "status": "open"
+  },
+  "planker sandwiches": {
+   "google": 4.7,
+   "googleN": 508,
+   "one": 6,
+   "wl": "Planker Sandwiches",
+   "addr": "824 NW Wall St, Bend, OR 97701",
+   "status": "open"
+  },
+  "spork": {
+   "google": 4.6,
+   "googleN": 2548,
+   "one": 0,
+   "wl": "Spork",
+   "addr": "937 NW Newport Ave #130, Bend, OR 97703",
+   "status": "open"
+  },
+  "jackson's corner": {
+   "google": 4.5,
+   "googleN": 2171,
+   "one": 61,
+   "wl": "Jackson's Corner - Old Bend",
+   "addr": "845 NW Delaware Ave, Bend, OR 97703",
+   "status": "open"
+  },
+  "wild rose": {
+   "google": 4.5,
+   "googleN": 2752,
+   "one": 0,
+   "wl": "Wild Rose Northern Thai Eats",
+   "addr": "150 NW Oregon Ave, Bend, OR 97701",
+   "status": "open"
+  },
+  "ariana restaurant": {
+   "google": 4.8,
+   "googleN": 464,
+   "one": 6,
+   "wl": "Ariana Restaurant",
+   "addr": "1304 NW Galveston Ave, Bend, OR 97703",
+   "status": "open"
+  },
+  "bos taurus": {
+   "google": 4.7,
+   "googleN": 684,
+   "one": 25,
+   "wl": "Bos Taurus",
+   "addr": "163 NW Minnesota Ave, Bend, OR 97701",
+   "status": "open"
+  },
+  "bosa food & drink": {
+   "google": 4.7,
+   "googleN": 496,
+   "one": 0,
+   "wl": "BOSA Food & Drink",
+   "addr": "1005 NW Galveston Ave, Bend, OR 97703",
+   "status": "open"
+  },
+  "rancher butcher chef": {
+   "google": 4.7,
+   "googleN": 571,
+   "one": 13,
+   "wl": "Rancher Butcher Chef",
+   "addr": "2838 NW Crossing Dr Ste 120, Bend, OR 97703",
+   "status": "open"
+  },
+  "zydeco kitchen & cocktails": {
+   "google": 4.6,
+   "googleN": 1729,
+   "one": 0,
+   "wl": "Zydeco Kitchen & Cocktails",
+   "addr": "919 NW Bond St, Bend, OR 97701",
+   "status": "open"
+  },
+  "the brickhouse": {
+   "google": 4.5,
+   "googleN": 875,
+   "one": 46,
+   "wl": "Brickhouse",
+   "addr": "5 NW Minnesota Ave, Bend, OR 97703",
+   "status": "open"
+  },
+  "drake": {
+   "google": 4.8,
+   "googleN": 3239,
+   "one": 0,
+   "wl": "Drake Park",
+   "addr": "777 NW Riverside Blvd, Bend, OR 97701",
+   "status": "open"
+  },
+  "thump coffee": {
+   "google": 4.7,
+   "googleN": 832,
+   "one": 0,
+   "wl": "Thump Coffee - Downtown",
+   "addr": "25 NW Minnesota Ave, Bend, OR 97701",
+   "status": "open"
+  },
+  "watershed coffee roasters": {
+   "google": 4.8,
+   "googleN": 956,
+   "one": 11,
+   "wl": "Watershed Coffee Roasters (formerly Looney Bean Bend)",
+   "addr": "961 NW Brooks St, Bend, OR 97703",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Dear Irene",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "",
+   "area": "Bend",
+   "why": "Dear Irene is a small, intimate restaurant with exceptional art and attention to detail.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 230,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 230.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Deschutes Brewery Bend Public House",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Bend",
+   "why": "Deschutes Brewery Bend Public House is a popular offshoot brewpub of the renowned craft brewery, offering locally sourced lunch and dinner options.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.deschutesbrewery.com/visit-us/bend-public-house/?y_source=1_MzI3NjAwNjgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+   "google": 4.5,
+   "googleN": 2633,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 2633.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

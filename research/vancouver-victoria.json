@@ -1,0 +1,737 @@
+{
+ "name": "Vancouver & Victoria",
+ "region": "British Columbia, Canada",
+ "theme": "city",
+ "asof": "2026-12-24",
+ "why": "Two walkable waterfront cities linked by a scenic ferry, with aquariums, parks, gardens, and whale watching that work for every age. Best June to September for whales, beaches, and outdoor water parks; spring is great for Butchart's blooms.",
+ "bestFor": "Two-city split stay with ferries and whales",
+ "travel": "LA household: nonstop LAX-YVR ~2h50 (Victoria YYJ also has connections). Seattle household: drive I-5 to Vancouver ~3h with border, or Amtrak Cascades ~4h; or FRS Clipper ferry Seattle-Victoria ~2h45. Vancouver-Victoria: BC Ferries Tsawwassen-Swartz Bay ~1h35 sailing (~3.5h door to door).",
+ "stays": [
+  {
+   "name": "Delta Hotels Vancouver Downtown Suites",
+   "kind": "hotel",
+   "area": "Downtown Vancouver",
+   "price": "$180-300/night",
+   "why": "All-suite hotel, so families get a separate living area and more space than a standard room.",
+   "goodFor": "All-suite space",
+   "url": "https://www.marriott.com/en-us/hotels/yvrdv-delta-hotels-vancouver-downtown-suites/overview/"
+  },
+  {
+   "name": "Sheraton Vancouver Wall Centre",
+   "kind": "hotel",
+   "area": "Downtown Vancouver",
+   "price": "$220-380/night",
+   "why": "Frequently named a top family pick for its pool and central location near Yaletown and False Creek.",
+   "goodFor": "Pool and central base",
+   "url": "https://www.marriott.com/en-us/hotels/yvrsi-sheraton-vancouver-wall-centre/overview/"
+  },
+  {
+   "name": "The Westin Bayshore, Vancouver",
+   "kind": "hotel",
+   "area": "Coal Harbour",
+   "price": "$250-450/night",
+   "why": "Waterfront hotel steps from Stanley Park with a pool and family program.",
+   "goodFor": "Stanley Park access",
+   "url": "https://www.marriott.com/en-us/hotels/yvrwi-the-westin-bayshore-vancouver/overview/"
+  },
+  {
+   "name": "Sandman Suites Vancouver on Davie",
+   "kind": "hotel",
+   "area": "West End",
+   "price": "$150-260/night",
+   "why": "Suites with kitchenettes save money on breakfasts; near English Bay Beach.",
+   "goodFor": "Kitchenette suites",
+   "url": "https://www.sandmanhotels.com/vancouver-davie"
+  },
+  {
+   "name": "Best Western Plus Sands",
+   "kind": "hotel",
+   "area": "English Bay",
+   "price": "$140-230/night",
+   "why": "Budget-friendly hotel right by English Bay Beach and Stanley Park, some kitchenettes.",
+   "goodFor": "Budget beach base",
+   "url": "https://www.bestwestern.com/"
+  },
+  {
+   "name": "Carmana Hotel & Suites",
+   "kind": "hotel",
+   "area": "Downtown Vancouver",
+   "price": "$200-350/night",
+   "why": "1- and 2-bedroom apartment suites with full kitchens and separate living areas.",
+   "goodFor": "2-bedroom kitchen suites",
+   "url": "https://www.carmanahotel.com/"
+  },
+  {
+   "name": "Rosedale on Robson Suite Hotel",
+   "kind": "hotel",
+   "area": "Yaletown edge",
+   "price": "$180-320/night",
+   "why": "Family two-bedroom suites with queen, twin beds, and sofa bed near BC Place and Yaletown.",
+   "goodFor": "Family 2BR suites",
+   "url": "https://www.rosedaleonrobson.com/"
+  },
+  {
+   "name": "Fairmont Empress",
+   "kind": "hotel",
+   "area": "Inner Harbour, Victoria",
+   "price": "$350-650/night",
+   "why": "Iconic harbour-front landmark, the top luxury family pick in Victoria, with Miniature World next door.",
+   "goodFor": "Splurge in Victoria",
+   "url": "https://www.fairmont.com/empress-victoria/"
+  },
+  {
+   "name": "Best Western Plus Inner Harbour",
+   "kind": "hotel",
+   "area": "Inner Harbour, Victoria",
+   "price": "$170-300/night",
+   "why": "Pool, hot tub, family suites sleeping 4, and breakfast included, all walkable to the harbour.",
+   "goodFor": "Value family suites",
+   "url": "https://www.bestwestern.com/"
+  },
+  {
+   "name": "Inn at Laurel Point",
+   "kind": "hotel",
+   "area": "Inner Harbour, Victoria",
+   "price": "$220-400/night",
+   "why": "Harbour-point hotel with family suites and a pool, walkable to downtown sights.",
+   "goodFor": "Quiet harbour views",
+   "url": "https://www.laurelpoint.com/"
+  },
+  {
+   "name": "Delta Hotels Victoria Ocean Pointe Resort",
+   "kind": "hotel",
+   "area": "Songhees, Victoria",
+   "price": "$200-380/night",
+   "why": "Resort-style hotel across the harbour with pool; easy harbour ferry rides into town.",
+   "goodFor": "Resort feel",
+   "url": "https://www.marriott.com/en-us/hotels/yyjdv-delta-hotels-victoria-ocean-pointe-resort/overview/"
+  },
+  {
+   "name": "Royal Scot Hotel & Suites",
+   "kind": "hotel",
+   "area": "James Bay, Victoria",
+   "price": "$150-280/night",
+   "why": "Family-run, with kitchen suites, indoor pool, and games room near the Royal BC Museum.",
+   "goodFor": "Kitchen suites + pool",
+   "url": "https://www.royalscot.com/"
+  },
+  {
+   "name": "Oak Bay Beach Hotel",
+   "kind": "hotel",
+   "area": "Oak Bay, Victoria",
+   "price": "$280-500/night",
+   "why": "Oceanfront resort with suites and seaside hot pools, 10 minutes from downtown.",
+   "goodFor": "Seaside relaxation",
+   "url": "https://www.oakbaybeachhotel.com/"
+  },
+  {
+   "name": "Victoria Regent Waterfront Hotel & Suites",
+   "kind": "rental",
+   "area": "Inner Harbour, Victoria",
+   "price": "$200-380/night",
+   "why": "Apartment-style suites with kitchens and harbour views that keep kids entertained.",
+   "goodFor": "Condo-style 2BR on water",
+   "url": "https://www.victoriaregent.com/"
+  },
+  {
+   "name": "Level Vancouver Yaletown Seymour (2BR suites)",
+   "kind": "rental",
+   "area": "Yaletown, Vancouver",
+   "price": "$350-550/night",
+   "why": "Two-bedroom, two-bath apartment suites sleeping 6, with outdoor pool and spa tub.",
+   "goodFor": "Two families, one suite",
+   "url": "https://www.level.com/"
+  },
+  {
+   "name": "Kitsilano townhouse rentals",
+   "kind": "rental",
+   "area": "Kitsilano, Vancouver",
+   "price": "$300-600/night",
+   "why": "Multi-bedroom Vrbo/Airbnb homes near Kits Beach and its huge outdoor saltwater pool.",
+   "goodFor": "Beach-neighborhood home",
+   "url": ""
+  },
+  {
+   "name": "Coal Harbour 2BR condo rentals",
+   "kind": "rental",
+   "area": "Coal Harbour, Vancouver",
+   "price": "$300-550/night",
+   "why": "2-bedroom, 2-bath view condos with parking, near the seawall and Stanley Park.",
+   "goodFor": "Seawall condo",
+   "url": ""
+  },
+  {
+   "name": "James Bay home rentals",
+   "kind": "rental",
+   "area": "James Bay, Victoria",
+   "price": "$250-450/night",
+   "why": "Residential area of houses and suites walkable to the harbour, Beacon Hill Park, and Fisherman's Wharf.",
+   "goodFor": "Walkable Victoria home",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Stanley Park Seawall bike ride",
+   "category": "outdoors",
+   "why": "Rent bikes near Denman St and loop the flat seawall around Stanley Park; trailers and kid bikes available.",
+   "duration": "half day",
+   "cost": "~$15-30/person bike rental",
+   "kids": true,
+   "url": "https://vancouver.ca/parks-recreation-culture/stanley-park.aspx"
+  },
+  {
+   "name": "Vancouver Aquarium",
+   "category": "animals",
+   "why": "Sea otters, sea lions, penguins, and jellies inside Stanley Park; great rain-or-shine stop.",
+   "duration": "half day",
+   "cost": "~$45/adult, $28/child",
+   "kids": true,
+   "url": "https://www.vanaqua.org/"
+  },
+  {
+   "name": "Science World",
+   "category": "museums",
+   "why": "Hands-on science galleries and an OMNIMAX dome; the best rainy-day pick in the city.",
+   "duration": "half day",
+   "cost": "~$35/adult, $25/child",
+   "kids": true,
+   "url": "https://www.scienceworld.ca/"
+  },
+  {
+   "name": "Capilano Suspension Bridge Park",
+   "category": "adventure",
+   "why": "Walk a bridge 70m above the river plus treetop walkways and Cliffwalk in rainforest.",
+   "duration": "half day",
+   "cost": "~$75/adult, $30/child",
+   "kids": true,
+   "url": "https://www.capbridge.com/"
+  },
+  {
+   "name": "Grouse Mountain Skyride",
+   "category": "outdoors",
+   "why": "Gondola to mountain views, grizzly refuge, and lumberjack show in summer; snow play in winter.",
+   "duration": "half day",
+   "cost": "~$65/adult, $32/child",
+   "kids": true,
+   "url": "https://www.grousemountain.com/"
+  },
+  {
+   "name": "FlyOver Canada",
+   "category": "shows",
+   "why": "Flight-ride film over Canada at Canada Place; best for ages 7-12, under 4 not allowed.",
+   "duration": "1 hour",
+   "cost": "~$25/adult, $19/child",
+   "kids": false,
+   "url": "https://www.flyovercanada.com/"
+  },
+  {
+   "name": "Granville Island Kids Market",
+   "category": "shopping",
+   "why": "Toy shops, arcade, and a huge indoor Adventure Zone play structure.",
+   "duration": "2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "https://granvilleisland.com/"
+  },
+  {
+   "name": "Granville Island Water Park",
+   "category": "water",
+   "why": "Free spray park with slides; open roughly May through September.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://granvilleisland.com/"
+  },
+  {
+   "name": "False Creek Aquabus ride",
+   "category": "sights",
+   "why": "Tiny rainbow ferries hop across False Creek to Granville Island; kids love them.",
+   "duration": "1 hour",
+   "cost": "~$5/adult, $3/child per trip",
+   "kids": true,
+   "url": "https://theaquabus.com/"
+  },
+  {
+   "name": "Kitsilano Pool and Kits Beach",
+   "category": "water",
+   "why": "Huge outdoor saltwater pool beside a sandy beach with mountain views; pool open May-Sept.",
+   "duration": "half day",
+   "cost": "~$5/adult, $3/child",
+   "kids": true,
+   "url": "https://vancouver.ca/"
+  },
+  {
+   "name": "English Bay Beach",
+   "category": "parks",
+   "why": "Sandy city beach for sunsets and sandcastles at the edge of the West End.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lynn Canyon Park",
+   "category": "outdoors",
+   "why": "Free suspension bridge and forest trails in North Vancouver, an easy alternative to Capilano.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://lynncanyon.ca/"
+  },
+  {
+   "name": "VanDusen Botanical Garden",
+   "category": "parks",
+   "why": "55 acres of gardens with a hedge maze kids enjoy; Festival of Lights in winter.",
+   "duration": "2 hours",
+   "cost": "~$15/adult, $8/child",
+   "kids": true,
+   "url": "https://vandusengarden.org/"
+  },
+  {
+   "name": "Gastown and the Steam Clock",
+   "category": "sights",
+   "why": "Cobblestone historic district with the whistling steam clock; quick stroll.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "BC Ferries crossing to Victoria",
+   "category": "sights",
+   "why": "Scenic 1h35 sailing through the Gulf Islands; watch for orcas and eagles from the deck.",
+   "duration": "half day",
+   "cost": "~$15/adult, $7.50/child; ~$64/car one way",
+   "kids": true,
+   "url": "https://www.bcferries.com/"
+  },
+  {
+   "name": "Butchart Gardens",
+   "category": "parks",
+   "why": "World-famous gardens in Brentwood Bay; summer fireworks Saturdays and holiday lights in winter.",
+   "duration": "half day",
+   "cost": "~$30-45/adult, $3-5/child (seasonal)",
+   "kids": true,
+   "url": "https://www.butchartgardens.com/"
+  },
+  {
+   "name": "Prince of Whales whale watching",
+   "category": "animals",
+   "why": "Zodiac or covered-boat tours from Victoria's Inner Harbour; orca sightings best May-Oct.",
+   "duration": "3 hours",
+   "cost": "~$110-150/adult, $85-110/child",
+   "kids": true,
+   "url": "https://princeofwhales.com/"
+  },
+  {
+   "name": "Eagle Wing Whale & Wildlife Tours",
+   "category": "animals",
+   "why": "Family-friendly whale watching from Fisherman's Wharf with naturalist guides; best May-Oct.",
+   "duration": "3 hours",
+   "cost": "~$110-140/adult, $80-100/child",
+   "kids": true,
+   "url": "https://eaglewingtours.com/"
+  },
+  {
+   "name": "Royal BC Museum",
+   "category": "museums",
+   "why": "Natural and human history galleries and a big totem pole hall, with kid programming.",
+   "duration": "half day",
+   "cost": "~$25/adult, $13/child",
+   "kids": true,
+   "url": "https://royalbcmuseum.bc.ca/"
+  },
+  {
+   "name": "Miniature World",
+   "category": "museums",
+   "why": "85+ tiny dioramas and huge doll houses inside the Empress building.",
+   "duration": "1-2 hours",
+   "cost": "~$20/adult, $10/child",
+   "kids": true,
+   "url": "https://miniatureworld.com/"
+  },
+  {
+   "name": "Victoria Bug Zoo",
+   "category": "animals",
+   "why": "Hands-on tour with tarantulas, walking sticks, and Canada's largest ant colony.",
+   "duration": "1 hour",
+   "cost": "~$17/adult, $12/child",
+   "kids": true,
+   "url": "https://victoriabugzoo.com/"
+  },
+  {
+   "name": "Beacon Hill Children's Farm",
+   "category": "animals",
+   "why": "Petting farm with goats, alpacas, and donkeys; daily goat stampede. Seasonal hours.",
+   "duration": "1-2 hours",
+   "cost": "By donation",
+   "kids": true,
+   "url": "https://beaconhillchildrensfarm.ca/"
+  },
+  {
+   "name": "Beacon Hill Park",
+   "category": "parks",
+   "why": "200-acre park with a big playground, ponds, and ocean views near downtown Victoria.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fisherman's Wharf, Victoria",
+   "category": "sights",
+   "why": "Colorful float homes and harbour seals; grab fish and chips and watch floatplanes.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://fishermanswharfvictoria.com/"
+  },
+  {
+   "name": "Victoria Harbour Ferry",
+   "category": "sights",
+   "why": "Little water taxis with 14 stops around the Inner Harbour; summer water-ballet shows.",
+   "duration": "1 hour",
+   "cost": "~$10-30/person",
+   "kids": true,
+   "url": "https://victoriaharbourferry.com/"
+  },
+  {
+   "name": "BC Parliament Buildings tour",
+   "category": "sights",
+   "why": "Free guided tours of the grand legislature; lit up beautifully at night.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": false,
+   "url": "https://www.leg.bc.ca/"
+  },
+  {
+   "name": "Craigdarroch Castle",
+   "category": "museums",
+   "why": "Victorian-era mansion with stained glass and a tower climb; better for older kids.",
+   "duration": "1-2 hours",
+   "cost": "~$20/adult, $8/child",
+   "kids": false,
+   "url": "https://thecastle.ca/"
+  },
+  {
+   "name": "Shaw Centre for the Salish Sea",
+   "category": "animals",
+   "why": "Small hands-on aquarium in Sidney, an easy stop near the Swartz Bay ferry terminal.",
+   "duration": "1-2 hours",
+   "cost": "~$20/adult, $10/child",
+   "kids": true,
+   "url": "https://salishseacentre.org/"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Medina Cafe",
+   "cuisine": "Mediterranean brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Vancouver",
+   "why": "Beloved brunch spot famous for Belgian waffles with dipping sauces; expect a line.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.medinacafe.com/"
+  },
+  {
+   "name": "Jam Cafe (Vancouver)",
+   "cuisine": "Comfort brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Vancouver",
+   "why": "Huge portions of pancakes and benny; no reservations, so arrive early.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.jamcafes.com/"
+  },
+  {
+   "name": "Jam Cafe (Victoria)",
+   "cuisine": "Comfort brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Victoria",
+   "why": "Original Jam location with a kids' Little Wheel meal deal.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.jamcafes.com/"
+  },
+  {
+   "name": "John's Place",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Downtown Victoria",
+   "why": "Busy, quirky diner with big breakfasts; kids enjoy the crowded walls.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.johnsplace.ca/"
+  },
+  {
+   "name": "Cora Breakfast and Lunch",
+   "cuisine": "Breakfast chain",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Metro Vancouver",
+   "why": "Fruit-heavy crepes and omelettes with a solid kids' menu.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.chezcora.com/"
+  },
+  {
+   "name": "White Spot",
+   "cuisine": "Canadian family diner",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Multiple, Vancouver",
+   "why": "BC classic for Legendary burgers and Pirate Pak kids' meals in a cardboard boat.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.whitespot.ca/"
+  },
+  {
+   "name": "Granville Island Public Market",
+   "cuisine": "Market food hall",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Granville Island",
+   "why": "Graze stalls for chowder, sandwiches, and pastries, then eat by the water.",
+   "diet": "Lots of options",
+   "kids": true,
+   "url": "https://granvilleisland.com/public-market"
+  },
+  {
+   "name": "Bandidas Taqueria",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Commercial Drive",
+   "why": "Casual taqueria with a kids' menu and toy area.",
+   "diet": "Vegetarian-focused",
+   "kids": true,
+   "url": "https://www.bandidastaqueria.com/"
+  },
+  {
+   "name": "Tap & Barrel Convention Centre",
+   "cuisine": "Pub fare",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Coal Harbour",
+   "why": "Big patio by the harbour and floatplanes; easy menu for everyone.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.tapandbarrel.com/"
+  },
+  {
+   "name": "Red Fish Blue Fish",
+   "cuisine": "Seafood shack",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Inner Harbour, Victoria",
+   "why": "Sustainable fish and chips and tacos from a shipping container; seasonal, check hours.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.redfish-bluefish.com/"
+  },
+  {
+   "name": "Barb's Fish & Chips",
+   "cuisine": "Fish and chips",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Fisherman's Wharf, Victoria",
+   "why": "Floating chip stand since 1984, open about March to October.",
+   "diet": "",
+   "kids": true,
+   "url": "https://barbsfishandchips.com/"
+  },
+  {
+   "name": "Flying Otter Grill",
+   "cuisine": "West Coast",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Inner Harbour, Victoria",
+   "why": "Right on the water beside the floatplane dock; kids love watching takeoffs.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.flyingotter.ca/"
+  },
+  {
+   "name": "Rocky Mountain Flatbread",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Main Street, Vancouver",
+   "why": "Kids get a play kitchen and stage plus pizza dough to play with.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.rockymountainflatbread.ca/"
+  },
+  {
+   "name": "Dockside Restaurant",
+   "cuisine": "West Coast",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Granville Island",
+   "why": "Waterfront dining at Granville Island Hotel with an under-12 menu.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.docksidevancouver.com/"
+  },
+  {
+   "name": "The Old Spaghetti Factory",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Gastown",
+   "why": "Classic family spot with a vintage streetcar inside and kids' meals.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.oldspaghettifactory.ca/"
+  },
+  {
+   "name": "Joe Fortes Seafood & Chop House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "West End",
+   "why": "Vancouver staple since 1985 with oyster bar and rooftop.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.joefortes.ca/"
+  },
+  {
+   "name": "Vij's",
+   "cuisine": "Indian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cambie, Vancouver",
+   "why": "Chef Vikram Vij's institution for inventive Indian curries.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.vijs.ca/"
+  },
+  {
+   "name": "Miku",
+   "cuisine": "Aburi sushi",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Coal Harbour",
+   "why": "Flame-seared sushi with harbour views; a parents' treat that also works with kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://mikurestaurant.com/"
+  },
+  {
+   "name": "Chambar",
+   "cuisine": "Belgian",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Gastown",
+   "why": "Highly rated Belgian-Moroccan dining room; also a great brunch.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.chambar.com/"
+  },
+  {
+   "name": "Pagliacci's",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Victoria",
+   "why": "Legendary Italian comfort food with a great kids' menu.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pagliaccis.ca/"
+  },
+  {
+   "name": "Ferris' Grill & Oyster Bar",
+   "cuisine": "Comfort food",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Victoria",
+   "why": "Lively, affordable local favorite named among Victoria's best.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ferrisoysterbar.com/"
+  },
+  {
+   "name": "Marilena",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Victoria",
+   "why": "Gold winner in 2026 Victoria restaurant awards; for a nicer family dinner.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Q at the Empress",
+   "cuisine": "West Coast",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Inner Harbour, Victoria",
+   "why": "Upscale Empress dining room with a harbour-view patio for a special night.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.fairmont.com/empress-victoria/dining/"
+  },
+  {
+   "name": "Tea at the Empress",
+   "cuisine": "Afternoon tea",
+   "meal": "treats",
+   "price": "$$$$",
+   "area": "Inner Harbour, Victoria",
+   "why": "Victoria's famous afternoon tea with a kids' version; book ahead.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.fairmont.com/empress-victoria/dining/tea-at-the-empress/"
+  },
+  {
+   "name": "Lee's Donuts",
+   "cuisine": "Donuts",
+   "meal": "treats",
+   "price": "$",
+   "area": "Granville Island",
+   "why": "Granville Island institution for warm honey-dip donuts.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Purebread",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Gastown",
+   "why": "Huge pastry case of scones, bars, and cakes from a beloved Whistler-born bakery.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.purebread.ca/"
+  },
+  {
+   "name": "Rain or Shine Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kitsilano",
+   "why": "Seasonal rotating flavours a block from Kits; perfect after the beach.",
+   "diet": "",
+   "kids": true,
+   "url": "https://rainorshineicecream.com/"
+  },
+  {
+   "name": "Earnest Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Mount Pleasant",
+   "why": "Small-batch local ice cream in returnable jars.",
+   "diet": "Vegan flavours",
+   "kids": true,
+   "url": "https://earnesticecream.com/"
+  }
+ ]
+}

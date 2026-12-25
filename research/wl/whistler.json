@@ -1,0 +1,319 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "peaked pies": {
+   "google": 4.7,
+   "googleN": 1730,
+   "one": 23,
+   "wl": "Peaked Pies Whistler",
+   "addr": "4369 Main St #105, Whistler, BC V8E 1B7, Canada",
+   "status": "open"
+  },
+  "the rimrock cafe": {
+   "google": 4.8,
+   "googleN": 1392,
+   "one": 12,
+   "wl": "Rimrock Café",
+   "addr": "2117 Whistler Rd, Whistler, BC V8E 0A6, Canada",
+   "status": "open"
+  },
+  "wild blue restaurant + bar": {
+   "google": 4.7,
+   "googleN": 1271,
+   "one": 24,
+   "wl": "Wild Blue Restaurant + Cocktail Bar",
+   "addr": "Across from the Aava Hotel, 4005 Whistler Way, Whistler, BC ",
+   "status": "open"
+  },
+  "red door bistro": {
+   "google": 4.7,
+   "googleN": 558,
+   "one": 9,
+   "wl": "Red Door Bistro",
+   "addr": "2129 Lake Placid Rd C, Whistler, BC V8E 0N4, Canada",
+   "status": "mixed"
+  },
+  "crepe montagne": {
+   "google": 4.3,
+   "googleN": 1709,
+   "one": 94,
+   "wl": "Crêpe Montagne",
+   "addr": "4368 Main St #116, Whistler, BC V8E 1B6, Canada",
+   "status": "mixed"
+  },
+  "mount currie coffee company": {
+   "google": 4.5,
+   "googleN": 541,
+   "one": 24,
+   "wl": "Mount Currie Coffee Company",
+   "addr": "4369 Main St #103, Whistler, BC V8E 1B7, Canada",
+   "status": "open"
+  },
+  "southside diner": {
+   "google": 4.4,
+   "googleN": 1380,
+   "one": 61,
+   "wl": "Southside Diner",
+   "addr": "2102 Lake Placid Rd, Whistler, BC V8E 0N6, Canada",
+   "status": "open"
+  },
+  "portobello": {
+   "google": 4.3,
+   "googleN": 1084,
+   "one": 64,
+   "wl": "Portobello",
+   "addr": "4599 Chateau Blvd, Whistler, BC V8E 0Z5, Canada",
+   "status": "open"
+  },
+  "moguls coffee house": {
+   "google": 4.3,
+   "googleN": 577,
+   "one": 32,
+   "wl": "Moguls Coffee House",
+   "addr": "4204 Village Square #202, Whistler, BC V8E 1H5, Canada",
+   "status": "open"
+  },
+  "splitz grill": {
+   "google": 4.5,
+   "googleN": 2175,
+   "one": 47,
+   "wl": "Splitz Grill",
+   "addr": "4369 Main St, Whistler, BC V8E 1B7, Canada",
+   "status": "open"
+  },
+  "creekbread": {
+   "google": 4.5,
+   "googleN": 1370,
+   "one": 74,
+   "wl": "Creekbread",
+   "addr": "2021 Karen Crescent, Whistler, BC V8E 0H1, Canada",
+   "status": "temp"
+  },
+  "hunter gather": {
+   "google": 4.4,
+   "googleN": 1776,
+   "one": 69,
+   "wl": "Hunter Gather",
+   "addr": "4368 Main St #101, Whistler, BC V8E 1B6, Canada",
+   "status": "open"
+  },
+  "pasta lupino": {
+   "google": 4.5,
+   "googleN": 1062,
+   "one": 54,
+   "wl": "Pasta Lupino",
+   "addr": "4368 Main St #121, Whistler, BC V8E 1B6, Canada",
+   "status": "open"
+  },
+  "ohyama ramen": {
+   "google": 4.1,
+   "googleN": 1211,
+   "one": 105,
+   "wl": "Ohyama Ramen",
+   "addr": "4000 Whistler Way #204, Whistler, BC V8E 1H8, Canada",
+   "status": "open"
+  },
+  "araxi restaurant & oyster bar": {
+   "google": 4.5,
+   "googleN": 2403,
+   "one": 113,
+   "wl": "Araxi Restaurant & Oyster Bar",
+   "addr": "4222 Village Square #110, Whistler, BC V8E 1H4, Canada",
+   "status": "open"
+  },
+  "bar oso": {
+   "google": 4.5,
+   "googleN": 1096,
+   "one": 48,
+   "wl": "Bar Oso",
+   "addr": "4222 Village Square #150, Whistler, BC V0N 1B4, Canada",
+   "status": "open"
+  },
+  "il caminetto": {
+   "google": 4.5,
+   "googleN": 1754,
+   "one": 77,
+   "wl": "Il Caminetto",
+   "addr": "4242 Village Stroll, Whistler, BC V0N 1B0, Canada",
+   "status": "open"
+  },
+  "alta bistro": {
+   "google": 4.6,
+   "googleN": 860,
+   "one": 25,
+   "wl": "Alta Bistro",
+   "addr": "4319 Main St #104, Whistler, BC V8E 1B1, Canada",
+   "status": "open"
+  },
+  "21 steps kitchen & bar": {
+   "google": 4.5,
+   "googleN": 1769,
+   "one": 46,
+   "wl": "21 Steps Kitchen + Bar",
+   "addr": "4433 Sundial Pl, Whistler, BC V8E 1G7, Canada",
+   "status": "open"
+  },
+  "cows whistler": {
+   "google": 4.4,
+   "googleN": 1979,
+   "one": 74,
+   "wl": "COWS Whistler",
+   "addr": "4314 Main St Unit 1, Whistler, BC V8E 0X6, Canada",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "BReD",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "",
+   "area": "Whistler",
+   "why": "BReD - Organic Sourdough is a vegan bakery and cafe located in Creekside, Whistler.",
+   "diet": "",
+   "kids": false,
+   "url": "https://edsbred.com/",
+   "google": 4.9,
+   "googleN": 756,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 756.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Black's Pub",
+   "cuisine": "Pub",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Whistler",
+   "why": "Black's Pub, formerly known as Black's Restaurant and Pub, is a lively establishment located at the base of the village Gondolas in Whistler.",
+   "diet": "",
+   "kids": false,
+   "url": "https://gibbonswhistler.com/venue/blacks-pub/menus/",
+   "google": 4.8,
+   "googleN": 9335,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 9335.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Squamish Lil'wat Cultural Centre",
+   "cuisine": "Cultural center",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Whistler",
+   "why": "Nestled in the heart of Whistler, the Squamish Lil'wat Cultural Centre is a modern yet rustic facility that serves as a vibrant hub for cultural exhibits celebrating the rich heritage of the Squamish and Lil'wat Nations.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 1603,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1603.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Functional Pie Pizzeria",
+   "cuisine": "Pizza Takeout",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Whistler",
+   "why": "Functional Pie Pizzeria, located in Function Junction, Whistler, has quickly become a local favorite since its opening in April 2020.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.functionalpie.ca/",
+   "google": 4.9,
+   "googleN": 561,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 561.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Barn Nork Aharn Thai",
+   "cuisine": "Thai",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Whistler",
+   "why": "Barn Nork Aharn Thai is a small, family-run Thai eatery located at the Riverside Campground.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 677,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 677.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Purebread Bakery + Coffee",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Whistler",
+   "why": "Purebread Bakery + Coffee is a popular bakery and cafe chain with locations in Whistler Village, Function Junction, and Gastown in Vancouver.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 2329,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 2329.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Bearfoot Bistro",
+   "cuisine": "Pacific Northwest restaurant (Canada)",
+   "meal": "treats",
+   "price": "$$$$",
+   "area": "Whistler",
+   "why": "Bearfoot Bistro is an upscale restaurant located in a hotel, known for its bubbly bar and impressive wine selection.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 1173,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1173.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Mekong",
+   "cuisine": "Thai",
+   "meal": "dinner",
+   "price": "",
+   "area": "Whistler",
+   "why": "Nestled in the charming town of Whistler, British Columbia, Mekong Fine Thai Cuisine offers a culinary journey through the vibrant flavors and culinary traditions of Southeast Asia.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 416,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 5% of 416.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

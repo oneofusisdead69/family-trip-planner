@@ -1,0 +1,224 @@
+{
+ "acts": [
+  {
+   "name": "Private captained boat charter on Lake Coeur d'Alene",
+   "category": "water",
+   "why": "Hire a captained boat for a sunset cruise, swimming coves and lake-house gawking at your own pace.",
+   "duration": "3 hours",
+   "cost": "$300-1,000+ per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Golf the floating green at The Coeur d'Alene Resort Golf Course",
+   "category": "sports",
+   "why": "Famous 14th hole on a movable island green, with forecaddies and a boat to the green; one of the best resort courses in the West.",
+   "duration": "4-5 hours",
+   "cost": "$250-400/person",
+   "kids": false,
+   "url": "https://www.cdaresort.com/",
+   "lux": true
+  },
+  {
+   "name": "The Spa at The Coeur d'Alene",
+   "category": "relax",
+   "why": "Full-service resort spa with lake-view pool and fitness floor; book a half-day package.",
+   "duration": "2-4 hours",
+   "cost": "$200-500/person",
+   "kids": false,
+   "url": "https://www.cdaresort.com/",
+   "lux": true
+  },
+  {
+   "name": "Brooks Seaplane scenic flight",
+   "category": "sights",
+   "why": "Classic floatplane flight from the City Dock over the lake and mountains.",
+   "duration": "20-30 min",
+   "cost": "$80-150/person; private flights more",
+   "kids": true,
+   "url": "https://www.brooksseaplane.com/",
+   "lux": true
+  },
+  {
+   "name": "Lake Coeur d'Alene Cruises - brunch or dinner cruise",
+   "category": "sights",
+   "why": "Double-decker lake cruise past the floating green; the Sunday brunch or sunset dinner cruise is the upscale version.",
+   "duration": "1.5-2.5 hours",
+   "cost": "$30-80/person",
+   "kids": true,
+   "url": "https://www.cdaresort.com/",
+   "lux": false
+  },
+  {
+   "name": "Private wakesurf or wakeboard lesson",
+   "category": "water",
+   "why": "Lessons behind a modern wake boat with a pro coach, half or full day.",
+   "duration": "2-4 hours",
+   "cost": "$300-800 per boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Jet ski rentals at Boardwalk Marina",
+   "category": "water",
+   "why": "Rent jet skis from the resort marina to explore the north end of the lake.",
+   "duration": "1-2 hours",
+   "cost": "$150-200/hour",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Coeur d'Alene Parasail",
+   "category": "adventure",
+   "why": "Tandem or triple parasail rides high above the lake.",
+   "duration": "1 hour",
+   "cost": "$80-120/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Floating Boardwalk",
+   "category": "sights",
+   "why": "World's longest floating boardwalk circling the resort marina; good for an evening stroll.",
+   "duration": "30-60 min",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Tubbs Hill",
+   "category": "outdoors",
+   "why": "Easy 2.2-mile loop on a forested peninsula next to downtown with lake views; the one easy nature walk.",
+   "duration": "1-1.5 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Route of the Hiawatha",
+   "category": "outdoors",
+   "why": "Downhill rail-trail bike ride through tunnels and over trestles; shuttle back uphill.",
+   "duration": "Half day",
+   "cost": "$50-70/person plus bike rental",
+   "kids": true,
+   "url": "https://ridethehiawatha.com/",
+   "lux": false
+  },
+  {
+   "name": "Silverwood Theme Park",
+   "category": "adventure",
+   "why": "Northwest's largest theme park with big coasters and the Boulder Beach water park.",
+   "duration": "Full day",
+   "cost": "$70-90/person; cabanas extra",
+   "kids": true,
+   "url": "https://www.silverwoodthemepark.com/",
+   "lux": false
+  },
+  {
+   "name": "Circling Raven Golf Club",
+   "category": "sports",
+   "why": "Highly rated course at the Coeur d'Alene Casino Resort in Worley.",
+   "duration": "4-5 hours",
+   "cost": "$100-200/person",
+   "kids": false,
+   "url": "https://www.cdacasino.com/",
+   "lux": true
+  },
+  {
+   "name": "Coeur d'Alene Cellars and downtown wine tasting",
+   "category": "food",
+   "why": "Tasting rooms around Sherman Avenue and nearby wineries pouring Idaho and Washington wines.",
+   "duration": "2 hours",
+   "cost": "$20-40/person",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Spokane Valley and Green Bluff wine and cider tour",
+   "category": "food",
+   "why": "Private driver to Arbor Crest and Green Bluff orchards and cideries.",
+   "duration": "4-5 hours",
+   "cost": "$150-300/person private",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Coeur d'Alene Summer Theatre",
+   "category": "shows",
+   "why": "Broadway musicals in summer at the Schuler Performing Arts Center.",
+   "duration": "2.5 hours",
+   "cost": "$40-80/person",
+   "kids": true,
+   "url": "https://www.cdasummertheatre.com/",
+   "lux": false
+  },
+  {
+   "name": "La Rive Spa at Northern Quest",
+   "category": "relax",
+   "why": "Upscale spa at the region's AAA Four Diamond resort, plus pool cabanas in summer.",
+   "duration": "3-4 hours",
+   "cost": "$200-400/person",
+   "kids": false,
+   "url": "https://www.northernquest.com/",
+   "lux": true
+  },
+  {
+   "name": "Old Mission State Park (Cataldo)",
+   "category": "museums",
+   "why": "Idaho's oldest building, an 1850s mission church with interpretive center.",
+   "duration": "1-1.5 hours",
+   "cost": "$5-10/vehicle",
+   "kids": true,
+   "url": "https://parksandrecreation.idaho.gov/",
+   "lux": false
+  },
+  {
+   "name": "Museum of North Idaho",
+   "category": "museums",
+   "why": "Small museum on the region's steamboat, logging and mining history.",
+   "duration": "1 hour",
+   "cost": "~$10/person",
+   "kids": true,
+   "url": "https://www.museumni.org/",
+   "lux": false
+  },
+  {
+   "name": "Sherman Avenue shopping",
+   "category": "shopping",
+   "why": "Downtown boutiques, galleries and wine bars a block from the lake.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "City Park and Beach",
+   "category": "parks",
+   "why": "Downtown beach and park at the lake's edge next to the resort.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Electric Adventures e-bike rental",
+   "category": "adventure",
+   "why": "E-bikes for the Centennial Trail along the lake and river.",
+   "duration": "2-4 hours",
+   "cost": "$50-100/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

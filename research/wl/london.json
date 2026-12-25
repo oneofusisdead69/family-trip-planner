@@ -1,0 +1,205 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "dishoom covent garden": {
+   "google": 4.7,
+   "googleN": 30182,
+   "one": 577,
+   "wl": "Dishoom Covent Garden",
+   "addr": "12 Upper St Martin's Ln, London, WC2H 9FB, United Kingdom",
+   "status": "open"
+  },
+  "regency café": {
+   "google": 4.7,
+   "googleN": 5214,
+   "one": 159,
+   "wl": "Regency Cafe",
+   "addr": "17-19 Regency St, London, SW1P 4BY, United Kingdom",
+   "status": "open"
+  },
+  "e pellicci": {
+   "google": 4.8,
+   "googleN": 3201,
+   "one": 0,
+   "wl": "E Pellicci",
+   "addr": "332 Bethnal Grn Rd, London, E2 0AG, United Kingdom",
+   "status": "open"
+  },
+  "where the pancakes are": {
+   "google": 4.5,
+   "googleN": 4713,
+   "one": 153,
+   "wl": "Where The Pancakes Are - Borough",
+   "addr": "Arch 35a, 85a Southwark Bridge Rd, London SE1 0NQ, United Ki",
+   "status": "open"
+  },
+  "granger & co. notting hill": {
+   "google": 4.4,
+   "googleN": 3643,
+   "one": 177,
+   "wl": "Granger and Co. Notting Hill",
+   "addr": "175 Westbourne Grove, London, W11 2SB, United Kingdom",
+   "status": "open"
+  },
+  "monmouth coffee": {
+   "google": 4.5,
+   "googleN": 3850,
+   "one": 153,
+   "wl": "Monmouth Coffee Company",
+   "addr": "27 Monmouth St, London, WC2H 9EU, United Kingdom",
+   "status": "open"
+  },
+  "borough market": {
+   "google": 4.6,
+   "googleN": 133632,
+   "one": 1178,
+   "wl": "Borough Market",
+   "addr": "London, SE1 9AH, United Kingdom",
+   "status": "open"
+  },
+  "the mayfair chippy": {
+   "google": 4.5,
+   "googleN": 6634,
+   "one": 287,
+   "wl": "The Mayfair Chippy",
+   "addr": "14 N Audley St, London, W1K 6WE, United Kingdom",
+   "status": "open"
+  },
+  "kappacasein": {
+   "google": 4.5,
+   "googleN": 649,
+   "one": 14,
+   "wl": "Kappacasein Dairy",
+   "addr": "1 Stoney St, London, SE1 9AA, United Kingdom",
+   "status": "open"
+  },
+  "flat iron covent garden": {
+   "google": 4.6,
+   "googleN": 11392,
+   "one": 240,
+   "wl": "Flat Iron Covent Garden",
+   "addr": "17-18 Henrietta St, London, WC2E 8QH, United Kingdom",
+   "status": "open"
+  },
+  "hawksmoor seven dials": {
+   "google": 4.6,
+   "googleN": 5845,
+   "one": 0,
+   "wl": "Hawksmoor Seven Dials",
+   "addr": "11 Langley St, London, WC2H 9JG, United Kingdom",
+   "status": "open"
+  },
+  "the barbary": {
+   "google": 4.7,
+   "googleN": 2421,
+   "one": 55,
+   "wl": "The Barbary",
+   "addr": "16 Neal's Yard, London, WC2H 9DP, United Kingdom",
+   "status": "open"
+  },
+  "rules": {
+   "google": 4.6,
+   "googleN": 3938,
+   "one": 143,
+   "wl": "Rules",
+   "addr": "35 Maiden Ln, London, WC2E 7LB, United Kingdom",
+   "status": "open"
+  },
+  "clos maggiore": {
+   "google": 4.5,
+   "googleN": 3097,
+   "one": 0,
+   "wl": "Clos Maggiore",
+   "addr": "33 King St, London, WC2E 8JD, United Kingdom",
+   "status": "open"
+  },
+  "dinner by heston blumenthal": {
+   "google": 4.6,
+   "googleN": 2596,
+   "one": 64,
+   "wl": "Dinner by Heston Blumenthal",
+   "addr": "66 Knightsbridge, London, SW1X 7LA, United Kingdom",
+   "status": "open"
+  },
+  "duck & waffle": {
+   "google": 4.4,
+   "googleN": 17760,
+   "one": 865,
+   "wl": "Duck & Waffle",
+   "addr": "110 Bishopsgate, London, EC2N 4AY, United Kingdom",
+   "status": "open"
+  },
+  "the ledbury": {
+   "google": 4.7,
+   "googleN": 1711,
+   "one": 30,
+   "wl": "The Ledbury",
+   "addr": "127 Ledbury Rd, London, W11 2AQ, United Kingdom",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Circolo Popolare",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "London",
+   "why": "Circolo Popolare is a lavish and trendy restaurant adorned with 20,000 bottles, offering classic Italian dishes and beverages.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.circolopopolare.com/restaurants/circolopopolare-london",
+   "google": 4.8,
+   "googleN": 43617,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 43617.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Ritz Restaurant",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "London",
+   "why": "The Ritz Restaurant, located within the iconic London hotel, offers a high-end British-French dining experience in an opulent setting.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.theritzlondon.com/dine-with-us/the-ritz-restaurant/",
+   "google": 4.7,
+   "googleN": 1463,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1463.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Core by Clare Smyth",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "London",
+   "why": "Core by Clare Smyth is a laid-back yet sophisticated restaurant located at the peak of Portobello Market.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.corebyclaresmyth.com/",
+   "google": 4.7,
+   "googleN": 1675,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "watch",
+   "rvw": "1-star Google reviews: 4% of 1675.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 8,
+  "dinner": 9,
+  "treats": 3
+ }
+}

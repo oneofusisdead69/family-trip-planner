@@ -1,0 +1,97 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "pastelería mallorca": {
+   "google": 4.6,
+   "googleN": 14652,
+   "one": 576,
+   "wl": "Pastelería Mallorca | Serrano",
+   "addr": "C. de Serrano, 6, Salamanca, 28001 Madrid, Spain",
+   "status": "open"
+  },
+  "casa dani": {
+   "google": 4.5,
+   "googleN": 12573,
+   "one": 0,
+   "wl": "Casa Dani",
+   "addr": "Cl. de Ayala, 28, Salamanca, 28001 Madrid, Spain",
+   "status": "open"
+  },
+  "taberna la concha": {
+   "google": 4.5,
+   "googleN": 4273,
+   "one": 158,
+   "wl": "Taberna LA CONCHA",
+   "addr": "C. de la Cava Baja, 7, Centro, 28005 Madrid, Spain",
+   "status": "open"
+  },
+  "casa lucas": {
+   "google": 4.6,
+   "googleN": 2044,
+   "one": 37,
+   "wl": "Casa Lucas",
+   "addr": "C. de la Cava Baja, 30, Centro, 28005 Madrid, Spain",
+   "status": "open"
+  },
+  "coque": {
+   "google": 4.7,
+   "googleN": 1708,
+   "one": 46,
+   "wl": "Coque",
+   "addr": "C. del Marqués del Riscal, 11, Chamberí, 28010 Madrid, Spain",
+   "status": "open"
+  },
+  "la tasquería": {
+   "google": 4.6,
+   "googleN": 2974,
+   "one": 81,
+   "wl": "La Tasquería",
+   "addr": "Calle de Modesto Lafuente, 82, Chamberí, 28003 Madrid, Spain",
+   "status": "open"
+  },
+  "motteau pastelería": {
+   "google": 4.8,
+   "googleN": 1524,
+   "one": 28,
+   "wl": "Motteau Pasteleria",
+   "addr": "C. de San Pedro, 9, Centro, 28014 Madrid, Spain",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Ramón Freixa Madrid"
+ ],
+ "dropinfo": [
+  [
+   "Ramón Freixa Madrid",
+   "Ramón Freixa Madrid",
+   "C. de Claudio Coello, 67, Salamanca, 28001 Madrid, Spain"
+  ]
+ ],
+ "add": [
+  {
+   "name": "Villa Capri",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Madrid",
+   "why": "Villa Capri is a vibrant Italian restaurant that captures the essence of Italy without the need for travel.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.bigmammagroup.com/es/restaurantes-italianos/villa-capri",
+   "google": 4.7,
+   "googleN": 29515,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 29515.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

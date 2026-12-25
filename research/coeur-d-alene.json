@@ -1,0 +1,679 @@
+{
+ "name": "Coeur d'Alene",
+ "region": "Idaho",
+ "theme": "lake",
+ "asof": "2026-12-24",
+ "why": "A walkable lake town with free beaches, easy boat rentals, a lakeside bike trail, and Silverwood Theme Park 25 minutes north. Best late June through August, when the lake is warm and Silverwood's water park is open daily.",
+ "bestFor": "Classic summer lake week with a theme park",
+ "travel": "Seattle household: drive I-90 ~5h, or fly SEA-GEG ~1h then 35-min drive (~3.5h door to door). LA household: nonstop LAX-GEG (Spokane) ~2h30 then 35-min drive (~5h door to door).",
+ "stays": [
+  {
+   "name": "The Coeur d'Alene Resort",
+   "kind": "hotel",
+   "area": "Downtown lakefront",
+   "price": "$300-700/night",
+   "why": "Lakefront flagship with indoor pool, marina, boat rentals, and lake cruises at the door.",
+   "goodFor": "Splurge on the lake",
+   "url": "https://www.cdaresort.com/"
+  },
+  {
+   "name": "Best Western Plus Coeur d'Alene Inn",
+   "kind": "hotel",
+   "area": "Appleway / I-90",
+   "price": "$100-200/night",
+   "why": "Value hotel with indoor pool and free parking, a short drive to the lake.",
+   "goodFor": "Budget with pool",
+   "url": "https://www.bestwestern.com/"
+  },
+  {
+   "name": "SpringHill Suites Coeur d'Alene",
+   "kind": "hotel",
+   "area": "Riverstone / Seltice Way",
+   "price": "$150-280/night",
+   "why": "All-suite rooms with sofa beds and a top-rated pool and hot tub.",
+   "goodFor": "Suites + pool",
+   "url": "https://www.marriott.com/"
+  },
+  {
+   "name": "Hampton Inn & Suites Coeur d'Alene",
+   "kind": "hotel",
+   "area": "Riverstone",
+   "price": "$150-280/night",
+   "why": "Indoor pool and free breakfast near Riverstone shops and the Centennial Trail.",
+   "goodFor": "Easy family base",
+   "url": "https://www.hilton.com/"
+  },
+  {
+   "name": "Holiday Inn Express & Suites Coeur d'Alene I-90",
+   "kind": "hotel",
+   "area": "I-90 Exit 11",
+   "price": "$120-230/night",
+   "why": "Free breakfast and indoor pool, convenient for Silverwood runs up Highway 95.",
+   "goodFor": "Silverwood access",
+   "url": "https://www.ihg.com/"
+  },
+  {
+   "name": "La Quinta Inn & Suites Coeur d'Alene",
+   "kind": "hotel",
+   "area": "Appleway",
+   "price": "$100-190/night",
+   "why": "Budget-friendly with pool and breakfast on family-friendly lists.",
+   "goodFor": "Budget",
+   "url": "https://www.wyndhamhotels.com/"
+  },
+  {
+   "name": "MainStay Suites Coeur d'Alene",
+   "kind": "hotel",
+   "area": "Riverstone area",
+   "price": "$110-200/night",
+   "why": "Extended-stay suites with kitchens for cooking simple family meals.",
+   "goodFor": "Kitchen suites",
+   "url": "https://www.choicehotels.com/"
+  },
+  {
+   "name": "Quality Inn & Suites Coeur d'Alene",
+   "kind": "hotel",
+   "area": "I-90",
+   "price": "$90-170/night",
+   "why": "Simple, low-cost suites option on family-friendly lists.",
+   "goodFor": "Lowest cost",
+   "url": "https://www.choicehotels.com/"
+  },
+  {
+   "name": "Flamingo Motel",
+   "kind": "hotel",
+   "area": "East Sherman Ave",
+   "price": "$120-220/night",
+   "why": "Quirky retro motel with 13 themed rooms, walkable to downtown and beach.",
+   "goodFor": "Fun retro stay",
+   "url": ""
+  },
+  {
+   "name": "Blackwell Hotel",
+   "kind": "hotel",
+   "area": "Near downtown",
+   "price": "$150-280/night",
+   "why": "Historic B&B with 10 rooms and free breakfast near the lake; best with older kids.",
+   "goodFor": "Historic charm",
+   "url": "https://www.blackwellhotel.com/"
+  },
+  {
+   "name": "Greenbriar Inn",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$150-250/night",
+   "why": "Historic inn four blocks from the lake and downtown.",
+   "goodFor": "Walk to the beach",
+   "url": ""
+  },
+  {
+   "name": "Lake Coeur d'Alene waterfront cabins",
+   "kind": "rental",
+   "area": "Around the lake",
+   "price": "$350-900/night",
+   "why": "Cabins with private dock and beach; some sleep 6, A-frames with hot tubs sleep up to 16.",
+   "goodFor": "Two families on the water",
+   "url": "https://www.vrbo.com/vacation-rentals/cabins/usa/idaho/coeur-d-alene"
+  },
+  {
+   "name": "Riverstone condos and townhomes",
+   "kind": "rental",
+   "area": "Riverstone",
+   "price": "$200-400/night",
+   "why": "2-bedroom, 2.5-bath condos by Riverstone's pond, shops, and Centennial Trail.",
+   "goodFor": "Walkable condo",
+   "url": ""
+  },
+  {
+   "name": "Hayden Lake houses",
+   "kind": "rental",
+   "area": "Hayden",
+   "price": "$450-800/night",
+   "why": "Large lake houses (e.g., 4BR sleeping 9) closer to Silverwood.",
+   "goodFor": "Big group home",
+   "url": ""
+  },
+  {
+   "name": "Harrison lake cabins",
+   "kind": "rental",
+   "area": "Harrison (south lake)",
+   "price": "$200-450/night",
+   "why": "Quiet cabins at the south end near the Trail of the Coeur d'Alenes.",
+   "goodFor": "Quiet lake cabin",
+   "url": ""
+  },
+  {
+   "name": "Downtown Coeur d'Alene condos",
+   "kind": "rental",
+   "area": "Downtown",
+   "price": "$250-500/night",
+   "why": "Condos walkable to City Beach, McEuen Park, and Sherman Ave dining.",
+   "goodFor": "Walk-everywhere condo",
+   "url": "https://www.airbnb.com/coeur-dalene-id/stays/lake-access"
+  }
+ ],
+ "acts": [
+  {
+   "name": "Lake Coeur d'Alene Cruises",
+   "category": "sights",
+   "why": "90-minute narrated lake cruises from the Resort, multiple times a day.",
+   "duration": "1.5 hours",
+   "cost": "~$31/adult, ~$22/child",
+   "kids": true,
+   "url": "https://www.cdaresort.com/"
+  },
+  {
+   "name": "Resort Boat Rentals",
+   "category": "water",
+   "why": "Pontoon, sport boat, and paddleboard rentals at the Resort; rent a tube to tow.",
+   "duration": "half day",
+   "cost": "~$150-250/hour pontoon",
+   "kids": true,
+   "url": "https://www.cdaresort.com/"
+  },
+  {
+   "name": "The Buoy CDA Boat Rentals",
+   "category": "water",
+   "why": "Local boat rental option on the city's family activity list.",
+   "duration": "half day",
+   "cost": "~$120-250/hour",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jet ski rentals at Boardwalk Marina",
+   "category": "water",
+   "why": "Rent personal watercraft from the Resort's marina for older kids and parents.",
+   "duration": "2 hours",
+   "cost": "~$120-160/hour",
+   "kids": false,
+   "url": "https://www.cdaresort.com/"
+  },
+  {
+   "name": "Paddleboard and kayak rental",
+   "category": "water",
+   "why": "Calm morning paddles along the downtown shoreline.",
+   "duration": "2 hours",
+   "cost": "~$25-40/hour",
+   "kids": true,
+   "url": "https://www.cdaresort.com/"
+  },
+  {
+   "name": "Floating Boardwalk",
+   "category": "sights",
+   "why": "Walk the long floating boardwalk around the Resort marina; free.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "City Park and Beach",
+   "category": "parks",
+   "why": "Free sandy beach, swim area, and big playground downtown.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.cdaid.org/"
+  },
+  {
+   "name": "McEuen Park",
+   "category": "parks",
+   "why": "Downtown park with splash pad, playgrounds, and courts by Tubbs Hill.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.cdaid.org/"
+  },
+  {
+   "name": "Tubbs Hill",
+   "category": "outdoors",
+   "why": "2.4-mile loop on a forested peninsula with lake cliffs and swimming coves.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "North Idaho Centennial Trail",
+   "category": "outdoors",
+   "why": "23-mile paved path along the lakefront and river; perfect for family bike rides.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nictfoundation.org/"
+  },
+  {
+   "name": "Electric Adventures e-bike rental",
+   "category": "adventure",
+   "why": "Rent e-bikes to cruise the Centennial Trail and downtown.",
+   "duration": "2 hours",
+   "cost": "~$30-50/hour",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Silverwood Theme Park",
+   "category": "adventure",
+   "why": "Northwest's biggest theme park with coasters and kid rides; 2-3 day tickets best value.",
+   "duration": "full day",
+   "cost": "~$75/adult, ~$50/child (ages 3-7)",
+   "kids": true,
+   "url": "https://www.silverwoodthemepark.com/"
+  },
+  {
+   "name": "Boulder Beach Water Park",
+   "category": "water",
+   "why": "Wave pool, slides, and lazy river included with Silverwood admission; summer.",
+   "duration": "half day",
+   "cost": "Included with Silverwood",
+   "kids": true,
+   "url": "https://www.silverwoodthemepark.com/"
+  },
+  {
+   "name": "Wild Waters",
+   "category": "water",
+   "why": "In-town water park with slides on Government Way; summer only.",
+   "duration": "half day",
+   "cost": "~$30/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Triple Play",
+   "category": "sports",
+   "why": "Go-karts, mini golf, laser tag, and indoor water park in Hayden; good rainy-day pick.",
+   "duration": "half day",
+   "cost": "Pay per activity, ~$10-40",
+   "kids": true,
+   "url": "https://www.3play.com/"
+  },
+  {
+   "name": "Route of the Hiawatha",
+   "category": "outdoors",
+   "why": "15 mostly downhill bike miles through 10 tunnels and 7 trestles; summer, shuttle back.",
+   "duration": "full day",
+   "cost": "~$20-30/adult trail pass, bikes extra",
+   "kids": true,
+   "url": "https://ridethehiawatha.com/"
+  },
+  {
+   "name": "Trail of the Coeur d'Alenes",
+   "category": "outdoors",
+   "why": "Paved rail-trail with flat lake and marsh stretches near Harrison.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Farragut State Park",
+   "category": "parks",
+   "why": "Big state park on Lake Pend Oreille with Beaver Bay swim beach and hikes.",
+   "duration": "half day",
+   "cost": "~$7/vehicle",
+   "kids": true,
+   "url": "https://parksandrecreation.idaho.gov/"
+  },
+  {
+   "name": "Tree to Tree Adventure Park",
+   "category": "adventure",
+   "why": "Aerial ropes and zipline course inside Farragut State Park; kid courses too.",
+   "duration": "half day",
+   "cost": "~$40-60/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kroc Center",
+   "category": "water",
+   "why": "Indoor Cove Pool and game room; great for a cool or rainy day.",
+   "duration": "half day",
+   "cost": "~$12/adult, $8/child day pass",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Coeur d'Alene Parasail",
+   "category": "adventure",
+   "why": "10-minute tandem flights high above the lake; single or double.",
+   "duration": "1 hour",
+   "cost": "~$90-120/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Brooks Seaplane scenic flight",
+   "category": "sights",
+   "why": "20-minute floatplane flight over Lake Coeur d'Alene from the city dock.",
+   "duration": "1 hour",
+   "cost": "~$90/adult, ~$50/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Mission State Park (Cataldo)",
+   "category": "museums",
+   "why": "Idaho's oldest building, an 1850s mission, 30 minutes east on I-90.",
+   "duration": "2 hours",
+   "cost": "~$5/vehicle",
+   "kids": true,
+   "url": "https://parksandrecreation.idaho.gov/"
+  },
+  {
+   "name": "Museum of North Idaho",
+   "category": "museums",
+   "why": "Small history museum on logging, steamboats, and the lake's past.",
+   "duration": "1 hour",
+   "cost": "~$5/adult, kids small fee",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sherman Avenue shopping",
+   "category": "shopping",
+   "why": "Downtown main street of toy, candy, and gift shops by the lake.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Spa at The Coeur d'Alene",
+   "category": "relax",
+   "why": "Lakeview spa for a parents' afternoon off.",
+   "duration": "half day",
+   "cost": "~$150+ per treatment",
+   "kids": false,
+   "url": "https://www.cdaresort.com/"
+  }
+ ],
+ "eats": [
+  {
+   "name": "The Garnet Cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Midtown",
+   "why": "Acclaimed breakfast spot since 2010 with patio and seasonal menu.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ten/6",
+   "cuisine": "Brunch",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Downtown",
+   "why": "Whimsical brunch known for beignets; top-rated.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Le Peep",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Riverstone",
+   "why": "Reliable pancakes and skillets for a crowd.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Breakfast Nook",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Coeur d'Alene",
+   "why": "Cheap, friendly breakfasts with big portions.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Coral Cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "East Sherman Ave",
+   "why": "New in 2026; breakfast and lunch near the east end of downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hudson's Hamburgers",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Sherman Ave",
+   "why": "Burger counter since 1907 with hot mustard; cash only, no fries, check hours.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Roger's Ice Cream & Burgers",
+   "cuisine": "Burgers and ice cream",
+   "meal": "lunch",
+   "price": "$",
+   "area": "East Sherman Ave",
+   "why": "Old-time burger stand with loads of ice cream choices.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paul Bunyan Restaurant",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Rathdrum",
+   "why": "Old-school walk-up with burgers, dogs, and thick malts.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cafe Carambola",
+   "cuisine": "Caribbean",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Hubbard Ave",
+   "why": "Highly rated small cafe for bowls and sandwiches.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Crafted Tap House + Kitchen",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Sherman Ave",
+   "why": "All-day American classics downtown, open 8:30am-8:30pm.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pizza Factory",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Coeur d'Alene",
+   "why": "Straightforward family pizza with salad bar and big booths.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Dockside Restaurant",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Coeur d'Alene Resort",
+   "why": "Lakefront dining that works with kids; split the giant Gooey Sundae.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cdaresort.com/"
+  },
+  {
+   "name": "Beverly's",
+   "cuisine": "Northwest fine dining",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Coeur d'Alene Resort",
+   "why": "Fine dining with lake views and a big wine list; parents' night out.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.cdaresort.com/"
+  },
+  {
+   "name": "The Cedars Floating Restaurant",
+   "cuisine": "Steak and seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Lake / Spokane River mouth",
+   "why": "Dinner on a floating restaurant; reservations recommended.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Anthony's",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Riverstone",
+   "why": "Waterfront seafood on Riverstone Pond.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.anthonys.com/"
+  },
+  {
+   "name": "Bardenay Restaurant & Distillery",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Riverstone",
+   "why": "Distillery restaurant with a broad menu and kids' options.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.bardenay.com/"
+  },
+  {
+   "name": "Moon Time",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Sherman Ave",
+   "why": "Neighborhood pub with burgers and comfort food; families welcome.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fire Artisan Pizza",
+   "cuisine": "Wood-fired pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Sherman Ave",
+   "why": "Casual wood-fired pizza downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tomato Street",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Coeur d'Alene",
+   "why": "Loud, fun Italian spot kids enjoy.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Seasons of Coeur d'Alene",
+   "cuisine": "American grill",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Lakeside Ave, downtown",
+   "why": "Downtown grill known for smoked prime rib and steaks.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tito's Italian Grill",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Sherman Ave",
+   "why": "Heart-of-downtown Italian; try the lasagna.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Syringa Japanese Cafe",
+   "cuisine": "Japanese / sushi",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Midtown",
+   "why": "Sushi and Japanese dishes a short drive from downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sweet Peaks Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown (4th St)",
+   "why": "Handmade ice cream steps from Sherman Ave.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Shenanigans Sweets & Treats",
+   "cuisine": "Candy",
+   "meal": "treats",
+   "price": "$",
+   "area": "Sherman Ave",
+   "why": "Candy and ice cream shop downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Panhandle Cone & Coffee",
+   "cuisine": "Ice cream and coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Midtown",
+   "why": "Local ice cream and coffee on 4th Street.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Vault Coffee",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Coeur d'Alene",
+   "why": "Local coffee stop for parents.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

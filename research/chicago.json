@@ -1,0 +1,688 @@
+{
+ "name": "Chicago",
+ "region": "Illinois",
+ "theme": "city",
+ "asof": "2026-12-24",
+ "why": "Beaches, a free zoo, world-class museums and boat tours all sit along a walkable lakefront. Best June to early September, when the beaches, Navy Pier fireworks and river cruises are all running.",
+ "bestFor": "Summer lakefront and museums",
+ "travel": "Both households fly into O'Hare (ORD) or Midway (MDW). Nonstop ~4h from LAX, ~4h from SEA; the CTA Blue Line or a ~45-min taxi gets you downtown.",
+ "stays": [
+  {
+   "name": "Embassy Suites Chicago Downtown Magnificent Mile",
+   "kind": "hotel",
+   "area": "Streeterville / Mag Mile",
+   "price": "$220-380/night",
+   "why": "Two-room suites with doors, free hot breakfast and evening snacks.",
+   "goodFor": "Best suite value",
+   "url": ""
+  },
+  {
+   "name": "Embassy Suites Chicago Downtown River North",
+   "kind": "hotel",
+   "area": "River North",
+   "price": "$200-350/night",
+   "why": "Two-room family suites with free breakfast, walkable to the river.",
+   "goodFor": "Two-room suites",
+   "url": ""
+  },
+  {
+   "name": "Residence Inn Chicago Downtown/River North",
+   "kind": "hotel",
+   "area": "River North",
+   "price": "$200-350/night",
+   "why": "Suites with kitchens in a walkable spot; families report walking everywhere.",
+   "goodFor": "Kitchen suites",
+   "url": ""
+  },
+  {
+   "name": "Homewood Suites by Hilton Chicago Downtown",
+   "kind": "hotel",
+   "area": "River North",
+   "price": "$180-320/night",
+   "why": "Separate bedrooms and kitchenettes make group travel easier.",
+   "goodFor": "Budget suites",
+   "url": ""
+  },
+  {
+   "name": "Swissôtel Chicago",
+   "kind": "hotel",
+   "area": "Lakeshore East",
+   "price": "$200-400/night",
+   "why": "Offers Kids' Suites and is walkable to Navy Pier and Maggie Daley Park.",
+   "goodFor": "Kids' suites",
+   "url": ""
+  },
+  {
+   "name": "Sable at Navy Pier",
+   "kind": "hotel",
+   "area": "Navy Pier",
+   "price": "$250-450/night",
+   "why": "Stay right on the pier for the wheel, Children's Museum and fireworks.",
+   "goodFor": "Navy Pier access",
+   "url": ""
+  },
+  {
+   "name": "Hilton Chicago/Magnificent Mile Suites",
+   "kind": "hotel",
+   "area": "Streeterville",
+   "price": "$200-350/night",
+   "why": "All-suite hotel near Michigan Avenue with highly rated family rooms.",
+   "goodFor": "All-suite stay",
+   "url": ""
+  },
+  {
+   "name": "Loews Chicago Hotel",
+   "kind": "hotel",
+   "area": "Streeterville",
+   "price": "$250-450/night",
+   "why": "Kids stay free, with pool toys, cribs and baby bath kits; long indoor pool.",
+   "goodFor": "Pool and kid perks",
+   "url": ""
+  },
+  {
+   "name": "Hotel Lincoln",
+   "kind": "hotel",
+   "area": "Lincoln Park",
+   "price": "$180-320/night",
+   "why": "Right across from the free Lincoln Park Zoo and near North Avenue Beach.",
+   "goodFor": "Zoo and beach",
+   "url": ""
+  },
+  {
+   "name": "Hyatt Regency Chicago",
+   "kind": "hotel",
+   "area": "Riverfront / Loop",
+   "price": "$200-380/night",
+   "why": "Huge, well-rated riverfront hotel steps from Millennium Park.",
+   "goodFor": "Central base",
+   "url": ""
+  },
+  {
+   "name": "Four Seasons Hotel Chicago",
+   "kind": "hotel",
+   "area": "Gold Coast",
+   "price": "$700+/night",
+   "why": "Long a benchmark family luxury hotel, with indoor pool and kids' amenities.",
+   "goodFor": "Luxury",
+   "url": ""
+  },
+  {
+   "name": "The Peninsula Chicago",
+   "kind": "hotel",
+   "area": "Magnificent Mile",
+   "price": "$700+/night",
+   "why": "Upscale splurge with a skyline-view pool and family touches.",
+   "goodFor": "Luxury pool",
+   "url": ""
+  },
+  {
+   "name": "The Neighborhood Hotel Lincoln Park",
+   "kind": "rental",
+   "area": "Lincoln Park",
+   "price": "$300-500/night",
+   "why": "Two-bedroom apartment suites sleeping six, walkable to the lake; check parking.",
+   "goodFor": "Two-bedroom suites",
+   "url": ""
+  },
+  {
+   "name": "Lincoln Park & Old Town homes (Airbnb/Vrbo)",
+   "kind": "rental",
+   "area": "Lincoln Park / Old Town",
+   "price": "$350-700/night",
+   "why": "Multi-bedroom condos and rowhomes near the zoo and beach; Old Town 4BR homes appear often.",
+   "goodFor": "Two-family homes",
+   "url": ""
+  },
+  {
+   "name": "Wicker Park & Bucktown licensed flats",
+   "kind": "rental",
+   "area": "Wicker Park / Bucktown",
+   "price": "$250-500/night",
+   "why": "Walkable two-bedroom flats near the 606 Trail and Blue Line; look for a city rental license.",
+   "goodFor": "Neighborhood feel",
+   "url": ""
+  },
+  {
+   "name": "Fulton Market two-bedroom suites (Marriott Homes & Villas)",
+   "kind": "rental",
+   "area": "West Loop / Fulton Market",
+   "price": "$350-600/night",
+   "why": "Professionally managed two-bedroom suites with kitchens near West Loop restaurants.",
+   "goodFor": "Managed apartment",
+   "url": ""
+  },
+  {
+   "name": "River North luxury two-bedroom suites (Marriott Homes & Villas)",
+   "kind": "rental",
+   "area": "River North",
+   "price": "$400-700/night",
+   "why": "1,025-1,175 sq ft two-bedroom suites with full kitchens, popular with families.",
+   "goodFor": "Big apartment",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Navy Pier & Centennial Wheel",
+   "category": "sights",
+   "why": "Rides, lake views and the big wheel; summer is peak.",
+   "duration": "half day",
+   "cost": "Free entry; wheel ~$20/person",
+   "kids": true,
+   "url": "https://navypier.org"
+  },
+  {
+   "name": "Navy Pier summer fireworks",
+   "category": "shows",
+   "why": "Free lakefront fireworks Wednesday and Saturday nights in summer.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://navypier.org"
+  },
+  {
+   "name": "Chicago Children's Museum",
+   "category": "museums",
+   "why": "Hands-on museum at Navy Pier for younger kids.",
+   "duration": "half day",
+   "cost": "~$20/person, under 1 free",
+   "kids": true,
+   "url": "https://www.chicagochildrensmuseum.org"
+  },
+  {
+   "name": "Shedd Aquarium",
+   "category": "animals",
+   "why": "Belugas, sharks and a dolphin show on the Museum Campus.",
+   "duration": "half day",
+   "cost": "~$40-50/adult, ~$30-40/child",
+   "kids": true,
+   "url": "https://www.sheddaquarium.org"
+  },
+  {
+   "name": "Field Museum",
+   "category": "museums",
+   "why": "SUE the T. rex and Maximo the titanosaur on the Museum Campus.",
+   "duration": "half day",
+   "cost": "~$30-40/adult, ~$25-30/child",
+   "kids": true,
+   "url": "https://www.fieldmuseum.org"
+  },
+  {
+   "name": "Adler Planetarium",
+   "category": "museums",
+   "why": "Sky shows and a lakefront skyline view at the tip of the Museum Campus.",
+   "duration": "2-3 hours",
+   "cost": "~$19-35/adult, ~$8-24/child",
+   "kids": true,
+   "url": "https://www.adlerplanetarium.org"
+  },
+  {
+   "name": "Museum of Science and Industry",
+   "category": "museums",
+   "why": "U-505 submarine, coal mine and huge hands-on exhibits in Hyde Park.",
+   "duration": "full day",
+   "cost": "~$30/adult, ~$20/child",
+   "kids": true,
+   "url": "https://www.msichicago.org"
+  },
+  {
+   "name": "Art Institute of Chicago",
+   "category": "museums",
+   "why": "Famous paintings plus the Thorne Miniature Rooms kids love.",
+   "duration": "2-3 hours",
+   "cost": "~$32/adult, under 14 free",
+   "kids": false,
+   "url": "https://www.artic.edu"
+  },
+  {
+   "name": "Chicago Architecture Center River Cruise",
+   "category": "water",
+   "why": "90-minute narrated cruise on the First Lady; the top Chicago tour. Runs spring-fall.",
+   "duration": "2 hours",
+   "cost": "~$55-60/adult, under 3 free",
+   "kids": true,
+   "url": "https://www.architecture.org/rivercruise"
+  },
+  {
+   "name": "Seadog speedboat tour",
+   "category": "water",
+   "why": "75-minute thrill ride on the lake and river from Navy Pier; summer.",
+   "duration": "1.5 hours",
+   "cost": "~$40-50/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chicago Electric Boat Company",
+   "category": "water",
+   "why": "Captain your own electric boat on the river; avoids tour crowds.",
+   "duration": "2 hours",
+   "cost": "~$150+/boat per hour",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chicago Water Taxi",
+   "category": "water",
+   "why": "Cheap river ride; one way to reach the Museum Campus.",
+   "duration": "1 hour",
+   "cost": "~$6-10/ride",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lincoln Park Zoo",
+   "category": "animals",
+   "why": "Free zoo since 1868 with a Farm-in-the-Zoo petting area and skyline views.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.lpzoo.org"
+  },
+  {
+   "name": "Millennium Park, Cloud Gate & Crown Fountain",
+   "category": "parks",
+   "why": "Photo at 'The Bean' and splash in the Crown Fountain in summer.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html"
+  },
+  {
+   "name": "Maggie Daley Park",
+   "category": "parks",
+   "why": "Giant wooden play garden, climbing wall and winter skating ribbon.",
+   "duration": "2-3 hours",
+   "cost": "Free (climbing/skating extra)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "North Avenue Beach",
+   "category": "water",
+   "why": "Main city beach with kayak, paddleboard and jet ski rentals in summer.",
+   "duration": "half day",
+   "cost": "Free; rentals extra",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ohio Street Beach",
+   "category": "water",
+   "why": "Calm, protected inlet near Navy Pier, good for toddlers and new swimmers.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lakefront Trail bike ride",
+   "category": "outdoors",
+   "why": "18-mile lakeside trail linking beaches, parks and the museums.",
+   "duration": "2-3 hours",
+   "cost": "~$20-40 bike rental",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chicago Riverwalk",
+   "category": "outdoors",
+   "why": "Walk the river past bridges and boats, with food stops.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wrigley Field tour",
+   "category": "sports",
+   "why": "75-90 minute tour with field access on non-game days; under 2 free.",
+   "duration": "2 hours",
+   "cost": "~$30-40/person",
+   "kids": true,
+   "url": "https://www.mlb.com/cubs"
+  },
+  {
+   "name": "Cubs game at Wrigley Field",
+   "category": "sports",
+   "why": "Classic summer ballgame in a 1914 ballpark.",
+   "duration": "half day",
+   "cost": "~$30-150/seat",
+   "kids": true,
+   "url": "https://www.mlb.com/cubs"
+  },
+  {
+   "name": "Skydeck Chicago (The Ledge)",
+   "category": "sights",
+   "why": "Glass boxes 103 floors up in Willis Tower; included in CityPASS.",
+   "duration": "1-2 hours",
+   "cost": "~$35-40/adult",
+   "kids": true,
+   "url": "https://theskydeck.com"
+  },
+  {
+   "name": "360 Chicago",
+   "category": "sights",
+   "why": "94th-floor view from the Hancock building with the tilting TILT ride.",
+   "duration": "1 hour",
+   "cost": "~$30-40/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Peggy Notebaert Nature Museum",
+   "category": "museums",
+   "why": "Butterfly haven and nature exhibits in Lincoln Park.",
+   "duration": "2 hours",
+   "cost": "~$20/adult, ~$15/child",
+   "kids": true,
+   "url": "https://naturemuseum.org"
+  },
+  {
+   "name": "Movies in the Park",
+   "category": "shows",
+   "why": "Free outdoor family films in city parks through mid-September.",
+   "duration": "evening",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.chicagoparkdistrict.com"
+  },
+  {
+   "name": "Chicago Air and Water Show",
+   "category": "shows",
+   "why": "Free August air show over North Avenue Beach.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Lou Mitchell's",
+   "cuisine": "American diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "West Loop",
+   "why": "Breakfast since 1923; free donut holes and value.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.loumitchells.com"
+  },
+  {
+   "name": "Wildberry Pancakes & Cafe",
+   "cuisine": "Pancakes",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Loop (130 E Randolph)",
+   "why": "Top-rated pancake spot next to Millennium Park.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.wildberrycafe.com"
+  },
+  {
+   "name": "Yolk",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "South Loop (Michigan Ave)",
+   "why": "Big breakfast menu a walk from the Museum Campus.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.eatyolk.com"
+  },
+  {
+   "name": "Ann Sather",
+   "cuisine": "Swedish-American",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Lakeview",
+   "why": "Famous for gooey cinnamon rolls.",
+   "diet": "",
+   "kids": true,
+   "url": "https://annsather.com"
+  },
+  {
+   "name": "Tre Kronor",
+   "cuisine": "Scandinavian",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "North Park",
+   "why": "Cozy Nordic breakfast spot since 1992.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Portillo's",
+   "cuisine": "Hot dogs & beef",
+   "meal": "lunch",
+   "price": "$",
+   "area": "River North",
+   "why": "Chicago dogs, beef and chocolate cake; quick and kid-proof.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.portillos.com"
+  },
+  {
+   "name": "Al's #1 Italian Beef",
+   "cuisine": "Italian beef",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Little Italy (Taylor St)",
+   "why": "Family-run since 1938; the classic Chicago beef sandwich.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.alsbeef.com"
+  },
+  {
+   "name": "Mr. Beef",
+   "cuisine": "Italian beef",
+   "meal": "lunch",
+   "price": "$",
+   "area": "River North (Orleans St)",
+   "why": "Highly regarded beef stand made famous by 'The Bear.'",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Eataly Chicago",
+   "cuisine": "Italian market",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "River North",
+   "why": "Pizza and pasta counter in a big Italian food hall.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.eataly.com/us_en/"
+  },
+  {
+   "name": "Little Goat Diner",
+   "cuisine": "Diner",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "West Loop",
+   "why": "Creative diner that local families love.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wishbone",
+   "cuisine": "Southern",
+   "meal": "lunch",
+   "price": "$",
+   "area": "West Loop",
+   "why": "Kid-friendly Southern comfort food and brunch.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lou Malnati's",
+   "cuisine": "Deep-dish pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "River North & more",
+   "why": "Reliable deep dish; one slice fills a kid. Expect a bake wait.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.loumalnatis.com"
+  },
+  {
+   "name": "Giordano's",
+   "cuisine": "Stuffed pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Multiple downtown",
+   "why": "Family-blogger favorite for stuffed deep dish.",
+   "diet": "",
+   "kids": true,
+   "url": "https://giordanos.com"
+  },
+  {
+   "name": "Pizzeria Uno",
+   "cuisine": "Deep-dish pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "River North",
+   "why": "Birthplace of deep dish; kids get dough to play with while waiting.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gino's East",
+   "cuisine": "Deep-dish pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "River North & more",
+   "why": "Cornmeal-crust deep dish classic.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ginoseast.com"
+  },
+  {
+   "name": "Pequod's Pizza",
+   "cuisine": "Pan pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Lincoln Park",
+   "why": "Caramelized-crust pan pizza, arguably Chicago's most famous.",
+   "diet": "",
+   "kids": true,
+   "url": "https://pequodspizza.com"
+  },
+  {
+   "name": "Pizano's",
+   "cuisine": "Deep-dish pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Loop",
+   "why": "Family-run deep dish near Millennium Park.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "RJ Grunts",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Lincoln Park",
+   "why": "Burgers by Lincoln Park Zoo; easy to park the stroller.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Shaw's Crab House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "River North",
+   "why": "Kids' menu with fish and chips, chicken fingers and even filet.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.shawscrabhouse.com"
+  },
+  {
+   "name": "Summer House Santa Monica",
+   "cuisine": "Californian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Lincoln Park",
+   "why": "Bright room with a retractable glass roof and a cookie bar.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Big Star",
+   "cuisine": "Tacos",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Wrigleyville",
+   "why": "Kids' menu, coloring sheets and taco trivia.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Garrett Popcorn Shops",
+   "cuisine": "Popcorn",
+   "meal": "treats",
+   "price": "$",
+   "area": "Loop & Mag Mile",
+   "why": "Since 1949; get the CaramelCrisp-CheeseCorn Garrett Mix.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.garrettpopcorn.com"
+  },
+  {
+   "name": "Margie's Candies",
+   "cuisine": "Ice cream parlor",
+   "meal": "treats",
+   "price": "$",
+   "area": "Bucktown",
+   "why": "Giant sundaes in a parlor little changed since 1921.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Black Dog Gelato",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "West Town",
+   "why": "Fresh daily gelato with fun flavors; can be cash-only.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Original Rainbow Cone",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Navy Pier & Beverly",
+   "why": "Five-flavor sliced cone, a Chicago icon since the 1920s.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.rainbowcone.com"
+  },
+  {
+   "name": "Molly's Cupcakes",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Lincoln Park",
+   "why": "Bold seasonal cupcakes; a Chicago cupcake favorite.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

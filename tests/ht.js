@@ -1,0 +1,21 @@
+const {chromium}=require('playwright');
+const mock=(role)=>`(()=>{const ROLE=${JSON.stringify(role)};const K='mockdb';const load=()=>JSON.parse(localStorage.getItem(K)||'{}');const store=()=>localStorage.setItem(K,JSON.stringify(DB));let DB=load();const subs={};
+const snap=c=>({docs:Object.entries(DB[c]||{}).map(([id,d])=>({id,exists:true,data:()=>JSON.parse(JSON.stringify(d))})),metadata:{fromCache:false}});
+const fire=c=>(subs[c]||[]).forEach(f=>setTimeout(()=>f(snap(c)),5));
+const db={collection:c=>({onSnapshot:(f)=>{(subs[c]=subs[c]||[]).push(f);setTimeout(()=>f(snap(c)),10);return()=>{}}}),doc:path=>{const[c,id]=path.split('/');return{get:async()=>({exists:!!(DB[c]||{})[id],data:()=>JSON.parse(JSON.stringify(DB[c][id]))}),set:async d=>{(DB[c]=DB[c]||{})[id]=d;store();fire(c)},update:async d=>{if(!(DB[c]||{})[id])throw{code:"not_found"};DB[c][id]={...DB[c][id],...d};store();fire(c)},delete:async()=>{if(DB[c])delete DB[c][id];store();fire(c)}}}};
+const user={id:async()=>ROLE.id,isOwner:async()=>ROLE.owner,profiles:async ids=>Object.fromEntries(ids.map(i=>[i,{name:i==='mom'?'Mom':i==='kid'?'Sam':''}])),can:async()=>true};
+const sample=ROLE.sample?Object.assign(async()=>({text:''}),{limits:async()=>({webSearch:true}),json:async(p)=>{const n=+(localStorage.getItem('calls')||0)+1;localStorage.setItem('calls',n);window.__p=p;return{items:Array.from({length:6},(_,i)=>({name:'Act '+n+'-'+i,category:'sights',why:'fun'}))}}}):null;
+self.claude={use:async n=>n==='db'?db:n==='user'?user:n==='sample'?sample:null}})()`;
+(async()=>{const b=await chromium.launch();const errs=[];const ctx=await b.newContext({viewport:{width:390,height:844}});
+async function as(role,hash){const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));await p.addInitScript(mock(role));await p.addInitScript(()=>localStorage.setItem('fvp-welcome','1'));await p.goto('file://'+require('path').resolve('index.html')+hash);await p.waitForTimeout(600);return p}
+await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s},JSON.stringify({"libx":{"maui":{"name":"Maui","region":"Hawaii","theme":"island","why":"Beaches","travel":"~5h40 from LAX","bestFor":"beach","asof":"2026-12-24","best":[1,2,3,4,5,6,7,8,9,10,11,12],"n":{"stays":2,"acts":2,"eats":4}},"yellowstone":{"name":"Yellowstone & Grand Teton","region":"WY","theme":"national","why":"Geysers","travel":"~2h","bestFor":"wildlife","asof":"2026-12-24","best":[6,7,8,9],"n":{"stays":1,"acts":1,"eats":1}}},"lib":{"maui":{"name":"Maui","asof":"2026-12-24","stays":[{"name":"Hotel A","kind":"hotel","price":"$400/night","area":"Wailea"}],"acts":[{"name":"Snorkel","category":"water"}],"eats":[{"name":"Fancy Dinner","meal":"dinner","price":"$$$$","google":4.7,"googleN":2100,"yelp":4.6,"yelpN":900,"area":"Paia"},{"name":"Cheap Dinner","meal":"dinner","price":"$","google":4.8,"yelp":4.6},{"name":"Low Rated Brunch","meal":"breakfast","price":"$","google":4.6,"yelp":4.2},{"name":"Good Brunch","meal":"breakfast","price":"$$","google":4.6,"yelp":null}]}}}));const kid={id:'kid',owner:false,sample:false},mom={id:'mom',owner:true,sample:true};
+const p=await as({id:'mom',owner:true,sample:true},'#destination');await p.waitForTimeout(900);
+if(await p.isVisible('#profForm .btn.ghost'))await p.click('#profForm .btn.ghost');
+await p.click('#hist summary');await p.fill('#hPlace','Maui');await p.fill('#hYear','2023');await p.click('#histForm button');await p.waitForTimeout(300);
+console.log('hist',await p.$$eval('#hList li',l=>l.map(x=>x.textContent)));
+await p.click('#browse summary');await p.waitForTimeout(100);console.log('browse',await p.$$eval('#bList h4',l=>l.map(x=>x.textContent.trim())));
+await p.click('#suggestPlaces');await p.waitForTimeout(800);
+console.log('places',await p.$$eval('#places h3, #places h4',l=>l.map(x=>x.textContent.trim())));
+console.log('saved been',JSON.stringify(JSON.parse(await p.evaluate(()=>localStorage.mockdb)).profiles.mom.been));
+await p.click('[data-hdel="0"]');await p.waitForTimeout(300);console.log('after del',await p.$$eval('#hList li',l=>l.map(x=>x.textContent)));
+console.log('errs',errs);await b.close()})();

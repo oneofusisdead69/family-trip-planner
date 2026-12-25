@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Heli-skiing day",
+   "category": "sports",
+   "why": "Guided powder runs in the Coast Mountains; shared from ~CA$1,000/person, or private for your group.",
+   "duration": "full day",
+   "cost": "From ~CA$1,000/person; private ~CA$3,700/person (group of 4)",
+   "kids": false,
+   "url": "https://www.whistler.com/activities/heli-skiing/",
+   "lux": true
+  },
+  {
+   "name": "Helicopter glacier landing tour",
+   "category": "adventure",
+   "why": "Fly over glaciers and Black Tusk and land on an alpine glacier (weather permitting); private charters available.",
+   "duration": "30-60 min",
+   "cost": "~CA$339-445 public; landing tours from ~CA$1,355/person",
+   "kids": true,
+   "url": "https://www.whistler.com/activities/helicopter-tours/",
+   "lux": true
+  },
+  {
+   "name": "Private ski guide or lesson",
+   "category": "sports",
+   "why": "A private instructor for up to five similar-ability skiers who knows the best runs and skips the lesson lines.",
+   "duration": "half or full day",
+   "cost": "From ~CA$1,066 per half-day lesson",
+   "kids": true,
+   "url": "https://www.whistler.com/skiing/ski-school/private-lessons/",
+   "lux": true
+  },
+  {
+   "name": "Snowmobile tour with fondue dinner",
+   "category": "adventure",
+   "why": "Ride to a mountain cabin on Blackcomb for a cheese and chocolate fondue dinner (Canadian Wilderness Adventures).",
+   "duration": "3-4 hours",
+   "cost": "~CA$250-350/driver",
+   "kids": true,
+   "url": "https://www.canadianwilderness.com/",
+   "lux": true
+  },
+  {
+   "name": "Dog sledding",
+   "category": "animals",
+   "why": "Mush a team through the Soo Valley backcountry.",
+   "duration": "2-3 hours",
+   "cost": "~CA$250/adult",
+   "kids": true,
+   "url": "https://www.canadianwilderness.com/",
+   "lux": true
+  },
+  {
+   "name": "Bearfoot Bistro champagne sabering and Ketel One Ice Room",
+   "category": "food",
+   "why": "Saber a bottle of champagne in the wine cellar and sip vodka at -32C in parkas.",
+   "duration": "1 hour",
+   "cost": "~CA$100-200/person",
+   "kids": false,
+   "url": "https://bearfootbistro.com/",
+   "lux": true
+  },
+  {
+   "name": "Vida Spa day at Fairmont Chateau Whistler",
+   "category": "relax",
+   "why": "Treatments plus heated outdoor pools and hot tubs at the Blackcomb base.",
+   "duration": "3-4 hours",
+   "cost": "~CA$250-450/person",
+   "kids": false,
+   "url": "https://www.fairmont.com/whistler/",
+   "lux": true
+  },
+  {
+   "name": "Harbour Air seaplane tour (summer)",
+   "category": "adventure",
+   "why": "Floatplane flight from Green Lake over glaciers and alpine lakes.",
+   "duration": "30-45 min",
+   "cost": "~CA$250-400/person",
+   "kids": true,
+   "url": "https://www.harbourair.com/",
+   "lux": true
+  },
+  {
+   "name": "Whistler Sliding Centre bobsleigh ride",
+   "category": "adventure",
+   "why": "Ride the 2010 Olympic track in a bobsled with a professional pilot (winter).",
+   "duration": "2 hours",
+   "cost": "~CA$200/person",
+   "kids": false,
+   "url": "https://www.whistlersportlegacies.com/",
+   "lux": true
+  },
+  {
+   "name": "Whistler Blackcomb lift tickets",
+   "category": "sports",
+   "why": "Two mountains, 8,000+ acres and the PEAK 2 PEAK between them.",
+   "duration": "full day",
+   "cost": "~CA$140-250/adult per day (date-based)",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/",
+   "lux": false
+  },
+  {
+   "name": "Fresh Tracks Breakfast at the Roundhouse",
+   "category": "food",
+   "why": "Early upload for a mountaintop breakfast and first chair on fresh corduroy; sells out on busy days.",
+   "duration": "2 hours",
+   "cost": "~CA$30-60/person plus lift",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/",
+   "lux": false
+  },
+  {
+   "name": "PEAK 2 PEAK Gondola",
+   "category": "sights",
+   "why": "Record-setting gondola between the two peaks; take the glass-bottom cabin.",
+   "duration": "2-3 hours",
+   "cost": "~CA$75-100/adult sightseeing",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/",
+   "lux": false
+  },
+  {
+   "name": "Scandinave Spa Whistler",
+   "category": "relax",
+   "why": "Nordic hot-cold pools and saunas in a forest setting; silence is enforced.",
+   "duration": "3 hours",
+   "cost": "~CA$110/adult",
+   "kids": false,
+   "url": "https://www.scandinave.com/whistler/",
+   "lux": false
+  },
+  {
+   "name": "Audain Art Museum",
+   "category": "museums",
+   "why": "Striking museum of British Columbia art, from Emily Carr to Northwest Coast masks.",
+   "duration": "1.5 hours",
+   "cost": "~CA$25/adult",
+   "kids": true,
+   "url": "https://audainartmuseum.com/",
+   "lux": false
+  },
+  {
+   "name": "Squamish Lil'wat Cultural Centre",
+   "category": "museums",
+   "why": "First Nations culture, art and a guided tour, with a cafe.",
+   "duration": "1.5 hours",
+   "cost": "~CA$25/adult",
+   "kids": true,
+   "url": "https://slcc.ca/",
+   "lux": false
+  },
+  {
+   "name": "Vallea Lumina",
+   "category": "shows",
+   "why": "Night-time multimedia forest walk (summer and fall).",
+   "duration": "1.5 hours",
+   "cost": "~CA$35/adult",
+   "kids": true,
+   "url": "https://www.vallealumina.com/",
+   "lux": false
+  },
+  {
+   "name": "Ziptrek Ecotours",
+   "category": "adventure",
+   "why": "Zipline between Whistler and Blackcomb over Fitzsimmons Creek, year-round.",
+   "duration": "3 hours",
+   "cost": "~CA$140/adult",
+   "kids": true,
+   "url": "https://www.ziptrek.com/",
+   "lux": false
+  },
+  {
+   "name": "Sea to Sky Gondola",
+   "category": "sights",
+   "why": "Squamish gondola with suspension bridge and Howe Sound views on the drive up.",
+   "duration": "2-3 hours",
+   "cost": "~CA$70/adult",
+   "kids": true,
+   "url": "https://www.seatoskygondola.com/",
+   "lux": false
+  },
+  {
+   "name": "Après at Garibaldi Lift Co. and the Village",
+   "category": "food",
+   "why": "Classic slopeside apres at the gondola base, then cocktails in the village.",
+   "duration": "2-3 hours",
+   "cost": "Pay as you go",
+   "kids": false,
+   "url": "https://www.whistlerblackcomb.com/",
+   "lux": false
+  },
+  {
+   "name": "Golf at Fairmont Chateau Whistler or Nicklaus North (summer)",
+   "category": "sports",
+   "why": "Mountain golf on Robert Trent Jones Jr. and Jack Nicklaus designs.",
+   "duration": "4-5 hours",
+   "cost": "~CA$150-250/round",
+   "kids": false,
+   "url": "https://www.fairmont.com/whistler/",
+   "lux": false
+  },
+  {
+   "name": "Whistler Olympic Plaza skating",
+   "category": "sports",
+   "why": "Outdoor skating in the village (winter).",
+   "duration": "1 hour",
+   "cost": "Free, ~CA$5 rentals",
+   "kids": true,
+   "url": "https://www.whistler.ca/",
+   "lux": false
+  },
+  {
+   "name": "Fire & Ice Show",
+   "category": "shows",
+   "why": "Free Sunday-evening winter show with skiers jumping through a ring of fire.",
+   "duration": "45 min",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.whistler.com/",
+   "lux": false
+  },
+  {
+   "name": "Whistler Village stroll and shopping",
+   "category": "shopping",
+   "why": "Pedestrian village with outfitters, galleries and boutiques.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.whistler.com/",
+   "lux": false
+  },
+  {
+   "name": "Ancient Cedars snowshoe tour",
+   "category": "outdoors",
+   "why": "The one easy nature outing: guided snowshoe to 1,000-year-old cedars (a short hike in summer).",
+   "duration": "3 hours",
+   "cost": "~CA$130/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

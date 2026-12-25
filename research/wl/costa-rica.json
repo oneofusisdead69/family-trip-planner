@@ -1,0 +1,217 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "soda la hormiga": {
+   "google": 4.5,
+   "googleN": 3290,
+   "one": 89,
+   "wl": "Soda la Hormiga",
+   "addr": "Contiguo al Mega Super, Provincia de Alajuela, La Fortuna, C",
+   "status": "open"
+  },
+  "pollo fortuneño": {
+   "google": 4.5,
+   "googleN": 4078,
+   "one": 144,
+   "wl": "Restaurante Fortuneño",
+   "addr": "200 m este del Parque, Provincia de Alajuela, La Fortuna, 21",
+   "status": "open"
+  },
+  "soda sabores lulu": {
+   "google": 4.8,
+   "googleN": 1420,
+   "one": 24,
+   "wl": "Soda Sabores Lulu",
+   "addr": "Av. 333, Alajuela Province, La Fortuna, 21007, Costa Rica",
+   "status": "open"
+  },
+  "mercadito arenal": {
+   "google": 4.6,
+   "googleN": 934,
+   "one": 12,
+   "wl": "Mercadito Arenal",
+   "addr": "F89X+MXW, 142, 700 mts del Parque, C. 480, Provincia de Alaj",
+   "status": "open"
+  },
+  "el chante verde": {
+   "google": 4.8,
+   "googleN": 1676,
+   "one": 0,
+   "wl": "El Chante Verde",
+   "addr": "Alajuela Province, La Fortuna, Costa Rica",
+   "status": "open"
+  },
+  "tierra mia restaurante": {
+   "google": 4.7,
+   "googleN": 964,
+   "one": 14,
+   "wl": "Tierra Mia Restaurante",
+   "addr": "Ruta 702, Alajuela Province, La Fortuna, 21007, Costa Rica",
+   "status": "open"
+  },
+  "don rufino": {
+   "google": 4.6,
+   "googleN": 1969,
+   "one": 36,
+   "wl": "Don Rufino",
+   "addr": "142 94, Provincia de Alajuela, La Fortuna, Costa Rica",
+   "status": "open"
+  },
+  "chifa la familia feliz": {
+   "google": 4.7,
+   "googleN": 1429,
+   "one": 24,
+   "wl": "Chifa La Familia Feliz",
+   "addr": "702, Alajuela Province, La Fortuna, Costa Rica",
+   "status": "open"
+  },
+  "restaurante café mediterráneo": {
+   "google": 4.6,
+   "googleN": 1201,
+   "one": 18,
+   "wl": "Restaurante Café Mediterráneo",
+   "addr": "500 metros sur La Iglesia Catolica Alajuela La Fortuna, San ",
+   "status": "open"
+  },
+  "green papaya taco bar": {
+   "google": 4.8,
+   "googleN": 4615,
+   "one": 63,
+   "wl": "Green Papaya Taco Bar",
+   "addr": "Corona St 40 50309, Guanacaste Province, Tamarindo, Costa Ri",
+   "status": "open"
+  },
+  "little lucha": {
+   "google": 4.9,
+   "googleN": 3363,
+   "one": 34,
+   "wl": "Little Lucha",
+   "addr": "across from the night market, 100 meters east of Banco Natio",
+   "status": "open"
+  },
+  "el mercadito de tamarindo": {
+   "google": 4.6,
+   "googleN": 2712,
+   "one": 46,
+   "wl": "El Mercadito de Tamarindo Food and Cocktail Market",
+   "addr": "Next To Patagonia Restaurant, Guanacaste Province, Tamarindo",
+   "status": "open"
+  },
+  "noi bistro": {
+   "google": 4.7,
+   "googleN": 464,
+   "one": 5,
+   "wl": "NOI Bistro",
+   "addr": "Guanacaste Province, Tamarindo, Costa Rica",
+   "status": "open"
+  },
+  "tropic tamarindo": {
+   "google": 4.9,
+   "googleN": 666,
+   "one": 9,
+   "wl": "Tropic Tamarindo Costarican Cuisine",
+   "addr": "50 mts de bus Alfaro, Provincia de Guanacaste, Tamarindo, 50",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Derecho Sagrado",
+   "cuisine": "Coffee shop",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Tamarindo",
+   "why": "Derecho Sagrado is a charming café located near Tamarindo Beach, offering top-tier specialty coffee in a tropical setting.",
+   "diet": "",
+   "kids": false,
+   "url": "https://derechosagrado.com/",
+   "google": 5,
+   "googleN": 2296,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 2296.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Derecho Sagrado",
+   "cuisine": "Coffee shop",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Tamarindo",
+   "why": "Derecho Sagrado is a cozy coffee shop in Tamarindo with a great atmosphere and friendly staff.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 5,
+   "googleN": 2045,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 2045.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "North Fields Coffee and Chocolate Tour",
+   "cuisine": "Chocolate artisan",
+   "meal": "treats",
+   "price": "",
+   "area": "La Fortuna",
+   "why": "Embark on the North Fields Coffee Tour, a family-owned coffee plantation that offers an immersive experience into the life of a coffee farmer.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.northfieldscr.com/",
+   "google": 4.9,
+   "googleN": 3647,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 3647.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Don Juan Tours La Fortuna",
+   "cuisine": "Chocolate shop",
+   "meal": "treats",
+   "price": "",
+   "area": "La Fortuna",
+   "why": "Don Juan Tours La Fortuna is a family-owned business that offers an educational and enjoyable experience centered around the production of coffee and chocolate.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.donjuantoursarenal.com/",
+   "google": 4.9,
+   "googleN": 2177,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 2177.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Nalu Bagel & Café",
+   "cuisine": "Brunch",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Tamarindo",
+   "why": "Nestled within a charming food court near NOI Bistro, Nalu Bagel & Café is a delightful spot for breakfast enthusiasts visiting Playa Tamarindo.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 283,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 283.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 10,
+  "dinner": 7,
+  "treats": 3
+ }
+}

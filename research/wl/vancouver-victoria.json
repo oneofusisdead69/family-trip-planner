@@ -1,0 +1,157 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "farmhouse victoria": {
+   "google": 4.8,
+   "googleN": 563,
+   "one": 6,
+   "wl": "Farmhouse Victoria",
+   "addr": "10 Bastion Square, Victoria, BC V8W 1H9, Canada",
+   "status": "open"
+  },
+  "medina cafe": {
+   "google": 4.5,
+   "googleN": 5809,
+   "one": 168,
+   "wl": "Cafe Medina",
+   "addr": "780 Richards St, Vancouver, BC V6B 2W1, Canada",
+   "status": "open"
+  },
+  "blue fox cafe": {
+   "google": 4.6,
+   "googleN": 2824,
+   "one": 69,
+   "wl": "Blue Fox Cafe",
+   "addr": "919 Fort St, Victoria, BC V8V 3K3, Canada",
+   "status": "open"
+  },
+  "granville island public market": {
+   "google": 4.6,
+   "googleN": 25397,
+   "one": 150,
+   "wl": "Granville Island Public Market",
+   "addr": "Public Market, 1689 Johnston St, Vancouver, BC V6H 3R5, Cana",
+   "status": "open"
+  },
+  "red fish blue fish": {
+   "google": 4.7,
+   "googleN": 6804,
+   "one": 82,
+   "wl": "Red Fish Blue Fish",
+   "addr": "1006 Wharf St, Victoria, BC V8W 1N8, Canada",
+   "status": "mixed"
+  },
+  "part and parcel": {
+   "google": 4.7,
+   "googleN": 1081,
+   "one": 21,
+   "wl": "Part and Parcel",
+   "addr": "2656 Quadra St, Victoria, BC V8T 4E4, Canada",
+   "status": "open"
+  },
+  "fishhook": {
+   "google": 4.6,
+   "googleN": 1780,
+   "one": 36,
+   "wl": "Fishhook",
+   "addr": "805 Fort St, Victoria, BC V8W 1H6, Canada",
+   "status": "open"
+  },
+  "kingyo": {
+   "google": 4.5,
+   "googleN": 3406,
+   "one": 90,
+   "wl": "Kingyo Izakaya",
+   "addr": "871 Denman St, Vancouver, BC V6G 2L9, Canada",
+   "status": "open"
+  },
+  "annalena": {
+   "google": 4.7,
+   "googleN": 1803,
+   "one": 32,
+   "wl": "AnnaLena",
+   "addr": "1809 W 1st Ave, Vancouver, BC V6J 4M6, Canada",
+   "status": "open"
+  },
+  "finn's seafood chops cocktails": {
+   "google": 4.6,
+   "googleN": 3246,
+   "one": 76,
+   "wl": "Finn's Seafood Chops Cocktails",
+   "addr": "1208 Wharf St, Victoria, BC V8W 3B9, Canada",
+   "status": "open"
+  },
+  "blue water cafe": {
+   "google": 4.7,
+   "googleN": 3992,
+   "one": 70,
+   "wl": "Blue Water Cafe",
+   "addr": "1095 Hamilton St, Vancouver, BC V6B 2W9, Canada",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "GoodSide Pastry House",
+   "cuisine": "Pastry shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Victoria",
+   "why": "GoodSide Pastry House is a charming bakery located just outside downtown, offering a delectable selection of pastries, cakes, and cookies.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 376,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 376.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Vancouver Public Library",
+   "cuisine": "Public library",
+   "meal": "dinner",
+   "price": "",
+   "area": "Vancouver",
+   "why": "Vancouver Public Library, Central Library, is a grand architectural marvel with a colonnaded surround reminiscent of a Roman amphitheater.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 3009,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 3009.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Five Sails by Alex Kim",
+   "cuisine": "Bar",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Vancouver",
+   "why": "Nestled within the Pan Pacific Hotel, Five Sails Restaurant is a gem that offers an exquisite fine-dining experience in the heart of Vancouver.",
+   "diet": "",
+   "kids": false,
+   "url": "https://fivesails.ca/",
+   "google": 4.7,
+   "googleN": 1958,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1958.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 8,
+  "dinner": 9,
+  "treats": 3
+ }
+}

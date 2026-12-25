@@ -1,0 +1,224 @@
+{
+ "acts": [
+  {
+   "name": "Magic Kingdom with Lightning Lane Premier Pass",
+   "category": "parks",
+   "why": "Cinderella Castle, TRON and Space Mountain; Premier Pass gives one skip on every Lightning Lane ride with no booking windows.",
+   "duration": "full day",
+   "cost": "From ~$119 ticket + Premier Pass ~$400-499/person at peak",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/magic-kingdom/",
+   "lux": true
+  },
+  {
+   "name": "Disney Private VIP Tour",
+   "category": "parks",
+   "why": "Private guide for up to 10, custom plan, backstage transport and front-of-line access across parks.",
+   "duration": "7-10 hours",
+   "cost": "~$450-950/hour (7-hour minimum) plus tickets",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/events-tours/vip-tours/",
+   "lux": true
+  },
+  {
+   "name": "EPCOT and World Showcase",
+   "category": "parks",
+   "why": "Guardians coaster, Test Track and a sip-and-stroll around 11 country pavilions; best during the Food & Wine Festival.",
+   "duration": "full day",
+   "cost": "From ~$119/day",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/epcot/",
+   "lux": false
+  },
+  {
+   "name": "Disney's Hollywood Studios",
+   "category": "parks",
+   "why": "Star Wars: Galaxy's Edge, Rise of the Resistance and Tower of Terror.",
+   "duration": "full day",
+   "cost": "From ~$119/day",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/hollywood-studios/",
+   "lux": false
+  },
+  {
+   "name": "Disney's Animal Kingdom",
+   "category": "parks",
+   "why": "Pandora, Flight of Passage and the safari; dine at Tiffins.",
+   "duration": "full day",
+   "cost": "From ~$119/day",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/animal-kingdom/",
+   "lux": false
+  },
+  {
+   "name": "Universal Epic Universe with VIP Experience",
+   "category": "parks",
+   "why": "Universal's newest park (Harry Potter Ministry of Magic, Super Nintendo World); VIP guide with front-of-line access, private option available.",
+   "duration": "4-7 hours",
+   "cost": "~$450-650/person VIP + ~$140-180 ticket",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us/tickets-packages/vip-experience",
+   "lux": true
+  },
+  {
+   "name": "Universal Studios Florida and Islands of Adventure",
+   "category": "parks",
+   "why": "Hagrid's, VelociCoaster and the Hogwarts Express between parks; Express Unlimited free at premier Universal hotels.",
+   "duration": "1-2 days",
+   "cost": "From ~$119/day",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us",
+   "lux": false
+  },
+  {
+   "name": "Volcano Bay with private cabana",
+   "category": "water",
+   "why": "Universal's water park with a reserved cabana, attendant service and food delivery.",
+   "duration": "full day",
+   "cost": "From ~$80/day + cabana ~$300-700",
+   "kids": true,
+   "url": "https://www.universalorlando.com/web/en/us",
+   "lux": true
+  },
+  {
+   "name": "Private fireworks cruise",
+   "category": "water",
+   "why": "Your own Disney boat and driver for up to 10 to watch Magic Kingdom or EPCOT fireworks from the water.",
+   "duration": "1 hour",
+   "cost": "$499-549 per boat",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/recreation/fireworks-cruises/",
+   "lux": true
+  },
+  {
+   "name": "Cirque du Soleil Drawn to Life",
+   "category": "shows",
+   "why": "Disney animation meets Cirque acrobatics at Disney Springs; book premium center seats.",
+   "duration": "1.5 hours",
+   "cost": "From ~$69; premium ~$150-200",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/entertainment/disney-springs/cirque-du-soleil/",
+   "lux": false
+  },
+  {
+   "name": "Discovery Cove",
+   "category": "animals",
+   "why": "All-inclusive, reservation-capped day with dolphin swim, snorkeling reef, food and drinks.",
+   "duration": "full day",
+   "cost": "~$250-450/person with dolphin swim",
+   "kids": true,
+   "url": "https://discoverycove.com/orlando/",
+   "lux": true
+  },
+  {
+   "name": "Kennedy Space Center with Chat with an Astronaut",
+   "category": "museums",
+   "why": "Space Shuttle Atlantis and the Saturn V, plus a small-group meal and Q&A with a real astronaut.",
+   "duration": "full day",
+   "cost": "~$77 ticket + ~$50-60 add-on",
+   "kids": true,
+   "url": "https://www.kennedyspacecenter.com",
+   "lux": true
+  },
+  {
+   "name": "Private helicopter tour over Orlando",
+   "category": "adventure",
+   "why": "Private flight over the theme parks, lakes and downtown.",
+   "duration": "20-45 min",
+   "cost": "~$500-1,500 per flight",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private sunrise hot-air balloon flight",
+   "category": "adventure",
+   "why": "Private basket flight over central Florida lakes with a champagne toast after landing.",
+   "duration": "3-4 hours",
+   "cost": "~$400-800/person private",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Four Seasons or Waldorf Astoria spa day",
+   "category": "relax",
+   "why": "Treatments and pool time at one of Orlando's top resort spas.",
+   "duration": "3-4 hours",
+   "cost": "~$250-500/person",
+   "kids": false,
+   "url": "https://www.fourseasons.com/orlando/",
+   "lux": true
+  },
+  {
+   "name": "Golf at Four Seasons Tranquilo or Waldorf Astoria",
+   "category": "sports",
+   "why": "Two of Orlando's best resort courses, both inside Walt Disney World.",
+   "duration": "4-5 hours",
+   "cost": "~$200-350/round",
+   "kids": false,
+   "url": "https://www.fourseasons.com/orlando/",
+   "lux": true
+  },
+  {
+   "name": "Private airboat tour",
+   "category": "adventure",
+   "why": "Private airboat on the headwaters of the Everglades to see gators and birds (Boggy Creek private tours).",
+   "duration": "1-2 hours",
+   "cost": "~$300-500 per private boat",
+   "kids": true,
+   "url": "https://bcairboats.com",
+   "lux": true
+  },
+  {
+   "name": "Disney Springs",
+   "category": "shopping",
+   "why": "Shops, bars and the Edison and Jock Lindsey's lounges along the lake.",
+   "duration": "3 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "https://disneyworld.disney.go.com/destinations/disney-springs/",
+   "lux": false
+  },
+  {
+   "name": "Winter Park: Park Avenue and Scenic Boat Tour",
+   "category": "sights",
+   "why": "Upscale boutiques and cafes plus a narrated boat cruise past lakeside mansions.",
+   "duration": "half day",
+   "cost": "Boat ~$20/adult",
+   "kids": true,
+   "url": "https://www.scenicboattours.com",
+   "lux": false
+  },
+  {
+   "name": "Morse Museum of American Art",
+   "category": "museums",
+   "why": "The world's largest Tiffany collection, including his chapel, in Winter Park.",
+   "duration": "1.5 hours",
+   "cost": "~$6/adult",
+   "kids": false,
+   "url": "https://www.morsemuseum.org",
+   "lux": false
+  },
+  {
+   "name": "Orlando Magic courtside or club seats",
+   "category": "sports",
+   "why": "NBA at Kia Center; club seats include lounge access.",
+   "duration": "3 hours",
+   "cost": "~$150-600/seat premium",
+   "kids": true,
+   "url": "https://www.nba.com/magic",
+   "lux": false
+  },
+  {
+   "name": "Blue Spring State Park manatees",
+   "category": "outdoors",
+   "why": "The one easy nature outing: boardwalk views of hundreds of wintering manatees (Nov-Mar).",
+   "duration": "2-3 hours",
+   "cost": "~$6 per car",
+   "kids": true,
+   "url": "https://www.floridastateparks.org/parks-and-trails/blue-spring-state-park",
+   "lux": false
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Hot-air balloon over Smith Rock",
+   "category": "adventure",
+   "why": "Big Sky Balloon Co. lifts off from Smith Rock Ranch at dawn over the canyon and Cascade peaks; private baskets available.",
+   "duration": "3-4 hours",
+   "cost": "~$300-400/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Cascades Ring of Fire helicopter tour",
+   "category": "adventure",
+   "why": "Private helicopter from Bend over the Deschutes, lava fields and volcanic peaks; one version adds a Va Piano wine tasting.",
+   "duration": "1-2 hours",
+   "cost": "~$899 for 2 (photo tour with wine)",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Skiing Mt. Bachelor with a private instructor",
+   "category": "sports",
+   "why": "Private lessons and lift-line access on the Northwest's biggest volcano.",
+   "duration": "Full day",
+   "cost": "~$600-900/private lesson + lift",
+   "kids": true,
+   "url": "https://www.mtbachelor.com/",
+   "lux": true
+  },
+  {
+   "name": "Private fly-fishing on the Deschutes",
+   "category": "sports",
+   "why": "Guided drift-boat or wade day on the famous Lower Deschutes or Crooked River.",
+   "duration": "Half or full day",
+   "cost": "~$500-750/boat",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Spa day at Sage Springs, Brasada or Shibui Spa",
+   "category": "relax",
+   "why": "Signature treatments and soaking pools at Central Oregon's best resort spas.",
+   "duration": "Half day",
+   "cost": "~$180-300/treatment",
+   "kids": false,
+   "url": "https://www.sunriver-resort.com",
+   "lux": true
+  },
+  {
+   "name": "Golf at Juniper Preserve or Tetherow",
+   "category": "sports",
+   "why": "Top-ranked Nicklaus and Fazio courses at Juniper Preserve or Tetherow's links course with Cascade views.",
+   "duration": "4-5 hours",
+   "cost": "~$150-300/round",
+   "kids": false,
+   "url": "https://www.juniperpreserve.com",
+   "lux": true
+  },
+  {
+   "name": "Private Bend Ale Trail tour with driver",
+   "category": "food",
+   "why": "Chauffeured tour of Bend's best breweries (Deschutes, Crux, Bend Brewing) with tastings.",
+   "duration": "3-4 hours",
+   "cost": "~$100-200/person",
+   "kids": false,
+   "url": "https://visitbend.com/",
+   "lux": true
+  },
+  {
+   "name": "Private chef dinner at your rental",
+   "category": "food",
+   "why": "Multi-course Northwest dinner with Oregon wine pairings cooked at your lodge or home.",
+   "duration": "3 hours",
+   "cost": "~$150-250/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Mt. Bachelor scenic chairlift",
+   "category": "sights",
+   "why": "Summer lift ride toward the summit for views of the Three Sisters and Cascade lakes.",
+   "duration": "2 hours",
+   "cost": "~$30-40/adult",
+   "kids": true,
+   "url": "https://www.mtbachelor.com/",
+   "lux": false
+  },
+  {
+   "name": "Mt. Bachelor sunset dinner",
+   "category": "food",
+   "why": "Chairlift ride to Pine Marten Lodge for a sunset dinner with Cascade views (summer).",
+   "duration": "3 hours",
+   "cost": "~$60-90/adult",
+   "kids": true,
+   "url": "https://www.mtbachelor.com/",
+   "lux": false
+  },
+  {
+   "name": "High Desert Museum",
+   "category": "museums",
+   "why": "Excellent indoor-outdoor museum of high-desert wildlife, history and art south of Bend.",
+   "duration": "3 hours",
+   "cost": "~$22/adult",
+   "kids": true,
+   "url": "https://highdesertmuseum.org/",
+   "lux": false
+  },
+  {
+   "name": "Lava Lands Visitor Center / Lava Butte",
+   "category": "sights",
+   "why": "Drive or shuttle to the rim of a cinder cone above miles of black lava.",
+   "duration": "1-2 hours",
+   "cost": "Recreation pass ~$5/car",
+   "kids": true,
+   "url": "https://www.fs.usda.gov/deschutes",
+   "lux": false
+  },
+  {
+   "name": "Smith Rock State Park",
+   "category": "outdoors",
+   "why": "Dramatic river canyon and rock spires; an easy river-trail stroll gives the best views.",
+   "duration": "2-3 hours",
+   "cost": "$10-13 day-use parking",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/park_51.php",
+   "lux": false
+  },
+  {
+   "name": "Tumalo Falls",
+   "category": "outdoors",
+   "why": "97-foot waterfall a few steps from the parking area, with an optional short trail.",
+   "duration": "1 hour",
+   "cost": "NW Forest Pass $5",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Cascade Lakes Scenic Byway",
+   "category": "sights",
+   "why": "Scenic alpine drive past Sparks, Elk and Lava lakes beneath Mt. Bachelor.",
+   "duration": "Half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Sparks Lake paddle",
+   "category": "water",
+   "why": "Rent a kayak or SUP on a glassy lake reflecting South Sister.",
+   "duration": "2 hours",
+   "cost": "~$50-80 rental",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Float the Deschutes through town",
+   "category": "water",
+   "why": "Lazy summer tube or SUP float through Bend's Old Mill District.",
+   "duration": "1-2 hours",
+   "cost": "Tube rental ~$20-30",
+   "kids": true,
+   "url": "https://www.bendparksandrec.org/",
+   "lux": false
+  },
+  {
+   "name": "Sun Country Tours Big Eddy rafting",
+   "category": "adventure",
+   "why": "Short, fun whitewater run on the Upper Deschutes.",
+   "duration": "2-3 hours",
+   "cost": "~$75/person",
+   "kids": true,
+   "url": "https://www.suncountrytours.com/",
+   "lux": false
+  },
+  {
+   "name": "Wanderlust Tours moonlight canoe or lava cave tour",
+   "category": "adventure",
+   "why": "Naturalist-guided evening canoe on a Cascade lake or lantern tour of a lava tube; private tours available.",
+   "duration": "3-4 hours",
+   "cost": "~$90-130/person",
+   "kids": true,
+   "url": "https://www.wanderlusttours.com/",
+   "lux": false
+  },
+  {
+   "name": "Faith, Hope & Charity Vineyards tasting",
+   "category": "food",
+   "why": "Central Oregon winery tasting with Cascade and Smith Rock views in Terrebonne.",
+   "duration": "1.5 hours",
+   "cost": "~$20-30/tasting",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Old Mill District",
+   "category": "shopping",
+   "why": "Riverside shopping and dining district in a restored mill complex.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.oldmilldistrict.com/",
+   "lux": false
+  },
+  {
+   "name": "Les Schwab Amphitheater concert",
+   "category": "shows",
+   "why": "Big-name summer concerts on the river; book reserved or VIP seating.",
+   "duration": "3 hours",
+   "cost": "~$50-150+",
+   "kids": true,
+   "url": "https://www.bendconcerts.com/",
+   "lux": false
+  },
+  {
+   "name": "Tower Theatre",
+   "category": "shows",
+   "why": "Restored 1940 theater with concerts, comedy and film downtown.",
+   "duration": "2-3 hours",
+   "cost": "Varies",
+   "kids": true,
+   "url": "https://www.towertheatre.org/",
+   "lux": false
+  },
+  {
+   "name": "Pilot Butte summit drive",
+   "category": "sights",
+   "why": "Drive to the top of an in-town cinder cone for a sunset panorama of the Cascades.",
+   "duration": "45 min",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/",
+   "lux": false
+  }
+ ]
+}

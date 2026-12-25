@@ -1,0 +1,205 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "indian gardens cafe & market": {
+   "google": 4.7,
+   "googleN": 957,
+   "one": 26,
+   "wl": "Indian Gardens Cafe & Market",
+   "addr": "3951 AZ-89A, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "foret flg": {
+   "google": 4.4,
+   "googleN": 464,
+   "one": 30,
+   "wl": "Forêt Flg",
+   "addr": "2 S Beaver St #170, Flagstaff, AZ 86001",
+   "status": "open"
+  },
+  "red rock cafe": {
+   "google": 4.7,
+   "googleN": 2172,
+   "one": 42,
+   "wl": "Red Rock Cafe",
+   "addr": "100 Verde Valley School Rd Unit 107, Sedona, AZ 86351",
+   "status": "open"
+  },
+  "miley's cafe": {
+   "google": 4.6,
+   "googleN": 1980,
+   "one": 40,
+   "wl": "Miley's Café",
+   "addr": "7000 AZ-179, Sedona, AZ 86351",
+   "status": "open"
+  },
+  "wildcraft kitchen": {
+   "google": 4.7,
+   "googleN": 824,
+   "one": 16,
+   "wl": "Wildcraft Kitchen",
+   "addr": "345 Jordan Rd, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "creekside american bistro": {
+   "google": 4.5,
+   "googleN": 3828,
+   "one": 154,
+   "wl": "Creekside American Bistro",
+   "addr": "251 AZ-179, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "sundowner bar & grill": {
+   "google": 4.5,
+   "googleN": 589,
+   "one": 27,
+   "wl": "Sundowner",
+   "addr": "37 Navajo Dr, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "senor bob's burgers and dogs": {
+   "google": 4.7,
+   "googleN": 1091,
+   "one": 21,
+   "wl": "Senor Bob's Burgers, Hot Dogs & More",
+   "addr": "2015 W State Rte 89A, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "delhi palace": {
+   "google": 4.3,
+   "googleN": 2741,
+   "one": 259,
+   "wl": "Delhi Palace Cuisine of India",
+   "addr": "2500 S Woodlands Village Blvd #8, Flagstaff, AZ 86001",
+   "status": "open"
+  },
+  "asia station": {
+   "google": 4.7,
+   "googleN": 643,
+   "one": 21,
+   "wl": "Asia Station",
+   "addr": "121 S San Francisco St, Flagstaff, AZ 86001",
+   "status": "open"
+  },
+  "elote cafe": {
+   "google": 4.7,
+   "googleN": 2542,
+   "one": 57,
+   "wl": "Elote Cafe",
+   "addr": "350 Jordan Rd, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "the hudson": {
+   "google": 4.6,
+   "googleN": 5128,
+   "one": 167,
+   "wl": "The Hudson",
+   "addr": "671 AZ-179 Ste d, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "shorebird": {
+   "google": 4.5,
+   "googleN": 1203,
+   "one": 56,
+   "wl": "Shorebird",
+   "addr": "150 AZ-179, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "shift kitchen & bar": {
+   "google": 4.5,
+   "googleN": 534,
+   "one": 25,
+   "wl": "Shift Kitchen & Bar",
+   "addr": "107 N San Francisco St #2, Flagstaff, AZ 86001",
+   "status": "open"
+  },
+  "atria": {
+   "google": 4.7,
+   "googleN": 445,
+   "one": 11,
+   "wl": "Atria",
+   "addr": "103 N Leroux St, Flagstaff, AZ 86001",
+   "status": "open"
+  },
+  "mariposa latin inspired grill": {
+   "google": 4.4,
+   "googleN": 6234,
+   "one": 371,
+   "wl": "Mariposa Latin Inspired Grill",
+   "addr": "700 W Arizona 89a, Sedona, AZ 86336",
+   "status": "open"
+  },
+  "josephine's modern american bistro": {
+   "google": 4.6,
+   "googleN": 1622,
+   "one": 47,
+   "wl": "Josephine's Restaurant",
+   "addr": "503 N Humphreys St, Flagstaff, AZ 86001",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Sedonuts Donut & Coffee Shop of Sedona, AZ",
+   "cuisine": "Donut shop",
+   "meal": "treats",
+   "price": "$",
+   "area": "Sedona",
+   "why": "Nestled in the heart of Sedona, AZ, Sedonuts Donut & Coffee Shop is a charming brick-fronted café that serves as a delightful morning retreat for donut lovers.",
+   "diet": "",
+   "kids": false,
+   "url": "https://sedonutsandcoffee.com/",
+   "google": 4.8,
+   "googleN": 1669,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 1669.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Tinderbox Kitchen",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Flagstaff",
+   "why": "Tinderbox Kitchen is a modern eatery in Flagstaff that has played a significant role in revitalizing the city's food scene.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.tinderboxkitchen.com/",
+   "google": 4.6,
+   "googleN": 800,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 800.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Dahl & Di Luca Ristorante Italiano",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Sedona",
+   "why": "Dahl & Di Luca Ristorante Italiano is a romantic restaurant that has been a cornerstone of Sedona's culinary scene for 26 years.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.5,
+   "googleN": 1935,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 4% of 1935.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

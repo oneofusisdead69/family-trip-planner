@@ -1,0 +1,254 @@
+{
+ "acts": [
+  {
+   "name": "Helicopter glacier landing and dog sledding",
+   "category": "adventure",
+   "why": "Juneau: fly onto the Juneau Icefield and mush with a sled-dog team at a glacier camp; the trip of a lifetime for most cruisers.",
+   "duration": "2.5-3.5 hours",
+   "cost": "$700-850/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Taku Lodge floatplane flight and salmon feast",
+   "category": "food",
+   "why": "Juneau: floatplane over five glaciers to a historic 1923 lodge for a grilled king salmon meal, often with black bears nearby.",
+   "duration": "3.5 hours",
+   "cost": "~$500-550/person",
+   "kids": true,
+   "url": "https://takuglacierlodge.com/",
+   "lux": true
+  },
+  {
+   "name": "Small-group or private whale watching from Auke Bay",
+   "category": "animals",
+   "why": "Juneau: small boats (6-12 guests) or a private charter for humpbacks and orcas, far better than the big-boat tours.",
+   "duration": "3-4 hours",
+   "cost": "$250-300/person small group; $1,500+ private",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Mendenhall Glacier and Nugget Falls",
+   "category": "outdoors",
+   "why": "Juneau: easy flat walk to a waterfall beside the glacier; the one easy nature outing of the trip.",
+   "duration": "2 hours",
+   "cost": "$5 entry plus transfer",
+   "kids": true,
+   "url": "https://www.fs.usda.gov/visit/destination/mendenhall-glacier",
+   "lux": false
+  },
+  {
+   "name": "Goldbelt Mount Roberts Tramway",
+   "category": "sights",
+   "why": "Juneau: tram from the cruise dock to 1,800 ft for views over Gastineau Channel, with a restaurant and bar up top.",
+   "duration": "1.5-2 hours",
+   "cost": "~$60/person",
+   "kids": true,
+   "url": "https://goldbelttram.com/",
+   "lux": false
+  },
+  {
+   "name": "Alaska State Museum",
+   "category": "museums",
+   "why": "Juneau: best museum in the state for Alaska Native art and history.",
+   "duration": "1-2 hours",
+   "cost": "~$15/person",
+   "kids": true,
+   "url": "https://museums.alaska.gov/",
+   "lux": false
+  },
+  {
+   "name": "White Pass & Yukon Route Railroad",
+   "category": "sights",
+   "why": "Skagway: narrow-gauge railway climbing to the summit of the Klondike trail; book the parlor-style rear cars or pair with a helicopter flight.",
+   "duration": "3-4 hours",
+   "cost": "$150-250/person",
+   "kids": true,
+   "url": "https://wpyr.com/",
+   "lux": false
+  },
+  {
+   "name": "Glacier Point helicopter and canoe safari",
+   "category": "adventure",
+   "why": "Skagway/Haines: helicopter or jet boat to Davidson Glacier with a guided canoe paddle on the glacial lake.",
+   "duration": "4-5 hours",
+   "cost": "$400-700/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Klondike Gold Rush National Historical Park",
+   "category": "museums",
+   "why": "Skagway: restored Gold Rush town with free ranger walks and the Mascot Saloon museum.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/klgo/",
+   "lux": false
+  },
+  {
+   "name": "Misty Fjords floatplane flightseeing",
+   "category": "adventure",
+   "why": "Ketchikan: floatplane over sheer granite cliffs and waterfalls with a landing on a remote lake.",
+   "duration": "2 hours",
+   "cost": "$350-450/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Floatplane bear viewing (Neets Bay or Traitors Cove)",
+   "category": "animals",
+   "why": "Ketchikan: fly to a wilderness viewing platform to watch black bears catching salmon (July-Sept).",
+   "duration": "3-4 hours",
+   "cost": "$650-800/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Saxman Native Village and Totem Bight",
+   "category": "sights",
+   "why": "Ketchikan: largest collection of standing totem poles, carving center and dance performances.",
+   "duration": "2.5-3 hours",
+   "cost": "$90-150/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Creek Street boardwalk and salmon ladder",
+   "category": "sights",
+   "why": "Ketchikan: former red-light district on stilts over a salmon stream, now galleries and shops.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Bering Sea Crab Fishermen's Tour",
+   "category": "water",
+   "why": "Ketchikan: board a Deadliest Catch crab boat to see the gear and catch hauled up.",
+   "duration": "3 hours",
+   "cost": "$200-230/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Great Alaskan Lumberjack Show",
+   "category": "shows",
+   "why": "Ketchikan: log rolling, axe throwing and pole climbing; a lighthearted hour by the dock.",
+   "duration": "1 hour",
+   "cost": "~$45/person",
+   "kids": true,
+   "url": "https://alaskanlumberjackshow.com/",
+   "lux": false
+  },
+  {
+   "name": "Icy Strait Point ZipRider",
+   "category": "adventure",
+   "why": "Hoonah: one of the longest ziplines in the world, dropping 1,300 ft toward the sea.",
+   "duration": "1.5 hours",
+   "cost": "~$200/person",
+   "kids": true,
+   "url": "https://icystraitpoint.com/",
+   "lux": false
+  },
+  {
+   "name": "Sitka wildlife boat and Fortress of the Bear",
+   "category": "animals",
+   "why": "Sitka: small-boat sea otter and whale cruise plus rescued brown bears at Fortress of the Bear.",
+   "duration": "3-4 hours",
+   "cost": "$200-300/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Alaska Raptor Center",
+   "category": "animals",
+   "why": "Sitka: bald eagle rehabilitation center with close-up flight training.",
+   "duration": "1-1.5 hours",
+   "cost": "~$20/person",
+   "kids": true,
+   "url": "https://alaskaraptor.org/",
+   "lux": false
+  },
+  {
+   "name": "Glacier cruising: Glacier Bay or Endicott Arm / Dawes Glacier",
+   "category": "sights",
+   "why": "Onboard: full day among tidewater glaciers; best from a suite verandah or the Haven/Retreat sundeck.",
+   "duration": "Half to full day",
+   "cost": "Included",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Onboard thermal suite and spa day",
+   "category": "relax",
+   "why": "Onboard: book a thermal suite pass or treatment on a glacier day for heated loungers facing the ice.",
+   "duration": "Half day",
+   "cost": "$100-300/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Butchart Gardens private tour",
+   "category": "parks",
+   "why": "Victoria: 55 acres of gardens; private car and guide or afternoon tea in the Dining Room.",
+   "duration": "3-4 hours",
+   "cost": "$50-75 entry; private tour $300+",
+   "kids": true,
+   "url": "https://www.butchartgardens.com/",
+   "lux": true
+  },
+  {
+   "name": "Royal BC Museum",
+   "category": "museums",
+   "why": "Victoria: natural history and First Nations galleries near the cruise dock.",
+   "duration": "1.5-2 hours",
+   "cost": "~$30/person",
+   "kids": true,
+   "url": "https://royalbcmuseum.bc.ca/",
+   "lux": false
+  },
+  {
+   "name": "Space Needle and Chihuly Garden and Glass",
+   "category": "sights",
+   "why": "Seattle: rotating glass-floor observation deck and the glass-art garden next door.",
+   "duration": "2-3 hours",
+   "cost": "$75-100/person combo",
+   "kids": true,
+   "url": "https://www.spaceneedle.com/",
+   "lux": false
+  },
+  {
+   "name": "Pike Place Market private food tour",
+   "category": "food",
+   "why": "Seattle: guided tasting tour of the market's best stalls before boarding.",
+   "duration": "2 hours",
+   "cost": "$80-100/person; private $400+",
+   "kids": true,
+   "url": "https://www.pikeplacemarket.org/",
+   "lux": false
+  },
+  {
+   "name": "Seattle Aquarium and Ocean Pavilion",
+   "category": "animals",
+   "why": "Seattle: new Ocean Pavilion with a coral reef habitat, on the waterfront near Pier 66.",
+   "duration": "1.5-2 hours",
+   "cost": "~$40-50/person",
+   "kids": true,
+   "url": "https://www.seattleaquarium.org/",
+   "lux": false
+  }
+ ]
+}

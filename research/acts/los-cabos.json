@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Private yacht charter to El Arco and Land's End",
+   "category": "water",
+   "why": "Your own crewed yacht past the Arch, Lover's Beach and sea lions, with snorkeling and open bar.",
+   "duration": "3-5 hours",
+   "cost": "~$1,300-1,900/yacht",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/en/tour/cabo-private-yacht-experience",
+   "lux": true
+  },
+  {
+   "name": "Private luxury whale-watching cruise",
+   "category": "animals",
+   "why": "Small private boat to see humpbacks breaching in season (mid-Dec to April).",
+   "duration": "2-3 hours",
+   "cost": "~$600-1,200/boat",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/en/private-tours",
+   "lux": true
+  },
+  {
+   "name": "Two-bay luxury snorkel charter",
+   "category": "water",
+   "why": "Private catamaran to snorkel Santa Mar\u00eda and Chileno bays with lunch and drinks.",
+   "duration": "4 hours",
+   "cost": "~$3,500/boat",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/en/private-tours",
+   "lux": true
+  },
+  {
+   "name": "Luxury sunset sailing cruise",
+   "category": "shows",
+   "why": "Sunset catamaran with dinner and premium open bar along the Cabo coast.",
+   "duration": "2.5 hours",
+   "cost": "~$120-200/person; private ~$1,500",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/",
+   "lux": true
+  },
+  {
+   "name": "Sportfishing charter",
+   "category": "sports",
+   "why": "Cabo is the marlin capital of the world; book a private sportfisher with crew.",
+   "duration": "half or full day",
+   "cost": "~$700-2,500/boat",
+   "kids": true,
+   "url": "https://www.visitloscabos.travel",
+   "lux": true
+  },
+  {
+   "name": "Cabo Pulmo private snorkel trip",
+   "category": "water",
+   "why": "UNESCO marine park with the Sea of Cortez's only hard coral reef; go private with a guide.",
+   "duration": "full day",
+   "cost": "~$250/person; private ~$1,500",
+   "kids": true,
+   "url": "https://www.visitloscabos.travel",
+   "lux": true
+  },
+  {
+   "name": "Whale sharks at La Paz",
+   "category": "animals",
+   "why": "Swim with gentle whale sharks in La Paz Bay (Oct-Apr) on a private day tour.",
+   "duration": "full day",
+   "cost": "~$250-450/person",
+   "kids": true,
+   "url": "https://www.visitloscabos.travel",
+   "lux": true
+  },
+  {
+   "name": "Todos Santos private day tour",
+   "category": "sights",
+   "why": "Artsy Pueblo M\u00e1gico with galleries, Hotel California and boutique shopping, with driver and guide.",
+   "duration": "full day",
+   "cost": "~$600-1,000/vehicle",
+   "kids": true,
+   "url": "https://www.visitloscabos.travel",
+   "lux": true
+  },
+  {
+   "name": "Agavia tequila and mezcal masterclass",
+   "category": "food",
+   "why": "Guided tasting of premium agave spirits in San Jos\u00e9 del Cabo.",
+   "duration": "1 hour",
+   "cost": "~$59/adult",
+   "kids": false,
+   "url": "https://www.visitloscabos.travel",
+   "lux": false
+  },
+  {
+   "name": "Agave Study at Waldorf Astoria Pedregal",
+   "category": "food",
+   "why": "Rare tequila and mezcal tasting with sunset views in the resort's agave library.",
+   "duration": "1.5 hours",
+   "cost": "~$150+/person",
+   "kids": false,
+   "url": "https://www.hilton.com/en/hotels/sjdwawa-waldorf-astoria-los-cabos-pedregal/",
+   "lux": true
+  },
+  {
+   "name": "Flora Farms",
+   "category": "food",
+   "why": "Famous farm-to-table estate with cocktails, cooking classes and shops; book dinner or a class.",
+   "duration": "3 hours",
+   "cost": "Free to visit (meals/classes extra)",
+   "kids": true,
+   "url": "https://www.flora-farms.com/",
+   "lux": false
+  },
+  {
+   "name": "San Jos\u00e9 del Cabo Art Walk",
+   "category": "sights",
+   "why": "Thursday-night gallery walk (Nov-June) with wine, the old mission plaza and boutiques.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.visitloscabos.travel",
+   "lux": false
+  },
+  {
+   "name": "Quivira Golf Club",
+   "category": "sports",
+   "why": "Jack Nicklaus clifftop course, one of the most dramatic in Mexico.",
+   "duration": "5 hours",
+   "cost": "~$400-500/round",
+   "kids": false,
+   "url": "https://www.quiviraloscabos.com/",
+   "lux": true
+  },
+  {
+   "name": "One&Only Palmilla spa day",
+   "category": "relax",
+   "why": "Private garden treatment villas and a Forbes-rated spa; book the couples' ritual.",
+   "duration": "half day",
+   "cost": "~$300-600/treatment",
+   "kids": false,
+   "url": "https://www.oneandonlyresorts.com/palmilla",
+   "lux": true
+  },
+  {
+   "name": "Wild Canyon Adventures",
+   "category": "adventure",
+   "why": "Ziplines, canyon bridge and UTVs at a big adventure park.",
+   "duration": "half day",
+   "cost": "~$100-200/person",
+   "kids": true,
+   "url": "https://www.wildcanyon.com.mx",
+   "lux": false
+  },
+  {
+   "name": "Pacific dunes UTV ride",
+   "category": "adventure",
+   "why": "Guided UTV ride over desert dunes to a wild Pacific beach.",
+   "duration": "3 hours",
+   "cost": "~$150-250/vehicle",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/",
+   "lux": false
+  },
+  {
+   "name": "Kayak or paddleboard to Lover's Beach",
+   "category": "water",
+   "why": "Paddle from M\u00e9dano Beach to the Arch and Lover's Beach.",
+   "duration": "2 hours",
+   "cost": "~$30-60 rental",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Santa Mar\u00eda Bay snorkeling",
+   "category": "water",
+   "why": "Calm protected bay with colorful fish, right by the Montage.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Surf lesson at Costa Azul",
+   "category": "sports",
+   "why": "Beginner-friendly break near San Jos\u00e9 with private instructors.",
+   "duration": "2 hours",
+   "cost": "~$80-150/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Wirikuta Desert Botanical Garden",
+   "category": "outdoors",
+   "why": "Easy stroll through a striking cactus garden at Puerto Los Cabos; the one nature outing.",
+   "duration": "1-2 hours",
+   "cost": "~$25-30/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Luxury Avenue and Puerto Para\u00edso",
+   "category": "shopping",
+   "why": "High-end boutiques and the marina mall in Cabo San Lucas.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Cabo San Lucas nightlife",
+   "category": "shows",
+   "why": "Marina-front bars and clubs from Cabo Wabo Cantina to beach clubs on M\u00e9dano.",
+   "duration": "evening",
+   "cost": "Varies",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Cabo San Lucas Marina boardwalk",
+   "category": "sights",
+   "why": "Superyachts, sea lions and waterfront bars along the marina.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

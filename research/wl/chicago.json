@@ -1,0 +1,203 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "wildberry pancakes and cafe (water tower)": {
+   "google": 4.6,
+   "googleN": 10213,
+   "one": 0,
+   "wl": "Wildberry Pancakes & Cafe",
+   "addr": "130 E Randolph St, Chicago, IL 60601",
+   "status": "open"
+  },
+  "bang bang pie & biscuits": {
+   "google": 4.7,
+   "googleN": 1804,
+   "one": 33,
+   "wl": "Bang Bang Pie & Biscuits",
+   "addr": "2051 N California Ave, Chicago, IL 60647",
+   "status": "open"
+  },
+  "sweet maple cafe": {
+   "google": 4.5,
+   "googleN": 1875,
+   "one": 48,
+   "wl": "Sweet Maple Cafe",
+   "addr": "1339 W Taylor St, Chicago, IL 60607",
+   "status": "open"
+  },
+  "batter & berries": {
+   "google": 4.5,
+   "googleN": 5022,
+   "one": 247,
+   "wl": "Batter & Berries",
+   "addr": "2748 N Lincoln Ave, Chicago, IL 60614",
+   "status": "open"
+  },
+  "au cheval": {
+   "google": 4.7,
+   "googleN": 13577,
+   "one": 357,
+   "wl": "Au Cheval",
+   "addr": "800 W Randolph St, Chicago, IL 60607",
+   "status": "open"
+  },
+  "small cheval (wicker park)": {
+   "google": 4.5,
+   "googleN": 1260,
+   "one": 0,
+   "wl": "Small Cheval- Riverside",
+   "addr": "150 N Riverside Plaza, Chicago, IL 60606",
+   "status": "open"
+  },
+  "j.p. graziano grocery": {
+   "google": 4.7,
+   "googleN": 1043,
+   "one": 32,
+   "wl": "J.P. Graziano Grocery",
+   "addr": "901 W Randolph St, Chicago, IL 60607",
+   "status": "open"
+  },
+  "smoque bbq": {
+   "google": 4.6,
+   "googleN": 4562,
+   "one": 90,
+   "wl": "Smoque BBQ",
+   "addr": "3800 N Pulaski Rd, Chicago, IL 60641",
+   "status": "open"
+  },
+  "birrieria zaragoza (uptown)": {
+   "google": 4.7,
+   "googleN": 897,
+   "one": 42,
+   "wl": "Birrieria Zaragoza",
+   "addr": "4852 S Pulaski Rd, Chicago, IL 60632",
+   "status": "temp"
+  },
+  "bavette's bar & boeuf": {
+   "google": 4.7,
+   "googleN": 4231,
+   "one": 117,
+   "wl": "Bavette's Bar & Boeuf",
+   "addr": "218 W Kinzie St, Chicago, IL 60654",
+   "status": "open"
+  },
+  "steak 48": {
+   "google": 4.6,
+   "googleN": 2889,
+   "one": 171,
+   "wl": "Steak 48",
+   "addr": "615 N Wabash Ave, Chicago, IL 60611",
+   "status": "open"
+  },
+  "oriole": {
+   "google": 4.8,
+   "googleN": 667,
+   "one": 0,
+   "wl": "Oriole",
+   "addr": "661 W Walnut St, Chicago, IL 60661",
+   "status": "open"
+  },
+  "girl & the goat": {
+   "google": 4.7,
+   "googleN": 9200,
+   "one": 151,
+   "wl": "Girl & The Goat",
+   "addr": "809 W Randolph St, Chicago, IL 60607",
+   "status": "open"
+  },
+  "ciccio mio": {
+   "google": 4.6,
+   "googleN": 1014,
+   "one": 47,
+   "wl": "Ciccio Mio",
+   "addr": "226 W Kinzie St, Chicago, IL 60654",
+   "status": "open"
+  },
+  "monteverde": {
+   "google": 4.7,
+   "googleN": 2939,
+   "one": 49,
+   "wl": "Monteverde Restaurant & Pastificio",
+   "addr": "1020 W Madison St, Chicago, IL 60607",
+   "status": "open"
+  },
+  "shaw's crab house": {
+   "google": 4.6,
+   "googleN": 6019,
+   "one": 129,
+   "wl": "Shaw's Crab House",
+   "addr": "21 E Hubbard St, Chicago, IL 60611",
+   "status": "open"
+  },
+  "rpm steak": {
+   "google": 4.7,
+   "googleN": 5996,
+   "one": 122,
+   "wl": "RPM Steak",
+   "addr": "66 W Kinzie St, Chicago, IL 60654",
+   "status": "open"
+  },
+  "margie's candies": {
+   "google": 4.5,
+   "googleN": 2922,
+   "one": 124,
+   "wl": "Margie's Candies",
+   "addr": "1960 N Western Ave, Chicago, IL 60647",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Aya Pastry"
+ ],
+ "dropinfo": [
+  [
+   "Aya Pastry",
+   "Aya Pastry",
+   "1332 W Grand Ave, Chicago, IL 60642"
+  ]
+ ],
+ "add": [
+  {
+   "name": "Pizzeria Portofino",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Chicago",
+   "why": "Pizzeria Portofino is an elegant Italian restaurant located along the Chicago River, offering a charming terrace and patio where guests can savor craft pizza, pasta, grilled seafood, and a selection of wines.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 19928,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 19928.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Ed Debevic's",
+   "cuisine": "Diner",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Chicago",
+   "why": "Ed Debevic's is a funky classic diner in Chicago, known for its 1950s decor and American comfort food like burgers and shakes.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.eddebevics.com/",
+   "google": 4.8,
+   "googleN": 12642,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 12642.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 8,
+  "dinner": 9,
+  "treats": 3
+ }
+}

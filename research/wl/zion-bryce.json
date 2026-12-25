@@ -1,0 +1,187 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "park house cafe": {
+   "google": 4.8,
+   "googleN": 960,
+   "one": 24,
+   "wl": "The Park House",
+   "addr": "1880 Zion – Mount Carmel Hwy, Springdale, UT 84767",
+   "status": "open"
+  },
+  "deep creek coffee company": {
+   "google": 4.7,
+   "googleN": 1635,
+   "one": 42,
+   "wl": "Deep Creek Coffee Company",
+   "addr": "932 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "oscar's cafe": {
+   "google": 4.7,
+   "googleN": 3915,
+   "one": 0,
+   "wl": "Oscar's Cafe",
+   "addr": "948 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "havana cabana": {
+   "google": 4.6,
+   "googleN": 1108,
+   "one": 26,
+   "wl": "Havana Cabana the Taste of Cuba",
+   "addr": "310 S 100 E #1, Kanab, UT 84741",
+   "status": "open"
+  },
+  "meme's cafe": {
+   "google": 4.6,
+   "googleN": 4306,
+   "one": 99,
+   "wl": "MeMe's Café",
+   "addr": "975 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "whiptail grill": {
+   "google": 4.4,
+   "googleN": 2869,
+   "one": 133,
+   "wl": "Whiptail Grill",
+   "addr": "445 Zion Park Blvd, Springdale, UT 84767",
+   "status": "mixed"
+  },
+  "zion pizza & noodle co.": {
+   "google": 4.4,
+   "googleN": 3267,
+   "one": 124,
+   "wl": "Zion Pizza & Noodle Co",
+   "addr": "868 Zion – Mount Carmel Hwy, Springdale, UT 84767",
+   "status": "open"
+  },
+  "camp outpost": {
+   "google": 4.4,
+   "googleN": 1020,
+   "one": 56,
+   "wl": "Camp Outpost",
+   "addr": "709 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "wild thyme cafe": {
+   "google": 4.5,
+   "googleN": 3017,
+   "one": 106,
+   "wl": "Wild Thyme Bistro",
+   "addr": "On Highway 89, across from the Holiday Inn, 198 S 100 E, Kan",
+   "status": "open"
+  },
+  "king's landing bistro": {
+   "google": 4.6,
+   "googleN": 1011,
+   "one": 0,
+   "wl": "King's Landing Bistro",
+   "addr": "1515 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "sego restaurant": {
+   "google": 4.7,
+   "googleN": 1009,
+   "one": 19,
+   "wl": "Sego Restaurant",
+   "addr": "190 N 300 W, Kanab, UT 84741",
+   "status": "open"
+  },
+  "rocking v cafe": {
+   "google": 4.5,
+   "googleN": 3110,
+   "one": 114,
+   "wl": "Rocking V Cafe",
+   "addr": "97 W Center St, Kanab, UT 84741",
+   "status": "open"
+  },
+  "bit & spur restaurant & saloon": {
+   "google": 4.5,
+   "googleN": 3036,
+   "one": 81,
+   "wl": "Bit & Spur Restaurant & Saloon",
+   "addr": "1212 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "spotted dog": {
+   "google": 4.5,
+   "googleN": 2049,
+   "one": 71,
+   "wl": "Spotted Dog",
+   "addr": "428 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "wild thyme bistro at trees ranch": {
+   "google": 4.5,
+   "googleN": 3017,
+   "one": 106,
+   "wl": "Wild Thyme Bistro",
+   "addr": "On Highway 89, across from the Holiday Inn, 198 S 100 E, Kan",
+   "status": "open"
+  },
+  "canyon coffee": {
+   "google": 4.8,
+   "googleN": 2235,
+   "one": 30,
+   "wl": "Canyon Coffee",
+   "addr": "358 Zion Park Blvd, Springdale, UT 84767",
+   "status": "open"
+  },
+  "brown box": {
+   "google": 4.9,
+   "googleN": 700,
+   "one": 0,
+   "wl": "Brown Box Cafe",
+   "addr": "42 E Center St, Kanab, UT 84741",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Only In Kanab",
+   "cuisine": "Hamburger",
+   "meal": "lunch",
+   "price": "",
+   "area": "Kanab",
+   "why": "If you find yourself in Kanab, Utah, make sure to experience the Chuckwagon Cookouts, where mouthwatering barbecue meets a slice of local history.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 621,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 621.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Escobar's Mexican Restaurant",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kanab",
+   "why": "Escobar's Mexican Restaurant in Kanab, Utah is a cozy and family-run eatery that offers a warm and inviting atmosphere.",
+   "diet": "",
+   "kids": false,
+   "url": "https://escobarskanab.com/",
+   "google": 4.6,
+   "googleN": 2992,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 2992.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 6,
+  "dinner": 7,
+  "treats": 3
+ }
+}

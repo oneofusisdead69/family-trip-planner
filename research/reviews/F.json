@@ -1,0 +1,138 @@
+[
+ {
+  "slug": "los-cabos",
+  "name": "Mama's Royal Café",
+  "verdict": "unknown",
+  "note": "No low-star review text found; snippets were all praise for the French toast.",
+  "seen": "Wanderlog, Fodor's, Airbnb tips",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "7 Seas",
+  "verdict": "ok",
+  "note": "Complaints are mostly about slow service and prices; one diner was served a food they had flagged as an allergy.",
+  "seen": "OpenTable, Fodor's, Airbnb tips",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "Tacos Guss",
+  "verdict": "unknown",
+  "note": "No low-star review text found; no illness reports name it, and reviewers call it very clean.",
+  "seen": "Find Me GF, Wanderlog, iwaspoisoned",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "El Paisa",
+  "verdict": "ok",
+  "note": "Complaints are mild: meat and cooking quality vary between branches of this small chain.",
+  "seen": "Wanderlog, Airbnb tips, Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "El Toro Güero",
+  "verdict": "ok",
+  "note": "Complaints are mostly about heat (no air conditioning) and crowds.",
+  "seen": "Wanderlog, Airbnb tips",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "El Farallón",
+  "verdict": "unknown",
+  "note": "No low-star review text found for the restaurant; snippets were all praise.",
+  "seen": "OpenTable, FlyerTalk",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "Acre",
+  "verdict": "unknown",
+  "note": "No low-star review text found; one 2-star rating had no comment.",
+  "seen": "OpenTable, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "Sunset Monalisa",
+  "verdict": "watch",
+  "note": "Several recent low reviews (2025) say service is slow and the food only okay for the price; go for the sunset view.",
+  "seen": "OpenTable, Birdeye",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "los-cabos",
+  "name": "Edith's",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and heavy, large dishes.",
+  "seen": "TripAdvisor, Wanderlog, Frommer's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "Lardo",
+  "verdict": "watch",
+  "note": "Several reviews describe uneven service, including one calling the staff rude; the food is praised.",
+  "seen": "OpenTable, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "Maque",
+  "verdict": "ok",
+  "note": "Complaints are mostly about waits, noise and prices.",
+  "seen": "Wanderlog, carta.menu",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "El Tizoncito",
+  "verdict": "ok",
+  "note": "Complaints are minor: tacos called just average, and servers getting orders wrong.",
+  "seen": "Wanderlog, Foursquare",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "Taquería El Califa",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices for a taqueria.",
+  "seen": "Gayot, Time Out Mexico, Airbnb tips",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "Expendio de Maíz Sin Nombre",
+  "verdict": "ok",
+  "note": "Complaints are about waits and a bill that is hard to predict (no menu, cash only), not about food safety.",
+  "seen": "Wanderlog, Mapstr, Time Out Mexico",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "Máximo",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices; one diner felt the food had slipped from the original Máximo.",
+  "seen": "OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "El Mayor",
+  "verdict": "ok",
+  "note": "Complaints are mild: some find the food average for a view-driven rooftop.",
+  "seen": "Wanderlog, TripAdvisor (via Nova Circle)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mexico-city",
+  "name": "Churrería El Moro (Centro)",
+  "verdict": "watch",
+  "note": "Some regulars say quality and cleanliness at the Eje Central shop have slipped in recent years; often crowded.",
+  "seen": "Afar, Wanderlog",
+  "asof": "2026-12-25"
+ }
+]

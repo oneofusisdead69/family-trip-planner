@@ -1,0 +1,135 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "amparo's breakfast bistro": {
+   "google": 4.3,
+   "googleN": 600,
+   "one": 43,
+   "wl": "Amparo's Breakfast Bistro",
+   "addr": "Esquina ave 10 nt con, calle 2nt 198, Centro, 77600 Cozumel,",
+   "status": "temp"
+  },
+  "la choza": {
+   "google": 4.5,
+   "googleN": 4311,
+   "one": 87,
+   "wl": "La Choza Cozumel",
+   "addr": "10a Avenida Sur 216, Centro, 77668 Cozumel, Q.R., Mexico",
+   "status": "open"
+  },
+  "kondesa": {
+   "google": 4.6,
+   "googleN": 1005,
+   "one": 23,
+   "wl": "Kondesa",
+   "addr": "5a Avenida Sur 456, Centro, 77668 Cozumel, Q.R., Mexico",
+   "status": "open"
+  },
+  "guido's": {
+   "google": 4.7,
+   "googleN": 2815,
+   "one": 57,
+   "wl": "Guido's Restaurant",
+   "addr": "Av. Rafael E. Melgar 23, Centro, 77600 Cozumel, Q.R., Mexico",
+   "status": "open"
+  },
+  "colores y sabores": {
+   "google": 4.6,
+   "googleN": 558,
+   "one": 23,
+   "wl": "Colores y Sabores",
+   "addr": "C. 5 Sur 00020/000, entre AV RAFAEL E. MEL, Centro, 77668 Co",
+   "status": "open"
+  },
+  "casa mission": {
+   "google": 4.6,
+   "googleN": 3059,
+   "one": 71,
+   "wl": "Casa Mission",
+   "addr": "Av Lic Benito Juárez 55, Adolfo López Mateos, 77600 Cozumel,",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "K'ooben Laab",
+   "cuisine": "Italian",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cozumel",
+   "why": "If you're looking to take a break from the vibrant flavors of Mexican cuisine, Kooben Laab is a must-visit Italian restaurant nestled in Cozumel.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 1418,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 1418.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Calypso Grill Cayman Islands",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Grand Cayman",
+   "why": "Nestled in West Bay, Calypso Grill is a beloved island gem offering a blend of classic French and vibrant Caribbean cuisines.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.calypsogrillcayman.com/",
+   "google": 4.7,
+   "googleN": 635,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 635.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Bàcaro",
+   "cuisine": "Venetian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Grand Cayman",
+   "why": "Bàcaro is a Venetian gastropub that offers a sophisticated twist on cicheti, the city's version of tapas.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.bacaro.ky/",
+   "google": 4.7,
+   "googleN": 630,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 630.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Falls Steakhouse (formerly Copper Falls Steakhouse)",
+   "cuisine": "Steak house",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Grand Cayman",
+   "why": "Nestled just a short stroll from the beach along West Bay Road, The Falls Steakhouse (formerly known as Copper Falls Steakhouse) is a must-visit for steak lovers in the Cayman Islands.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 452,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 452.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 10,
+  "dinner": 9,
+  "treats": 3
+ }
+}

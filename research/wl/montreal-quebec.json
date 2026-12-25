@@ -1,0 +1,199 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "restaurant l'avenue": {
+   "google": 4.6,
+   "googleN": 5007,
+   "one": 128,
+   "wl": "L'Avenue",
+   "addr": "922 Mont-Royal Ave E, Montreal, Quebec H2J 1X1, Canada",
+   "status": "open"
+  },
+  "régine café": {
+   "google": 4.7,
+   "googleN": 4215,
+   "one": 0,
+   "wl": "Régine Café",
+   "addr": "1840 Rue Beaubien E, Montréal, QC H2G 1L6, Canada",
+   "status": "open"
+  },
+  "le café du clocher penché": {
+   "google": 4.8,
+   "googleN": 2184,
+   "one": 0,
+   "wl": "Le Clocher Penché",
+   "addr": "203 Rue Saint-Joseph E, Québec City, Quebec G1K 3B1, Canada",
+   "status": "open"
+  },
+  "les cafés du soleil": {
+   "google": 4.7,
+   "googleN": 569,
+   "one": 5,
+   "wl": "Les Cafés du Soleil",
+   "addr": "143 Rue Saint-Paul, Québec, QC G1K 3V8, Canada",
+   "status": "open"
+  },
+  "nektar caféologue": {
+   "google": 4.6,
+   "googleN": 991,
+   "one": 8,
+   "wl": "Nektar Caféologue",
+   "addr": "235 Rue Saint-Joseph E, Québec City, Quebec G1K 3B1, Canada",
+   "status": "open"
+  },
+  "bouillon bilk": {
+   "google": 4.7,
+   "googleN": 2882,
+   "one": 0,
+   "wl": "BOUILLON BILK",
+   "addr": "22 Rue Sainte-Catherine E, Montréal, QC H2X 2W5, Canada",
+   "status": "open"
+  },
+  "monarque": {
+   "google": 4.6,
+   "googleN": 2516,
+   "one": 91,
+   "wl": "Monarque",
+   "addr": "406 Rue Saint-Jacques, Montréal, QC H2Y 1S1, Canada",
+   "status": "open"
+  },
+  "restaurant bonaparte": {
+   "google": 4.6,
+   "googleN": 1738,
+   "one": 32,
+   "wl": "Restaurant Bonaparte",
+   "addr": "447 R. Saint-François-Xavier, Montreal, Quebec H2Y 2T1, Cana",
+   "status": "open"
+  },
+  "damas": {
+   "google": 4.7,
+   "googleN": 4402,
+   "one": 117,
+   "wl": "Damas",
+   "addr": "1209 Ave Van Horne, Outremont, Quebec H2V 3S5, Canada",
+   "status": "open"
+  },
+  "le clan": {
+   "google": 4.8,
+   "googleN": 2250,
+   "one": 37,
+   "wl": "Restaurant Le Clan",
+   "addr": "44 Rue des Jardins, Québec, QC G1R 3Z1, Canada",
+   "status": "open"
+  },
+  "le saint-amour": {
+   "google": 4.5,
+   "googleN": 1079,
+   "one": 34,
+   "wl": "Café Saint-Henri (Saint-Roch)",
+   "addr": "849 Rue Saint-Joseph E, Québec, QC G1K 3C8, Canada",
+   "status": "open"
+  },
+  "buvette scott": {
+   "google": 4.8,
+   "googleN": 874,
+   "one": 8,
+   "wl": "Buvette Scott",
+   "addr": "821 Rue Scott, Québec, QC G1R 3C8, Canada",
+   "status": "open"
+  },
+  "l'affaire est ketchup": {
+   "google": 4.8,
+   "googleN": 1185,
+   "one": 20,
+   "wl": "L'Affaire est ketchup",
+   "addr": "46 Rue Saint-Joseph E, Québec City, Quebec G1K 3A5, Canada",
+   "status": "open"
+  },
+  "kem coba": {
+   "google": 4.6,
+   "googleN": 2758,
+   "one": 78,
+   "wl": "Kem CoBa",
+   "addr": "60 Av. Fairmount O, Montreal, Quebec H2T 2M2, Canada",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Restaurant Tanière³",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Québec City",
+   "why": "Nestled in the heart of Old Town Quebec City, Restaurant Tanière³ offers a dining experience that goes beyond expectations.",
+   "diet": "",
+   "kids": false,
+   "url": "https://taniere3.com/",
+   "google": 4.9,
+   "googleN": 869,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 869.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "TESFA",
+   "cuisine": "Mediterranean",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Montréal",
+   "why": "Nestled in the heart of the Plateau, TESFA is a delightful little eatery that captures the essence of Eritrean cuisine.",
+   "diet": "",
+   "kids": false,
+   "url": "https://tesfa.ca/",
+   "google": 4.9,
+   "googleN": 1560,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1560.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Pâtisserie Chouquette",
+   "cuisine": "Patisserie",
+   "meal": "treats",
+   "price": "",
+   "area": "Québec City",
+   "why": "Pâtisserie Chouquette is a delightful pastry shop located near Chocolaterie Erico.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 655,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 655.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Melba",
+   "cuisine": "Modern French",
+   "meal": "lunch",
+   "price": "",
+   "area": "Québec City",
+   "why": "Restaurant Melba is a modern French gem with midcentury-inspired decor and comfortable seating.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 396,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 396.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 7,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

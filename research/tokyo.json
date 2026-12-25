@@ -1,0 +1,708 @@
+{
+ "name": "Tokyo",
+ "region": "Japan",
+ "theme": "parks",
+ "asof": "2026-12-24",
+ "why": "Tokyo Disneyland and DisneySea (with Fantasy Springs) pair with a spotless, safe city full of anime, aquariums, digital art and food kids love. Best in late March-April (cherry blossoms) or October-November; avoid Golden Week and the humid July-August peak.",
+ "bestFor": "Disney plus pop-culture city adventure",
+ "travel": "Nonstop ~11h45-12h30 from LAX and ~10h30-11h from SEA to Haneda (HND) or Narita (NRT); Haneda is ~40 min to Maihama/Disney by bus or taxi, Narita ~60-75 min. Plan for jet lag (16-17h ahead of Pacific).",
+ "stays": [
+  {
+   "name": "Tokyo Disneyland Hotel",
+   "kind": "hotel",
+   "area": "Maihama (Disney Resort)",
+   "price": "$450-900/night",
+   "why": "Victorian-style hotel at the Tokyo Disneyland gate; 93 m2 Family Rooms sleep 5.",
+   "goodFor": "Steps from Tokyo Disneyland",
+   "url": "https://www.tokyodisneyresort.jp/en/hotel/tdh/"
+  },
+  {
+   "name": "Tokyo DisneySea Fantasy Springs Hotel",
+   "kind": "hotel",
+   "area": "Inside Tokyo DisneySea",
+   "price": "$600-1,500/night",
+   "why": "Hotel inside DisneySea's Fantasy Springs; Fantasy Chateau rooms (~50 m2) sleep 5 and include park perks.",
+   "goodFor": "Ultimate Disney splurge",
+   "url": "https://www.tokyodisneyresort.jp/en/hotel/fsh/"
+  },
+  {
+   "name": "Disney Ambassador Hotel",
+   "kind": "hotel",
+   "area": "Maihama (Disney Resort)",
+   "price": "$350-700/night",
+   "why": "Art Deco hotel with 97 m2 Family Rooms that sleep 6 and Chef Mickey character dining.",
+   "goodFor": "Biggest Disney family rooms",
+   "url": "https://www.tokyodisneyresort.jp/en/hotel/dah/"
+  },
+  {
+   "name": "Toy Story Hotel",
+   "kind": "hotel",
+   "area": "Maihama (Disney Resort)",
+   "price": "$200-400/night",
+   "why": "Newest value Disney hotel themed like Andy's room; rooms sleep up to 4 (book two for both families).",
+   "goodFor": "Value Disney hotel",
+   "url": "https://www.tokyodisneyresort.jp/en/hotel/tsh/"
+  },
+  {
+   "name": "Tokyo Disney Celebration Hotel",
+   "kind": "hotel",
+   "area": "Shin-Urayasu",
+   "price": "$150-300/night",
+   "why": "Budget Disney hotel with shuttle to the parks; Quintet Rooms fit 5 with bunk bed and daybed.",
+   "goodFor": "Budget Disney option",
+   "url": "https://www.tokyodisneyresort.jp/en/hotel/dch/"
+  },
+  {
+   "name": "Hilton Tokyo Bay",
+   "kind": "hotel",
+   "area": "Maihama (Disney Official Hotel)",
+   "price": "$250-500/night",
+   "why": "Official partner hotel on the Disney monorail loop; Happy Magic rooms have kids' bunk areas.",
+   "goodFor": "Kid bunk rooms",
+   "url": ""
+  },
+  {
+   "name": "Sheraton Grande Tokyo Bay Hotel",
+   "kind": "hotel",
+   "area": "Maihama (Disney Official Hotel)",
+   "price": "$250-500/night",
+   "why": "Large resort hotel with family rooms for 4-5 and a pool, next to the Disney monorail.",
+   "goodFor": "Spacious family rooms",
+   "url": ""
+  },
+  {
+   "name": "Hotel Okura Tokyo Bay",
+   "kind": "hotel",
+   "area": "Maihama (Disney Official Hotel)",
+   "price": "$250-450/night",
+   "why": "Quieter Disney Official Hotel with larger rooms and easy monorail access.",
+   "goodFor": "Calm base near parks",
+   "url": ""
+  },
+  {
+   "name": "Keio Plaza Hotel Tokyo",
+   "kind": "hotel",
+   "area": "Shinjuku",
+   "price": "$250-500/night",
+   "why": "Big Shinjuku hotel with family rooms and Hello Kitty rooms; Airport Limousine Bus stops at the door.",
+   "goodFor": "City base with kids",
+   "url": "https://www.keioplaza.com"
+  },
+  {
+   "name": "Hotel Gracery Shinjuku",
+   "kind": "hotel",
+   "area": "Kabukicho, Shinjuku",
+   "price": "$180-320/night",
+   "why": "Famous for the Godzilla head on its terrace; Godzilla-themed rooms kids love.",
+   "goodFor": "Godzilla fans",
+   "url": ""
+  },
+  {
+   "name": "MIMARU SUITES Tokyo Asakusa",
+   "kind": "rental",
+   "area": "Asakusa",
+   "price": "$250-450/night",
+   "why": "Apartment hotel where every unit is a two-bedroom suite; largest (up to 74 m2) sleep 8 with kitchen.",
+   "goodFor": "Two families in one unit",
+   "url": "https://mimaruhotels.com"
+  },
+  {
+   "name": "MIMARU Tokyo Shinjuku West",
+   "kind": "rental",
+   "area": "Nishi-Shinjuku",
+   "price": "$220-400/night",
+   "why": "Apartment rooms for up to 6 with kitchenettes, near Shinjuku Station.",
+   "goodFor": "Family apartments",
+   "url": "https://mimaruhotels.com"
+  },
+  {
+   "name": "MIMARU Tokyo Kinshicho",
+   "kind": "rental",
+   "area": "Kinshicho (near Skytree)",
+   "price": "$180-320/night",
+   "why": "One-bedroom apartments for 6 with kitchen; easy trains to Disney and Asakusa.",
+   "goodFor": "Value apartments",
+   "url": "https://mimaruhotels.com/hotel/kinshicho/"
+  },
+  {
+   "name": "Oakwood Premier Tokyo",
+   "kind": "rental",
+   "area": "Marunouchi (Tokyo Station)",
+   "price": "$400-800/night",
+   "why": "Five-star serviced apartments with studios and multi-bedroom suites and kitchens.",
+   "goodFor": "Upscale serviced apartment",
+   "url": ""
+  },
+  {
+   "name": "Tokyo Bay Maihama Hotel Club Resort",
+   "kind": "hotel",
+   "area": "Maihama (Disney Partner)",
+   "price": "$200-400/night",
+   "why": "Disney partner hotel with large rooms sleeping 4-6 and a shuttle to the parks.",
+   "goodFor": "Large partner-hotel rooms",
+   "url": ""
+  },
+  {
+   "name": "Licensed vacation apartments in Asakusa/Ryogoku (Airbnb)",
+   "kind": "rental",
+   "area": "Asakusa / Ryogoku",
+   "price": "$150-350/night",
+   "why": "Registered minpaku homes with 2-3 bedrooms are common here; east side has direct trains toward Maihama.",
+   "goodFor": "Budget multi-bedroom",
+   "url": ""
+  },
+  {
+   "name": "Shinjuku/Shibuya family apartments (Airbnb)",
+   "kind": "rental",
+   "area": "Shinjuku / Shibuya",
+   "price": "$200-450/night",
+   "why": "Licensed 2-3 bedroom apartments near major stations; check the registration number before booking.",
+   "goodFor": "Central city apartment",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Tokyo Disneyland",
+   "category": "parks",
+   "why": "Classic Disney park with exclusives like Pooh's Hunny Hunt and the Beauty and the Beast ride.",
+   "duration": "full day",
+   "cost": "~$60-75/adult (8,900-10,900 yen, date-based); kids less",
+   "kids": true,
+   "url": "https://www.tokyodisneyresort.jp/en/tdl/"
+  },
+  {
+   "name": "Tokyo DisneySea",
+   "category": "parks",
+   "why": "Widely called the most beautiful Disney park; Fantasy Springs adds Frozen, Tangled and Peter Pan.",
+   "duration": "full day",
+   "cost": "~$60-75/adult (date-based); kids less",
+   "kids": true,
+   "url": "https://www.tokyodisneyresort.jp/en/tds/"
+  },
+  {
+   "name": "teamLab Planets",
+   "category": "museums",
+   "why": "Walk-through digital art in Toyosu where you wade barefoot through water rooms; book ahead.",
+   "duration": "2-3 hours",
+   "cost": "~$25/adult, ~$9/child (4-12)",
+   "kids": true,
+   "url": "https://www.teamlab.art/e/planets/"
+  },
+  {
+   "name": "teamLab Borderless",
+   "category": "museums",
+   "why": "Immersive art museum at Azabudai Hills with rooms that flow into each other.",
+   "duration": "2-3 hours",
+   "cost": "~$25-35/adult, kids less",
+   "kids": true,
+   "url": "https://www.teamlab.art/e/borderless-azabudai/"
+  },
+  {
+   "name": "Ghibli Museum",
+   "category": "museums",
+   "why": "Whimsical Mitaka museum with Catbus room and exclusive short films; tickets sell out on the 10th of prior month.",
+   "duration": "half day",
+   "cost": "~$7/adult, ~$3-5/child",
+   "kids": true,
+   "url": "https://www.ghibli-museum.jp/en/"
+  },
+  {
+   "name": "Warner Bros. Studio Tour Tokyo - The Making of Harry Potter",
+   "category": "museums",
+   "why": "Sets, props and Great Hall at the former Toshimaen; prices updated July 2026.",
+   "duration": "half day",
+   "cost": "~$45/adult, kids less",
+   "kids": true,
+   "url": "https://www.wbstudiotour.jp/en/"
+  },
+  {
+   "name": "Pokemon Center Mega Tokyo",
+   "category": "shopping",
+   "why": "Biggest Pokemon store, in Sunshine City Ikebukuro, next to the aquarium.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Nintendo Tokyo",
+   "category": "shopping",
+   "why": "Official Nintendo store in Shibuya Parco with Mario and Zelda goods.",
+   "duration": "1 hour",
+   "cost": "Free entry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "PokePark Kanto at Yomiuriland",
+   "category": "parks",
+   "why": "New outdoor Pokemon park that opened Feb 2026 inside Yomiuriland; timed tickets.",
+   "duration": "full day",
+   "cost": "Check site; advance tickets required",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sanrio Puroland",
+   "category": "parks",
+   "why": "Indoor Hello Kitty theme park with shows and gentle rides; good rainy-day pick.",
+   "duration": "half day",
+   "cost": "~$25-35/person",
+   "kids": true,
+   "url": "https://en.puroland.jp"
+  },
+  {
+   "name": "Ueno Zoo",
+   "category": "animals",
+   "why": "Japan's oldest zoo in Ueno Park; note the pandas have returned to China.",
+   "duration": "half day",
+   "cost": "~$4/adult, kids free-$1.50",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sunshine Aquarium",
+   "category": "animals",
+   "why": "Rooftop aquarium in Ikebukuro with 'flying' penguins over the city skyline.",
+   "duration": "2 hours",
+   "cost": "~$18/adult, ~$9/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "National Museum of Nature and Science",
+   "category": "museums",
+   "why": "Dinosaur skeletons, space and a hands-on kids' discovery area in Ueno Park.",
+   "duration": "half day",
+   "cost": "~$4/adult, kids free",
+   "kids": true,
+   "url": "https://www.kahaku.go.jp/english/"
+  },
+  {
+   "name": "Miraikan (National Museum of Emerging Science)",
+   "category": "museums",
+   "why": "Odaiba science museum with robots and a giant Earth display.",
+   "duration": "half day",
+   "cost": "~$5/adult, ~$2/child",
+   "kids": true,
+   "url": "https://www.miraikan.jst.go.jp/en/"
+  },
+  {
+   "name": "Unicorn Gundam statue and Odaiba",
+   "category": "sights",
+   "why": "Life-size Gundam at DiverCity with transformation shows; seaside promenade nearby.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Senso-ji and Nakamise Street",
+   "category": "sights",
+   "why": "Tokyo's oldest temple with a snack-lined approach; magical lit up at night.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tokyo Skytree",
+   "category": "sights",
+   "why": "634 m tower with glass-floor decks over the city; Solamachi mall below.",
+   "duration": "2 hours",
+   "cost": "~$20-30/adult, kids less",
+   "kids": true,
+   "url": "https://www.tokyo-skytree.jp/en/"
+  },
+  {
+   "name": "Shibuya Crossing and Shibuya Sky",
+   "category": "sights",
+   "why": "See the world's busiest crossing, then the open-air rooftop deck at sunset.",
+   "duration": "2 hours",
+   "cost": "Shibuya Sky ~$15-20/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Meiji Jingu and Harajuku Takeshita Street",
+   "category": "sights",
+   "why": "Forest shrine walk paired with Harajuku's colorful crepe and candy street.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Edo-Tokyo Museum",
+   "category": "museums",
+   "why": "Reopened March 2026 after renovation; life-size Edo town models kids can explore.",
+   "duration": "2-3 hours",
+   "cost": "~$5/adult, kids free-low",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tokyo Cruise water bus",
+   "category": "water",
+   "why": "Futuristic boat from Asakusa down the Sumida River to Odaiba.",
+   "duration": "1 hour",
+   "cost": "~$10-15/adult, half for kids",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tsukiji Outer Market food walk",
+   "category": "food",
+   "why": "Graze tamagoyaki, grilled seafood and strawberry mochi; go early morning.",
+   "duration": "2 hours",
+   "cost": "~$20-40/person grazing",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sumo at Ryogoku Kokugikan",
+   "category": "sports",
+   "why": "Tokyo tournaments in January, May and September; tickets sell fast.",
+   "duration": "half day",
+   "cost": "~$30-100/seat",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Japanese baseball at Tokyo Dome",
+   "category": "sports",
+   "why": "Yomiuri Giants games with lively chanting fans; season late March-October.",
+   "duration": "3 hours",
+   "cost": "~$15-50/seat",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mount Takao hike",
+   "category": "outdoors",
+   "why": "Easy mountain with cable car, monkey park and views of Fuji on clear days; 1 hour from Shinjuku.",
+   "duration": "full day",
+   "cost": "Cable car ~$4/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kabuki-za single-act tickets",
+   "category": "shows",
+   "why": "Watch one act of kabuki in Ginza without committing to a full program.",
+   "duration": "1-2 hours",
+   "cost": "~$7-15/person",
+   "kids": false,
+   "url": "https://www.kabuki-za.co.jp"
+  },
+  {
+   "name": "Spa LaQua at Tokyo Dome City",
+   "category": "relax",
+   "why": "Urban hot-spring baths and lounges; adults recharge while kids ride the attractions next door.",
+   "duration": "2-3 hours",
+   "cost": "~$20-30/adult",
+   "kids": false,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Chef Mickey",
+   "cuisine": "Character buffet",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Disney Ambassador Hotel",
+   "why": "Mickey and friends visit tables at Tokyo Disney's character buffet.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tsukiji Outer Market stalls",
+   "cuisine": "Japanese street food",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Tsukiji",
+   "why": "Fresh tamagoyaki, grilled scallops and rice bowls first thing in the morning.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Eggs 'n Things Harajuku",
+   "cuisine": "Pancakes",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Harajuku",
+   "why": "Hawaii-style pancakes piled with whipped cream; easy for picky eaters.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Komeda's Coffee",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Multiple locations",
+   "why": "Nagoya cafe chain with free toast-and-egg morning set with coffee.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sushi Zanmai Tsukiji",
+   "cuisine": "Sushi",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tsukiji",
+   "why": "24-hour sushi chain with fair prices and English menus.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sushiro",
+   "cuisine": "Conveyor sushi",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Citywide",
+   "why": "Kids love ordering by tablet and watching plates arrive on the belt.",
+   "diet": "Some vegetable/egg plates",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kura Sushi Harajuku",
+   "cuisine": "Conveyor sushi",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Harajuku",
+   "why": "Flagship with pop-art decor and the plate-drop capsule prize game.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ichiran Shibuya",
+   "cuisine": "Tonkotsu ramen",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Shibuya",
+   "why": "Solo booths and a checklist to customize noodles; open late.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tokyo Ramen Street",
+   "cuisine": "Ramen",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Tokyo Station basement",
+   "why": "Eight famous ramen shops in one corridor; handy on travel days.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tonkatsu Maisen Aoyama",
+   "cuisine": "Tonkatsu",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Omotesando",
+   "why": "Crispy pork cutlets in a converted bathhouse; kids' sets available.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pokemon Cafe Tokyo",
+   "cuisine": "Themed cafe",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Nihonbashi Takashimaya",
+   "why": "Reopened June 2026 after renewal; Pikachu-shaped dishes. Reserve online only.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pokemon-cafe.jp/en/"
+  },
+  {
+   "name": "Gonpachi Nishi-Azabu",
+   "cuisine": "Izakaya",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Nishi-Azabu",
+   "why": "The 'Kill Bill' restaurant with soba, yakitori and a lively two-story hall.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Zauo Shinjuku",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Shinjuku",
+   "why": "Fish from a pond in a boat-shaped dining room; the chef cooks your catch.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Asakusa Imahan",
+   "cuisine": "Sukiyaki",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Asakusa",
+   "why": "Historic sukiyaki house cooking wagyu at your table.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gyukatsu Motomura",
+   "cuisine": "Beef cutlet",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Shibuya / Shinjuku",
+   "why": "Sear your own beef cutlet on a mini stone grill; lines but quick.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tempura Tsunahachi",
+   "cuisine": "Tempura",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Shinjuku",
+   "why": "Since 1923; tempura sets served fresh from the fryer.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Monja Street restaurants",
+   "cuisine": "Monjayaki",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Tsukishima",
+   "why": "Cook gooey monjayaki and okonomiyaki on table griddles yourself.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Okonomiyaki Sometaro",
+   "cuisine": "Okonomiyaki",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Asakusa",
+   "why": "Old wooden house where families cook pancakes at floor tables.",
+   "diet": "Vegetable versions",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ippudo",
+   "cuisine": "Ramen",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Citywide",
+   "why": "Reliable Hakata ramen with kids' bowls and gyoza.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Royal Host",
+   "cuisine": "Family restaurant",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Citywide",
+   "why": "Japan's classic family restaurant with curries, hamburg steak and parfaits.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "CoCo Ichibanya",
+   "cuisine": "Japanese curry",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Citywide",
+   "why": "Pick your spice level from mild for kids to fiery for adults.",
+   "diet": "Vegetable curry",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Uobei Shibuya",
+   "cuisine": "Sushi",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Shibuya",
+   "why": "Sushi delivered by express lane after tablet order; fun and cheap.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kirby Cafe Tokyo",
+   "cuisine": "Themed cafe",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Tokyo Skytree Town Solamachi",
+   "why": "Kirby-shaped desserts; book far ahead.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Marion Crepes",
+   "cuisine": "Crepes",
+   "meal": "treats",
+   "price": "$",
+   "area": "Harajuku Takeshita Street",
+   "why": "Iconic Harajuku crepe stand since 1976.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Asakusa Kagetsudo",
+   "cuisine": "Melonpan",
+   "meal": "treats",
+   "price": "$",
+   "area": "Asakusa",
+   "why": "Giant fresh melonpan near Senso-ji, sometimes with ice cream inside.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Shiseido Parlour Ginza",
+   "cuisine": "Dessert parlor",
+   "meal": "treats",
+   "price": "$$$",
+   "area": "Ginza",
+   "why": "Classic Ginza parlor famous for strawberry parfaits.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tokyo Disney Resort popcorn wagons",
+   "cuisine": "Park snacks",
+   "meal": "treats",
+   "price": "$",
+   "area": "Tokyo Disneyland and DisneySea",
+   "why": "Flavors like curry and caramel in collectible character buckets.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Haystack Rock tidepools",
+   "category": "animals",
+   "why": "Low-tide pools with sea stars and anemones; puffins April-mid-July; volunteers Mar-Oct.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Ecola State Park",
+   "category": "outdoors",
+   "why": "The one easy outing: short walk to viewpoints and picnic spots just north of Cannon Beach.",
+   "duration": "2-3 hours",
+   "cost": "$10 day-use",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/",
+   "lux": false
+  },
+  {
+   "name": "Fort Stevens State Park",
+   "category": "outdoors",
+   "why": "Drive-up look at the Peter Iredale shipwreck on the beach and old military batteries.",
+   "duration": "half day",
+   "cost": "$10 day-use",
+   "kids": true,
+   "url": "https://stateparks.oregon.gov/",
+   "lux": false
+  },
+  {
+   "name": "Astoria Column",
+   "category": "sights",
+   "why": "Climb 164 steps for 360-degree views and toss balsa gliders from the top.",
+   "duration": "1 hour",
+   "cost": "$5 parking",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Columbia River Maritime Museum",
+   "category": "museums",
+   "why": "Ships, Coast Guard rescue exhibits and a lightship to tour on the river.",
+   "duration": "2 hours",
+   "cost": "~$18/adult, ~$8/child",
+   "kids": true,
+   "url": "https://www.crmm.org/",
+   "lux": false
+  },
+  {
+   "name": "Tillamook Creamery",
+   "category": "food",
+   "why": "Self-guided factory viewing, cheese samples and huge ice cream scoops.",
+   "duration": "1-2 hours",
+   "cost": "Free (ice cream extra)",
+   "kids": true,
+   "url": "https://www.tillamook.com/creamery",
+   "lux": false
+  },
+  {
+   "name": "Three Capes Scenic Route",
+   "category": "sights",
+   "why": "Loop past Cape Meares Lighthouse and Cape Lookout; huge views.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Oregon Coast Aquarium",
+   "category": "animals",
+   "why": "The coast's top attraction: otters, seals, shark tunnel and giant octopus.",
+   "duration": "half day",
+   "cost": "~$30/adult, ~$20/child",
+   "kids": true,
+   "url": "https://aquarium.org/",
+   "lux": false
+  },
+  {
+   "name": "Yaquina Head Lighthouse",
+   "category": "sights",
+   "why": "Oregon's tallest lighthouse with ranger-led tidepooling; tower tours need kids 42 in+.",
+   "duration": "2-3 hours",
+   "cost": "$7/vehicle",
+   "kids": true,
+   "url": "https://www.blm.gov/visit/yaquina-head",
+   "lux": false
+  },
+  {
+   "name": "Newport Bayfront sea lions",
+   "category": "animals",
+   "why": "Barking sea lions on the docks plus shops and saltwater taffy.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Heceta Head Lighthouse",
+   "category": "sights",
+   "why": "Photogenic lighthouse above a sandy cove with caves and tidepools.",
+   "duration": "1-2 hours",
+   "cost": "$5 day-use",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Sea Lion Caves",
+   "category": "animals",
+   "why": "Elevator down to a huge sea cave where Steller sea lions gather, especially in winter.",
+   "duration": "1 hour",
+   "cost": "~$18/adult, ~$12/child",
+   "kids": true,
+   "url": "https://www.sealioncaves.com/",
+   "lux": false
+  },
+  {
+   "name": "Sandland Adventures dune buggy ride",
+   "category": "adventure",
+   "why": "Guided buggy rides over the Oregon Dunes; book a private sand-rail tour for just your group.",
+   "duration": "2 hours",
+   "cost": "~$30-45/person; private sand-rail tours available from local outfitters",
+   "kids": true,
+   "url": "https://sandland.com/",
+   "lux": false
+  },
+  {
+   "name": "Storm watching",
+   "category": "relax",
+   "why": "Nov-Mar Pacific storms are a show from a fireplace oceanfront suite at Stephanie Inn, Surfsand or Headlands.",
+   "duration": "flexible",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private helicopter tour over Cannon Beach",
+   "category": "adventure",
+   "why": "Private flights (only your group aboard) over Haystack Rock, Tillamook Head and Seaside with Oregon Helicopters.",
+   "duration": "15-30 min",
+   "cost": "From ~$109-139+ per flight",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private Zodiac whale-watching charter, Depoe Bay",
+   "category": "animals",
+   "why": "Charter a 6-passenger Zodiac with a naturalist (Whale Research Eco Excursions or Whale's Tail Charters) for close gray-whale viewing; migration peaks late Dec-Jan and Mar-Jun.",
+   "duration": "1.5 hours",
+   "cost": "~$430+ private charter",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private sport-fishing and crabbing charter, Depoe Bay",
+   "category": "water",
+   "why": "Book a whole boat with Dockside Charters for bottom fishing and Dungeness crabbing; the crew cleans the catch.",
+   "duration": "5 hours",
+   "cost": "~$1,000-1,800 private boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Dory boat outing from Cape Kiwanda",
+   "category": "water",
+   "why": "Headlands' Adventure Coaches can book a ride on Pacific City's famous dory boats, which launch straight off the beach.",
+   "duration": "3-4 hours",
+   "cost": "~$200-300/person (ask Headlands)",
+   "kids": false,
+   "url": "https://headlandslodge.com/",
+   "lux": true
+  },
+  {
+   "name": "Resort spa day",
+   "category": "relax",
+   "why": "Massages and saunas at Stephanie Inn, Headlands, Salishan or Overleaf, with ocean views.",
+   "duration": "half day",
+   "cost": "~$180-300 per treatment",
+   "kids": false,
+   "url": "https://www.stephanie-inn.com/",
+   "lux": true
+  },
+  {
+   "name": "Stephanie Inn dining room tasting dinner",
+   "category": "food",
+   "why": "Multi-course Pacific Northwest dinner with Oregon wine pairings at the coast's top resort dining room.",
+   "duration": "2-3 hours",
+   "cost": "~$150+/person",
+   "kids": false,
+   "url": "https://www.stephanie-inn.com/",
+   "lux": true
+  },
+  {
+   "name": "Bandon Dunes golf and Punchbowl putting course",
+   "category": "sports",
+   "why": "Play a world-ranked links course with a caddie, or the free 100,000 sq ft Punchbowl putting course; the bars and dining rooms are great for non-golfers too.",
+   "duration": "half day",
+   "cost": "Green fees ~$200-400+; Punchbowl free for guests",
+   "kids": true,
+   "url": "https://www.bandondunesgolf.com/",
+   "lux": true
+  },
+  {
+   "name": "Cannon Beach and Astoria tasting rooms",
+   "category": "food",
+   "why": "Pilot House Distilling (Astoria and Cannon Beach), Cannon Beach Distillery and Puffin Wines for spirits and wine flights.",
+   "duration": "2-3 hours",
+   "cost": "~$15-30 per flight",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Salishan Aerial Park",
+   "category": "adventure",
+   "why": "Ropes course and ziplines in the forest at Salishan resort.",
+   "duration": "2 hours",
+   "cost": "~$50-70/person",
+   "kids": true,
+   "url": "https://www.salishan.com/",
+   "lux": false
+  }
+ ]
+}

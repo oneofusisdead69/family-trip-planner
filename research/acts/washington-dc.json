@@ -1,0 +1,254 @@
+{
+ "acts": [
+  {
+   "name": "Private guided DC tour by luxury SUV",
+   "category": "sights",
+   "why": "Custom half- or full-day tour in a chauffeured Escalade or Sprinter covering the monuments and memorials without walking or parking hassles.",
+   "duration": "4-7 hours",
+   "cost": "~$550+/person or ~$1,500-3,000 per vehicle",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Monuments by night private tour",
+   "category": "sights",
+   "why": "Private evening drive and walk to the lit-up Lincoln, MLK, WWII and Jefferson memorials, when crowds and heat are gone.",
+   "duration": "2-3 hours",
+   "cost": "~$400-900 per group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private Smithsonian guided museum tour",
+   "category": "museums",
+   "why": "A private guide builds a highlights route across Air and Space, Natural History and American History; admission is free, so you pay only for the guide.",
+   "duration": "3-4 hours",
+   "cost": "~$400-900 per group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "National Air and Space Museum",
+   "category": "museums",
+   "why": "Rockets, planes and Apollo artifacts in the renovated flagship museum; free timed-entry pass required.",
+   "duration": "half day",
+   "cost": "Free (timed pass)",
+   "kids": true,
+   "url": "https://airandspace.si.edu",
+   "lux": false
+  },
+  {
+   "name": "National Museum of Natural History",
+   "category": "museums",
+   "why": "Fossil hall, the Hope Diamond and world-class gem galleries.",
+   "duration": "2-4 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://naturalhistory.si.edu",
+   "lux": false
+  },
+  {
+   "name": "National Museum of African American History and Culture",
+   "category": "museums",
+   "why": "Powerful, beautifully designed museum and one of DC's most in-demand; free timed pass.",
+   "duration": "2-4 hours",
+   "cost": "Free (timed pass)",
+   "kids": true,
+   "url": "https://nmaahc.si.edu",
+   "lux": false
+  },
+  {
+   "name": "National Gallery of Art",
+   "category": "museums",
+   "why": "Old masters, the only Leonardo in the Americas, and the modern East Building with its rooftop terrace.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nga.gov",
+   "lux": false
+  },
+  {
+   "name": "U.S. Holocaust Memorial Museum",
+   "category": "museums",
+   "why": "Moving and essential; timed passes needed in peak months.",
+   "duration": "2-3 hours",
+   "cost": "Free (pass Mar-Aug)",
+   "kids": false,
+   "url": "https://www.ushmm.org",
+   "lux": false
+  },
+  {
+   "name": "International Spy Museum private tour",
+   "category": "museums",
+   "why": "Interactive undercover-mission museum; private tours led by former intelligence officers make it a VIP visit.",
+   "duration": "2-3 hours",
+   "cost": "~$30-35/adult general; private tour on request",
+   "kids": true,
+   "url": "https://www.spymuseum.org",
+   "lux": true
+  },
+  {
+   "name": "Planet Word",
+   "category": "museums",
+   "why": "Clever interactive language museum in a grand 1869 schoolhouse; surprisingly fun for adults.",
+   "duration": "2 hours",
+   "cost": "Free (suggested donation)",
+   "kids": true,
+   "url": "https://planetwordmuseum.org",
+   "lux": false
+  },
+  {
+   "name": "Washington Monument",
+   "category": "sights",
+   "why": "Elevator to the top for the best view of the Mall; book timed tickets early.",
+   "duration": "1 hour",
+   "cost": "Free (+$1 online)",
+   "kids": true,
+   "url": "https://www.nps.gov/wamo/",
+   "lux": false
+  },
+  {
+   "name": "U.S. Capitol tour (via your congressional office)",
+   "category": "sights",
+   "why": "Request a staff-led tour through your representative's office for a more personal visit than the standard tour.",
+   "duration": "1-2 hours",
+   "cost": "Free (reserve)",
+   "kids": true,
+   "url": "https://www.visitthecapitol.gov",
+   "lux": false
+  },
+  {
+   "name": "Lincoln Memorial & monuments walk",
+   "category": "sights",
+   "why": "The essential DC sight along the Reflecting Pool.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/linc/",
+   "lux": false
+  },
+  {
+   "name": "Private Potomac yacht charter from The Wharf",
+   "category": "water",
+   "why": "Private captained boat (up to 10-12 guests) past the monuments, Georgetown and Old Town Alexandria; best at sunset with drinks aboard.",
+   "duration": "2-4 hours",
+   "cost": "~$600-1,500 per charter",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "George Washington's Mount Vernon private tour",
+   "category": "sights",
+   "why": "Private guide (some are military historians) with hotel pickup covers the mansion, museum and grounds, admission included.",
+   "duration": "4 hours",
+   "cost": "~$30/adult admission; private ~$500-1,000 per group",
+   "kids": true,
+   "url": "https://www.mountvernon.org",
+   "lux": true
+  },
+  {
+   "name": "Kennedy Center performance in premium seats",
+   "category": "shows",
+   "why": "Touring Broadway, the National Symphony and Washington National Opera; book box or orchestra seats, and catch the free Millennium Stage before.",
+   "duration": "2-3 hours",
+   "cost": "~$80-250/seat premium",
+   "kids": true,
+   "url": "https://www.kennedy-center.org",
+   "lux": true
+  },
+  {
+   "name": "Jazz at Blues Alley",
+   "category": "shows",
+   "why": "Georgetown's legendary supper-club jazz room, open since 1965.",
+   "duration": "2 hours",
+   "cost": "~$35-75/person plus minimum",
+   "kids": false,
+   "url": "https://www.bluesalley.com",
+   "lux": false
+  },
+  {
+   "name": "Spa day at Four Seasons or Salamander",
+   "category": "relax",
+   "why": "Treatment day at a top hotel spa with pool access at both.",
+   "duration": "half day",
+   "cost": "~$250-450 per treatment",
+   "kids": false,
+   "url": "https://www.fourseasons.com/washington/",
+   "lux": true
+  },
+  {
+   "name": "Whiskey tasting at Jack Rose Dining Saloon",
+   "category": "food",
+   "why": "Guided flight from one of the largest whiskey collections in the Western Hemisphere, with a rooftop terrace.",
+   "duration": "1.5-2 hours",
+   "cost": "~$50-200/person",
+   "kids": false,
+   "url": "https://www.jackrosediningsaloon.com",
+   "lux": true
+  },
+  {
+   "name": "Virginia wine country private tour",
+   "category": "food",
+   "why": "Chauffeured day to Middleburg-area estates such as RdV Vineyards, about an hour west of DC.",
+   "duration": "full day",
+   "cost": "~$1,000-2,000 per group plus tastings",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Smithsonian's National Zoo",
+   "category": "animals",
+   "why": "Giant pandas are back (since 2025), plus elephants and great apes.",
+   "duration": "half day",
+   "cost": "Free (parking extra)",
+   "kids": true,
+   "url": "https://nationalzoo.si.edu",
+   "lux": false
+  },
+  {
+   "name": "U.S. Botanic Garden",
+   "category": "parks",
+   "why": "Jungle conservatory and seasonal displays at the foot of the Capitol.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.usbg.gov",
+   "lux": false
+  },
+  {
+   "name": "C&O Canal towpath stroll in Georgetown",
+   "category": "outdoors",
+   "why": "The one easy outdoor outing: flat canal-side walk from Georgetown, finishing at waterfront restaurants.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/choh/",
+   "lux": false
+  },
+  {
+   "name": "Washington Nationals game in club seats",
+   "category": "sports",
+   "why": "Baseball at Nationals Park; club seats or a suite add in-seat service and air-conditioned lounges.",
+   "duration": "3-4 hours",
+   "cost": "~$20-100/seat; club ~$150-350",
+   "kids": true,
+   "url": "https://www.mlb.com/nationals",
+   "lux": false
+  },
+  {
+   "name": "Georgetown shopping and waterfront",
+   "category": "shopping",
+   "why": "M Street boutiques, the canal and waterfront dining in DC's prettiest neighborhood.",
+   "duration": "half day",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

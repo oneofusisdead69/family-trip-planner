@@ -1,0 +1,173 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "dishoom edinburgh": {
+   "google": 4.8,
+   "googleN": 21808,
+   "one": 388,
+   "wl": "Dishoom Edinburgh",
+   "addr": "3a St Andrew Sq, Edinburgh, EH2 2BD, United Kingdom",
+   "status": "open"
+  },
+  "the edinburgh larder": {
+   "google": 4.6,
+   "googleN": 4557,
+   "one": 116,
+   "wl": "The Edinburgh Larder - Blackfriars Street",
+   "addr": "15 Blackfriars St, Edinburgh, EH1 1NB, United Kingdom",
+   "status": "open"
+  },
+  "the milkman": {
+   "google": 4.4,
+   "googleN": 3643,
+   "one": 131,
+   "wl": "The Milkman",
+   "addr": "7 Cockburn St, Edinburgh, EH1 1BP, United Kingdom",
+   "status": "open"
+  },
+  "loudons fountainbridge": {
+   "google": 4.4,
+   "googleN": 1375,
+   "one": 46,
+   "wl": "Loudons Fountainbridge",
+   "addr": "94B Fountainbridge, Edinburgh, EH3 9QA, United Kingdom",
+   "status": "open"
+  },
+  "makars gourmet mash bar": {
+   "google": 4.8,
+   "googleN": 11101,
+   "one": 157,
+   "wl": "Makars Mash Bar",
+   "addr": "9-12 Bank St, Edinburgh, EH1 2LN, United Kingdom",
+   "status": "open"
+  },
+  "the kitchin": {
+   "google": 4.7,
+   "googleN": 2532,
+   "one": 44,
+   "wl": "The Kitchin",
+   "addr": "78, Leith, Edinburgh EH6 6LX, United Kingdom",
+   "status": "open"
+  },
+  "restaurant martin wishart": {
+   "google": 4.7,
+   "googleN": 604,
+   "one": 9,
+   "wl": "Restaurant Martin Wishart",
+   "addr": "54 Shore, Leith, Edinburgh EH6 6RA, United Kingdom",
+   "status": "open"
+  },
+  "timberyard": {
+   "google": 4.6,
+   "googleN": 967,
+   "one": 25,
+   "wl": "TIMBERYARD",
+   "addr": "10 Lady Lawson St, Edinburgh, EH3 9DS, United Kingdom",
+   "status": "open"
+  },
+  "wedgwood the restaurant": {
+   "google": 4.7,
+   "googleN": 994,
+   "one": 17,
+   "wl": "Wedgwood The Restaurant",
+   "addr": "267 Canongate, Royal Mile, Edinburgh EH8 8BQ, United Kingdom",
+   "status": "open"
+  },
+  "café st honoré": {
+   "google": 4.6,
+   "googleN": 550,
+   "one": 8,
+   "wl": "Cafe St Honorė",
+   "addr": "34 Thistle St N W Ln, Edinburgh, EH2 1EA, United Kingdom",
+   "status": "open"
+  },
+  "the devil's advocate": {
+   "google": 4.4,
+   "googleN": 5401,
+   "one": 199,
+   "wl": "The Devil's Advocate",
+   "addr": "9 Advocate's Cl, Edinburgh, EH1 1ND, United Kingdom",
+   "status": "open"
+  },
+  "mary's milk bar": {
+   "google": 4.7,
+   "googleN": 2923,
+   "one": 52,
+   "wl": "Mary's Milk Bar",
+   "addr": "19 Grassmarket, Edinburgh, EH1 2HS, United Kingdom",
+   "status": "open"
+  },
+  "the piemaker": {
+   "google": 4.6,
+   "googleN": 1840,
+   "one": 45,
+   "wl": "The Piemaker",
+   "addr": "38 South Bridge, Edinburgh, EH1 1LL, United Kingdom",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Union of Genius",
+   "cuisine": "Soup",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Edinburgh",
+   "why": "Union of Genius, located on Forrest Road in Edinburgh, is a cozy and ethical soup cafe that offers a daily selection of delicious soups.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 1260,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1260.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Quinn’s cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Edinburgh",
+   "why": "Quinn's Cafe, located in Edinburgh, is a top-rated lunch spot known for its fabulous food and welcoming service.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 1277,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1277.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Scotch Whisky Experience",
+   "cuisine": "Food & Drink",
+   "meal": "dinner",
+   "price": "",
+   "area": "Edinburgh",
+   "why": "Nestled just a stone's throw from Edinburgh Castle, The Scotch Whisky Experience is a must-visit for anyone keen to delve into the rich world of Scotch whisky.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.scotchwhiskyexperience.co.uk/",
+   "google": 4.7,
+   "googleN": 11753,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 11753.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

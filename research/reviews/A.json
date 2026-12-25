@@ -1,0 +1,506 @@
+[
+ {
+  "slug": "park-city",
+  "name": "Harvest",
+  "verdict": "ok",
+  "note": "No 1-star content surfaced; only notes that it gets busy and hectic during events.",
+  "seen": "MapQuest, HappyCow, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "The Bridge Cafe and Grill",
+  "verdict": "ok",
+  "note": "Complaints are mostly about crowding and the host's seating; recent reviews praise friendly staff.",
+  "seen": "MapQuest, Casago, Groupon, Atmosfy",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Bartolo's",
+  "verdict": "ok",
+  "note": "No Park City complaints found; soggy, bland pasta complaints are for the separate Farmington branch.",
+  "seen": "OpenTable, Salt Lake Tribune, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Hearth and Hill",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets; visible reviews are positive.",
+  "seen": "MapQuest, Wanderlog, Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Davanza's",
+  "verdict": "ok",
+  "note": "One undated review says a manager yelled they didn't need the customer's business; otherwise small space and busy.",
+  "seen": "Wanderlog, Gayot, Airbnb",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Freshies Lobster Co.",
+  "verdict": "watch",
+  "note": "Several reviews mention very slow service from short staffing; some found shell in lobster rolls.",
+  "seen": "Wanderlog, MapQuest, Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Vessel Kitchen",
+  "verdict": "ok",
+  "note": "Complaints are minor: occasional dry or bland dishes, missing delivery items, hot dining room.",
+  "seen": "HappyCow, DoorDash, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Tarahumara",
+  "verdict": "unknown",
+  "note": "No 1-star review content found in snippets; older professional reviews are mixed-positive.",
+  "seen": "Birdeye, Deseret News, MapQuest",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Riverhorse on Main",
+  "verdict": "unknown",
+  "note": "No low-star review text surfaced; ratings on OpenTable and Birdeye are strong (4.5-4.6).",
+  "seen": "OpenTable, Birdeye, Tripexpert",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Twisted Fern",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and moderate noise.",
+  "seen": "OpenTable, MapQuest, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Fletcher's",
+  "verdict": "unknown",
+  "note": "No low-star review content found; only a note that Main Street parking is limited.",
+  "seen": "OpenTable, Wanderlog, MapQuest",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Handle",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices; one unexplained 1/5 food score.",
+  "seen": "Restaurantji, HappyCow, Birdeye",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Firewood",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices (2019-2020 reviews); nothing recent found.",
+  "seen": "OpenTable, MapQuest",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Chimayo",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and an odd fried-spaghetti garnish.",
+  "seen": "Restaurantji, Foursquare, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Yuki Yama Sushi",
+  "verdict": "unknown",
+  "note": "No low-star review content found; reviews praise fresh fish and fast service.",
+  "seen": "OpenTable, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Atticus Coffee, Teahouse & Gifts",
+  "verdict": "unknown",
+  "note": "No low-star review content found; reviews praise coffee, atmosphere and staff.",
+  "seen": "Restaurantji, Wanderlog, Groupon",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "park-city",
+  "name": "Hugo Coffee",
+  "verdict": "unknown",
+  "note": "No low-star review content found; some listings mark it closed, so check hours (inside visitor center).",
+  "seen": "MapQuest, BringFido, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Crepe Montagne",
+  "verdict": "watch",
+  "note": "Complaints are small space, no reservations and so-so breakfast; Google showed it temporarily closed, so confirm it is open.",
+  "seen": "Wanderlog, Google, Indagare",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Mount Currie Coffee Company",
+  "verdict": "ok",
+  "note": "Only complaint found: one reviewer felt the coffee became average after a bean change.",
+  "seen": "TripAdvisor, Wanderlog, Whistler.com",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Southside Diner",
+  "verdict": "ok",
+  "note": "Complaints are minor: undercooked hash browns, average taste, a few mentions of off-putting staff.",
+  "seen": "Wanderlog, TripAdvisor, Airbnb",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Portobello",
+  "verdict": "unknown",
+  "note": "No low-star review content found; note it closes Nov 22-24, 2026 for maintenance.",
+  "seen": "Fairmont, Wanderlog, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Moguls Coffee House",
+  "verdict": "ok",
+  "note": "Complaints are mild: so-so lattes, a stale muffin, limited seating; one 2015 'burnt coffee' tip.",
+  "seen": "Whistler.com, Foursquare, HappyCow, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Splitz Grill",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets; reviews praise burgers and value.",
+  "seen": "Whistler.com, Wanderlog, Gayot",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Creekbread",
+  "verdict": "unknown",
+  "note": "No low-star review content found; book ahead on weekends to avoid long waits.",
+  "seen": "OpenTable, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Hunter Gather",
+  "verdict": "ok",
+  "note": "Complaints are minor: one dry pulled-pork poutine on delivery, overcooked poached eggs, slow takeout.",
+  "seen": "DoorDash, Wanderlog, Asian Pacific Post",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Pasta Lupino",
+  "verdict": "unknown",
+  "note": "No low-star review content found; reviews praise homemade pasta, value and kid portions.",
+  "seen": "Whistler.com, Wanderlog, Airbnb",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Ohyama Ramen",
+  "verdict": "ok",
+  "note": "Complaints are about taste: thin pork slices, bland or salty broth, small menu.",
+  "seen": "Wanderlog, HappyCow",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Araxi Restaurant & Oyster Bar",
+  "verdict": "ok",
+  "note": "Service complaints found are from 2019 (a let-down birthday dinner); nothing recent surfaced.",
+  "seen": "OpenTable, Fodor's, Whistler.com",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Bar Oso",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and waits (no reservations).",
+  "seen": "OpenTable, Whistler.com, TripExpert",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Il Caminetto",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices; one vague negative group review with no details.",
+  "seen": "OpenTable, Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "Alta Bistro",
+  "verdict": "watch",
+  "note": "Some diners object to an added surcharge for staff benefits on the bill; others note small portions.",
+  "seen": "Wanderlog, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "21 Steps Kitchen & Bar",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and attic seating; one 2024 review of a server's attitude.",
+  "seen": "OpenTable, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "whistler",
+  "name": "COWS Whistler",
+  "verdict": "ok",
+  "note": "Complaints are mostly about long lines and no indoor seating.",
+  "seen": "Wanderlog, TripAdvisor, Foodgressing",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "The Warming Hut",
+  "verdict": "ok",
+  "note": "Only complaint found is food felt average; food-poisoning reports online are for the Breckenridge Warming Hut.",
+  "seen": "Wanderlog, PosDo, Google",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "The Stove",
+  "verdict": "ok",
+  "note": "Complaints are mostly about weekend lines; one rude-waitress dinner review is from 2009.",
+  "seen": "Birdeye, TripAdvisor, Infatuation",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Mammoth Coffee Roasting Co",
+  "verdict": "ok",
+  "note": "Complaints are about taste: a skimpy grilled cheese, weak or overpriced drinks.",
+  "seen": "HappyCow, Wanderlog, Visit Mammoth",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Stellar Brew & Natural Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mild: inconsistent breakfast sandwiches, long lines, pricey, so-so friendliness.",
+  "seen": "HappyCow, PosDo, Google",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Looney Bean Coffee",
+  "verdict": "ok",
+  "note": "Only complaint found: coffee not hot enough and mediocre service; now under new ownership.",
+  "seen": "Yelp (via MapQuest), TripAdvisor, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "GOJIRA Ramen & Sushi",
+  "verdict": "ok",
+  "note": "Complaints are mostly about few clearly marked vegan options; reviews praise food and service.",
+  "seen": "Spinach Guide, MapQuest, Visit Mammoth",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Noodle-Ly",
+  "verdict": "ok",
+  "note": "Complaints are about a salty soup, soft boba, waits, and running out of items on busy days.",
+  "seen": "HappyCow, Spinach Guide, PosDo",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Toomey's",
+  "verdict": "ok",
+  "note": "Complaints are mild: 'meh' service once, some dishes mixed, pricey fish and chips.",
+  "seen": "Restaurantji, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Giovanni's",
+  "verdict": "watch",
+  "note": "A 2024 review called staff rude about waits; another says it went takeout-only with long waits and cold food.",
+  "seen": "Petit Fute, Wanderlog, Airbnb",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Shelter Distilling",
+  "verdict": "ok",
+  "note": "Main complaint is little table service since you order and pay by phone.",
+  "seen": "Yelp (via MapQuest), Visit Mammoth",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "The Mogul Restaurant",
+  "verdict": "ok",
+  "note": "Complaints are mostly that it feels overpriced or dated; one so-so chicken dish.",
+  "seen": "Yelp (via MapQuest), Birdeye, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Mammoth Rock Brasserie",
+  "verdict": "ok",
+  "note": "No clear complaints found beyond dishes being a bit heavy; OpenTable 4.8.",
+  "seen": "OpenTable, blog review",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Harmony Brazilian Steakhouse & Bar",
+  "verdict": "unknown",
+  "note": "No review text found; a MapQuest listing showed 'Closed', so confirm it is open before booking.",
+  "seen": "MapQuest, Visit Mammoth",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "The Lakefront Restaurant",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices; crowding gripes are about Tamarack's casual bar, not this room.",
+  "seen": "Yelp (via MapQuest), OpenTable, Lonely Planet",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Black Velvet Coffee",
+  "verdict": "ok",
+  "note": "Complaints are mostly slow drink-making; one unverified story of a customer asked to leave.",
+  "seen": "Yelp (via MapQuest), Foursquare, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "mammoth",
+  "name": "Dessert'D Organic Bake Shop",
+  "verdict": "ok",
+  "note": "Complaints are mostly prices; note it moved to 437 Old Mammoth Rd and closes Wednesdays.",
+  "seen": "Restaurantji, WeddingWire, Visit Mammoth",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Fire Sign Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about waits (no reservations).",
+  "seen": "Yelp (via MapQuest), Wanderlog, Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Tahoe House Bakery & Gourmet",
+  "verdict": "ok",
+  "note": "Complaints are mild: crowding, a so-so latte, quick-filling patio seating.",
+  "seen": "Yelp (via MapQuest), Wanderlog, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Ernie's Coffee Shop",
+  "verdict": "ok",
+  "note": "Only a couple of 'ordinary food' comments; no pattern on service or cleanliness.",
+  "seen": "Wanderlog, Birdeye, Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Sprouts Natural Foods Cafe",
+  "verdict": "ok",
+  "note": "Complaints are minor: vegan labeling and daytime street parking.",
+  "seen": "HappyCow, Yelp (via MapQuest), Roadtrippers",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "T's Mesquite Rotisserie",
+  "verdict": "ok",
+  "note": "Complaints: cash only, lunch rush, sometimes dry or bland chicken and watery salsa.",
+  "seen": "Yelp (via MapQuest), Travel Nevada, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "La Mexicana",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and waits; a couple of 'letdown' reactions.",
+  "seen": "Google (via PosDo), Yelp (via MapQuest)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Tunnel Creek Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly long lines and slow service at busy times; a few 'just okay' food comments.",
+  "seen": "Yelp (via MapQuest), Wanderlog, HappyCow",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Kalani's",
+  "verdict": "unknown",
+  "note": "No low-star review content found; OpenTable 4.7-4.8 and reviews praise sea bass and sushi.",
+  "seen": "OpenTable, Gayot, Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Christy Hill",
+  "verdict": "unknown",
+  "note": "No low-star review content found; OpenTable 4.8-4.9 with praise for views and service.",
+  "seen": "OpenTable, Wanderlog, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Wolfdale's Cuisine Unique",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices.",
+  "seen": "OpenTable, TripExpert, Yelp snippet",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Soule Domain",
+  "verdict": "ok",
+  "note": "A few reviews find the food inconsistent or not worth it; parking is tight.",
+  "seen": "Wanderlog, HappyCow, Fodor's, Casago",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "The Edge Restaurant & Lounge",
+  "verdict": "unknown",
+  "note": "No low-star review content found; OpenTable 4.7 from 3,000+ diners, jacket preferred.",
+  "seen": "OpenTable, Yelp (via MapQuest), Google",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "The Baked Bear",
+  "verdict": "unknown",
+  "note": "No low-star review content found for this location; reviews praise staff and fun setup.",
+  "seen": "Wanderlog, HappyCow, MapQuest",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "lake-tahoe",
+  "name": "Poppy's Frozen Yogurt",
+  "verdict": "watch",
+  "note": "No complaints found, but it is a summer spot often closed in fall, winter and spring.",
+  "seen": "Wanderlog, Go Tahoe North, Airbnb",
+  "asof": "2026-12-25"
+ }
+]

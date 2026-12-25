@@ -1,0 +1,281 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "galapagos deli": {
+   "google": 4.6,
+   "googleN": 1149,
+   "one": 17,
+   "wl": "Galapagos Deli",
+   "addr": "Tomás De Berlanga 227 y, Puerto Ayora, Ecuador",
+   "status": "open"
+  },
+  "jürgen café 'moscú'": {
+   "google": 4.5,
+   "googleN": 1457,
+   "one": 48,
+   "wl": "Jürgen Cafe 'Moscu'",
+   "addr": "Moscú &, 170102 Quito, Ecuador",
+   "status": "open"
+  },
+  "sailor coffee": {
+   "google": 4.5,
+   "googleN": 439,
+   "one": 10,
+   "wl": "Sailor Coffee",
+   "addr": "Las Terrazas Plaza Comercial, 092301 Samborondón, Ecuador",
+   "status": "open"
+  },
+  "la pata gorda centro": {
+   "google": 4.6,
+   "googleN": 3621,
+   "one": 74,
+   "wl": "La Pata Gorda",
+   "addr": "Centro Comercial Las Terrazas, Interior:1, 092301 Samborondó",
+   "status": "open"
+  },
+  "midori": {
+   "google": 4.6,
+   "googleN": 786,
+   "one": 16,
+   "wl": "Midori（寿司店）",
+   "addr": "Ave Charles Darwin 854, 200350 Puerto Ayora, Ecuador",
+   "status": "open"
+  },
+  "la pepa de oro": {
+   "google": 4.5,
+   "googleN": 554,
+   "one": 12,
+   "wl": "Restaurante La Pepa de Oro",
+   "addr": "1615, Boyacá y Diez de Agosto &, 090307 Guayaquil, Ecuador",
+   "status": "open"
+  },
+  "isla grill": {
+   "google": 4.6,
+   "googleN": 856,
+   "one": 9,
+   "wl": "Isla Grill",
+   "addr": "Ave Charles Darwin y Charles Binford, 200102 Puerto Ayora, E",
+   "status": "open"
+  },
+  "zazu": {
+   "google": 4.6,
+   "googleN": 1628,
+   "one": 35,
+   "wl": "Zazu",
+   "addr": "Mariano Aguilera 331, 170517 Quito, Ecuador",
+   "status": "open"
+  },
+  "restaurante casa gangotena": {
+   "google": 4.7,
+   "googleN": 705,
+   "one": 15,
+   "wl": "Restaurante Casa Gangotena",
+   "addr": "CUENCA Y BOLIVAR 170401, 170401 Quito, Ecuador",
+   "status": "open"
+  },
+  "mikka": {
+   "google": 4.6,
+   "googleN": 694,
+   "one": 24,
+   "wl": "Mikka",
+   "addr": "CC Plaza Lagos, Avenida La Puntilla local 7, 092301 Samboron",
+   "status": "open"
+  },
+  "caracol azul": {
+   "google": 4.5,
+   "googleN": 644,
+   "one": 9,
+   "wl": "Restaurante El Caracol Azul",
+   "addr": "Av. 9 de Octubre 1918, 090514 Guayaquil, Ecuador",
+   "status": "open"
+  },
+  "en-dulce": {
+   "google": 4.6,
+   "googleN": 655,
+   "one": 30,
+   "wl": "En-Dulce",
+   "addr": "José Joaquín Olmedo y C. Guayaquil Oe3-26 y, 170111 Quito, E",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Almar"
+ ],
+ "dropinfo": [
+  [
+   "Almar",
+   "Almar",
+   "Ave Charles Darwin, Puerto Ayora, Ecuador"
+  ]
+ ],
+ "add": [
+  {
+   "name": "Somos Ecuador Restaurante",
+   "cuisine": "Ecuadorian",
+   "meal": "lunch",
+   "price": "",
+   "area": "Quito",
+   "why": "Since opening its doors in 2018, Somos Ecuador Restaurante has taken the essence of traditional Ecuadorian cuisine and infused it with a global flair.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 3591,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 3591.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Los Bifes de la Vaca",
+   "cuisine": "Grill",
+   "meal": "lunch",
+   "price": "",
+   "area": "Quito",
+   "why": "Los Bifes de la Vaca is a popular spot known for its huge and juicy burgers, perfect for satisfying your hunger.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 1760,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 1760.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Royal India Restaurante Cumbayá",
+   "cuisine": "Indian",
+   "meal": "lunch",
+   "price": "",
+   "area": "Quito",
+   "why": "Royal India Restaurant - Cumbayá is a delightful Indian restaurant in Ecuador that offers an authentic and flavorful dining experience.",
+   "diet": "",
+   "kids": false,
+   "url": "https://royalindiarestaurante.com/",
+   "google": 4.9,
+   "googleN": 1316,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1316.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Chios Portugal",
+   "cuisine": "Hamburger",
+   "meal": "lunch",
+   "price": "",
+   "area": "Quito",
+   "why": "Chios Portugal is a specialized establishment that serves delicious hamburgers.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 7070,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 7070.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "La Cafebreria UIO",
+   "cuisine": "Coffee shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Quito",
+   "why": "La Cafebreria UIO is a cozy and welcoming cafe in Ecuador that offers delicious, fluffy pancakes perfect for an Instagram-worthy brunch.",
+   "diet": "",
+   "kids": false,
+   "url": "https://linktr.ee/lacafreuio",
+   "google": 4.9,
+   "googleN": 299,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 299.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "La Briciola",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Quito",
+   "why": "La Briciola stands out as a quintessential Italian restaurant nestled in the heart of Quito, celebrated for its commitment to fresh, high-quality ingredients.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.labriciola.com.ec/",
+   "google": 4.7,
+   "googleN": 3611,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 3611.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Cyrano",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Quito",
+   "why": "Cyrano, a beloved bakery in Quito since 1958, is a delightful fusion of European baking traditions and Ecuadorian flair.",
+   "diet": "",
+   "kids": false,
+   "url": "https://cyranocorfu.com.ec/",
+   "google": 4.7,
+   "googleN": 4818,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 4818.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Nubori",
+   "cuisine": "Asian fusion",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Quito",
+   "why": "Nubori is a popular restaurant in Quito that offers a unique dining experience with its Asian fusion cuisine.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.nubori.ec/",
+   "google": 4.7,
+   "googleN": 1126,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1126.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Chez Jérôme",
+   "cuisine": "French",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Quito",
+   "why": "Nestled within the stunning gardens of a historic house in the capital city, Chez Jérôme is a charming restaurant that offers an exquisite blend of French and South American cuisine.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 963,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 963.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

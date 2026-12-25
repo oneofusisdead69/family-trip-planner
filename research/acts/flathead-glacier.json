@@ -1,0 +1,254 @@
+{
+ "acts": [
+  {
+   "name": "Drive Going-to-the-Sun Road",
+   "category": "sights",
+   "why": "The park's legendary alpine road over Logan Pass, past waterfalls and glacier-carved valleys (open about July-Sept).",
+   "duration": "Full day",
+   "cost": "$35/vehicle + vehicle reservation",
+   "kids": true,
+   "url": "https://www.nps.gov/glac/planyourvisit/goingtothesunroad.htm",
+   "lux": false
+  },
+  {
+   "name": "Red Bus Tours",
+   "category": "sights",
+   "why": "Vintage open-top 1930s red buses with driver-guides narrate Going-to-the-Sun Road so no one has to drive.",
+   "duration": "4-8 hours",
+   "cost": "~$70-150/adult",
+   "kids": true,
+   "url": "https://www.glaciernationalparklodges.com/red-bus-tours/",
+   "lux": false
+  },
+  {
+   "name": "Private guided Glacier tour",
+   "category": "sights",
+   "why": "Private guide and vehicle handle vehicle reservations and parking and time Logan Pass and wildlife stops for your group.",
+   "duration": "Full day",
+   "cost": "~$800-1,500/group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Glacier helicopter tour",
+   "category": "adventure",
+   "why": "45-60 minute scenic flight over Glacier's peaks, glaciers and lakes from the Flathead Valley.",
+   "duration": "45-60 min",
+   "cost": "~$675-749/person; private charter extra",
+   "kids": true,
+   "url": "https://redeagleaviation.com/helicopter-tours/",
+   "lux": true
+  },
+  {
+   "name": "Trail of the Cedars",
+   "category": "outdoors",
+   "why": "Flat boardwalk loop through old-growth cedars to Avalanche Gorge.",
+   "duration": "45 min",
+   "cost": "Park entry",
+   "kids": true,
+   "url": "https://www.nps.gov/glac/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Hidden Lake Overlook",
+   "category": "outdoors",
+   "why": "Boardwalk trail from Logan Pass through wildflower meadows with mountain goats to a turquoise lake view.",
+   "duration": "2-3 hours",
+   "cost": "Park entry",
+   "kids": true,
+   "url": "https://www.nps.gov/glac/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Glacier Park Boat Company cruises",
+   "category": "water",
+   "why": "Historic wooden boats on Lake McDonald or Swiftcurrent Lake with ranger-style narration.",
+   "duration": "1-2 hours",
+   "cost": "~$25-40/adult",
+   "kids": true,
+   "url": "https://www.glacierparkboats.com/",
+   "lux": false
+  },
+  {
+   "name": "Lake McDonald kayak at Apgar",
+   "category": "water",
+   "why": "Paddle over the famous rainbow rocks in crystal-clear water.",
+   "duration": "1-2 hours",
+   "cost": "~$20-30/hour",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private Flathead Lake boat charter to Wild Horse Island",
+   "category": "water",
+   "why": "Private captained tour for up to 10 to Wild Horse Island's wild horses and bighorn, ideally at sunset.",
+   "duration": "2-4 hours",
+   "cost": "Flat boat rate ~$500-1,200",
+   "kids": true,
+   "url": "https://glaciermt.com/listing/discover-flathead-lake",
+   "lux": true
+  },
+  {
+   "name": "Private sunset sail on Flathead Lake",
+   "category": "water",
+   "why": "Skippered sailboat charter on the West's largest natural freshwater lake.",
+   "duration": "3 hours",
+   "cost": "~$300-600/boat",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Glacier Raft Company whitewater rafting",
+   "category": "adventure",
+   "why": "Class II-III rapids on the Middle Fork of the Flathead along the park's edge.",
+   "duration": "Half day",
+   "cost": "~$70-110/person",
+   "kids": true,
+   "url": "https://glacierraftco.com/",
+   "lux": false
+  },
+  {
+   "name": "Swan Mountain Outfitters horseback ride",
+   "category": "adventure",
+   "why": "Guided ride in the park from Lake McDonald or Apgar corrals.",
+   "duration": "1-3 hours",
+   "cost": "~$60-120/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private fly-fishing guide",
+   "category": "sports",
+   "why": "Drift-boat day on the Flathead River forks with a local outfitter, gear included.",
+   "duration": "Half or full day",
+   "cost": "~$500-750/boat",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Skiing Whitefish Mountain with a private instructor",
+   "category": "sports",
+   "why": "Ski Big Mountain's snow-ghost-covered terrain with a private instructor; scenic lift and alpine coaster in summer.",
+   "duration": "Full day",
+   "cost": "~$700-1,000/private lesson + lift",
+   "kids": true,
+   "url": "https://skiwhitefish.com/",
+   "lux": true
+  },
+  {
+   "name": "Spa day at The Lodge at Whitefish Lake",
+   "category": "relax",
+   "why": "Treatments and lakeside pool time at the area's best resort spa.",
+   "duration": "Half day",
+   "cost": "~$180-300/treatment",
+   "kids": false,
+   "url": "https://www.lodgeatwhitefishlake.com",
+   "lux": true
+  },
+  {
+   "name": "Private chef dinner at your lake house",
+   "category": "food",
+   "why": "Multi-course Montana dinner with wine pairings cooked at your rental.",
+   "duration": "3 hours",
+   "cost": "~$150-250/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Flathead Lake winery tasting",
+   "category": "food",
+   "why": "Tastings at east- and west-shore wineries and cideries among the cherry orchards.",
+   "duration": "2-3 hours",
+   "cost": "~$15-25/tasting",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Glacier Distilling tasting",
+   "category": "food",
+   "why": "Montana whiskey and huckleberry spirits tasting in Coram near West Glacier.",
+   "duration": "1 hour",
+   "cost": "~$10-20/tasting",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Polebridge Mercantile and Bowman Lake drive",
+   "category": "sights",
+   "why": "Gravel-road drive to the famous huckleberry bear claws at Polebridge and the quiet North Fork lakes.",
+   "duration": "Full day",
+   "cost": "Park entry",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Bigfork Summer Playhouse",
+   "category": "shows",
+   "why": "Broadway-style summer repertory theater in a lakeside village.",
+   "duration": "2.5 hours",
+   "cost": "~$35-50/ticket",
+   "kids": true,
+   "url": "https://www.bigforksummerplayhouse.com/",
+   "lux": false
+  },
+  {
+   "name": "Bigfork village and Electric Avenue",
+   "category": "shopping",
+   "why": "Galleries, boutiques and lake views in a charming bay-side village.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Downtown Whitefish galleries and shops",
+   "category": "shopping",
+   "why": "Central Avenue boutiques, Western galleries and tasting rooms.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Conrad Mansion Museum",
+   "category": "museums",
+   "why": "Guided tour of Kalispell founder Charles Conrad's 1895 Shingle-style mansion.",
+   "duration": "1 hour",
+   "cost": "~$15/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Golf at Whitefish Lake Golf Club",
+   "category": "sports",
+   "why": "36 holes of mountain-view golf beside Whitefish Lake.",
+   "duration": "4-5 hours",
+   "cost": "~$80-120/round",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Winter dogsled tour",
+   "category": "adventure",
+   "why": "Mush through snowy forest near Whitefish or Olney in winter.",
+   "duration": "Half day",
+   "cost": "~$200-350/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

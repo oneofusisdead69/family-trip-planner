@@ -1,0 +1,191 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "bespoke kitchen": {
+   "google": 4.6,
+   "googleN": 1787,
+   "one": 48,
+   "wl": "Bespoke Kitchen",
+   "addr": "9 Isle Street, Queenstown, 9300, New Zealand",
+   "status": "open"
+  },
+  "beach st cafe": {
+   "google": 4.8,
+   "googleN": 309,
+   "one": 0,
+   "wl": "Beach St Cafe by Mountain Club",
+   "addr": "85 Beach Street, Queenstown, 9300, New Zealand",
+   "status": "open"
+  },
+  "federal delicatessen": {
+   "google": 4.5,
+   "googleN": 2440,
+   "one": 90,
+   "wl": "Federal Delicatessen",
+   "addr": "86 Federal Street, Auckland City, Auckland 1010, New Zealand",
+   "status": "open"
+  },
+  "remedy coffee": {
+   "google": 4.7,
+   "googleN": 1708,
+   "one": 21,
+   "wl": "Remedy Coffee",
+   "addr": "1 Wellesley Street West, Auckland CBD, Auckland 1010, New Ze",
+   "status": "open"
+  },
+  "fergburger": {
+   "google": 4.6,
+   "googleN": 26316,
+   "one": 471,
+   "wl": "Fergburger",
+   "addr": "42 Shotover Street, Queenstown, 9300, New Zealand",
+   "status": "open"
+  },
+  "ramen ramen by tanoshi": {
+   "google": 4.5,
+   "googleN": 1221,
+   "one": 66,
+   "wl": "Ramen Ramen by Tanoshi",
+   "addr": "Searle Lane, Queenstown, 9300, New Zealand",
+   "status": "open"
+  },
+  "the oyster inn": {
+   "google": 4.5,
+   "googleN": 1401,
+   "one": 52,
+   "wl": "The Oyster Inn",
+   "addr": "124 Ocean View Road, Oneroa, Waiheke Island 1081, New Zealan",
+   "status": "open"
+  },
+  "blue kanu": {
+   "google": 4.6,
+   "googleN": 1421,
+   "one": 18,
+   "wl": "Blue Kanu",
+   "addr": "16 Church Street, Queenstown, 9300, New Zealand",
+   "status": "open"
+  },
+  "botswana butchery": {
+   "google": 4.5,
+   "googleN": 2520,
+   "one": 97,
+   "wl": "Botswana Butchery",
+   "addr": "17 Marine Parade, Queenstown, 9300, New Zealand",
+   "status": "open"
+  },
+  "cassia": {
+   "google": 4.5,
+   "googleN": 997,
+   "one": 36,
+   "wl": "Cassia",
+   "addr": "58 Albert Street, Auckland CBD, Auckland 1010, New Zealand",
+   "status": "open"
+  },
+  "pici": {
+   "google": 4.7,
+   "googleN": 636,
+   "one": 16,
+   "wl": "PICI",
+   "addr": "Shop 22, St Kevin's Arcade, 183 Karangahape Road, Auckland C",
+   "status": "open"
+  },
+  "mudbrick vineyard restaurant": {
+   "google": 4.5,
+   "googleN": 1593,
+   "one": 110,
+   "wl": "Mudbrick Vineyard and Restaurant",
+   "addr": "126 Church Bay Road, Oneroa, Waiheke Island 1971, New Zealan",
+   "status": "open"
+  },
+  "patagonia chocolates": {
+   "google": 4.5,
+   "googleN": 4325,
+   "one": 152,
+   "wl": "Patagonia Chocolates - Ice Creamery & Chocolaterie",
+   "addr": "2 Rees Street, Cnr of the Mall, Queenstown 9300, New Zealand",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Bella Cucina",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Queenstown",
+   "why": "Nestled in the vibrant Brecon Street Dining Precinct of Queenstown, Bella Cucina is a delightful haven for lovers of authentic Italian cuisine.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 6431,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 6431.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "FINZ Seafood & Grill",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "",
+   "area": "Queenstown",
+   "why": "FINZ Seafood & Grill is a contemporary restaurant located on the pier, offering an upscale menu of locally sourced seafood and grilled meats.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 6709,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 6709.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "TOO FAT BUNS",
+   "cuisine": "Hamburger",
+   "meal": "lunch",
+   "price": "",
+   "area": "Waiheke Island",
+   "why": "Located in Oneroa on Waiheke Island, Too Fat Buns is a popular spot for gourmet burger enthusiasts.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.toofatbuns.co.nz/",
+   "google": 4.9,
+   "googleN": 831,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 831.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Caker",
+   "cuisine": "Food manufacturer",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Auckland",
+   "why": "Jordan Rondel's The Caker has become a beloved staple in Auckland, known for its exquisite cakes that have graced countless celebrations.",
+   "diet": "",
+   "kids": false,
+   "url": "https://the-caker.com/",
+   "google": 4.9,
+   "googleN": 789,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 789.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

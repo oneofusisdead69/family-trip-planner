@@ -1,0 +1,418 @@
+[
+ {
+  "slug": "banff",
+  "name": "Farm & Fire",
+  "verdict": "ok",
+  "note": "Only an isolated 2025 OpenTable 1-star about a brunch bowl; no pattern of illness, hygiene or rude staff.",
+  "seen": "OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Whitebark Cafe",
+  "verdict": "ok",
+  "note": "One old complaint of a rude cashier; otherwise complaints are about lineups, slowness and limited seating.",
+  "seen": "MenuPix, TripAdvisor, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Wild Flour Bakery Cafe",
+  "verdict": "ok",
+  "note": "No 1-star content found; mild notes on counter service and an old 2008 blog critique.",
+  "seen": "Google (via Wanderlog), HappyCow, blog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "The Summit Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices and early 1:30pm closing.",
+  "seen": "TripAdvisor, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Rocky Mountain Bagel Company",
+  "verdict": "ok",
+  "note": "Low reviews mention bagels not fresh at times, thin fillings, weekend waits and scarce seating; nothing serious.",
+  "seen": "Wanderlog, Fooday",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Park Distillery",
+  "verdict": "unknown",
+  "note": "No specific low-star review content found in snippets; one vague 2025 Trustpilot review.",
+  "seen": "Trustpilot, OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Ramen Arashi",
+  "verdict": "ok",
+  "note": "Complaints are mostly about long waits, slow kitchen and very limited seating.",
+  "seen": "Wanderlog, HappyCow",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Bear Street Tavern",
+  "verdict": "ok",
+  "note": "No 1-star content found; one 3-star said a manager seemed to disapprove of their stroller.",
+  "seen": "OpenTable, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "BLAKE Brewhouse & Distillery",
+  "verdict": "ok",
+  "note": "Only mild notes (dumplings overhyped, quiet atmosphere); no serious complaints found.",
+  "seen": "Wanderlog, aggregators",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Brazen",
+  "verdict": "ok",
+  "note": "1-star share about 4%; snippets show only a slow initial greeting and one 2-star food score without detail.",
+  "seen": "OpenTable, Restaurantji",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Lupo",
+  "verdict": "watch",
+  "note": "A 1-star OpenTable diner left over poor treatment, and another said the hostess was rude to walk-ins; food is praised.",
+  "seen": "OpenTable, Google (via Wanderlog)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "The Bison Restaurant",
+  "verdict": "ok",
+  "note": "No 1-star content found; mild notes on a wrong order, slow pacing and heavy steak seasoning.",
+  "seen": "OpenTable, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Sky Bistro",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices, crowds and the room getting too warm on sunny days.",
+  "seen": "OpenTable, Banff Blog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "Crazyweed Kitchen",
+  "verdict": "unknown",
+  "note": "No 1-star review content found; low ratings are rare on aggregators.",
+  "seen": "MenuPix, Atly, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "banff",
+  "name": "BeaverTails",
+  "verdict": "ok",
+  "note": "Low reviews mention artificial-tasting lemonade/slushies and slow service; nothing serious.",
+  "seen": "Google (via Sluurpy), HappyCow",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Michael D's Eatery",
+  "verdict": "unknown",
+  "note": "No low-star review content found in snippets.",
+  "seen": "Foursquare, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Jimmy's Down the Street",
+  "verdict": "ok",
+  "note": "Only mild critique (food unremarkable, pecan roll dry); no serious complaints found.",
+  "seen": "Wanderlog, local press",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "The Breakfast Nook",
+  "verdict": "ok",
+  "note": "A few say food was bland and service uneven; nothing serious or recent.",
+  "seen": "Wanderlog, TripAdvisor, Spokesman",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Hudson's Hamburgers",
+  "verdict": "watch",
+  "note": "Several reviews call service blunt or rude (staff stare, no special requests); it is a terse, no-frills counter.",
+  "seen": "Roadtrippers, Yelp (via MapQuest), Fodor's",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "The Surf Shack",
+  "verdict": "unknown",
+  "note": "No low-star review content found; it is a burger counter inside a gas station.",
+  "seen": "Wanderlog, Yelp (via MapQuest), KREM",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Midtown Bluebird",
+  "verdict": "ok",
+  "note": "One 2025 review of an overcooked $21 wagyu burger; otherwise complaints are about waits.",
+  "seen": "Yelp (via MapQuest), Birdeye",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Treehouse CDA",
+  "verdict": "watch",
+  "note": "No reviews found, but MapQuest lists it as closed and the building was listed for sale in Nov 2025; confirm it is open.",
+  "seen": "MapQuest, CDA Press, real-estate listings",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Beverly's",
+  "verdict": "ok",
+  "note": "Only note found is cocktails too sweet; no 1-star content specific to Beverly's surfaced.",
+  "seen": "Wanderlog, TripAdvisor",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Tony's on the Lake",
+  "verdict": "watch",
+  "note": "Two recent 2-star OpenTable reviews cite slow, inattentive service (service rated 1), incl. a birthday dinner.",
+  "seen": "OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "315 Cuisine",
+  "verdict": "unknown",
+  "note": "No low-star review content found; AAA rates service lower (3.8/5) without detail.",
+  "seen": "Yelp (via Stacker), AAA, Inlander",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Parallel 47",
+  "verdict": "ok",
+  "note": "Isolated notes: steaks mixed up, a full meal weaker than happy hour, noisy for a quiet date.",
+  "seen": "Restaurantji, Google, OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Angelo's Ristorante",
+  "verdict": "unknown",
+  "note": "No low-star review content found; one reviewer says it is not a place for loud kids.",
+  "seen": "Yelp, OpenTable, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "The Barrel Steak & Seafood House",
+  "verdict": "ok",
+  "note": "Only notes are uneven steak tenderness and a fatty prime rib; snippets point to Spokane, so check location.",
+  "seen": "Wanderlog, Poyst",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "coeur-d-alene",
+  "name": "Coeur d'Alene Coffee Company",
+  "verdict": "unknown",
+  "note": "No low-star review content found; MapQuest marks it closed, possibly outdated.",
+  "seen": "Yelp (via MapQuest), Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "Notchtop Bakery & Cafe",
+  "verdict": "ok",
+  "note": "One review of food arriving cold and poor; otherwise notes are about slow service when busy.",
+  "seen": "Find Me GF, HappyCow, Google",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "The Egg Of Estes",
+  "verdict": "unknown",
+  "note": "No low-star review content found; only note is limited parking (formerly The Egg and I).",
+  "seen": "Colorado.com (Google summary)",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "Mountain Home Cafe",
+  "verdict": "ok",
+  "note": "Main critique is a 2010 blog calling food frozen/mediocre, too old to count; recent reviews are positive.",
+  "seen": "Blog, Yelp (via MapQuest), Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "Coffee on the Rocks",
+  "verdict": "ok",
+  "note": "Mild notes only: a burnt bagel, dry food items, cold interior.",
+  "seen": "Google (via Wanderlog), Birdeye",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "Sagebrush BBQ & Grill",
+  "verdict": "watch",
+  "note": "A July 2025 2-star called the food inedible across the board, and others report overcooked, so-so BBQ.",
+  "seen": "Yelp (via MapQuest), Wanderlog, Find Me GF",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "Cy's Deli",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices; one says sandwiches bland and quality hit-or-miss lately.",
+  "seen": "Yelp, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "Mojo Taqueria",
+  "verdict": "unknown",
+  "note": "No low-star review content for the Lyons location found in snippets.",
+  "seen": "Yelp (via MapQuest), HappyCow, OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "Bird & Jim",
+  "verdict": "ok",
+  "note": "Low reviews cite a 90-minute table limit and curt service, but the clearest one is from 2021.",
+  "seen": "MenuPix, Yelp (via MapQuest), Colorado.com",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "The Rock Inn",
+  "verdict": "ok",
+  "note": "Complaints are mostly about prices; one says food is underwhelming for the cost.",
+  "seen": "Google (via Colorado.com), Wanderlog, HappyCow",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "The Historic Rapids Lodge and Restaurant",
+  "verdict": "unknown",
+  "note": "About 8% of ratings are 1-star but no low-star review text found; price is the main note.",
+  "seen": "Restaurantji, Google, Kayak",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "estes-park",
+  "name": "One Love Rum Kitchen",
+  "verdict": "unknown",
+  "note": "No low-star review content found; only a mild note that the ramen is odd.",
+  "seen": "Wanderlog, TableAgent",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Buffalo Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about waits; a few vague notes that some dishes underwhelmed.",
+  "seen": "TripAdvisor, Wanderlog, menuweb",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Loula's Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about waits and dated decor; occasional service issues mentioned.",
+  "seen": "TripAdvisor, Wanderlog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Swift Creek Cafe",
+  "verdict": "ok",
+  "note": "Complaints are mostly about crowds at opening; may be closed Tuesdays.",
+  "seen": "Wanderlog, Casago",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Glacier Highland Restaurant",
+  "verdict": "ok",
+  "note": "Mixed reviews mention slow service when busy and some weak dishes; nothing serious found.",
+  "seen": "Wanderlog, VisitMT",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Backslope Brewing",
+  "verdict": "ok",
+  "note": "Only notes are fewer vegan options and summer kitchen staffing strain; no 1-star content found.",
+  "seen": "HappyCow, Flathead Beacon, Yelp",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Tamarack Alehouse & Grill",
+  "verdict": "drop",
+  "note": "A review says half a party of 12 got sick; Tamarack Brewing was also tied to a 2024 E. coli outbreak traced to a wagyu beef lot.",
+  "seen": "Birdeye, Flathead County Health, Marler blog",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Tupelo Grille",
+  "verdict": "ok",
+  "note": "Some say service is lacking and steaks dry at times; scattered, not a clear pattern.",
+  "seen": "Wanderlog, Roadtrippers, OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Abruzzo Italian Kitchen",
+  "verdict": "ok",
+  "note": "Only a mixed Oct 2025 Yelp review about one dish; no serious complaints found.",
+  "seen": "Yelp (via MapQuest), OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Whitefish Lake Restaurant",
+  "verdict": "ok",
+  "note": "Only a minor note on a steak cooked past order; no serious complaints found.",
+  "seen": "Wanderlog, AAA",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Mercantile Steak",
+  "verdict": "ok",
+  "note": "Notes are about noise, high prices and an occasional overcooked steak or calamari.",
+  "seen": "OpenTable, Yelp",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Latitude 48 & Red Room",
+  "verdict": "ok",
+  "note": "Mild notes: weak dessert, wine markups, one Jan 2024 regular vowing not to return (reason cut off).",
+  "seen": "Yelp (via MapQuest), Wanderlog, OpenTable",
+  "asof": "2026-12-25"
+ },
+ {
+  "slug": "flathead-glacier",
+  "name": "Split Rock Restaurant & Bar",
+  "verdict": "ok",
+  "note": "One reviewer twice got burnt food (chicken fried steak, hash browns); otherwise positive. Hours vary by site.",
+  "seen": "MenuPix, Yelp",
+  "asof": "2026-12-25"
+ }
+]

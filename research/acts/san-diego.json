@@ -1,0 +1,224 @@
+{
+ "acts": [
+  {
+   "name": "San Diego Zoo",
+   "category": "animals",
+   "why": "World-famous zoo in Balboa Park; book the Exclusive VIP Experience (private guide, up to five hours) or the Elite Adventure.",
+   "duration": "Full day",
+   "cost": "~$78 admission; VIP from ~$710, Elite from ~$425/person",
+   "kids": true,
+   "url": "https://zoo.sandiegozoo.org",
+   "lux": true
+  },
+  {
+   "name": "San Diego Zoo Safari Park",
+   "category": "animals",
+   "why": "1,800-acre Escondido park; book the Ultimate Safari or a Caravan Safari truck tour onto the savanna to feed giraffes.",
+   "duration": "Full day",
+   "cost": "~$78 admission; safari tours extra",
+   "kids": true,
+   "url": "https://www.sdzsafaripark.org/safaris/ultimate-safari",
+   "lux": true
+  },
+  {
+   "name": "USS Midway Museum",
+   "category": "museums",
+   "why": "Climb into cockpits and explore a real aircraft carrier; audio tour included.",
+   "duration": "3-4 hours",
+   "cost": "~$39 adult / $29 youth online",
+   "kids": true,
+   "url": "https://www.midway.org",
+   "lux": false
+  },
+  {
+   "name": "Maritime Museum of San Diego",
+   "category": "museums",
+   "why": "Board the 1863 Star of India and other historic ships on the Embarcadero.",
+   "duration": "2 hours",
+   "cost": "~$26-28 adult",
+   "kids": true,
+   "url": "https://sdmaritime.org",
+   "lux": false
+  },
+  {
+   "name": "Birch Aquarium at Scripps",
+   "category": "animals",
+   "why": "Ocean aquarium on a La Jolla hilltop with tide pool plaza and big kelp tank.",
+   "duration": "2 hours",
+   "cost": "~$30; book online",
+   "kids": true,
+   "url": "https://aquarium.ucsd.edu",
+   "lux": false
+  },
+  {
+   "name": "Cabrillo National Monument tide pools",
+   "category": "outdoors",
+   "why": "One easy outing: lighthouse, harbor views and Point Loma tide pools at low tide.",
+   "duration": "2-3 hours",
+   "cost": "$20/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/cabr/",
+   "lux": false
+  },
+  {
+   "name": "La Jolla Cove and Children's Pool seals",
+   "category": "animals",
+   "why": "Watch seals and sea lions from the seawall walk; beach closes to people Dec 15-May 15 for pups.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "La Jolla sea caves kayak tour",
+   "category": "adventure",
+   "why": "Guided paddle past the seven sea caves and sea lions; ages 5-6+ who can swim.",
+   "duration": "90 min-2 hours",
+   "cost": "~$60-80/person",
+   "kids": false,
+   "url": "https://bikeandkayaktours.com",
+   "lux": false
+  },
+  {
+   "name": "Whale watching cruise",
+   "category": "water",
+   "why": "Gray whale migration peaks Dec-Apr; book a private boat for your group or a 3-4 hour shared cruise from downtown.",
+   "duration": "3-4 hours",
+   "cost": "~$70-90 adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Coronado Ferry and Coronado Beach",
+   "category": "sights",
+   "why": "Ferry across the bay to Coronado's wide, sparkling beach and Orange Ave shops.",
+   "duration": "Half day",
+   "cost": "Ferry ~$8-10 each way",
+   "kids": true,
+   "url": "https://www.flagshipsd.com",
+   "lux": false
+  },
+  {
+   "name": "Old Town San Diego State Historic Park",
+   "category": "sights",
+   "why": "Historic adobes, a schoolhouse, shops and free Junior Ranger programs on Saturdays.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "San Diego Padres game at Petco Park",
+   "category": "sports",
+   "why": "Book a suite or Premier club seats at one of baseball's best ballparks; season Apr-Sep.",
+   "duration": "3-4 hours",
+   "cost": "Premium seats ~$150-400+; suites by quote",
+   "kids": true,
+   "url": "https://www.mlb.com/padres/tickets",
+   "lux": false
+  },
+  {
+   "name": "Little Italy Mercato farmers market",
+   "category": "food",
+   "why": "Saturday street market with produce, snacks and treats in Little Italy.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Sunset Cliffs Natural Park",
+   "category": "relax",
+   "why": "Clifftop walk for sunset views over the Pacific in Point Loma; watch kids near edges.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private sunset sail on San Diego Bay",
+   "category": "water",
+   "why": "Private skippered sailboat or luxury catamaran with champagne past the skyline, Coronado and Navy ships.",
+   "duration": "2 hours",
+   "cost": "~$670-900 for up to 6; larger yachts by quote",
+   "kids": true,
+   "url": "https://www.sandiego.org/article/luxury-sailing-experiences-in-san-diego",
+   "lux": true
+  },
+  {
+   "name": "Del Mar sunset hot air balloon flight",
+   "category": "adventure",
+   "why": "Float over the coast and Del Mar hills at sunset with a champagne toast (Skysurfer, California Dreamin', Panorama).",
+   "duration": "3-4 hours incl. 1 hour aloft",
+   "cost": "~$250-350/person; private baskets by quote",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Addison tasting dinner",
+   "category": "food",
+   "why": "San Diego's only three-Michelin-star restaurant, William Bradley's 10-course menu at the Fairmont Grand Del Mar.",
+   "duration": "3 hours",
+   "cost": "~$395/person, wine pairing ~$295",
+   "kids": false,
+   "url": "https://www.fairmont.com/san-diego/dining/addison/",
+   "lux": true
+  },
+  {
+   "name": "Private Valle de Guadalupe wine tour",
+   "category": "food",
+   "why": "Chauffeured day in Baja's wine country with four or five boutique wineries and a Baja-style lunch; passports required.",
+   "duration": "10 hours",
+   "cost": "~$230-300/person private",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Resort spa day",
+   "category": "relax",
+   "why": "Forbes Five-Star spa at the Fairmont Grand Del Mar, or the spas at Rancho Valencia, Omni La Costa or the Lodge at Torrey Pines.",
+   "duration": "half day",
+   "cost": "~$250-450 per treatment",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Golf at Torrey Pines South",
+   "category": "sports",
+   "why": "Clifftop municipal course that hosted the U.S. Open; Lodge at Torrey Pines guests get priority tee times.",
+   "duration": "5 hours",
+   "cost": "~$250-300+ nonresident green fee",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Balboa Park museums and gardens",
+   "category": "museums",
+   "why": "Spanish Revival park with the San Diego Museum of Art, Timken, Botanical Building and Japanese Friendship Garden.",
+   "duration": "half day",
+   "cost": "~$15-25 per museum",
+   "kids": true,
+   "url": "https://www.balboapark.org/",
+   "lux": false
+  },
+  {
+   "name": "Gaslamp and Little Italy cocktail bars",
+   "category": "food",
+   "why": "Rooftop and craft-cocktail bars (Pendry's rooftop, Little Italy's speakeasies) for a grown-up night out.",
+   "duration": "evening",
+   "cost": "~$18-25 per cocktail",
+   "kids": false,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

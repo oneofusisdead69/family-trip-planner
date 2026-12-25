@@ -1,0 +1,169 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "omelegg city centre": {
+   "google": 4.6,
+   "googleN": 6582,
+   "one": 219,
+   "wl": "Omelegg City Centre 🍳",
+   "addr": "Nieuwebrugsteeg 24, 1012 AH Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "bakers & roasters": {
+   "google": 4.6,
+   "googleN": 5050,
+   "one": 135,
+   "wl": "Bakers & Roasters",
+   "addr": "Eerste Jacob van Campenstraat 54, 1072 BH Amsterdam, Netherl",
+   "status": "open"
+  },
+  "de laatste kruimel": {
+   "google": 4.6,
+   "googleN": 3056,
+   "one": 100,
+   "wl": "De Laatste Kruimel",
+   "addr": "Langebrugsteeg 4, 1012 GB Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "moak pancakes city center": {
+   "google": 4.6,
+   "googleN": 8572,
+   "one": 140,
+   "wl": "MOAK Pancakes City Center",
+   "addr": "Jodenbreestraat 144, 1011 NS Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "de reiger": {
+   "google": 4.5,
+   "googleN": 746,
+   "one": 22,
+   "wl": "Café Restaurant De Reiger",
+   "addr": "Nieuwe Leliestraat 34, 1015 ST Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "ciel bleu": {
+   "google": 4.7,
+   "googleN": 492,
+   "one": 10,
+   "wl": "Ciel Bleu",
+   "addr": "Ferdinand Bolstraat 333, 1072 PG Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "vinkeles": {
+   "google": 4.7,
+   "googleN": 410,
+   "one": 11,
+   "wl": "Vinkeles",
+   "addr": "Keizersgracht 384, 1016 GB Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "restaurant flore": {
+   "google": 4.7,
+   "googleN": 273,
+   "one": 8,
+   "wl": "Restaurant Flore",
+   "addr": "Nieuwe Doelenstraat 2-14, 1012 CP Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "mos": {
+   "google": 4.6,
+   "googleN": 934,
+   "one": 22,
+   "wl": "MOS",
+   "addr": "IJdok 185, 1013 MM Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "sinne": {
+   "google": 4.6,
+   "googleN": 704,
+   "one": 27,
+   "wl": "Sinne",
+   "addr": "Ceintuurbaan 342 Huis, 1072 GP Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "van stapele koekmakerij": {
+   "google": 4.8,
+   "googleN": 16604,
+   "one": 208,
+   "wl": "Van Stapele Koekmakerij",
+   "addr": "Rokin 17, 1012 KK Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "winkel 43": {
+   "google": 4.5,
+   "googleN": 16797,
+   "one": 531,
+   "wl": "Winkel 43",
+   "addr": "Noordermarkt 43, 1015 NA Amsterdam, Netherlands",
+   "status": "open"
+  },
+  "café papeneiland": {
+   "google": 4.5,
+   "googleN": 2913,
+   "one": 187,
+   "wl": "The Papeneiland",
+   "addr": "Prinsengracht 2, 1015 DV Amsterdam, Netherlands",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Hollands Hap Hmm",
+  "Spectrum"
+ ],
+ "dropinfo": [
+  [
+   "Hollands Hap Hmm",
+   "Hollands Hap Hmm Restaurant",
+   "Eerste Helmersstraat 33, 1054 CZ Amsterdam, Netherlands"
+  ],
+  [
+   "Spectrum",
+   "Spectrum",
+   "Herengracht 542, 556, 1017 CG Amsterdam, Netherlands"
+  ]
+ ],
+ "add": [
+  {
+   "name": "Little Plant Pantry",
+   "cuisine": "Organic food store",
+   "meal": "lunch",
+   "price": "",
+   "area": "Amsterdam",
+   "why": "Nestled in the heart of Amsterdam, Little Plant Pantry stands out as the city's sole organic vegan zero-waste shop.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 5,
+   "googleN": 463,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 463.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "De Kas",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Amsterdam",
+   "why": "De Kas is a charming restaurant located in a former municipal greenhouse, offering a modern and light-filled dining experience surrounded by glass.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 3748,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 3748.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

@@ -1,0 +1,29 @@
+rules_version = '2';
+// Template: tools/buildhosted.py copies this to build/storage.rules with __OWNER_EMAIL__ filled in.
+// Family photos live at photos/<id>. Membership is read from Firestore meta/config
+// (cross-service rules: the first deploy asks to grant Storage access to Firestore; see HOSTING.md).
+service firebase.storage {
+  match /b/{bucket}/o {
+    function cfgPath() { return /databases/(default)/documents/meta/config; }
+    function cfg() { return firestore.exists(cfgPath()) ? firestore.get(cfgPath()).data : {}; }
+    function signedIn() {
+      return request.auth != null
+        && request.auth.token.email is string
+        && request.auth.token.email_verified == true;
+    }
+    function email() { return request.auth.token.email.lower(); }
+    function isOwner() {
+      return signedIn() && (email() == '__OWNER_EMAIL__' || email() == string(cfg().get('ownerEmail', '')).lower());
+    }
+    function allowed() { return isOwner() || (signedIn() && email() in cfg().get('members', [])); }
+
+    match /photos/{id} {
+      allow read: if allowed();
+      allow create: if allowed()
+        && id.matches('[A-Za-z0-9_-]{1,80}')
+        && request.resource.size < 8 * 1024 * 1024
+        && request.resource.contentType.matches('image/(jpeg|png|webp|gif)');
+      allow update, delete: if isOwner();
+    }
+  }
+}

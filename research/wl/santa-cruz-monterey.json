@@ -1,0 +1,189 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "mad yolks": {
+   "google": 4.6,
+   "googleN": 627,
+   "one": 0,
+   "wl": "Mad Yolks",
+   "addr": "1411 Pacific Ave, Santa Cruz, CA 95060",
+   "status": "open"
+  },
+  "red house cafe": {
+   "google": 4.6,
+   "googleN": 1712,
+   "one": 45,
+   "wl": "Red House Cafe",
+   "addr": "662 Lighthouse Ave, Pacific Grove, CA 93950",
+   "status": "open"
+  },
+  "parker-lusseau pastries": {
+   "google": 4.7,
+   "googleN": 625,
+   "one": 11,
+   "wl": "Parker-Lusseau Pastries",
+   "addr": "539 Hartnell St, Monterey, CA 93940",
+   "status": "open"
+  },
+  "captain + stoker": {
+   "google": 4.6,
+   "googleN": 1253,
+   "one": 36,
+   "wl": "Captain + Stoker",
+   "addr": "398 E Franklin St, Monterey, CA 93940",
+   "status": "open"
+  },
+  "crepes of brittany": {
+   "google": 4.6,
+   "googleN": 1783,
+   "one": 29,
+   "wl": "Crepes of Brittany",
+   "addr": "211 Alvarado St, Monterey, CA 93940",
+   "status": "open"
+  },
+  "zachary's": {
+   "google": 4.6,
+   "googleN": 2202,
+   "one": 48,
+   "wl": "Zachary's Restaurant",
+   "addr": "819 Pacific Ave, Santa Cruz, CA 95060",
+   "status": "open"
+  },
+  "hula's island grill": {
+   "google": 4.5,
+   "googleN": 2929,
+   "one": 82,
+   "wl": "Hula's Island Grill",
+   "addr": "622 Lighthouse Ave, Monterey, CA 93940",
+   "status": "open"
+  },
+  "vim dining & desserts": {
+   "google": 4.8,
+   "googleN": 228,
+   "one": 2,
+   "wl": "Vim Dining and Desserts",
+   "addr": "2238 Mission St, Santa Cruz, CA 95060",
+   "status": "open"
+  },
+  "passionfish": {
+   "google": 4.6,
+   "googleN": 1525,
+   "one": 22,
+   "wl": "Passionfish",
+   "addr": "701 Lighthouse Ave, Pacific Grove, CA 93950",
+   "status": "open"
+  },
+  "stokes adobe": {
+   "google": 4.7,
+   "googleN": 439,
+   "one": 7,
+   "wl": "Stokes Adobe Restaurant",
+   "addr": "500 Hartnell St, Monterey, CA 93940",
+   "status": "open"
+  },
+  "chez noir": {
+   "google": 4.5,
+   "googleN": 318,
+   "one": 18,
+   "wl": "Chez Noir",
+   "addr": "5th Ave between Dolores and, San Carlos St, Carmel-By-The-Se",
+   "status": "open"
+  },
+  "monterey's fish house": {
+   "google": 4.4,
+   "googleN": 3053,
+   "one": 202,
+   "wl": "Monterey's Fish House",
+   "addr": "2114 Del Monte Ave, Monterey, CA 93940",
+   "status": "open"
+  },
+  "marianne's ice cream": {
+   "google": 4.8,
+   "googleN": 3160,
+   "one": 27,
+   "wl": "Marianne's Ice Cream",
+   "addr": "1020 Ocean St, Santa Cruz, CA 95060",
+   "status": "open"
+  },
+  "revival ice cream": {
+   "google": 4.5,
+   "googleN": 1833,
+   "one": 55,
+   "wl": "Revival Ice Cream",
+   "addr": "463 Alvarado St, Monterey, CA 93940",
+   "status": "open"
+  },
+  "the penny ice creamery": {
+   "google": 4.6,
+   "googleN": 1889,
+   "one": 34,
+   "wl": "The Penny Ice Creamery | Downtown Santa Cruz",
+   "addr": "913 Cedar St, Santa Cruz, CA 95060",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Asilomar State Beach",
+   "cuisine": "Public beach",
+   "meal": "dinner",
+   "price": "",
+   "area": "Monterey",
+   "why": "Asilomar State Beach is a serene coastal destination featuring a 1-mile stretch of sandy beach, rocky coves, and a wheelchair-accessible walking trail that winds through dunes.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 3258,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 3258.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Carmel River State Beach",
+   "cuisine": "Public beach",
+   "meal": "dinner",
+   "price": "",
+   "area": "Carmel-by-the-Sea",
+   "why": "Carmel River State Beach is a picturesque mile-long stretch known for its bird watching and as a popular entry point for scuba diving.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 3079,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 3079.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Lovers Point Beach",
+   "cuisine": "Public beach",
+   "meal": "dinner",
+   "price": "",
+   "area": "Monterey",
+   "why": "Lovers Point Beach in Pacific Grove is a charming public beach known for its rocky point break, making it a popular spot for surfers, swimmers, and boaters.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.cityofpacificgrove.gov/our_city/departments/recreation/parks_directory/lovers_point_park.php",
+   "google": 4.8,
+   "googleN": 1634,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 1634.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 8,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

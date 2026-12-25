@@ -1,0 +1,281 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "casasola cafe & brunch": {
+   "google": 4.7,
+   "googleN": 1470,
+   "one": 16,
+   "wl": "Casasola Cafe & Brunch",
+   "addr": "y, Miguel Hidalgo, Revolución de 1910 entre 20 de Noviembre,",
+   "status": "open"
+  },
+  "jarro café & grill": {
+   "google": 4.8,
+   "googleN": 656,
+   "one": 8,
+   "wl": "Jarro",
+   "addr": "Cormoranes entre acuario y pelicanos, El Medano Ejidal, 2345",
+   "status": "open"
+  },
+  "cafe calafia": {
+   "google": 4.6,
+   "googleN": 179,
+   "one": 8,
+   "wl": "Café Calafia",
+   "addr": "Boulevard Mijares 2 Esq, Alvaro Obregon, Centro, 23400 San J",
+   "status": "open"
+  },
+  "lolita café": {
+   "google": 4.6,
+   "googleN": 677,
+   "one": 24,
+   "wl": "Café de Lolita",
+   "addr": "Calle Manuel Doblado s/n, Centro, 23400 San José del Cabo, B",
+   "status": "open"
+  },
+  "7 seas": {
+   "google": 4.6,
+   "googleN": 838,
+   "one": 22,
+   "wl": "7 Seas Grille & Seafood",
+   "addr": "Carretera San José Km 28, Tourist Corridor, 23410 San José d",
+   "status": "open"
+  },
+  "tacos gardenias": {
+   "google": 4.6,
+   "googleN": 2531,
+   "one": 55,
+   "wl": "Tacos Gardenias",
+   "addr": "P.º de La Marina L31, El Medano Ejidal, El Medano, 23453 Cab",
+   "status": "open"
+  },
+  "tacos guss": {
+   "google": 4.4,
+   "googleN": 3464,
+   "one": 146,
+   "wl": "Guss Tacos",
+   "addr": "Blvd Lazaro Cardenas entre melchor Ocampo s/n, local 1, Cent",
+   "status": "open"
+  },
+  "el paisa": {
+   "google": 4.4,
+   "googleN": 3422,
+   "one": 141,
+   "wl": "Taquería El Paisa",
+   "addr": "Av Centenario Sn, Centro, 23400 San José del Cabo, B.C.S., M",
+   "status": "open"
+  },
+  "1 & only tacos": {
+   "google": 4.6,
+   "googleN": 411,
+   "one": 18,
+   "wl": "1 & Only Taco",
+   "addr": "Cam. Viejo a San Jose s/n, El Medano Ejidal, El Mélano, 2347",
+   "status": "open"
+  },
+  "la lupita taco & mezcal": {
+   "google": 4.6,
+   "googleN": 2418,
+   "one": 74,
+   "wl": "La Lupita Taco & Mezcal",
+   "addr": "Jose Maria Morelos s/n, Gallery District, Centro, 23400 San ",
+   "status": "open"
+  },
+  "el toro güero": {
+   "google": 4.5,
+   "googleN": 7071,
+   "one": 208,
+   "wl": "El Toro Güero Seafood",
+   "addr": "Idelfonso Green sn, Centro, 23400 San José del Cabo, B.C.S.,",
+   "status": "open"
+  },
+  "mariscos las tres islas": {
+   "google": 4.6,
+   "googleN": 3438,
+   "one": 70,
+   "wl": "Mariscos Las Tres Islas",
+   "addr": "Revolución de 1910 23469, Downtown, Juárez, 23469 Cabo San L",
+   "status": "open"
+  },
+  "the sand bar": {
+   "google": 4.6,
+   "googleN": 1761,
+   "one": 68,
+   "wl": "The Sand Bar",
+   "addr": "Cormoranes SN, El medano, 23453 Cabo San Lucas, B.C.S., Mexi",
+   "status": "open"
+  },
+  "el peregrino": {
+   "google": 4.7,
+   "googleN": 1134,
+   "one": 20,
+   "wl": "El Peregrino",
+   "addr": "Ignacio Zaragoza, 20 de Noviembre &, Ildefonso Green, 23470 ",
+   "status": "open"
+  },
+  "casa martín": {
+   "google": 4.8,
+   "googleN": 636,
+   "one": 6,
+   "wl": "Casa Martín Restaurante",
+   "addr": "Lienzo Charro, 23470 Cabo San Lucas, B.C.S., Mexico",
+   "status": "open"
+  },
+  "metate": {
+   "google": 4.6,
+   "googleN": 1387,
+   "one": 51,
+   "wl": "Metate Cabo",
+   "addr": "Av. Crispin Ceseña S/N El Tezal, México 1 S/N, El Tezal, 234",
+   "status": "open"
+  },
+  "flora's field kitchen": {
+   "google": 4.7,
+   "googleN": 279,
+   "one": 3,
+   "wl": "Flora's Field Kitchen",
+   "addr": "38HF+X4, Ánimas Bajas, 23407 San José del Cabo, B.C.S., Mexi",
+   "status": "open"
+  },
+  "el farallón": {
+   "google": 4.4,
+   "googleN": 1081,
+   "one": 55,
+   "wl": "El Farallon",
+   "addr": "Cam. del Mar 1, Col. El Pedregal, 23455 Cabo San Lucas, B.C.",
+   "status": "open"
+  },
+  "sunset monalisa": {
+   "google": 4.4,
+   "googleN": 2427,
+   "one": 138,
+   "wl": "Sunset Monalisa",
+   "addr": "KM 6, México 1 1, Tourist Corridor, Misiones del, 23455 Cabo",
+   "status": "open"
+  },
+  "edith's": {
+   "google": 4.5,
+   "googleN": 1286,
+   "one": 54,
+   "wl": "Edith's Restaurante",
+   "addr": "Av. del Pescador S/N, El Medano Ejidal, 23410 Cabo San Lucas",
+   "status": "open"
+  },
+  "the cabo bakery": {
+   "google": 4.5,
+   "googleN": 451,
+   "one": 27,
+   "wl": "The Cabo Bakery",
+   "addr": "Blvd. Lázaro Cárdenas 2501-Loc 1 B, El Medano Ejidal, 23453 ",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Café de Ciudad"
+ ],
+ "dropinfo": [
+  [
+   "Café de Ciudad",
+   "Café de Ciudad",
+   "Av. Leona Vicario, El Medano Ejidal, 23477 Col del Sol, B.C.S., Mexico"
+  ]
+ ],
+ "add": [
+  {
+   "name": "San Lucero Restaurant & Wine Bar",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "",
+   "area": "Cabo San Lucas",
+   "why": "San Lucero Restaurant & Wine Bar is a comfortable and elegant spot located in the heart of Cabo San Lucas.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 1317,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 1317.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Alcaravea Gourmet, Nostos",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cabo San Lucas",
+   "why": "Nestled in the heart of Los Cabos, Alcaravea Gourmet is a culinary gem that has transformed from a quaint bistro into a premier fine dining destination since its inception in 2006.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 601,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 601.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Invita Bistro",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cabo San Lucas",
+   "why": "Nestled in the bustling heart of downtown Cabo San Lucas, just a stone's throw away from Amelia Wilkes Square and a short stroll from the marina, Invita Bistro is a charming eatery that boasts an array of authentic South",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 559,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 559.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Serrano Wine & Grill",
+   "cuisine": "Grill",
+   "meal": "dinner",
+   "price": "",
+   "area": "Cabo San Lucas",
+   "why": "Serrano Wine & Grill is a hidden gem in Cabo San Lucas, offering an exquisite blend of Mexican and seafood cuisines alongside perfectly grilled dishes.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.facebook.com/Serrano-Wine-Seafood-Grill-1663709990378851/",
+   "google": 4.8,
+   "googleN": 228,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 228.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Häagen-Dazs",
+   "cuisine": "Ice cream shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Los Cabos",
+   "why": "Häagen-Dazs is a popular counter-service chain known for its delectable ice cream and sorbet offerings, as well as sundaes, shakes, and smoothies.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.haagen-dazs.global/es-mx/mx-bcs/loscabos/los-cabos",
+   "google": 4.7,
+   "googleN": 453,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 453.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

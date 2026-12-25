@@ -1,0 +1,181 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "red house cafe": {
+   "google": 4.6,
+   "googleN": 1712,
+   "one": 45,
+   "wl": "Red House Cafe",
+   "addr": "662 Lighthouse Ave, Pacific Grove, CA 93950",
+   "status": "open"
+  },
+  "captain + stoker": {
+   "google": 4.6,
+   "googleN": 1244,
+   "one": 34,
+   "wl": "Captain + Stoker",
+   "addr": "398 E Franklin St, Monterey, CA 93940",
+   "status": "open"
+  },
+  "ripplewood cafe": {
+   "google": 4.8,
+   "googleN": 101,
+   "one": 2,
+   "wl": "Ripplewood Cafe",
+   "addr": "47047 CA-1, Big Sur, CA 93920",
+   "status": "open"
+  },
+  "corazon cafe": {
+   "google": 4.5,
+   "googleN": 720,
+   "one": 34,
+   "wl": "Corazon Cocina",
+   "addr": "38 W Victoria St Unit 122, Santa Barbara, CA 93101",
+   "status": "open"
+  },
+  "jeannine's bakery & restaurant": {
+   "google": 4.6,
+   "googleN": 1035,
+   "one": 28,
+   "wl": "Jeannine's Restaurant & Bakery",
+   "addr": "1 State St, Santa Barbara, CA 93101",
+   "status": "open"
+  },
+  "helena avenue bakery": {
+   "google": 4.5,
+   "googleN": 826,
+   "one": 25,
+   "wl": "Helena Avenue Bakery",
+   "addr": "131 Anacapa St c, Santa Barbara, CA 93101",
+   "status": "open"
+  },
+  "hula's island grill": {
+   "google": 4.5,
+   "googleN": 2929,
+   "one": 82,
+   "wl": "Hula's Island Grill",
+   "addr": "622 Lighthouse Ave, Monterey, CA 93940",
+   "status": "open"
+  },
+  "big sur taphouse": {
+   "google": 4.6,
+   "googleN": 658,
+   "one": 14,
+   "wl": "Big Sur Taphouse",
+   "addr": "47520 CA-1, Big Sur, CA 93920",
+   "status": "open"
+  },
+  "high street market & deli": {
+   "google": 4.7,
+   "googleN": 1755,
+   "one": 38,
+   "wl": "High Street | Market & Deli",
+   "addr": "350 High St, San Luis Obispo, CA 93401",
+   "status": "open"
+  },
+  "passionfish": {
+   "google": 4.6,
+   "googleN": 1525,
+   "one": 22,
+   "wl": "Passionfish",
+   "addr": "701 Lighthouse Ave, Pacific Grove, CA 93950",
+   "status": "open"
+  },
+  "sierra mar": {
+   "google": 4.4,
+   "googleN": 480,
+   "one": 29,
+   "wl": "Sierra Mar",
+   "addr": "47900 CA-1, Big Sur, CA 93920",
+   "status": "open"
+  },
+  "toma restaurant & bar": {
+   "google": 4.6,
+   "googleN": 1226,
+   "one": 26,
+   "wl": "Toma Restaurant & Bar",
+   "addr": "324 W Cabrillo Blvd, Santa Barbara, CA 93101",
+   "status": "open"
+  },
+  "brown butter cookie company": {
+   "google": 4.4,
+   "googleN": 58,
+   "one": 4,
+   "wl": "Brown Butter Cookie Company",
+   "addr": "897 Higuera St, San Luis Obispo, CA 93401",
+   "status": "open"
+  },
+  "mcconnell's fine ice creams": {
+   "google": 4.7,
+   "googleN": 1945,
+   "one": 0,
+   "wl": "McConnell's Fine Ice Creams",
+   "addr": "728 State St, Santa Barbara, CA 93101",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Asilomar State Beach",
+   "cuisine": "Public beach",
+   "meal": "dinner",
+   "price": "",
+   "area": "Monterey",
+   "why": "Asilomar State Beach is a serene coastal destination featuring a 1-mile stretch of sandy beach, rocky coves, and a wheelchair-accessible walking trail that winds through dunes.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 3258,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 3258.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Carmel River State Beach",
+   "cuisine": "Public beach",
+   "meal": "dinner",
+   "price": "",
+   "area": "Carmel-by-the-Sea",
+   "why": "Carmel River State Beach is a picturesque mile-long stretch known for its bird watching and as a popular entry point for scuba diving.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 3079,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 3079.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Scout Coffee",
+   "cuisine": "Coffee shop",
+   "meal": "treats",
+   "price": "$$",
+   "area": "San Luis Obispo",
+   "why": "Scout Coffee Co. is a modern coffee shop located in Downtown San Luis Obispo, offering locally roasted coffee and delicious housemade pastries in a bright and inviting space with brick accents.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 990,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 990.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 8,
+  "lunch": 7,
+  "dinner": 9,
+  "treats": 3
+ }
+}

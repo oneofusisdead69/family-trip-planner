@@ -1,0 +1,219 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "grant street kitchen": {
+   "google": 4.6,
+   "googleN": 967,
+   "one": 27,
+   "wl": "Grant Street Kitchen",
+   "addr": "Shop 4/5, Corner Grant St and, Macrossan St, Port Douglas QL",
+   "status": "open"
+  },
+  "caffiend": {
+   "google": 4.6,
+   "googleN": 1172,
+   "one": 34,
+   "wl": "Caffiend",
+   "addr": "72 Grafton St, Cairns City QLD 4870, Australia",
+   "status": "open"
+  },
+  "cafe one 3": {
+   "google": 4.6,
+   "googleN": 550,
+   "one": 21,
+   "wl": "Cafe One 3",
+   "addr": "13 Waterson Way, Airlie Beach QLD 4802, Australia",
+   "status": "open"
+  },
+  "garuma breakfast restaurant & cafe": {
+   "google": 4.6,
+   "googleN": 723,
+   "one": 15,
+   "wl": "Garuma Cafe",
+   "addr": "346 Shute Harbour Rd, Airlie Beach QLD 4802, Australia",
+   "status": "open"
+  },
+  "smith street cafe": {
+   "google": 4.6,
+   "googleN": 317,
+   "one": 5,
+   "wl": "Smith Street Cafe",
+   "addr": "4/321 Sheridan St, Cairns North QLD 4870, Australia",
+   "status": "open"
+  },
+  "mocka's pies": {
+   "google": 4.5,
+   "googleN": 504,
+   "one": 13,
+   "wl": "Mocka's Pies",
+   "addr": "9/34 Grant St, Port Douglas QLD 4877, Australia",
+   "status": "open"
+  },
+  "salsa bar and grill": {
+   "google": 4.8,
+   "googleN": 2756,
+   "one": 29,
+   "wl": "Salsa Bar and Grill",
+   "addr": "26 Wharf St, Port Douglas QLD 4877, Australia",
+   "status": "mixed"
+  },
+  "nautilus": {
+   "google": 4.6,
+   "googleN": 1547,
+   "one": 62,
+   "wl": "Nautilus Restaurant",
+   "addr": "17 Murphy St, Port Douglas QLD 4877, Australia",
+   "status": "open"
+  },
+  "seabean tapas bar": {
+   "google": 4.6,
+   "googleN": 911,
+   "one": 29,
+   "wl": "Seabean Tapas Bar Restaurant",
+   "addr": "Shop 3/28 Wharf St, Port Douglas QLD 4877, Australia",
+   "status": "open"
+  },
+  "nu nu": {
+   "google": 4.6,
+   "googleN": 4124,
+   "one": 164,
+   "wl": "Nu Nu Restaurant",
+   "addr": "1 Veivers Rd, Palm Cove QLD 4879, Australia",
+   "status": "open"
+  },
+  "tamarind": {
+   "google": 4.5,
+   "googleN": 564,
+   "one": 26,
+   "wl": "Tamarind Restaurant",
+   "addr": "6-8 Abbott St, Cairns City QLD 4870, Australia",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Wrasse & Roe"
+ ],
+ "dropinfo": [
+  [
+   "Wrasse & Roe",
+   "Wrasse & Roe",
+   "Coconut Grove Complex, 9-11/56-64 Macrossan St, Port Douglas QLD 4877, Australia"
+  ]
+ ],
+ "add": [
+  {
+   "name": "Bury Me Standing",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "",
+   "area": "Cairns",
+   "why": "Bury Me Standing Bagels in Cairns offers a delectable selection of plant-based delights, with their hero menu items being bagels and cinnamon scrolls.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.burymestanding.com.au/",
+   "google": 4.9,
+   "googleN": 272,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 272.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Yaya’s Hellenic Kitchen and Bar",
+   "cuisine": "Greek",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Cairns",
+   "why": "This Greek restaurant is a must-go for anyone visiting Cairns.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 3443,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 3443.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Roti Shack",
+   "cuisine": "Takeout",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Cairns",
+   "why": "The Roti Shack, located near the Cairns Museum, is a family-owned business that offers authentic traditional Caribbean street food.",
+   "diet": "",
+   "kids": false,
+   "url": "https://therotishack.au/",
+   "google": 4.8,
+   "googleN": 763,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 763.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Dundees on the Waterfront",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cairns",
+   "why": "Dundees on the Waterfront is a locally owned and operated restaurant that has been serving steak, seafood, and Australian sampler plates for over 30 years.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.dundees.com.au/",
+   "google": 4.6,
+   "googleN": 5842,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 5842.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "C'est Bon French Restaurant Cairns",
+   "cuisine": "French",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cairns",
+   "why": "C'est Bon is a charming French restaurant located in Cairns, offering classic bistro dishes like steak tartare and duck confit in a bright and circular dining room.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.cestboncairns.com.au/",
+   "google": 4.6,
+   "googleN": 1079,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1079.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Osprey's Restaurant Port Douglas",
+   "cuisine": "Australian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Port Douglas",
+   "why": "Osprey's Restaurant in Port Douglas is a hidden gem worth the short shuttle trip.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.thalabeach.com.au/port-douglas-resort/restaurant/",
+   "google": 4.5,
+   "googleN": 410,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 410.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

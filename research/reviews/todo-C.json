@@ -1,0 +1,362 @@
+[
+{
+"slug": "yellowstone",
+"name": "Cafe Genevieve",
+"area": "Jackson, WY",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 1026
+},
+{
+"slug": "yellowstone",
+"name": "Running Bear Pancake House",
+"area": "West Yellowstone, MT",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 815
+},
+{
+"slug": "yellowstone",
+"name": "Yellowstone Grill",
+"area": "Gardiner, MT",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 243
+},
+{
+"slug": "yellowstone",
+"name": "Liberty Burger",
+"area": "Jackson, WY",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 1100
+},
+{
+"slug": "yellowstone",
+"name": "Wild West Pizzeria & Saloon",
+"area": "West Yellowstone, MT",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 1293
+},
+{
+"slug": "yellowstone",
+"name": "Picnic",
+"area": "Jackson, WY (west side)",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 234
+},
+{
+"slug": "yellowstone",
+"name": "Snake River Grill",
+"area": "Jackson, WY (Town Square)",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 512
+},
+{
+"slug": "yellowstone",
+"name": "The Gun Barrel Steak & Game House",
+"area": "Jackson, WY",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 906
+},
+{
+"slug": "yellowstone",
+"name": "The Blue Lion",
+"area": "Jackson, WY",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 380
+},
+{
+"slug": "yellowstone",
+"name": "Glorietta Trattoria",
+"area": "Jackson, WY",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 454
+},
+{
+"slug": "yellowstone",
+"name": "Gather",
+"area": "Jackson, WY",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 1200
+},
+{
+"slug": "yellowstone",
+"name": "Wonderland Cafe & Lodge",
+"area": "Gardiner, MT",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 705
+},
+{
+"slug": "yellowstone",
+"name": "CocoLove",
+"area": "Jackson, WY",
+"meal": "treats",
+"yelp": 4.0,
+"yelpN": 162
+},
+{
+"slug": "zion-bryce",
+"name": "Oscar's Cafe",
+"area": "Springdale (Zion)",
+"meal": "breakfast",
+"yelp": 4.3,
+"yelpN": 2900
+},
+{
+"slug": "zion-bryce",
+"name": "Whiptail Grill",
+"area": "Springdale (Zion)",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 1200
+},
+{
+"slug": "zion-bryce",
+"name": "Zion Pizza & Noodle Co.",
+"area": "Springdale (Zion)",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 1200
+},
+{
+"slug": "zion-bryce",
+"name": "Camp Outpost",
+"area": "Springdale (Zion)",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 345
+},
+{
+"slug": "zion-bryce",
+"name": "Wild Thyme Cafe",
+"area": "Kanab",
+"meal": "lunch",
+"yelp": 4.4,
+"yelpN": 890
+},
+{
+"slug": "zion-bryce",
+"name": "Pizza Place",
+"area": "Tropic (Bryce Canyon)",
+"meal": "lunch",
+"yelp": 4.1,
+"yelpN": 510
+},
+{
+"slug": "zion-bryce",
+"name": "Rocking V Cafe",
+"area": "Kanab",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 1600
+},
+{
+"slug": "zion-bryce",
+"name": "The Stone Hearth Grille",
+"area": "Tropic (Bryce Canyon)",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 445
+},
+{
+"slug": "zion-bryce",
+"name": "Bit & Spur Restaurant & Saloon",
+"area": "Springdale (Zion)",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 1300
+},
+{
+"slug": "zion-bryce",
+"name": "Spotted Dog",
+"area": "Springdale (Zion), Flanigan's Inn",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 1000
+},
+{
+"slug": "grand-canyon-sedona",
+"name": "Miley's Cafe",
+"area": "Village of Oak Creek",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 807
+},
+{
+"slug": "grand-canyon-sedona",
+"name": "Creekside American Bistro",
+"area": "Tlaquepaque area, Sedona (Hwy 179)",
+"meal": "breakfast",
+"yelp": 4.2,
+"yelpN": 3500
+},
+{
+"slug": "grand-canyon-sedona",
+"name": "Shorebird",
+"area": "Sedona (Hwy 179)",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 808
+},
+{
+"slug": "grand-canyon-sedona",
+"name": "Mariposa Latin Inspired Grill",
+"area": "West Sedona (Hwy 89A)",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 3585
+},
+{
+"slug": "grand-canyon-sedona",
+"name": "Dahl & DiLuca Ristorante Italiano",
+"area": "West Sedona",
+"meal": "dinner",
+"yelp": 4.2,
+"yelpN": 1535
+},
+{
+"slug": "grand-canyon-sedona",
+"name": "Josephine's Modern American Bistro",
+"area": "Downtown Flagstaff",
+"meal": "dinner",
+"yelp": 4.3,
+"yelpN": 1200
+},
+{
+"slug": "bend",
+"name": "Chow",
+"area": "West Bend (Newport Ave)",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 1300
+},
+{
+"slug": "bend",
+"name": "Victorian Cafe",
+"area": "West Bend",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 821
+},
+{
+"slug": "bend",
+"name": "Jackson's Corner",
+"area": "Old Bend",
+"meal": "lunch",
+"yelp": 4.2,
+"yelpN": 799
+},
+{
+"slug": "bend",
+"name": "Wild Rose",
+"area": "Downtown Bend",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 1526
+},
+{
+"slug": "bend",
+"name": "The Brickhouse",
+"area": "Downtown Bend",
+"meal": "dinner",
+"yelp": 4.1,
+"yelpN": 393
+},
+{
+"slug": "bend",
+"name": "Drake",
+"area": "Downtown Bend",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 684
+},
+{
+"slug": "alaska-cruise",
+"name": "Jam Cafe on Beatty",
+"area": "Vancouver (departure), Downtown Vancouver (Beatty St)",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 1600
+},
+{
+"slug": "alaska-cruise",
+"name": "Medina Cafe",
+"area": "Vancouver (departure), Downtown Vancouver (Richards St)",
+"meal": "breakfast",
+"yelp": 4.0,
+"yelpN": 2800
+},
+{
+"slug": "alaska-cruise",
+"name": "Mean Queen",
+"area": "Sitka port, downtown",
+"meal": "lunch",
+"yelp": 4.0,
+"yelpN": 171
+},
+{
+"slug": "alaska-cruise",
+"name": "Miku",
+"area": "Vancouver (departure), Coal Harbour waterfront",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 2600
+},
+{
+"slug": "alaska-cruise",
+"name": "Blue Water Cafe",
+"area": "Vancouver (departure), Yaletown",
+"meal": "dinner",
+"yelp": 4.4,
+"yelpN": 1216
+},
+{
+"slug": "alaska-cruise",
+"name": "The Hangar on the Wharf",
+"area": "Juneau port, waterfront",
+"meal": "dinner",
+"yelp": 4.0,
+"yelpN": 696
+},
+{
+"slug": "caribbean-cruise",
+"name": "The Fat Donkey Ice Cream & Fine Desserts",
+"area": "Cocoa Beach (departure)",
+"meal": "treats",
+"yelp": 4.4,
+"yelpN": 395
+},
+{
+"slug": "tokyo",
+"name": "Eggcellent Roppongi Hills",
+"area": "Roppongi Hills",
+"meal": "breakfast",
+"yelp": 4.1,
+"yelpN": 117
+},
+{
+"slug": "tokyo",
+"name": "Sushizanmai Honten",
+"area": "Tsukiji",
+"meal": "breakfast",
+"yelp": 4.4,
+"yelpN": 204
+},
+{
+"slug": "tokyo",
+"name": "Nemuro Hanamaru KITTE Marunouchi",
+"area": "Tokyo Station (KITTE)",
+"meal": "lunch",
+"yelp": 4.3,
+"yelpN": 106
+}
+]

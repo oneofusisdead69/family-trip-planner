@@ -1,0 +1,719 @@
+{
+ "name": "Los Cabos",
+ "region": "Baja California Sur, Mexico",
+ "theme": "beach",
+ "asof": "2026-12-24",
+ "why": "Short nonstop flights from both cities, reliable sun, big family resorts with kids clubs, and calm Sea of Cortez coves for snorkeling. Best Dec-Apr for whales and mild weather; summer is hot and Aug-Oct is hurricane season.",
+ "bestFor": "Sunny resort week with snorkeling and whales",
+ "travel": "Fly into San José del Cabo (SJD): nonstop ~2h30 from LAX, ~4h from SEA (Alaska nonstops). Resorts are 15-45 min from the airport by shuttle.",
+ "stays": [
+  {
+   "name": "Hyatt Ziva Los Cabos",
+   "kind": "hotel",
+   "area": "San José del Cabo Hotel Zone",
+   "price": "$600-1,000/night all-inclusive",
+   "why": "All-inclusive with kids club, water park and four pools; beach often has surf, so kids swim in the pools.",
+   "goodFor": "All-inclusive with a water park",
+   "url": ""
+  },
+  {
+   "name": "Dreams Los Cabos Suites Golf Resort & Spa",
+   "kind": "hotel",
+   "area": "Tourist Corridor",
+   "price": "$500-900/night all-inclusive",
+   "why": "All-suite all-inclusive with an Explorer's Club for kids; check the beach flag before swimming.",
+   "goodFor": "Suites for families",
+   "url": ""
+  },
+  {
+   "name": "Grand Velas Los Cabos",
+   "kind": "hotel",
+   "area": "Tourist Corridor",
+   "price": "$1,200-2,000/night all-inclusive",
+   "why": "Luxury all-suite all-inclusive with a strong kids and teens club and huge suites; ocean is rough, swim in the infinity pools.",
+   "goodFor": "Splurge all-inclusive",
+   "url": "https://loscabos.grandvelas.com/"
+  },
+  {
+   "name": "Royal Solaris Los Cabos",
+   "kind": "hotel",
+   "area": "San José del Cabo Hotel Zone",
+   "price": "$300-500/night all-inclusive",
+   "why": "Budget-friendly all-inclusive with water slides, kids club and kids-eat-free style deals.",
+   "goodFor": "Value all-inclusive with slides",
+   "url": ""
+  },
+  {
+   "name": "Riu Santa Fe",
+   "kind": "hotel",
+   "area": "Cabo San Lucas (El Médano end)",
+   "price": "$350-600/night all-inclusive",
+   "why": "Big pool complex with water park and El Arco views; easy reach to swimmable Médano Beach.",
+   "goodFor": "Lively family pools",
+   "url": ""
+  },
+  {
+   "name": "Sandos Finisterra",
+   "kind": "hotel",
+   "area": "Cabo San Lucas (Pacific side)",
+   "price": "$300-500/night all-inclusive",
+   "why": "Spacious suites near the marina with kids club and splash pool; Pacific beach is not swimmable.",
+   "goodFor": "Suites near town",
+   "url": ""
+  },
+  {
+   "name": "Hard Rock Hotel Los Cabos",
+   "kind": "hotel",
+   "area": "Pacific side, Diamante area",
+   "price": "$500-900/night all-inclusive",
+   "why": "Music-themed all-inclusive with Little Big Rockers kids club and big pools; Pacific surf is too strong to swim.",
+   "goodFor": "Pools and kids club",
+   "url": "https://www.hardrockhotels.com/los-cabos/"
+  },
+  {
+   "name": "Hilton Vacation Club Cabo Azul",
+   "kind": "hotel",
+   "area": "San José del Cabo Hotel Zone",
+   "price": "$350-650/night",
+   "why": "Condo-style villas with kitchens, six pools, kids club and arcade; walk to SJD downtown.",
+   "goodFor": "Villas with kitchens",
+   "url": ""
+  },
+  {
+   "name": "Hilton Los Cabos Beach & Golf Resort",
+   "kind": "hotel",
+   "area": "Tourist Corridor",
+   "price": "$350-650/night",
+   "why": "Large family-friendly resort with a kids club and lagoon pools midway between both towns.",
+   "goodFor": "Central base, Hilton points",
+   "url": ""
+  },
+  {
+   "name": "Casa Dorada Los Cabos Resort & Spa",
+   "kind": "hotel",
+   "area": "Médano Beach, Cabo San Lucas",
+   "price": "$400-800/night",
+   "why": "All-suite resort on swimmable Médano Beach with one- to three-bedroom suites; walk to the marina.",
+   "goodFor": "Swimmable beach + big suites",
+   "url": ""
+  },
+  {
+   "name": "Pueblo Bonito Sunset Beach",
+   "kind": "hotel",
+   "area": "Quivira, Cabo San Lucas (Pacific)",
+   "price": "$350-700/night",
+   "why": "Hillside suites with kitchenettes, many pools and resort shuttle to Médano; its Pacific beach is not swimmable.",
+   "goodFor": "Suites with kitchenettes",
+   "url": "https://www.pueblobonito.com/"
+  },
+  {
+   "name": "Garza Blanca Resort & Spa Los Cabos",
+   "kind": "hotel",
+   "area": "Tourist Corridor",
+   "price": "$500-900/night",
+   "why": "All-suite resort with multi-bedroom suites and kids club; good for two families sharing a big unit.",
+   "goodFor": "Multi-bedroom suites",
+   "url": "https://www.garzablancaresort.com/los-cabos"
+  },
+  {
+   "name": "Pedregal villas",
+   "kind": "rental",
+   "area": "Pedregal, Cabo San Lucas",
+   "price": "$800-3,000/night",
+   "why": "Gated hillside with large private-pool villas walkable to town; Pacific beach is for walks, not swimming.",
+   "goodFor": "Big private villa for two families",
+   "url": ""
+  },
+  {
+   "name": "Quivira and Montecristo condos",
+   "kind": "rental",
+   "area": "Quivira, Cabo San Lucas",
+   "price": "$300-900/night",
+   "why": "Gated community of 2-4 bedroom condos and villas, often with Pueblo Bonito resort perks.",
+   "goodFor": "Gated condo with resort access",
+   "url": "https://www.quiviraloscabos.com/"
+  },
+  {
+   "name": "Villa La Estancia",
+   "kind": "rental",
+   "area": "Médano Beach, Cabo San Lucas",
+   "price": "$500-1,200/night",
+   "why": "Condo-hotel of 1-3 bedroom villas on swimmable Médano Beach with full kitchens.",
+   "goodFor": "Beachfront family villas",
+   "url": ""
+  },
+  {
+   "name": "Médano Beach condos",
+   "kind": "rental",
+   "area": "Médano Beach, Cabo San Lucas",
+   "price": "$250-700/night",
+   "why": "Many 2-3 bedroom condos sit right on Cabo's calmest swimming beach, walkable to the marina.",
+   "goodFor": "Swim beach on the doorstep",
+   "url": ""
+  },
+  {
+   "name": "San José del Cabo Hotel Zone condos",
+   "kind": "rental",
+   "area": "San José del Cabo",
+   "price": "$200-500/night",
+   "why": "Quieter beachfront condo complexes near the art district; pools are best for swimming here.",
+   "goodFor": "Quiet, walk to old town",
+   "url": ""
+  },
+  {
+   "name": "Puerto Los Cabos homes and villas",
+   "kind": "rental",
+   "area": "Puerto Los Cabos, east of San José",
+   "price": "$500-2,000/night",
+   "why": "Newer gated marina community with large homes, golf and the Cabo Dolphins center nearby.",
+   "goodFor": "Spacious newer homes",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Médano Beach",
+   "category": "water",
+   "why": "Cabo's longest calm swimming beach, with paddleboard and kayak rentals and water taxis to the Arch.",
+   "duration": "half day",
+   "cost": "Free (rentals extra)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chileno Bay snorkeling",
+   "category": "water",
+   "why": "Calm Blue Flag cove on the Corridor with easy shore snorkeling, palapas and restrooms.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Santa María Bay",
+   "category": "water",
+   "why": "Horseshoe bay with the area's best snorkeling and calm water; arrive early for parking.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Glass-bottom boat to El Arco",
+   "category": "sights",
+   "why": "Short boat ride past Lover's Beach, sea lions and the famous Land's End arch.",
+   "duration": "1 hour",
+   "cost": "$20-35/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Whale watching from the marina",
+   "category": "animals",
+   "why": "Humpbacks and gray whales are offshore mid-Dec to mid-Apr; peak January-March.",
+   "duration": "2-3 hours",
+   "cost": "$60-120/person",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/"
+  },
+  {
+   "name": "Swim with dolphins at Cabo Dolphins",
+   "category": "animals",
+   "why": "Interactive dolphin programs at Puerto Los Cabos; ages 5+ can swim.",
+   "duration": "2 hours",
+   "cost": "$150-250/person",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/"
+  },
+  {
+   "name": "Outback Camel Safari",
+   "category": "animals",
+   "why": "Ride camels along the Pacific coast with a ranch lunch and desert education.",
+   "duration": "half day",
+   "cost": "$130-170/adult",
+   "kids": true,
+   "url": "https://www.cabo-adventures.com/"
+  },
+  {
+   "name": "Wild Canyon Adventures",
+   "category": "adventure",
+   "why": "Ziplines, a canyon suspension bridge, camels and ATVs in one park; ages vary by activity.",
+   "duration": "half day",
+   "cost": "$100-200/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "ATV ride on the Pacific dunes",
+   "category": "adventure",
+   "why": "Guided ATV tours through desert and beach dunes; drivers usually 16+, kids ride along.",
+   "duration": "3 hours",
+   "cost": "$100-150/vehicle",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Kayak or SUP to Lover's Beach",
+   "category": "water",
+   "why": "Paddle from Médano to the Arch area; Lover's side is calm, Divorce Beach side is dangerous.",
+   "duration": "2-3 hours",
+   "cost": "$30-60 rental",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Pelican Rock snorkel",
+   "category": "water",
+   "why": "Short boat trip from the marina to a fish-filled reef near Land's End.",
+   "duration": "2 hours",
+   "cost": "$40-70/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cabo Pulmo day trip",
+   "category": "water",
+   "why": "Gulf of California's only coral reef, calm and shallow snorkeling about 2 hours away.",
+   "duration": "full day",
+   "cost": "$150-250/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "San José del Cabo Art Walk",
+   "category": "sights",
+   "why": "Thursday evenings Nov-June, 5-9pm, galleries open late on car-free streets in the historic center.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mission and plaza, San José del Cabo",
+   "category": "sights",
+   "why": "Colonial church and leafy plaza with evening street life and food stalls.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Flora Farms",
+   "category": "food",
+   "why": "Organic working farm with gardens, animals, shops and a field kitchen; kids can roam.",
+   "duration": "2-3 hours",
+   "cost": "Free to visit (meals extra)",
+   "kids": true,
+   "url": "https://www.flora-farms.com/"
+  },
+  {
+   "name": "Glass blowing factory (Fábrica de Vidrio Soplado)",
+   "category": "museums",
+   "why": "Watch artisans blow recycled glass in Cabo San Lucas; kids can sometimes try it.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "San José Estuary bird walk",
+   "category": "outdoors",
+   "why": "Freshwater estuary and bird sanctuary beside the hotel zone; calm walking paths.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wirikuta Cactus Garden",
+   "category": "outdoors",
+   "why": "Desert botanical garden with art installations at Puerto Los Cabos.",
+   "duration": "1-2 hours",
+   "cost": "$25-30/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Todos Santos day trip",
+   "category": "sights",
+   "why": "Artsy colonial town about an hour north with galleries, plazas and gelato.",
+   "duration": "full day",
+   "cost": "Free (gas or tour)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cabo San Lucas Marina boardwalk",
+   "category": "sights",
+   "why": "Walk the marina malecón to see sea lions, boats and street performers.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sunset sailing cruise",
+   "category": "shows",
+   "why": "Catamaran sail around the Arch at sunset, many family-friendly departures.",
+   "duration": "2 hours",
+   "cost": "$70-120/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sportfishing charter",
+   "category": "sports",
+   "why": "Cabo is a world-famous sportfishing base; half-day panga trips suit older kids.",
+   "duration": "half day",
+   "cost": "$300-700/boat",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Surf lessons at Costa Azul",
+   "category": "sports",
+   "why": "Beginner-friendly lessons on San José's surf break; best for kids 8+.",
+   "duration": "2 hours",
+   "cost": "$80-120/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Puerto Paraíso and Luxury Avenue",
+   "category": "shopping",
+   "why": "Air-conditioned mall on the marina with shops, food court and cinema for a hot afternoon.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Palmilla Beach",
+   "category": "relax",
+   "why": "Sheltered Corridor beach with palapas and pangas; water is calm on many days, but check the flag.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Resort spa day",
+   "category": "relax",
+   "why": "Parents can trade off at one of the Corridor resort spas while kids are at the club.",
+   "duration": "half day",
+   "cost": "$150-300/person",
+   "kids": false,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Mama's Royal Café",
+   "cuisine": "Mexican-American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Cabo San Lucas",
+   "why": "Shady patio breakfast famous for stuffed French toast.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "La Casa de Don Juan",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Cabo San Lucas",
+   "why": "Well-loved local breakfast spot with chilaquiles and big plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lolita Café",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "San José del Cabo",
+   "why": "Courtyard under mango trees; housemade pastries and churros with sweet milk.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jazmín's",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "San José del Cabo",
+   "why": "Traditional family restaurant for 24+ years, good for breakfast and huevos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Office on the Beach",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "Médano Beach",
+   "why": "Toes-in-the-sand breakfast to dinner on Cabo's swim beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tacos Gardenias",
+   "cuisine": "Baja tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Downtown Cabo San Lucas",
+   "why": "30-year local favorite for fish and shrimp tacos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Taquería Rossy",
+   "cuisine": "Seafood tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "San José del Cabo",
+   "why": "Family-run seafood taquería; try the fish tacos and chocolate clams.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Los Claros",
+   "cuisine": "Sinaloa-style seafood",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Cabo San Lucas",
+   "why": "Cheap, cheerful Sinaloa seafood tacos often called the best in town.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Taquería El Fogón",
+   "cuisine": "Tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "San José del Cabo",
+   "why": "Open all day; standout al pastor and grilled meats.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lateral",
+   "cuisine": "Tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "San José del Cabo",
+   "why": "Casual walkable taquería in town; easy family lunch.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mariscos El Torito",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Cabo San Lucas",
+   "why": "Local-favorite seafood stand with ceviche and cocteles.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "La Lupita Taco & Mezcal",
+   "cuisine": "Tacos",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "San José del Cabo and Cabo San Lucas",
+   "why": "Lively taquería in both towns with creative tacos and great al pastor.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mi Casa",
+   "cuisine": "Regional Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cabo San Lucas",
+   "why": "Colorful hacienda-style courtyard near the marina serving mole and regional dishes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Edith's",
+   "cuisine": "Mexican seafood and steak",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Médano area",
+   "why": "Upscale garden-style sister of The Office; lobster and Caesar made tableside.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "María Corona",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cabo San Lucas",
+   "why": "Family-style Mexican with live music and a festive feel.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sunset Monalisa",
+   "cuisine": "Mediterranean",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Corridor near Cabo San Lucas",
+   "why": "Cliffside terraces facing the Arch at sunset; tasting menus.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "El Farallón",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Waldorf Astoria Pedregal",
+   "why": "Cliffside seafood market dinner above crashing Pacific waves.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Acre",
+   "cuisine": "Farm-to-table",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "San José del Cabo outskirts",
+   "why": "Jungle-setting restaurant on a farm; save room for frozen key lime pie.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Flora's Field Kitchen",
+   "cuisine": "Farm-to-table",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Flora Farms, Las Animas Bajas",
+   "why": "Michelin Green Star farm restaurant; kids can wander gardens.",
+   "diet": "Lots of garden vegetables",
+   "kids": true,
+   "url": "https://www.flora-farms.com/"
+  },
+  {
+   "name": "Lorenzillo's",
+   "cuisine": "Seafood and lobster",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cabo San Lucas Marina",
+   "why": "Marina-front lobster house on the malecón.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Los Tres Gallos",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Cabo San Lucas",
+   "why": "Classic Mexican in a garden courtyard with mariachis.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Casa Martín",
+   "cuisine": "Baja Med",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Cabo San Lucas",
+   "why": "Highly rated Baja Med for a special parents' night.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Blue Fish Sushi",
+   "cuisine": "Sushi",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cabo San Lucas",
+   "why": "Fresh local fish as sushi rolls; a good break from tacos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "French Riviera Bakery",
+   "cuisine": "Bakery café",
+   "meal": "treats",
+   "price": "$$",
+   "area": "San José del Cabo",
+   "why": "Baguettes, croissants and pastries just off the main plaza.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Paletería Pingüino",
+   "cuisine": "Paletas and ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "San José del Cabo",
+   "why": "Most local ice cream shop in town; carts roam downtown.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "La Dolce Villa",
+   "cuisine": "Gelato and crepes",
+   "meal": "treats",
+   "price": "$",
+   "area": "San José del Cabo",
+   "why": "Rainbow of gelato flavors plus crepes and cappuccinos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bravo Italia Gelato",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cabo San Lucas",
+   "why": "Reviewers' pick for best ice cream in Cabo San Lucas.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Señor Sweets",
+   "cuisine": "Churros and ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cabo San Lucas",
+   "why": "Warm handmade churros dusted with cinnamon sugar.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

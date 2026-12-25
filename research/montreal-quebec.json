@@ -1,0 +1,719 @@
+{
+ "name": "Montréal & Québec City",
+ "region": "Québec, Canada",
+ "theme": "food",
+ "asof": "2026-12-24",
+ "why": "Two French-speaking cities in one trip: Montréal for bagels, smoked meat and markets, then walled Old Québec for crêpes, poutine and maple. Summer and early fall are easiest; Jan-Mar brings the Ice Hotel, Carnaval and sugar-shack feasts for families who don't mind the cold.",
+ "bestFor": "Food-loving families wanting Europe-lite",
+ "travel": "Fly into Montréal (YUL): nonstop ~5h15-5h30 from LAX (Air Canada) and ~5h from SEA (seasonal nonstop, otherwise one stop). Then Montréal to Québec City ~3h by car or ~3h20 by VIA Rail; fly home from Québec City (YQB) via Montréal or Toronto.",
+ "stays": [
+  {
+   "name": "SpringHill Suites Old Montreal",
+   "kind": "hotel",
+   "area": "Old Montréal",
+   "price": "$160-280/night",
+   "why": "Suites that sleep 4-5, connecting rooms, an indoor pool and microwaves; a strong family pick in the old town.",
+   "goodFor": "Suites and pool in Old Montréal",
+   "url": ""
+  },
+  {
+   "name": "Le Square Phillips Hôtel & Suites",
+   "kind": "hotel",
+   "area": "Downtown Montréal",
+   "price": "$150-280/night",
+   "why": "Suites with full kitchens near the Underground City, rated 9.6 by families; good for long stays.",
+   "goodFor": "Kitchen suites downtown",
+   "url": "https://www.squarephillips.com"
+  },
+  {
+   "name": "Embassy Suites by Hilton Montréal",
+   "kind": "hotel",
+   "area": "Old Montréal edge",
+   "price": "$180-320/night",
+   "why": "Two-room suites with free breakfast, near Old Montréal and the Quartier international.",
+   "goodFor": "Two-room suites, free breakfast",
+   "url": ""
+  },
+  {
+   "name": "Hôtel Saint-Sulpice Montréal",
+   "kind": "hotel",
+   "area": "Old Montréal",
+   "price": "$230-420/night",
+   "why": "All-suite boutique hotel next to Notre-Dame Basilica, with kids' meal options at its restaurant.",
+   "goodFor": "Upscale suites by Notre-Dame",
+   "url": "https://www.lesaintsulpice.com"
+  },
+  {
+   "name": "Fairmont The Queen Elizabeth",
+   "kind": "hotel",
+   "area": "Downtown Montréal",
+   "price": "$280-500/night",
+   "why": "Landmark hotel with family rooms and a food hall, right over Central Station for the train to Québec City.",
+   "goodFor": "Big hotel by the train",
+   "url": "https://www.fairmont.com/queen-elizabeth-montreal/"
+  },
+  {
+   "name": "Fairmont Le Château Frontenac",
+   "kind": "hotel",
+   "area": "Old Québec (Upper Town)",
+   "price": "$330-650/night",
+   "why": "The castle hotel itself, with family suites, a kids' pool, babysitting and a kids' program.",
+   "goodFor": "Bucket-list castle stay",
+   "url": "https://www.fairmont.com/frontenac-quebec/"
+  },
+  {
+   "name": "Hôtel Clarendon",
+   "kind": "hotel",
+   "area": "Old Québec (Upper Town)",
+   "price": "$160-280/night",
+   "why": "Historic, well-rated hotel inside the walls, an easy walk to rue Saint-Jean food spots.",
+   "goodFor": "Mid-price inside the walls",
+   "url": ""
+  },
+  {
+   "name": "Hôtel 71",
+   "kind": "hotel",
+   "area": "Old Québec (Lower Town)",
+   "price": "$230-420/night",
+   "why": "Modern suites in Lower Town near Petit-Champlain and the Musée de la civilisation.",
+   "goodFor": "Stylish Lower Town suites",
+   "url": "https://www.hotel71.ca"
+  },
+  {
+   "name": "Hôtel Champlain Vieux-Québec",
+   "kind": "hotel",
+   "area": "Old Québec (Upper Town)",
+   "price": "$180-320/night",
+   "why": "Boutique hotel on a quiet street near the Château, included in family hotel lists.",
+   "goodFor": "Quiet boutique base",
+   "url": ""
+  },
+  {
+   "name": "Auberge Place d'Armes",
+   "kind": "hotel",
+   "area": "Old Québec (Upper Town)",
+   "price": "$160-300/night",
+   "why": "Small inn beside Place d'Armes, steps from the Château and Dufferin Terrace.",
+   "goodFor": "Charming small inn",
+   "url": "https://www.aubergeplacedarmes.com"
+  },
+  {
+   "name": "Hilton Québec",
+   "kind": "hotel",
+   "area": "Parliament Hill, Québec City",
+   "price": "$170-320/night",
+   "why": "Big rooms and a heated outdoor pool just outside the walls, by the Winter Carnival grounds.",
+   "goodFor": "Pool and Carnaval access",
+   "url": ""
+  },
+  {
+   "name": "Lofts du Vieux-Port",
+   "kind": "rental",
+   "area": "Old Montréal",
+   "price": "$200-380/night",
+   "why": "Aparthotel lofts with kitchens near the Old Port and La Ronde, described as family-friendly.",
+   "goodFor": "Loft apartments in the old port",
+   "url": "https://www.loftsduvieuxport.com"
+  },
+  {
+   "name": "Eurostars Old Montreal Suites & Apartments",
+   "kind": "rental",
+   "area": "Old Montréal",
+   "price": "$180-330/night",
+   "why": "Two-bedroom apartments that sleep four, a short walk from Notre-Dame Basilica.",
+   "goodFor": "Two-bedroom apartments",
+   "url": ""
+  },
+  {
+   "name": "Old Montréal heritage-building condos (Vrbo)",
+   "kind": "rental",
+   "area": "Old Montréal",
+   "price": "$250-450/night",
+   "why": "Two-bedroom condos in 1800s buildings with kitchens and in-suite laundry; book side-by-side units for two families.",
+   "goodFor": "Full kitchens, historic feel",
+   "url": ""
+  },
+  {
+   "name": "Plateau Mont-Royal & Mile End flats (Airbnb)",
+   "kind": "rental",
+   "area": "Plateau / Mile End",
+   "price": "$180-400/night",
+   "why": "Classic walk-up flats near the bagel shops and Mount Royal Park; multi-bedroom units are common.",
+   "goodFor": "Live like a local foodie",
+   "url": ""
+  },
+  {
+   "name": "Old Québec & Saint-Roch condos (Airbnb/Vrbo)",
+   "kind": "rental",
+   "area": "Québec City",
+   "price": "$170-380/night",
+   "why": "Apartments in Old Québec's stone buildings or trendy Saint-Roch, a good fit for two families with kitchens.",
+   "goodFor": "Kitchens in Québec City",
+   "url": ""
+  },
+  {
+   "name": "Sucrerie de la Montagne cabins",
+   "kind": "rental",
+   "area": "Rigaud (45 min from Montréal)",
+   "price": "$250-450/night incl. meals",
+   "why": "Year-round sugar shack with on-site lodging and meal packages; a one-night maple add-on.",
+   "goodFor": "Sugar-shack overnight",
+   "url": "https://www.sucreriedelamontagne.com"
+  }
+ ],
+ "acts": [
+  {
+   "name": "Montréal Biodôme",
+   "category": "animals",
+   "why": "Walk through four ecosystems with penguins, lynx and sloths; indoors, so good in any weather.",
+   "duration": "2-3 hours",
+   "cost": "~$19/adult, ~$10/child (5-17); family ~$50",
+   "kids": true,
+   "url": "https://espacepourlavie.ca/en/biodome"
+  },
+  {
+   "name": "Montréal Insectarium",
+   "category": "animals",
+   "why": "Reopened, immersive insect museum next to the Botanical Garden; pair it with the garden in summer.",
+   "duration": "2 hours",
+   "cost": "~$19/adult, ~$10/child",
+   "kids": true,
+   "url": "https://espacepourlavie.ca/en/insectarium"
+  },
+  {
+   "name": "Rio Tinto Alcan Planetarium",
+   "category": "museums",
+   "why": "Dome shows next to the Biodôme; buy a combo ticket for both.",
+   "duration": "1.5 hours",
+   "cost": "~$19/adult, ~$10/child",
+   "kids": true,
+   "url": "https://espacepourlavie.ca/en/planetarium"
+  },
+  {
+   "name": "Montréal Science Centre",
+   "category": "museums",
+   "why": "Hands-on science exhibits and an IMAX screen in the Old Port.",
+   "duration": "half day",
+   "cost": "~$25/adult, ~$16/child",
+   "kids": true,
+   "url": "https://www.centredessciencesdemontreal.com"
+  },
+  {
+   "name": "Old Port of Montréal",
+   "category": "sights",
+   "why": "Waterfront promenade with an outdoor skating rink in winter and the Grande Roue ferris wheel all year.",
+   "duration": "half day",
+   "cost": "Free; rink and wheel extra",
+   "kids": true,
+   "url": "https://www.oldportofmontreal.com"
+  },
+  {
+   "name": "Notre-Dame Basilica & AURA light show",
+   "category": "sights",
+   "why": "Stunning Gothic Revival interior; the evening AURA sound-and-light show wows kids.",
+   "duration": "1 hour",
+   "cost": "~$20-30/adult, kids less",
+   "kids": true,
+   "url": "https://www.basiliquenotredame.ca"
+  },
+  {
+   "name": "Pointe-à-Callière Museum",
+   "category": "museums",
+   "why": "Archaeology museum built over Montréal's birthplace, with underground ruins to explore.",
+   "duration": "2 hours",
+   "cost": "~$20/adult, ~$8/child",
+   "kids": true,
+   "url": "https://pacmusee.qc.ca"
+  },
+  {
+   "name": "Mount Royal Park & Kondiaronk Belvedere",
+   "category": "outdoors",
+   "why": "Hike or sled up the city's mountain for a skyline view; Beaver Lake has skating in winter.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.lemontroyal.qc.ca"
+  },
+  {
+   "name": "Jean-Talon Market",
+   "category": "food",
+   "why": "Montréal's largest year-round farmers' market, open since 1933; graze maple treats, cheeses and fruit.",
+   "duration": "2 hours",
+   "cost": "Free (food extra)",
+   "kids": true,
+   "url": "https://www.marchespublics-mtl.com"
+  },
+  {
+   "name": "Atwater Market",
+   "category": "food",
+   "why": "Art-deco market by the Lachine Canal with butchers, bakeries and maple shops.",
+   "duration": "1-2 hours",
+   "cost": "Free (food extra)",
+   "kids": true,
+   "url": "https://www.marchespublics-mtl.com"
+  },
+  {
+   "name": "Mile End bagel & food walking tour",
+   "category": "food",
+   "why": "Guided tastings of bagels, smoked meat and pastries in the Plateau and Mile End.",
+   "duration": "3 hours",
+   "cost": "~$75-100/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "La Ronde",
+   "category": "adventure",
+   "why": "Six Flags amusement park on Île Sainte-Hélène; open summer and early fall only.",
+   "duration": "full day",
+   "cost": "~$45-70/person",
+   "kids": true,
+   "url": "https://www.sixflags.com/larondeen"
+  },
+  {
+   "name": "Sucrerie de la Montagne sugar shack",
+   "category": "food",
+   "why": "Year-round sugar shack 45 min from Montréal with a maple feast, horse rides and live folk music.",
+   "duration": "half day",
+   "cost": "~$50-70/adult, kids less",
+   "kids": true,
+   "url": "https://www.sucreriedelamontagne.com"
+  },
+  {
+   "name": "Cabane à Sucre Bouvrette",
+   "category": "food",
+   "why": "Sugar shack near Saint-Jérôme with a maple-taffy-on-snow feast; season runs about Feb to mid-April.",
+   "duration": "half day",
+   "cost": "~$35-45/adult, kids less",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Montmorency Falls Park",
+   "category": "outdoors",
+   "why": "Falls taller than Niagara, 15 min from Québec City, with a cable car, suspension bridge and stairs; ice climbing in winter.",
+   "duration": "half day",
+   "cost": "Park ~$9; cable car ~$20/adult",
+   "kids": true,
+   "url": "https://www.sepaq.com/en/destinations/parc-chute-montmorency"
+  },
+  {
+   "name": "Village Vacances Valcartier",
+   "category": "water",
+   "why": "Huge snow-slide park in winter and water park in summer, 25 min from Québec City.",
+   "duration": "full day",
+   "cost": "~$50-65/person",
+   "kids": true,
+   "url": "https://www.valcartier.com"
+  },
+  {
+   "name": "Hôtel de Glace visit",
+   "category": "sights",
+   "why": "Tour the ice hotel's carved rooms and ice slide at Valcartier; open Jan 4 to mid-March 2027.",
+   "duration": "2 hours",
+   "cost": "~$30/adult, kids less",
+   "kids": true,
+   "url": "https://www.valcartier.com"
+  },
+  {
+   "name": "Aquarium du Québec",
+   "category": "animals",
+   "why": "Polar bears, walruses and seals, with a focus on Canadian species; outdoor areas are best in summer.",
+   "duration": "half day",
+   "cost": "~$25/adult, ~$13/child",
+   "kids": true,
+   "url": "https://www.sepaq.com/en/destinations/aquarium-du-quebec"
+  },
+  {
+   "name": "Québec–Lévis Ferry",
+   "category": "water",
+   "why": "A cheap 12-minute crossing for the best view of the Château Frontenac skyline; it runs all year, even through ice.",
+   "duration": "1 hour",
+   "cost": "~$4/adult, kids under 5 free",
+   "kids": true,
+   "url": "https://www.traversiers.com"
+  },
+  {
+   "name": "Funiculaire du Vieux-Québec & Petit-Champlain",
+   "category": "sights",
+   "why": "Ride the funicular down to Lower Town's cobblestone shopping street, which is magical at Christmas.",
+   "duration": "2 hours",
+   "cost": "~$5/ride",
+   "kids": true,
+   "url": "https://www.funiculaire-quebec.com"
+  },
+  {
+   "name": "Au 1884 Dufferin Terrace toboggan slide",
+   "category": "adventure",
+   "why": "Historic wooden toboggan run beside the Château, winter only.",
+   "duration": "1 hour",
+   "cost": "~$5/ride",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Plains of Abraham & Musée des plaines",
+   "category": "parks",
+   "why": "Battlefield park with cannons to climb and an interactive museum; sledding in winter.",
+   "duration": "2-3 hours",
+   "cost": "Park free; museum ~$15/adult",
+   "kids": true,
+   "url": "https://www.ccbn-nbc.gc.ca"
+  },
+  {
+   "name": "Musée de la civilisation",
+   "category": "museums",
+   "why": "Lower Town museum with hands-on kids' exhibits about Québec history and culture.",
+   "duration": "2-3 hours",
+   "cost": "~$25/adult, kids discounted",
+   "kids": true,
+   "url": "https://www.mcq.org"
+  },
+  {
+   "name": "Citadelle of Québec",
+   "category": "sights",
+   "why": "Star-shaped fort with guided tours and summer changing of the guard by the Royal 22e Régiment.",
+   "duration": "2 hours",
+   "cost": "~$20/adult, ~$6/child",
+   "kids": true,
+   "url": "https://www.lacitadelle.qc.ca"
+  },
+  {
+   "name": "Old Québec food walking tour",
+   "category": "food",
+   "why": "About 3 hours of tastings and history through the walled city; wear comfortable shoes.",
+   "duration": "3 hours",
+   "cost": "~$75-100/person",
+   "kids": true,
+   "url": "https://localfoodtours.com/quebec/"
+  },
+  {
+   "name": "Île d'Orléans food circuit",
+   "category": "food",
+   "why": "Drive the farm island 15 min from the city for cideries, strawberries, chocolate and blackcurrant shops.",
+   "duration": "half day",
+   "cost": "Free (tastings extra)",
+   "kids": true,
+   "url": "https://tourisme.iledorleans.com"
+  },
+  {
+   "name": "Carnaval de Québec",
+   "category": "shows",
+   "why": "The world's biggest winter carnival, with Bonhomme, night parades and snow slides; late Jan to mid-Feb.",
+   "duration": "full day",
+   "cost": "Effigy pass ~$20-30",
+   "kids": true,
+   "url": "https://carnaval.qc.ca"
+  }
+ ],
+ "eats": [
+  {
+   "name": "St-Viateur Bagel",
+   "cuisine": "Montréal bagels",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Mile End",
+   "why": "Wood-fired, honey-boiled bagels hot from the oven, open 24 hours since 1957.",
+   "diet": "",
+   "kids": true,
+   "url": "https://stviateurbagel.com"
+  },
+  {
+   "name": "Fairmount Bagel",
+   "cuisine": "Montréal bagels",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Mile End",
+   "why": "Family-run rival bakery since 1949, open 24/7; try both and pick a side.",
+   "diet": "",
+   "kids": true,
+   "url": "https://fairmountbagel.com"
+  },
+  {
+   "name": "Beauty's Luncheonette",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Plateau",
+   "why": "A Montréal brunch institution since 1942; order the 'Beauty's Special' bagel.",
+   "diet": "",
+   "kids": true,
+   "url": "https://beautys.ca"
+  },
+  {
+   "name": "Olive et Gourmando",
+   "cuisine": "Café / bakery",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Old Montréal",
+   "why": "Michelin-listed favourite for pastries, brunch and sandwiches; expect a line.",
+   "diet": "Veg options",
+   "kids": true,
+   "url": "https://oliveetgourmando.com"
+  },
+  {
+   "name": "Casse-Crêpe Breton",
+   "cuisine": "Crêperie",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Old Québec (rue Saint-Jean)",
+   "why": "Family-owned since 1963, with about 80 Breton crêpes made in front of you.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Buffet de l'Antiquaire",
+   "cuisine": "Québécois diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Old Québec (Lower Town)",
+   "why": "Cheap, homey Québécois breakfasts in the antiques district.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Schwartz's Deli",
+   "cuisine": "Smoked meat",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Plateau",
+   "why": "Montréal's iconic smoked-meat deli, where tourists happily queue.",
+   "diet": "",
+   "kids": true,
+   "url": "https://schwartzsdeli.com"
+  },
+  {
+   "name": "La Banquise",
+   "cuisine": "Poutine",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Plateau",
+   "why": "Open 24 hours with 30+ poutine variations, from classic to loaded.",
+   "diet": "Vegetarian gravy available",
+   "kids": true,
+   "url": "https://labanquise.com"
+  },
+  {
+   "name": "Time Out Market Montréal",
+   "cuisine": "Food hall",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Downtown (Eaton Centre)",
+   "why": "14 local restaurants under one roof, so everyone picks their own.",
+   "diet": "Many options",
+   "kids": true,
+   "url": "https://www.timeoutmarket.com/montreal/"
+  },
+  {
+   "name": "Lester's Deli",
+   "cuisine": "Smoked meat",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Outremont",
+   "why": "Old-school neighbourhood deli, often a calmer alternative to Schwartz's.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Patati Patata",
+   "cuisine": "Poutine / burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Plateau",
+   "why": "Tiny friterie serving mini burgers and poutine; cheap and fun.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chez Ashton",
+   "cuisine": "Poutine",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Québec City (Côte du Palais)",
+   "why": "Québec City's poutine chain, and in winter the price drops as the temperature does.",
+   "diet": "",
+   "kids": true,
+   "url": "https://chezashton.ca"
+  },
+  {
+   "name": "Paillard",
+   "cuisine": "Bakery / café",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Old Québec (rue Saint-Jean)",
+   "why": "Bustling bakery with sandwiches, soups and pastries at long tables.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Le Chic Shack",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Old Québec",
+   "why": "Gourmet burgers, poutine and milkshakes across from the Château.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Joe Beef",
+   "cuisine": "Market French",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Little Burgundy",
+   "why": "One of Canada's 100 Best, generous and rich; a parents' night out.",
+   "diet": "",
+   "kids": false,
+   "url": "https://joebeef.ca"
+  },
+  {
+   "name": "Liverpool House",
+   "cuisine": "Bistro",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Little Burgundy",
+   "why": "Joe Beef's sibling next door, a slightly easier booking with the same spirit.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Au Pied de Cochon",
+   "cuisine": "Québécois",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Plateau",
+   "why": "Martin Picard's famous foie-gras poutine and decadent Québécois plates.",
+   "diet": "",
+   "kids": true,
+   "url": "https://aupieddecochon.ca"
+  },
+  {
+   "name": "L'Express",
+   "cuisine": "French bistro",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Plateau",
+   "why": "Classic Parisian-style bistro, open late and loved by locals.",
+   "diet": "",
+   "kids": true,
+   "url": "https://restaurantlexpress.com"
+  },
+  {
+   "name": "Gibbys",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Old Montréal",
+   "why": "Steaks in a 200-year-old stone stable building; a festive family splurge.",
+   "diet": "",
+   "kids": true,
+   "url": "https://gibbys.com"
+  },
+  {
+   "name": "Ferreira Café",
+   "cuisine": "Portuguese seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Montréal",
+   "why": "Grilled fish and seafood in a lively room on Peel Street.",
+   "diet": "",
+   "kids": true,
+   "url": "https://ferreiracafe.com"
+  },
+  {
+   "name": "Le Cochon Dingue",
+   "cuisine": "Bistro",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Petit-Champlain, Québec City",
+   "why": "Québec City's family favourite, with a varied menu and thoughtful touches for kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://cochondingue.com"
+  },
+  {
+   "name": "Le Lapin Sauté",
+   "cuisine": "Québécois",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Petit-Champlain, Québec City",
+   "why": "Cozy rabbit-focused spot with only ~30 seats, so reserve.",
+   "diet": "",
+   "kids": true,
+   "url": "https://lapinsaute.com"
+  },
+  {
+   "name": "Aux Anciens Canadiens",
+   "cuisine": "Traditional Québécois",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Old Québec",
+   "why": "Tourtière, meat pie and maple pie in a 1675 house.",
+   "diet": "",
+   "kids": true,
+   "url": "https://auxancienscanadiens.qc.ca"
+  },
+  {
+   "name": "Le Saint-Amour",
+   "cuisine": "French fine dining",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Old Québec",
+   "why": "One of Québec City's top tables, for a special-occasion dinner.",
+   "diet": "",
+   "kids": false,
+   "url": "https://saint-amour.com"
+  },
+  {
+   "name": "Kem CoBa",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Mile End",
+   "why": "Cult soft-serve and ice cream, a Fodor's Choice; summer season.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Maison Christian Faure",
+   "cuisine": "French pastry",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Old Montréal",
+   "why": "Elegant pâtisserie on Place Royale for croissants and éclairs.",
+   "diet": "",
+   "kids": true,
+   "url": "https://maisonchristianfaure.ca"
+  },
+  {
+   "name": "Chocolats Favoris",
+   "cuisine": "Chocolate / ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Old Québec (rue Saint-Jean)",
+   "why": "Québec chain famous for soft-serve cones dipped in flavoured chocolate.",
+   "diet": "",
+   "kids": true,
+   "url": "https://chocolatsfavoris.com"
+  },
+  {
+   "name": "Cassis Monna & Filles",
+   "cuisine": "Blackcurrant shop",
+   "meal": "treats",
+   "price": "$",
+   "area": "Île d'Orléans",
+   "why": "Blackcurrant ice cream and treats at a family farm on the island.",
+   "diet": "",
+   "kids": true,
+   "url": "https://cassismonna.com"
+  }
+ ]
+}

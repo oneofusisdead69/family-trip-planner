@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Private helicopter volcano and waterfall tour",
+   "category": "sights",
+   "why": "Private flight over Kilauea and the Hamakua waterfalls, doors on or off; the luxury picnic version lands for lunch.",
+   "duration": "1-2.5 hours",
+   "cost": "~$1,600/private flight; luxury picnic ~$5,450",
+   "kids": true,
+   "url": "https://www.rainbowhelicopters.com",
+   "lux": true
+  },
+  {
+   "name": "Private sunset helicopter over Kona",
+   "category": "sights",
+   "why": "Private sunset flight along the Kona coast and Hualalai volcano.",
+   "duration": "1 hour",
+   "cost": "~$1,500-2,500/charter",
+   "kids": true,
+   "url": "https://www.maunaloahelicopters.com",
+   "lux": true
+  },
+  {
+   "name": "Private manta ray night snorkel",
+   "category": "water",
+   "why": "Snorkel with giant manta rays under lights; Four Seasons and Kona operators run private charters.",
+   "duration": "2 hours",
+   "cost": "~$2,000/boat for up to 6",
+   "kids": true,
+   "url": "https://www.fourseasons.com/hualalai/experiences/aquatic-escapades/private-manta-ray-night-snorkeling/",
+   "lux": true
+  },
+  {
+   "name": "Hawaii Volcanoes National Park private tour",
+   "category": "outdoors",
+   "why": "Private guide for crater overlooks, lava tube and Kilauea's episodic summit eruption (viewable from rim overlooks during episodes); the one nature outing.",
+   "duration": "full day",
+   "cost": "$30/vehicle; private guide ~$1,200-1,800",
+   "kids": true,
+   "url": "https://www.nps.gov/havo/",
+   "lux": true
+  },
+  {
+   "name": "Mauna Kea summit sunset and stargazing",
+   "category": "adventure",
+   "why": "Small-group or private tour to 13,800 ft for sunset above the clouds, then telescopes.",
+   "duration": "7-8 hours",
+   "cost": "~$250/person; private by quote",
+   "kids": false,
+   "url": "https://www.maunakeasummit.com",
+   "lux": true
+  },
+  {
+   "name": "Kealakekua Bay private snorkel cruise",
+   "category": "water",
+   "why": "Snorkel the Captain Cook monument reef with spinner dolphins; private catamaran available.",
+   "duration": "4 hours",
+   "cost": "~$150/adult shared; private ~$2,000",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Kona sunset sail",
+   "category": "water",
+   "why": "Catamaran sunset sail with cocktails and winter whales off Kona.",
+   "duration": "2 hours",
+   "cost": "~$100-150/person; private ~$1,500",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Kona sportfishing charter",
+   "category": "sports",
+   "why": "Kona is a world blue marlin capital; private charter from Honokohau Harbor.",
+   "duration": "half or full day",
+   "cost": "~$900-2,000/boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Hualalai Spa",
+   "category": "relax",
+   "why": "Open-air spa with lava-rock showers, voted the island's best spa in 2026.",
+   "duration": "half day",
+   "cost": "~$250-500/treatment",
+   "kids": false,
+   "url": "https://www.fourseasons.com/hualalai/spa/",
+   "lux": true
+  },
+  {
+   "name": "Mauna Kea Golf Course",
+   "category": "sports",
+   "why": "Robert Trent Jones Sr.'s oceanside classic with the famous 3rd hole over the surf.",
+   "duration": "5 hours",
+   "cost": "~$300-400/round",
+   "kids": false,
+   "url": "https://www.maunakeagolf.com",
+   "lux": true
+  },
+  {
+   "name": "Kona Village Luau",
+   "category": "shows",
+   "why": "Revived legendary luau at the Rosewood, Hawaii's oldest continually run luau tradition.",
+   "duration": "3 hours",
+   "cost": "~$250-300/adult",
+   "kids": true,
+   "url": "https://www.rosewoodhotels.com/en/kona-village",
+   "lux": true
+  },
+  {
+   "name": "Pu'uhonua o Honaunau National Historical Park",
+   "category": "sights",
+   "why": "Restored place of refuge with carved ki'i and turtles on the lava shore.",
+   "duration": "1-2 hours",
+   "cost": "$20/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/puho/",
+   "lux": false
+  },
+  {
+   "name": "Greenwell Farms Kona coffee tour",
+   "category": "food",
+   "why": "Walk a historic Kona coffee farm and taste estate coffees.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://greenwellfarms.com",
+   "lux": false
+  },
+  {
+   "name": "Private Kona coffee estate tasting",
+   "category": "food",
+   "why": "Private cupping and tour at a boutique Holualoa estate.",
+   "duration": "2 hours",
+   "cost": "~$75-150/person",
+   "kids": false,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Akaka Falls State Park",
+   "category": "outdoors",
+   "why": "Short paved loop to a 442-foot waterfall in lush rainforest on the Hilo side.",
+   "duration": "1 hour",
+   "cost": "$5/person + $10 parking",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "'Imiloa Astronomy Center",
+   "category": "museums",
+   "why": "Planetarium and exhibits linking Hawaiian voyaging and Mauna Kea astronomy.",
+   "duration": "2 hours",
+   "cost": "~$20/adult",
+   "kids": true,
+   "url": "https://imiloahawaii.org",
+   "lux": false
+  },
+  {
+   "name": "Hapuna Beach",
+   "category": "water",
+   "why": "Wide white-sand beach regularly ranked among America's best.",
+   "duration": "2-3 hours",
+   "cost": "$10 parking",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Dolphin Quest Hawaii",
+   "category": "animals",
+   "why": "Dolphin encounter in the lagoon at Hilton Waikoloa Village.",
+   "duration": "1 hour",
+   "cost": "~$250+/person",
+   "kids": true,
+   "url": "https://dolphinquest.com",
+   "lux": false
+  },
+  {
+   "name": "Whale-watching cruise",
+   "category": "animals",
+   "why": "Humpback cruise (Dec-Apr) from Kona or Kawaihae.",
+   "duration": "2 hours",
+   "cost": "~$100-130/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Kahua Ranch ATV tour",
+   "category": "adventure",
+   "why": "Ride a working ranch in the Kohala mountains with ocean views.",
+   "duration": "2 hours",
+   "cost": "~$150/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Kohala zipline canopy tour",
+   "category": "adventure",
+   "why": "Zip and suspension bridges through a Kohala forest.",
+   "duration": "3 hours",
+   "cost": "~$200/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Waipi'o Valley Lookout",
+   "category": "sights",
+   "why": "Dramatic overlook into the Valley of the Kings on the Hamakua coast.",
+   "duration": "30 minutes",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Hulihe'e Palace",
+   "category": "museums",
+   "why": "Royal summer palace on Kailua-Kona's seawall.",
+   "duration": "1 hour",
+   "cost": "~$10/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Queens' MarketPlace and Kings' Shops",
+   "category": "shopping",
+   "why": "Upscale resort shopping at Waikoloa Beach Resort.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

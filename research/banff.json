@@ -1,0 +1,708 @@
+{
+ "name": "Banff & Lake Louise",
+ "region": "Alberta, Canada",
+ "theme": "mountains",
+ "asof": "2026-12-24",
+ "why": "Turquoise lakes, easy boardwalk canyons, gondolas and wildlife make the Canadian Rockies thrilling for every age, with a walkable base town. Best mid-June to mid-September, when the Moraine Lake shuttles and summer gondolas run.",
+ "bestFor": "Iconic lakes, gondolas and wildlife",
+ "travel": "Fly to Calgary (YYC), then drive ~1h30 to Banff (~2h to Lake Louise). Nonstop ~2h45 from LAX, ~1h45 from SEA; door to door ~6-7h from LA, ~4-5h from Seattle. Moraine Lake Road is closed to private cars: book Parks Canada shuttles (Park and Ride at Lake Louise ski area) or a licensed operator. A park pass is required.",
+ "stays": [
+  {
+   "name": "Fairmont Chateau Lake Louise",
+   "kind": "hotel",
+   "area": "Lake Louise lakeshore",
+   "price": "$700-1,400/night",
+   "why": "Iconic lakeside castle; canoe rentals and trails from the door, and lakeshore parking hassles disappear.",
+   "goodFor": "Splurge on the lake",
+   "url": "https://www.fairmont.com/lake-louise/"
+  },
+  {
+   "name": "Fairmont Banff Springs",
+   "kind": "hotel",
+   "area": "Banff town",
+   "price": "$600-1,200/night",
+   "why": "Castle hotel with indoor/outdoor pools and Bow Falls nearby; kids love the scale.",
+   "goodFor": "Classic luxury",
+   "url": "https://www.fairmont.com/banff-springs/"
+  },
+  {
+   "name": "Rimrock Resort Hotel",
+   "kind": "hotel",
+   "area": "Sulphur Mountain, Banff",
+   "price": "$400-700/night",
+   "why": "Upscale perch on Sulphur Mountain next to the Upper Hot Springs and near the gondola.",
+   "goodFor": "Views + hot springs",
+   "url": "https://www.rimrockresort.com/"
+  },
+  {
+   "name": "Tunnel Mountain Resort",
+   "kind": "hotel",
+   "area": "Tunnel Mountain, Banff",
+   "price": "$300-550/night",
+   "why": "Condo-style suites and chalets with kitchens, fireplaces and pools; a top family pick.",
+   "goodFor": "Space and kitchens",
+   "url": "https://www.tunnelmountain.com/"
+  },
+  {
+   "name": "Hidden Ridge Resort",
+   "kind": "hotel",
+   "area": "Tunnel Mountain, Banff",
+   "price": "$300-600/night",
+   "why": "Apartment-style units with kitchens and famous year-round outdoor hot pools.",
+   "goodFor": "Suites + hot pools",
+   "url": "https://www.bestofbanff.com/hidden-ridge-resort"
+  },
+  {
+   "name": "Douglas Fir Resort & Chalets",
+   "kind": "hotel",
+   "area": "Tunnel Mountain, Banff",
+   "price": "$250-500/night",
+   "why": "Older but spacious chalets with kitchens and an indoor waterslide pool; strong family value.",
+   "goodFor": "Value chalets",
+   "url": "https://www.douglasfir.com/"
+  },
+  {
+   "name": "Banff Park Lodge",
+   "kind": "hotel",
+   "area": "Downtown Banff",
+   "price": "$250-450/night",
+   "why": "Large suites sleeping up to six, indoor pool, short walk to Banff Avenue.",
+   "goodFor": "Walkable suites",
+   "url": "https://www.banffparklodge.com/"
+  },
+  {
+   "name": "Basecamp Suites Banff",
+   "kind": "hotel",
+   "area": "Downtown Banff",
+   "price": "$350-700/night",
+   "why": "Apartment-style multi-bedroom suites downtown with rooftop hot tubs.",
+   "goodFor": "Two families downtown",
+   "url": "https://www.basecampresorts.com/"
+  },
+  {
+   "name": "The Fox Hotel & Suites",
+   "kind": "hotel",
+   "area": "Banff Avenue",
+   "price": "$250-450/night",
+   "why": "Two-bedroom suites and a grotto-style hot pool; casual dining on site.",
+   "goodFor": "Suites + pool",
+   "url": "https://www.bestofbanff.com/fox-hotel-and-suites"
+  },
+  {
+   "name": "Moose Hotel & Suites",
+   "kind": "hotel",
+   "area": "Downtown Banff",
+   "price": "$350-650/night",
+   "why": "Newer hotel with rooftop pools, suites and an on-site spa near shops.",
+   "goodFor": "Modern comfort",
+   "url": "https://www.moosehotelandsuites.com/"
+  },
+  {
+   "name": "Lake Louise Inn",
+   "kind": "hotel",
+   "area": "Lake Louise village",
+   "price": "$200-400/night",
+   "why": "Budget-friendly rooms and kitchen suites in the village with an indoor pool.",
+   "goodFor": "Budget Lake Louise base",
+   "url": "https://www.lakelouiseinn.com/"
+  },
+  {
+   "name": "Mountaineer Lodge",
+   "kind": "hotel",
+   "area": "Lake Louise village",
+   "price": "$220-400/night",
+   "why": "Spacious modern rooms close to the Park and Ride for lake shuttles.",
+   "goodFor": "Shuttle-friendly base",
+   "url": "https://www.mountaineerlodge.com/"
+  },
+  {
+   "name": "The Malcolm Hotel",
+   "kind": "hotel",
+   "area": "Spring Creek, Canmore",
+   "price": "$250-450/night",
+   "why": "Outdoor pool, hot tubs, game room and free bikes; walk to downtown Canmore.",
+   "goodFor": "Canmore resort feel",
+   "url": "https://www.malcolmhotel.ca/"
+  },
+  {
+   "name": "Stoneridge Mountain Resort",
+   "kind": "rental",
+   "area": "Canmore",
+   "price": "$300-550/night",
+   "why": "Two- and three-bedroom condos with a heated year-round outdoor pool and hot tub.",
+   "goodFor": "Two-family condo",
+   "url": ""
+  },
+  {
+   "name": "Spring Creek condos",
+   "kind": "rental",
+   "area": "Spring Creek, Canmore",
+   "price": "$300-700/night",
+   "why": "Canmore's most walkable rental area; three-bedroom and penthouse units sleep up to 12.",
+   "goodFor": "Large groups",
+   "url": ""
+  },
+  {
+   "name": "Lodges at Canmore",
+   "kind": "rental",
+   "area": "Benchlands, Canmore",
+   "price": "$220-400/night",
+   "why": "Condo-hotel with full kitchens, big hot tub, BBQ area and games room.",
+   "goodFor": "Kitchens on a budget",
+   "url": "https://www.lodgesatcanmore.com/"
+  },
+  {
+   "name": "Tunnel Mountain condos and chalets",
+   "kind": "rental",
+   "area": "Tunnel Mountain, Banff",
+   "price": "$300-600/night",
+   "why": "Banff allows few private rentals, so resort condo units here are the usual rental choice for families.",
+   "goodFor": "Banff town rental",
+   "url": ""
+  },
+  {
+   "name": "Three Sisters / Silvertip area homes",
+   "kind": "rental",
+   "area": "Canmore",
+   "price": "$450-900/night",
+   "why": "Larger townhomes and houses with mountain views, commonly booked on Vrbo for multi-family groups.",
+   "goodFor": "Whole-house privacy",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Moraine Lake via Parks Canada shuttle",
+   "category": "sights",
+   "why": "Postcard lake; road closed to cars, so reserve shuttles (June to mid-Oct) from the Lake Louise Park and Ride.",
+   "duration": "half day",
+   "cost": "~CA$8/adult, kids free (reserve)",
+   "kids": true,
+   "url": "https://parks.canada.ca/lakelouise-transit"
+  },
+  {
+   "name": "Lake Louise lakeshore and canoe rental",
+   "category": "water",
+   "why": "Stroll the lakeshore and paddle the famous turquoise water; canoe lines grow by midday.",
+   "duration": "2-3 hours",
+   "cost": "Canoe ~CA$165+/hour",
+   "kids": true,
+   "url": "https://www.fairmont.com/lake-louise/"
+  },
+  {
+   "name": "Lake Agnes Tea House hike",
+   "category": "outdoors",
+   "why": "Classic 7 km round trip climb from Lake Louise to a 1901 tea house; best for kids 7+.",
+   "duration": "half day",
+   "cost": "Free (tea extra, cash)",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Banff Gondola",
+   "category": "sights",
+   "why": "Ride to Sulphur Mountain summit boardwalks and exhibits; book timed tickets in summer.",
+   "duration": "2-3 hours",
+   "cost": "~CA$70-90/adult, less for kids",
+   "kids": true,
+   "url": "https://www.banffjaspercollection.com/attractions/banff-gondola/"
+  },
+  {
+   "name": "Lake Louise Summer Gondola",
+   "category": "animals",
+   "why": "Open-chair or gondola ride with frequent grizzly sightings below; open June to mid-Oct.",
+   "duration": "2-3 hours",
+   "cost": "~CA$60/adult, kids discounted",
+   "kids": true,
+   "url": "https://www.skilouise.com/explore-summer/sightseeing-gondola/summer-tickets/"
+  },
+  {
+   "name": "Lake Minnewanka Cruise",
+   "category": "water",
+   "why": "Narrated boat cruise; the Junior Explorer cruise adds games for kids under 12. From mid-May.",
+   "duration": "1.5 hours",
+   "cost": "~CA$70/adult, ~CA$45/child",
+   "kids": true,
+   "url": "https://www.banffjaspercollection.com/attractions/lake-minnewanka-cruise/"
+  },
+  {
+   "name": "Johnston Canyon catwalks",
+   "category": "outdoors",
+   "why": "Easy canyon catwalks to Lower and Upper Falls; go early to beat crowds.",
+   "duration": "2-3 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Banff Upper Hot Springs",
+   "category": "relax",
+   "why": "Hot pool with mountain views above town; check maintenance closures.",
+   "duration": "1-2 hours",
+   "cost": "~CA$20/adult",
+   "kids": true,
+   "url": "https://www.hotsprings.ca/"
+  },
+  {
+   "name": "Cave and Basin National Historic Site",
+   "category": "museums",
+   "why": "Birthplace of Canada's national parks with a warm-spring cave and boardwalks.",
+   "duration": "1-2 hours",
+   "cost": "~CA$9/adult, youth free",
+   "kids": true,
+   "url": "https://parks.canada.ca/lhn-nhs/ab/caveandbasin"
+  },
+  {
+   "name": "Banff Park Museum",
+   "category": "museums",
+   "why": "Victorian log museum full of mounted Rockies wildlife; quick and kid-pleasing.",
+   "duration": "1 hour",
+   "cost": "~CA$5/adult, youth free",
+   "kids": true,
+   "url": "https://parks.canada.ca/lhn-nhs/ab/banff"
+  },
+  {
+   "name": "Whyte Museum of the Canadian Rockies",
+   "category": "museums",
+   "why": "Art and mountain history in downtown Banff; good rainy-day stop.",
+   "duration": "1-2 hours",
+   "cost": "~CA$15/adult",
+   "kids": true,
+   "url": "https://www.whyte.org/"
+  },
+  {
+   "name": "Bow River canoe or SUP from Banff",
+   "category": "water",
+   "why": "Gentle paddle on the Bow and Vermilion Lakes from the downtown canoe docks.",
+   "duration": "1-2 hours",
+   "cost": "~CA$60-90/hour per canoe",
+   "kids": true,
+   "url": "https://www.banffcanoeclub.com/"
+  },
+  {
+   "name": "Bow Falls and Hoodoos walk",
+   "category": "outdoors",
+   "why": "Flat riverside trail to Bow Falls, then drive to the Hoodoos viewpoint.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Johnson Lake swim and picnic",
+   "category": "parks",
+   "why": "Warmest swimmable lake near Banff with a loop trail; great July-August afternoon.",
+   "duration": "half day",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Vermilion Lakes Drive at sunset",
+   "category": "sights",
+   "why": "Short drive with Mount Rundle reflections and frequent elk and bird sightings.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Icefields Parkway to Peyto Lake",
+   "category": "sights",
+   "why": "One of the world's great drives; Peyto Lake lookout is a short walk. Bow Lake on the way.",
+   "duration": "full day",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Banff Sunshine Meadows summer gondola",
+   "category": "outdoors",
+   "why": "Gondola and chair to alpine wildflower meadows on the Continental Divide (July-Sept).",
+   "duration": "half day",
+   "cost": "~CA$80/adult",
+   "kids": true,
+   "url": "https://www.banffsunshinemeadows.com/explore"
+  },
+  {
+   "name": "Horseback ride at Banff Trail Riders",
+   "category": "adventure",
+   "why": "Guided trail rides from the edge of town, with short options for kids.",
+   "duration": "1-3 hours",
+   "cost": "~CA$80-150/person",
+   "kids": false,
+   "url": "https://www.horseback.com/"
+  },
+  {
+   "name": "Kootenay River / Kicking Horse rafting",
+   "category": "adventure",
+   "why": "Family float trips on gentle rivers, or bigger whitewater for teens.",
+   "duration": "half day",
+   "cost": "~CA$120-180/person",
+   "kids": false,
+   "url": "https://www.chinookrafting.com/"
+  },
+  {
+   "name": "Grassi Lakes hike, Canmore",
+   "category": "outdoors",
+   "why": "Short climb to two jewel-green ponds with climbers overhead; great for kids.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Elevation Place, Canmore",
+   "category": "sports",
+   "why": "Rec center with leisure pool, waterslide and climbing gym; rainy-day lifesaver.",
+   "duration": "2-3 hours",
+   "cost": "~CA$15/adult",
+   "kids": true,
+   "url": "https://www.elevationplace.ca/"
+  },
+  {
+   "name": "Canmore Cave Tours",
+   "category": "adventure",
+   "why": "Guided wild caving in Rat's Nest Cave, ages 10+.",
+   "duration": "4-6 hours",
+   "cost": "~CA$150+/person",
+   "kids": false,
+   "url": "https://www.canmorecavetours.com/"
+  },
+  {
+   "name": "Banff Avenue shopping",
+   "category": "shopping",
+   "why": "Outdoor gear, souvenirs and treats along a walkable main street.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fenland Trail bike ride",
+   "category": "outdoors",
+   "why": "Flat forest loop near town; rent bikes downtown.",
+   "duration": "1-2 hours",
+   "cost": "Bike rental ~CA$15-20/hour",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Parks Canada interpretive and Xplorer programs",
+   "category": "parks",
+   "why": "Free kids' Xplorer booklets and evening ranger talks at campgrounds in summer.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://parks.canada.ca/pn-np/ab/banff"
+  },
+  {
+   "name": "Kananaskis Nordic Spa",
+   "category": "relax",
+   "why": "Outdoor hydrotherapy pools near Kananaskis Village for parents' night (adults only).",
+   "duration": "half day",
+   "cost": "~CA$120/person",
+   "kids": false,
+   "url": "https://www.kananaskisnordicspa.com/"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Melissa's Missteak",
+   "cuisine": "Canadian diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Banff",
+   "why": "1928 log cabin famed for big breakfasts; family-friendly with a morning line.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.melissasmissteak.com/"
+  },
+  {
+   "name": "Tooloulous",
+   "cuisine": "Cajun / breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Banff",
+   "why": "Huge breakfast menu with pancakes, waffles and benedicts.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wild Flour Bakery",
+   "cuisine": "Bakery cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Bear Street, Banff",
+   "why": "Fresh bread, pastries and breakfast sandwiches to grab before a hike.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.wildflourbakery.ca/"
+  },
+  {
+   "name": "Rocky Mountain Bagel Co.",
+   "cuisine": "Bagels / coffee",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Downtown Canmore",
+   "why": "Canmore institution for bagels and coffee before trails.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thebagel.ca/"
+  },
+  {
+   "name": "Trailhead Cafe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Lake Louise village",
+   "why": "Quick wraps and coffee before the Park and Ride shuttle.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Eddie Burger + Bar",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Downtown Banff",
+   "why": "Retro spot for custom burgers and milkshakes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.eddieburgerbar.ca/"
+  },
+  {
+   "name": "Nourish Bistro",
+   "cuisine": "Vegetarian",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Bear Street, Banff",
+   "why": "Creative plant-based plates; good for vegetarians in the group.",
+   "diet": "Vegetarian/vegan",
+   "kids": true,
+   "url": "https://www.nourishbistro.com/"
+  },
+  {
+   "name": "Bear Street Tavern",
+   "cuisine": "Pizza pub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Bear Street, Banff",
+   "why": "Wood-fired pizzas with honey-chili drizzle; relaxed and kid-OK.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.bearstreettavern.ca/"
+  },
+  {
+   "name": "Lake Louise Station Restaurant",
+   "cuisine": "Canadian",
+   "meal": "lunch",
+   "price": "$$$",
+   "area": "Lake Louise village",
+   "why": "Historic railway station dining; kids love the rail cars.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.lakelouisestation.com/"
+  },
+  {
+   "name": "Communitea Cafe",
+   "cuisine": "Cafe",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Downtown Canmore",
+   "why": "Relaxed tea house with bowls and wraps.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.thecommunitea.com/"
+  },
+  {
+   "name": "Coyotes Southwestern Grill",
+   "cuisine": "Southwestern",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Caribou St, Banff",
+   "why": "Southwestern dishes all day; casual and kid-friendly.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.coyotesbanff.com/"
+  },
+  {
+   "name": "Park Distillery",
+   "cuisine": "Campfire cooking",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Banff Avenue",
+   "why": "Campfire-inspired rotisserie and in-house spirits; lively but family-OK.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.parkdistillery.com/"
+  },
+  {
+   "name": "The Grizzly House",
+   "cuisine": "Fondue",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Banff Avenue",
+   "why": "Quirky 1967 fondue house with hot-rock cooking; reservations advised.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.banffgrizzlyhouse.com/"
+  },
+  {
+   "name": "Ticino Swiss-Italian",
+   "cuisine": "Swiss-Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Banff Avenue",
+   "why": "Family-run since 1979; fondue and Swiss classics.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ticinorestaurant.com/"
+  },
+  {
+   "name": "LUPO",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Downtown Banff",
+   "why": "Modern Italian made for sharing with family and friends.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.lupobanff.com/"
+  },
+  {
+   "name": "Farm & Fire",
+   "cuisine": "Canadian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Banff",
+   "why": "Wood-fired seasonal plates; highly rated and moderately priced.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.farmandfirebanff.ca/"
+  },
+  {
+   "name": "Earls Kitchen + Bar Banff",
+   "cuisine": "Casual Canadian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Banff Avenue",
+   "why": "Reliable chain with a kids menu and big upstairs room for groups.",
+   "diet": "",
+   "kids": true,
+   "url": "https://earls.ca/"
+  },
+  {
+   "name": "Sky Bistro",
+   "cuisine": "Canadian",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Banff Gondola summit",
+   "why": "Dinner at the top of Sulphur Mountain; book with gondola ride.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.banffjaspercollection.com/dining/sky-bistro/"
+  },
+  {
+   "name": "Rocky Mountain Flatbread Co.",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown Canmore",
+   "why": "Organic flatbread pizzas; a beloved regional institution for families.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.rockymountainflatbread.ca/"
+  },
+  {
+   "name": "Crazyweed Kitchen",
+   "cuisine": "Global",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Canmore",
+   "why": "Inventive dishes in a relaxed space; a Canmore favorite.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.crazyweed.ca/"
+  },
+  {
+   "name": "Chili's Grill & Bar Banff",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "The Fox Hotel, Banff",
+   "why": "Familiar kid-friendly menu inside The Fox Hotel.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fairmont Chateau Lake Louise - Walliser Stube",
+   "cuisine": "Swiss fondue",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Lake Louise",
+   "why": "Cozy fondue room in the Chateau; a special family night.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.fairmont.com/lake-louise/dining/"
+  },
+  {
+   "name": "Cows Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Banff Avenue",
+   "why": "30-plus flavors from PEI with a constant happy queue.",
+   "diet": "",
+   "kids": true,
+   "url": "https://cows.ca/"
+  },
+  {
+   "name": "The Fudgery",
+   "cuisine": "Fudge",
+   "meal": "treats",
+   "price": "$",
+   "area": "Banff Avenue",
+   "why": "Watch fudge being made in the window; classic Banff treat stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Laggan's Mountain Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Samson Mall, Lake Louise",
+   "why": "Long-running Lake Louise bakery for cinnamon buns and sandwiches.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Whitebark Cafe",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Banff Avenue",
+   "why": "Quality coffee and light bites for a quick stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Beavertails Banff",
+   "cuisine": "Fried pastry",
+   "meal": "treats",
+   "price": "$",
+   "area": "Banff Avenue",
+   "why": "Canadian fried-dough classic; kids love the cinnamon sugar.",
+   "diet": "",
+   "kids": true,
+   "url": "https://beavertails.com/"
+  }
+ ]
+}

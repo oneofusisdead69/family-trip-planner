@@ -1,0 +1,883 @@
+{
+ "name": "Yellowstone & Grand Teton",
+ "region": "Wyoming & Montana",
+ "theme": "national",
+ "asof": "2026-12-24",
+ "stays": [
+  {
+   "name": "Old Faithful Inn",
+   "kind": "hotel",
+   "area": "Yellowstone - Old Faithful",
+   "price": "$300-550/night",
+   "why": "Historic log lodge steps from Old Faithful; kids can watch eruptions from the porch. Open about May 1-Oct 12, 2026.",
+   "goodFor": "Geyser-side history",
+   "url": "https://www.yellowstonenationalparklodges.com/lodgings/hotel/old-faithful-inn/"
+  },
+  {
+   "name": "Lake Yellowstone Hotel & Cabins",
+   "kind": "hotel",
+   "area": "Yellowstone - Lake",
+   "price": "$300-550/night",
+   "why": "Grand lakeside hotel plus simpler cabins; quieter base for the lake and Hayden Valley wildlife. Summer only.",
+   "goodFor": "Lake views, central base",
+   "url": "https://www.yellowstonenationalparklodges.com/stay/summer-lodges/"
+  },
+  {
+   "name": "Canyon Lodge & Cabins",
+   "kind": "hotel",
+   "area": "Yellowstone - Canyon Village",
+   "price": "$300-450/night",
+   "why": "Modern lodge buildings near the Grand Canyon of the Yellowstone, central for loop drives. Open mid-May to late Oct 2026.",
+   "goodFor": "Central in-park base",
+   "url": "https://www.yellowstonenationalparklodges.com/stay/summer-lodges/"
+  },
+  {
+   "name": "Mammoth Hot Springs Hotel & Cabins",
+   "kind": "hotel",
+   "area": "Yellowstone - Mammoth",
+   "price": "$250-450/night",
+   "why": "Walk to the travertine terraces; elk often graze on the lawns. Near the north entrance and Gardiner.",
+   "goodFor": "Terraces and elk",
+   "url": "https://www.yellowstonenationalparklodges.com/stay/summer-lodges/"
+  },
+  {
+   "name": "Roosevelt Lodge Cabins",
+   "kind": "hotel",
+   "area": "Yellowstone - Tower-Roosevelt",
+   "price": "$150-260/night",
+   "why": "Rustic cabins with family-style dining, horseback rides and the Old West cookout on site; closest lodge to Lamar Valley. Summer only.",
+   "goodFor": "Rustic cowboy fun",
+   "url": "https://www.yellowstonenationalparklodges.com/lodgings/cabin/roosevelt-lodge-cabins"
+  },
+  {
+   "name": "Jackson Lake Lodge",
+   "kind": "hotel",
+   "area": "Grand Teton - Jackson Lake",
+   "price": "$400-700/night",
+   "why": "Full-service lodge with huge windows facing the Tetons and Willow Flats moose habitat; pool on site. Mid-May to early Oct.",
+   "goodFor": "Big views, full service",
+   "url": "https://www.gtlc.com/lodges/"
+  },
+  {
+   "name": "Colter Bay Village",
+   "kind": "hotel",
+   "area": "Grand Teton - Colter Bay",
+   "price": "$150-350/night",
+   "why": "Log cabins and tent cabins by Jackson Lake with marina, grocery and casual food; budget-friendly in-park stay. Late May-late Sept.",
+   "goodFor": "Budget lake cabins",
+   "url": "https://www.gtlc.com/lodges/"
+  },
+  {
+   "name": "Signal Mountain Lodge",
+   "kind": "hotel",
+   "area": "Grand Teton - Jackson Lake",
+   "price": "$250-450/night",
+   "why": "Lakeshore cabins, some with kitchenettes, plus kayak rentals and a family grill. Open about mid-May to mid-Oct.",
+   "goodFor": "Lakeside with kitchenette",
+   "url": "https://www.signalmountainlodge.com/"
+  },
+  {
+   "name": "Gray Wolf Inn & Suites",
+   "kind": "hotel",
+   "area": "West Yellowstone, MT",
+   "price": "$150-280/night",
+   "why": "Family-oriented motel with pool, hot tub and free breakfast, next to the Grizzly & Wolf Discovery Center and near the West Entrance.",
+   "goodFor": "Value with pool",
+   "url": ""
+  },
+  {
+   "name": "Explorer Cabins at Yellowstone",
+   "kind": "hotel",
+   "area": "West Yellowstone, MT",
+   "price": "$250-450/night",
+   "why": "Condo-style cabins with fire pits, walkable to town; guests can use the Gray Wolf Inn pool. Good for families wanting space.",
+   "goodFor": "Cabin feel, town access",
+   "url": ""
+  },
+  {
+   "name": "Hotel Terra Jackson Hole",
+   "kind": "hotel",
+   "area": "Teton Village, WY",
+   "price": "$400-800/night",
+   "why": "Suites, rooftop heated pool and kids' programs at the base of Jackson Hole Mountain Resort and the Aerial Tram.",
+   "goodFor": "Upscale resort base",
+   "url": ""
+  },
+  {
+   "name": "Elk Country Inn",
+   "kind": "hotel",
+   "area": "Jackson, WY",
+   "price": "$200-400/night",
+   "why": "No-frills inn a few blocks from Town Square with indoor pool, free breakfast and family lofts sleeping six.",
+   "goodFor": "Walkable town value",
+   "url": ""
+  },
+  {
+   "name": "Ridgeline Hotel at Yellowstone",
+   "kind": "hotel",
+   "area": "Gardiner, MT",
+   "price": "$180-330/night",
+   "why": "Ascend Collection hotel minutes from the North Entrance, handy for Mammoth and Lamar Valley wildlife mornings.",
+   "goodFor": "North entrance access",
+   "url": ""
+  },
+  {
+   "name": "Irma Hotel",
+   "kind": "hotel",
+   "area": "Cody, WY",
+   "price": "$150-250/night",
+   "why": "Buffalo Bill's 1902 hotel; free gunfighter show outside on summer evenings. No pool or elevator.",
+   "goodFor": "Wild West history",
+   "url": ""
+  },
+  {
+   "name": "Teton Village condos (Teewinot, Rendezvous and others)",
+   "kind": "rental",
+   "area": "Teton Village, WY",
+   "price": "$250-900/night",
+   "why": "Many 1-4 bedroom condos via Vrbo/Airbnb or local agencies, walkable to the tram and village; kitchens and pools common.",
+   "goodFor": "Space and kitchen",
+   "url": "https://www.jacksonhole.net/tetonvillagerentalcondominiums"
+  },
+  {
+   "name": "Fish Creek Point condos",
+   "kind": "rental",
+   "area": "Wilson, WY",
+   "price": "$300-450/night",
+   "why": "2-bedroom condos near Teton Pines between Jackson and Teton Village, close to Grand Teton's south entrance. Book via Vacasa.",
+   "goodFor": "Quiet condo base",
+   "url": "https://www.vacasa.com/usa/Wyoming/Wilson"
+  },
+  {
+   "name": "Four Seasons Jackson Hole private residences",
+   "kind": "rental",
+   "area": "Teton Village, WY",
+   "price": "$1,500+/night",
+   "why": "Luxury multi-bedroom villas with hotel services and kids' programs, for splurge-level family trips.",
+   "goodFor": "Luxury splurge",
+   "url": "https://www.fourseasons.com/jacksonhole/villa-residence-rentals/"
+  },
+  {
+   "name": "Yellowstone River cabins (e.g. Yellowstone River Cabin #4)",
+   "kind": "rental",
+   "area": "Gardiner, MT",
+   "price": "$170-350/night",
+   "why": "Riverfront 2-bed cabins just outside Gardiner on Vrbo; families praise the space near the North Entrance.",
+   "goodFor": "River cabin for 4-6",
+   "url": "https://www.vrbo.com/148160"
+  },
+  {
+   "name": "Yellowstone's Treasure Cabins",
+   "kind": "rental",
+   "area": "Gardiner, MT",
+   "price": "$150-300/night",
+   "why": "Group of 7 small cabins with private entrances in central Gardiner, across from the grocery store (listed on Airbnb).",
+   "goodFor": "Walkable small cabins",
+   "url": ""
+  },
+  {
+   "name": "Island Park cabins",
+   "kind": "rental",
+   "area": "Island Park, ID",
+   "price": "$200-450/night",
+   "why": "Large cabins (some sleep 10-12, hot tubs) about 25-40 minutes from the West Entrance; often cheaper per person for big families.",
+   "goodFor": "Big-family value",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Old Faithful & Upper Geyser Basin",
+   "category": "sights",
+   "why": "Watch Old Faithful erupt on schedule and stroll boardwalks past dozens of geysers.",
+   "duration": "2-4 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/planyourvisit/placestogo.htm"
+  },
+  {
+   "name": "Grand Prismatic Overlook Trail",
+   "category": "outdoors",
+   "why": "Gentle 0.6-mile climb to the best bird's-eye view of rainbow-colored Grand Prismatic Spring; parking is tight, go early.",
+   "duration": "1-1.5 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/thingstodo/yell-trail-grand-prismatic-overlook.htm"
+  },
+  {
+   "name": "Fairy Falls Trail",
+   "category": "outdoors",
+   "why": "Flat family hike of about 5 miles round trip to a 200-foot waterfall; carry bear spray.",
+   "duration": "3-4 hours",
+   "cost": "Free with park pass",
+   "kids": false,
+   "url": "https://www.nps.gov/thingstodo/yell-trail-grand-prismatic-overlook.htm"
+  },
+  {
+   "name": "Artist Point, Grand Canyon of the Yellowstone",
+   "category": "sights",
+   "why": "Short paved walk to a classic view of Lower Falls and the yellow canyon walls.",
+   "duration": "1-2 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/places/000/grand-canyon-of-the-yellowstone-artist-point.htm"
+  },
+  {
+   "name": "Mammoth Hot Springs Terraces",
+   "category": "sights",
+   "why": "Boardwalks wind over steaming travertine terraces, with elk often nearby.",
+   "duration": "1-2 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/planyourvisit/placestogo.htm"
+  },
+  {
+   "name": "Norris Geyser Basin",
+   "category": "sights",
+   "why": "Hottest, most dynamic basin and home of Steamboat, the world's tallest active geyser.",
+   "duration": "1.5-2 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/planyourvisit/placestogo.htm"
+  },
+  {
+   "name": "Lamar Valley wildlife drive",
+   "category": "animals",
+   "why": "Dawn or dusk drive for bison, pronghorn, and maybe wolves or bears; bring binoculars.",
+   "duration": "3-5 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/planyourvisit/photography.htm"
+  },
+  {
+   "name": "Guided wildlife safari (Yellowstone Safari Co.)",
+   "category": "animals",
+   "why": "Family-owned outfitter with spotting scopes and guides who know where animals are active.",
+   "duration": "Half to full day",
+   "cost": "$180-400/person",
+   "kids": true,
+   "url": "https://yellowstonesafari.com/"
+  },
+  {
+   "name": "Yellowstone Junior Ranger program",
+   "category": "parks",
+   "why": "Free activity booklet for ages 4+; kids earn a badge from a ranger at any visitor center.",
+   "duration": "2-4 hours across visit",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/learn/kidsyouth/junior-ranger.htm"
+  },
+  {
+   "name": "Young Scientist program at Old Faithful",
+   "category": "museums",
+   "why": "Hands-on science kit for ages 5+ at the Old Faithful Visitor Education Center; earn a patch.",
+   "duration": "1-2 hours",
+   "cost": "Small fee for kit",
+   "kids": true,
+   "url": "https://www.nps.gov/yell/learn/kidsyouth/young-scientist.htm"
+  },
+  {
+   "name": "Yellowstone Lake Scenicruise",
+   "category": "water",
+   "why": "One-hour boat tour from Bridge Bay Marina on the Lake Queen II (June-Sept).",
+   "duration": "1 hour",
+   "cost": "~$40-75 adult, less for kids",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/adventure/water-adventures/yellowstone-lake-scenicruise/"
+  },
+  {
+   "name": "Roosevelt Old West Dinner Cookout",
+   "category": "food",
+   "why": "Ride by wagon or horseback to a steak cookout in Pleasant Valley; sells out every summer.",
+   "duration": "3 hours",
+   "cost": "~$100+/person",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/adventure/wild-west-adventures/old-west-dinner-cookout"
+  },
+  {
+   "name": "Horseback trail rides (Roosevelt or Canyon)",
+   "category": "adventure",
+   "why": "Guided 1- or 2-hour rides through sagebrush and forest; riders 8+ and 48 inches tall.",
+   "duration": "1-2 hours",
+   "cost": "$100-158/person",
+   "kids": false,
+   "url": "https://www.yellowstonenationalparklodges.com/adventure/wild-west-adventures/saddle-up/"
+  },
+  {
+   "name": "Jenny Lake shuttle boat to Hidden Falls",
+   "category": "water",
+   "why": "Boat across Jenny Lake, then a short hike to Hidden Falls and Inspiration Point.",
+   "duration": "2-4 hours",
+   "cost": "~$20 adult round trip, kids less",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/jennylakeplan.htm"
+  },
+  {
+   "name": "String Lake swim and paddle",
+   "category": "water",
+   "why": "Shallow, calm lake popular with families for wading and canoes; arrive before 9am.",
+   "duration": "2-4 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/stringleighplan.htm"
+  },
+  {
+   "name": "Taggart Lake hike",
+   "category": "outdoors",
+   "why": "About 3 miles round trip to a lake with a sandy, shallow shore for splashing.",
+   "duration": "2-3 hours",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/upload/grte_hiking_guide.pdf"
+  },
+  {
+   "name": "Mormon Row barns",
+   "category": "sights",
+   "why": "Quick stop at the much-photographed Moulton Barn with the Tetons behind; bison often nearby.",
+   "duration": "30-60 min",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Colter Bay kayak and canoe rentals",
+   "category": "water",
+   "why": "Paddle protected Jackson Lake coves with Teton views; 2-hour minimum.",
+   "duration": "2 hours",
+   "cost": "$30-46/hour",
+   "kids": false,
+   "url": "https://www.gtlc.com/activities/kayak-canoe-motorboat-rentals"
+  },
+  {
+   "name": "Snake River scenic float (Barker-Ewing)",
+   "category": "water",
+   "why": "Calm, guide-rowed float inside Grand Teton with wildlife and history commentary.",
+   "duration": "2-3 hours",
+   "cost": "~$100+/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Snake River whitewater (Mad River Boat Trips)",
+   "category": "adventure",
+   "why": "Paddle Class II-III rapids in the Snake River Canyon south of Jackson; better for older kids.",
+   "duration": "3-4 hours",
+   "cost": "~$100-130/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Yellowstone River rafting (Montana Whitewater)",
+   "category": "adventure",
+   "why": "Family-friendly 8-mile half-day run from Gardiner; ages 6+.",
+   "duration": "2-3 hours",
+   "cost": "~$90/adult",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Jackson Hole Aerial Tram",
+   "category": "sights",
+   "why": "Ride to 10,450 ft for alpine views and waffles at Corbet's Cabin; family pass available.",
+   "duration": "2-3 hours",
+   "cost": "$44-67; family pass $149",
+   "kids": true,
+   "url": "https://www.jacksonhole.com/summer-activities/summer-tram"
+  },
+  {
+   "name": "Snow King Alpine Slide & Cowboy Coaster",
+   "category": "adventure",
+   "why": "Mountain coaster and alpine slide right in town; slide ages 7+.",
+   "duration": "1-3 hours",
+   "cost": "$25+ per ride",
+   "kids": true,
+   "url": "https://snowkingmountain.com/activities/cowboy-coaster/"
+  },
+  {
+   "name": "Jackson Town Square Shootout",
+   "category": "shows",
+   "why": "Free Old West gunfight skit on Town Square, Mon-Sat at 6pm in summer.",
+   "duration": "30 min",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.jacksonholechamber.com/town-square-shootout"
+  },
+  {
+   "name": "Jackson Hole Rodeo",
+   "category": "shows",
+   "why": "Summer evening rodeo at the fairgrounds with a kids' calf scramble.",
+   "duration": "2-2.5 hours",
+   "cost": "~$38-50/person",
+   "kids": true,
+   "url": "https://visitjacksonhole.com/activities/rodeo"
+  },
+  {
+   "name": "National Museum of Wildlife Art",
+   "category": "museums",
+   "why": "Wildlife art with a kids' discovery gallery, plus a free outdoor sculpture trail above the Elk Refuge.",
+   "duration": "1.5-2 hours",
+   "cost": "~$18 adult, ~$8 kids",
+   "kids": true,
+   "url": "https://www.wildlifeart.org/visit/plan"
+  },
+  {
+   "name": "Grizzly & Wolf Discovery Center",
+   "category": "animals",
+   "why": "Guaranteed close looks at grizzlies and wolves; ticket good for two days, kids 4 and under free.",
+   "duration": "2-3 hours",
+   "cost": "~$17 adult, ~$12 kids",
+   "kids": true,
+   "url": "https://www.grizzlydiscoveryctr.org/"
+  },
+  {
+   "name": "Museum of the Yellowstone",
+   "category": "museums",
+   "why": "Historic 1909 depot museum on park travel and wildlife history; open May-Oct.",
+   "duration": "1 hour",
+   "cost": "Small admission",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Playmill Theatre",
+   "category": "shows",
+   "why": "Long-running family musical theatre, now in Island Park near West Yellowstone.",
+   "duration": "2.5 hours",
+   "cost": "~$25-40/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Buffalo Bill Center of the West",
+   "category": "museums",
+   "why": "Five museums in one, including natural history, Plains Indians and firearms; ticket good two days.",
+   "duration": "3-5 hours",
+   "cost": "~$23 adult, kids under 5 free",
+   "kids": true,
+   "url": "https://centerofthewest.org/plan-your-visit/"
+  },
+  {
+   "name": "Cody Nite Rodeo",
+   "category": "shows",
+   "why": "Nightly summer rodeo at Stampede Park, a Cody tradition for kids.",
+   "duration": "2 hours",
+   "cost": "~$25-60/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cody Gunfighters at the Irma Hotel",
+   "category": "shows",
+   "why": "Free street gunfight show Mon-Sat at 6pm, June through September.",
+   "duration": "30 min",
+   "cost": "Free ($2 reserved seat)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Trail Town",
+   "category": "museums",
+   "why": "Historic frontier cabins and saloons moved to one site, including a Butch Cassidy hideout.",
+   "duration": "1-1.5 hours",
+   "cost": "~$12 adult",
+   "kids": true,
+   "url": "https://www.codyyellowstone.org/see-do/old-trail-town-and-museum-of-the-old-west/"
+  },
+  {
+   "name": "Yellowstone Hot Springs",
+   "category": "relax",
+   "why": "Legal hot spring soaking pools north of Gardiner (in-park soaking is banned; Boiling River is closed). Check hours after renovation.",
+   "duration": "1-2 hours",
+   "cost": "~$18 adult",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Nora's Fish Creek Inn",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Wilson, WY",
+   "why": "Voted best breakfast in Jackson Hole; rustic log cabin serving breakfast all day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Persephone Bakery",
+   "cuisine": "French bakery",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Jackson, WY",
+   "why": "French-style bakery known for pastries and a bacon-egg biscuit; vegetarian-friendly options.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Caf\u00e9 Genevieve",
+   "cuisine": "Southern brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Jackson, WY",
+   "why": "Historic cabin cafe with hearty egg sandwiches and brunch.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pioneer Grill",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Grand Teton - Jackson Lake Lodge",
+   "why": "1950s-style counter diner famous for huckleberry pancakes and milkshakes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/restaurants.htm"
+  },
+  {
+   "name": "Running Bear Pancake House",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "West Yellowstone, MT",
+   "why": "Family breakfast spot with a big kids' menu and packed box lunches for park days.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Yellowstone Grill",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Gardiner, MT",
+   "why": "Popular breakfast stop by the North Entrance; try the Yellowstone Scramble.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Our Place Caf\u00e9",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Cody, WY",
+   "why": "Locals' pick for Cody's best breakfast.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Liberty Burger",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Jackson, WY",
+   "why": "Buzzy burger joint near Town Square; bison burgers and shakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pinky G's Pizzeria",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Jackson, WY",
+   "why": "New York-style slices, featured twice on Diners, Drive-Ins and Dives.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hatch Taqueria & Tequilas",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Jackson, WY",
+   "why": "Fresh tacos downtown; serves breakfast, lunch and dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lotus Cafe",
+   "cuisine": "Healthy",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Jackson, WY",
+   "why": "Bowls and salads; the go-to vegetarian- and vegan-friendly spot in town.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Dornan's Chuckwagon",
+   "cuisine": "Barbecue",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Moose, WY",
+   "why": "Outdoor seating with Teton views; easy burger stop after a hike. Summer only.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Leek's Marina & Pizzeria",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Grand Teton - Jackson Lake",
+   "why": "Casual lakeside pizza, pasta and sandwiches.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/restaurants.htm"
+  },
+  {
+   "name": "Trapper Grill",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Grand Teton - Signal Mountain",
+   "why": "Burgers and nachos with Jackson Lake views at Signal Mountain Lodge.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.signalmountainlodge.com/"
+  },
+  {
+   "name": "Old Faithful Inn Bear Paw Deli",
+   "cuisine": "Deli",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Yellowstone - Old Faithful",
+   "why": "Grab-and-go sandwiches and ice cream right by the geyser.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-inn-bear-paw-deli/"
+  },
+  {
+   "name": "Mammoth Hotel Terrace Grill",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Yellowstone - Mammoth",
+   "why": "Quick counter meals and huckleberry ice cream near the terraces.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wonderland Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Gardiner, MT",
+   "why": "Popular local cafe for burgers and country-style fare.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Old Faithful Inn Dining Room",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Yellowstone - Old Faithful",
+   "why": "Historic log dining room; dinner needs reservations.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/restaurant/old-faithful-inn-dining-room/"
+  },
+  {
+   "name": "Lake Yellowstone Hotel Dining Room",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Yellowstone - Lake",
+   "why": "Elegant lakeside dining room; reserve dinner ahead.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/restaurant/lake-hotel-dining-room/"
+  },
+  {
+   "name": "Roosevelt Lodge Dining Room",
+   "cuisine": "Western",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Yellowstone - Tower-Roosevelt",
+   "why": "Family-style ranch meals, first-come first-served; June-Sept.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.yellowstonenationalparklodges.com/restaurant/roosevelt-lodge-dining-room/"
+  },
+  {
+   "name": "Mural Room",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Grand Teton - Jackson Lake Lodge",
+   "why": "Dinner facing the Tetons through huge windows; book well ahead.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/restaurants.htm"
+  },
+  {
+   "name": "Ranch House",
+   "cuisine": "Barbecue",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Grand Teton - Colter Bay",
+   "why": "Rustic room with barbecue, steaks and pasta; casual for kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.nps.gov/grte/planyourvisit/restaurants.htm"
+  },
+  {
+   "name": "Gun Barrel Steak & Game House",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Jackson, WY",
+   "why": "Mesquite-grilled steaks and game in a wildlife-mounted lodge; reservations advised.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Merry Piglets",
+   "cuisine": "Tex-Mex",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Jackson, WY",
+   "why": "Long-running Tex-Mex downtown, famous for its queso.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mangy Moose",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Teton Village, WY",
+   "why": "Teton Village icon since 1967 with saloon, steakhouse and pizza counter.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Teton Thai",
+   "cuisine": "Thai",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Teton Village, WY",
+   "why": "Family-owned, repeatedly voted best Thai in Jackson Hole; vegetarian dishes available.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Firehole BBQ Co.",
+   "cuisine": "Barbecue",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "West Yellowstone, MT",
+   "why": "The town's top barbecue spot; expect a line. Seasonal (May-Oct).",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Yellowstone Pizza Co.",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Gardiner, MT",
+   "why": "Easy family pizza with views into the park.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Irma Restaurant & Grill",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cody, WY",
+   "why": "Prime rib and summer buffets in Buffalo Bill's hotel; gunfight show outside.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pat O'Hara Brewing Co.",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cody, WY",
+   "why": "Downtown brewpub with burgers and shepherd's pie; closed Sun-Mon.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Moo's Gourmet Ice Cream",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Jackson, WY",
+   "why": "Old-school soda fountain with huckleberry ice cream and thick shakes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Arrowleaf Ice Cream and Grill",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "West Yellowstone, MT",
+   "why": "Huckleberry and many other flavors, plus burgers and hot dogs.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Yellowstone Perk",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Gardiner, MT",
+   "why": "Coffee, local ice cream and a famous huckleberry milkshake.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Annie's Soda Saloon & Cafe",
+   "cuisine": "Soda fountain",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cody, WY",
+   "why": "Handmade ice cream sodas and sundaes in an old-fashioned fountain.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Heritage Bakery & Bistro",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cody, WY",
+   "why": "Bakery-bistro known for ice cream sundaes, including local huckleberry.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

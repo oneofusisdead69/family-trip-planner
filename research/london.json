@@ -1,0 +1,726 @@
+{
+ "name": "London",
+ "region": "England, UK",
+ "theme": "culture",
+ "asof": "2026-12-24",
+ "why": "The big national museums are free, under-11s ride the Tube free with an adult, and the Tower, Harry Potter studios and West End shows cover every age. Best in late spring or early fall; December adds Winter Wonderland but short days.",
+ "bestFor": "Museums, history and Harry Potter fans",
+ "travel": "Both households fly into Heathrow (LHR): nonstop ~10h30-11h from LAX, ~9h30-10h from SEA (overnight eastbound). Elizabeth line or Heathrow Express ~20-40 min into central London.",
+ "stays": [
+  {
+   "name": "Taj 51 Buckingham Gate Suites and Residences",
+   "kind": "hotel",
+   "area": "Westminster / Victoria",
+   "price": "$700-1,200/night",
+   "why": "Suites-only hotel with full kitchens and separate living rooms; multi-bedroom suites can sleep two families.",
+   "goodFor": "Luxury suites with kitchens",
+   "url": ""
+  },
+  {
+   "name": "The Landmark London",
+   "kind": "hotel",
+   "area": "Marylebone",
+   "price": "$450-800/night",
+   "why": "Big rooms that take cots, plus two-bedroom suites and a pool; near Regent's Park and the Baker Street Tube.",
+   "goodFor": "Large rooms, two-bedroom suites",
+   "url": "https://www.landmarklondon.co.uk"
+  },
+  {
+   "name": "Park Plaza Westminster Bridge",
+   "kind": "hotel",
+   "area": "South Bank",
+   "price": "$250-450/night",
+   "why": "Good-value family rooms and suites by the London Eye, with an indoor pool; some rooms look at Big Ben.",
+   "goodFor": "Value family rooms by the Eye",
+   "url": ""
+  },
+  {
+   "name": "London Marriott Hotel County Hall",
+   "kind": "hotel",
+   "area": "South Bank",
+   "price": "$450-750/night",
+   "why": "Large family rooms in the old County Hall building next to the London Eye, with a 25m pool.",
+   "goodFor": "Pool and river views",
+   "url": ""
+  },
+  {
+   "name": "The Ampersand Hotel",
+   "kind": "hotel",
+   "area": "South Kensington",
+   "price": "$350-600/night",
+   "why": "Steps from the Natural History and Science Museums; interconnecting rooms and a science-themed kids' afternoon tea.",
+   "goodFor": "Museum-district base",
+   "url": "https://www.ampersandhotel.com"
+  },
+  {
+   "name": "The Nadler Victoria",
+   "kind": "hotel",
+   "area": "Victoria",
+   "price": "$220-380/night",
+   "why": "Rooms and studios with kitchenettes, plus fold-out beds and interconnecting rooms; walkable to Buckingham Palace.",
+   "goodFor": "Kitchenettes on a budget",
+   "url": "https://www.nadlerhotels.com"
+  },
+  {
+   "name": "Pan Pacific London",
+   "kind": "hotel",
+   "area": "City / Liverpool Street",
+   "price": "$550-900/night",
+   "why": "Kids get their own check-in desk, and the infinity pool has family swim hours; near the Tower and Spitalfields.",
+   "goodFor": "Luxury with a kids' program",
+   "url": ""
+  },
+  {
+   "name": "Meliá White House",
+   "kind": "hotel",
+   "area": "Regent's Park",
+   "price": "$200-350/night",
+   "why": "Has a kids' club, and kids under 6 stay free; near Regent's Park and London Zoo.",
+   "goodFor": "Kids stay free, zoo nearby",
+   "url": ""
+  },
+  {
+   "name": "Holiday Inn London Kensington",
+   "kind": "hotel",
+   "area": "Kensington",
+   "price": "$200-350/night",
+   "why": "A budget family pick with an indoor pool, in museum-land Kensington.",
+   "goodFor": "Budget pool hotel",
+   "url": ""
+  },
+  {
+   "name": "Premier Inn London County Hall",
+   "kind": "hotel",
+   "area": "South Bank",
+   "price": "$150-260/night",
+   "why": "Reliable budget chain with family rooms in a top location; kids eat breakfast free with a paying adult.",
+   "goodFor": "Cheapest central family rooms",
+   "url": "https://www.premierinn.com"
+  },
+  {
+   "name": "The Berkeley",
+   "kind": "hotel",
+   "area": "Knightsbridge",
+   "price": "$900-1,600/night",
+   "why": "Five-star family rooms and connecting suites by Hyde Park, a splurge with a rooftop pool.",
+   "goodFor": "Splurge near Hyde Park",
+   "url": "https://www.the-berkeley.co.uk"
+  },
+  {
+   "name": "The Grove",
+   "kind": "hotel",
+   "area": "Hertfordshire (near Watford)",
+   "price": "$500-900/night",
+   "why": "Country resort with a kids' club (ages 2-9) and a kids' pool, about 15 minutes from the Harry Potter Studio Tour.",
+   "goodFor": "Resort add-on near Harry Potter studios",
+   "url": "https://www.thegrove.co.uk"
+  },
+  {
+   "name": "Cheval Harrington Court",
+   "kind": "rental",
+   "area": "South Kensington",
+   "price": "$450-800/night",
+   "why": "Serviced apartments with full kitchens and living space near the free museums; a frequent family pick.",
+   "goodFor": "Apartment for one family",
+   "url": "https://www.chevalcollection.com"
+  },
+  {
+   "name": "Cheval Thorney Court at Hyde Park",
+   "kind": "rental",
+   "area": "Kensington",
+   "price": "$600-1,100/night",
+   "why": "Larger serviced apartments facing Kensington Gardens, among the most popular with families.",
+   "goodFor": "Multi-bedroom by the park",
+   "url": "https://www.chevalcollection.com"
+  },
+  {
+   "name": "Marlin Apartments (Queen Street / Aldgate Tower Bridge)",
+   "kind": "rental",
+   "area": "City / Tower Bridge",
+   "price": "$230-400/night",
+   "why": "Open-plan self-catering apartments near the Tower of London; several London buildings to choose from.",
+   "goodFor": "Mid-price apartments near the Tower",
+   "url": "https://www.marlinapartments.com"
+  },
+  {
+   "name": "Citadines Trafalgar Square",
+   "kind": "rental",
+   "area": "Westminster",
+   "price": "$250-450/night",
+   "why": "Central aparthotel with kitchenettes, walkable to Theatreland, Trafalgar Square and the National Gallery.",
+   "goodFor": "Walk to the West End",
+   "url": ""
+  },
+  {
+   "name": "Staycity Aparthotels Greenwich",
+   "kind": "rental",
+   "area": "Greenwich",
+   "price": "$180-320/night",
+   "why": "Cheaper apartments with kitchens near the Cutty Sark, Maritime Museum and riverboat piers.",
+   "goodFor": "Budget kitchens, quieter area",
+   "url": "https://www.staycity.com"
+  },
+  {
+   "name": "Kensington and Notting Hill family flats (Vrbo/Airbnb)",
+   "kind": "rental",
+   "area": "Kensington / Notting Hill",
+   "price": "$350-700/night",
+   "why": "Rental flats and mews houses with 3-4 bedrooms are common here, so two families can share one home.",
+   "goodFor": "Whole flat for two families",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Natural History Museum",
+   "category": "museums",
+   "why": "Dinosaur galleries, the blue whale in Hintze Hall and the earthquake simulator; free, so book a timed slot.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nhm.ac.uk"
+  },
+  {
+   "name": "Science Museum",
+   "category": "museums",
+   "why": "Free galleries next door to the Natural History Museum; the Wonderlab interactive gallery is ticketed and worth it.",
+   "duration": "half day",
+   "cost": "Free (Wonderlab ~$15-25)",
+   "kids": true,
+   "url": "https://www.sciencemuseum.org.uk"
+  },
+  {
+   "name": "British Museum",
+   "category": "museums",
+   "why": "Mummies, the Rosetta Stone and Viking hoards; pick a few galleries to keep kids engaged.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.britishmuseum.org"
+  },
+  {
+   "name": "Young V&A",
+   "category": "museums",
+   "why": "Bethnal Green's free children's museum of design and play, top-rated for toddlers and younger kids.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.vam.ac.uk/young"
+  },
+  {
+   "name": "London Transport Museum",
+   "category": "museums",
+   "why": "Climb aboard old buses and Tube trains in Covent Garden; one of London's most hands-on museums.",
+   "duration": "2-3 hours",
+   "cost": "~$30/adult; kids discounted, under-5s free",
+   "kids": true,
+   "url": "https://www.ltmuseum.co.uk"
+  },
+  {
+   "name": "National Maritime Museum & Royal Observatory, Greenwich",
+   "category": "museums",
+   "why": "Free maritime galleries with kids' play areas; pay to stand on the Prime Meridian at the Observatory.",
+   "duration": "half day",
+   "cost": "Museum free; Observatory ~$25/adult",
+   "kids": true,
+   "url": "https://www.rmg.co.uk"
+  },
+  {
+   "name": "Horniman Museum and Gardens",
+   "category": "museums",
+   "why": "Quirky Forest Hill museum with a famous stuffed walrus, a hands-on music gallery, an aquarium and gardens.",
+   "duration": "half day",
+   "cost": "Free (aquarium small fee)",
+   "kids": true,
+   "url": "https://www.horniman.ac.uk"
+  },
+  {
+   "name": "The Postal Museum & Mail Rail",
+   "category": "museums",
+   "why": "Ride the tiny underground mail train beneath Clerkenwell; a big hit with kids.",
+   "duration": "2 hours",
+   "cost": "~$25/adult, ~$15/child",
+   "kids": true,
+   "url": "https://www.postalmuseum.org"
+  },
+  {
+   "name": "HMS Belfast",
+   "category": "museums",
+   "why": "Explore nine decks of a WWII cruiser moored by Tower Bridge; best for older kids.",
+   "duration": "2-3 hours",
+   "cost": "~$40/adult, ~$20/child",
+   "kids": false,
+   "url": "https://www.iwm.org.uk/visits/hms-belfast"
+  },
+  {
+   "name": "Tower of London",
+   "category": "sights",
+   "why": "See the Crown Jewels, Beefeater tours and the ravens; arrive at opening to beat the jewel queue.",
+   "duration": "half day",
+   "cost": "~$47/adult, ~$24/child (5-15), under-5 free",
+   "kids": true,
+   "url": "https://www.hrp.org.uk/tower-of-london/"
+  },
+  {
+   "name": "Warner Bros. Studio Tour London – The Making of Harry Potter",
+   "category": "sights",
+   "why": "Real sets including the Great Hall, Diagon Alley and Hogwarts Express; book weeks ahead, transport not included.",
+   "duration": "full day",
+   "cost": "~$75/adult; family of 4 ~$500; under-4 free",
+   "kids": true,
+   "url": "https://www.wbstudiotour.co.uk"
+  },
+  {
+   "name": "The Lion King (Lyceum Theatre)",
+   "category": "shows",
+   "why": "Disney's long-running West End musical, a classic first show for kids.",
+   "duration": "evening",
+   "cost": "~$40-200/seat",
+   "kids": true,
+   "url": "https://www.thelionking.co.uk"
+  },
+  {
+   "name": "Wicked (Apollo Victoria Theatre)",
+   "category": "shows",
+   "why": "The Oz musical in its 20th London year; booking currently runs into 2027.",
+   "duration": "evening",
+   "cost": "~$40-180/seat",
+   "kids": true,
+   "url": "https://www.wickedthemusical.co.uk"
+  },
+  {
+   "name": "Harry Potter and the Cursed Child (Palace Theatre)",
+   "category": "shows",
+   "why": "Now a single-part show with spectacular stage magic; best for ages 10+, booking to Sept 2027.",
+   "duration": "evening",
+   "cost": "from ~$40/seat",
+   "kids": false,
+   "url": "https://www.harrypottertheplay.com"
+  },
+  {
+   "name": "lastminute.com London Eye",
+   "category": "sights",
+   "why": "A 30-minute rotation for views of Parliament and the Thames; prebook a timed slot.",
+   "duration": "1 hour",
+   "cost": "~$37+/person",
+   "kids": true,
+   "url": "https://www.londoneye.com"
+  },
+  {
+   "name": "Sky Garden",
+   "category": "sights",
+   "why": "Free indoor garden and viewing deck 35 floors up in the City; book free tickets in advance.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://skygarden.london"
+  },
+  {
+   "name": "Changing the Guard, Buckingham Palace",
+   "category": "sights",
+   "why": "Bands and bearskin hats outside the palace; check the schedule, and arrive early for a front spot.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "ZSL London Zoo",
+   "category": "animals",
+   "why": "Gorillas, penguins and the walk-through lemur and Butterfly Paradise exhibits in Regent's Park.",
+   "duration": "half day",
+   "cost": "~$40-50/adult, ~$30-35/child",
+   "kids": true,
+   "url": "https://www.londonzoo.org"
+  },
+  {
+   "name": "Diana Memorial Playground & Hyde Park",
+   "category": "parks",
+   "why": "Pirate-ship playground in Kensington Gardens, then pedal boats on the Serpentine in summer.",
+   "duration": "2-3 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.royalparks.org.uk"
+  },
+  {
+   "name": "Hyde Park Winter Wonderland",
+   "category": "parks",
+   "why": "Christmas fair with rides, an ice rink and markets, open mid-Nov to early Jan only.",
+   "duration": "half day",
+   "cost": "Free entry; rides and rink extra",
+   "kids": true,
+   "url": "https://hydeparkwinterwonderland.com"
+  },
+  {
+   "name": "Royal Botanic Gardens, Kew",
+   "category": "outdoors",
+   "why": "Glasshouses, a treetop walkway and the Children's Garden; lovely in spring and summer.",
+   "duration": "half day",
+   "cost": "~$30/adult, ~$8/child",
+   "kids": true,
+   "url": "https://www.kew.org"
+  },
+  {
+   "name": "Uber Boat by Thames Clippers to Greenwich",
+   "category": "water",
+   "why": "A riverboat past Tower Bridge to Greenwich that doubles as sightseeing; tap in with a contactless card.",
+   "duration": "1 hour",
+   "cost": "~$12-20 one way; kids discounted",
+   "kids": true,
+   "url": "https://www.thamesclippers.com"
+  },
+  {
+   "name": "Borough Market food tour",
+   "category": "food",
+   "why": "Guided tasting walk through London's oldest food market; try British cheeses, pies and doughnuts.",
+   "duration": "2-3 hours",
+   "cost": "~$90/person",
+   "kids": true,
+   "url": "https://boroughmarket.org.uk"
+  },
+  {
+   "name": "Brigit's Bakery afternoon tea bus tour",
+   "category": "food",
+   "why": "Afternoon tea on a vintage double-decker as it passes the big sights; a themed Peppa Pig version exists.",
+   "duration": "1.5 hours",
+   "cost": "~$60/adult, ~$45/child",
+   "kids": true,
+   "url": "https://b-bakery.com"
+  },
+  {
+   "name": "KidZania London",
+   "category": "adventure",
+   "why": "Kids' city at Westfield White City where children role-play real jobs and earn play money; best ages 4-14.",
+   "duration": "half day",
+   "cost": "~$45/child, ~$25/adult",
+   "kids": true,
+   "url": "https://kidzania.co.uk"
+  },
+  {
+   "name": "Hamleys Regent Street",
+   "category": "shopping",
+   "why": "Seven floors of toys with demonstrations, a classic London treat for kids.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "https://www.hamleys.com"
+  },
+  {
+   "name": "Shakespeare's Globe tour",
+   "category": "sights",
+   "why": "Tour the reconstructed open-air theatre on Bankside; summer brings family-friendly performances.",
+   "duration": "1 hour",
+   "cost": "~$35/adult, ~$20/child",
+   "kids": false,
+   "url": "https://www.shakespearesglobe.com"
+  },
+  {
+   "name": "Wembley Stadium Tour",
+   "category": "sports",
+   "why": "Behind the scenes at England's national stadium: dressing rooms, the tunnel and the trophy lift.",
+   "duration": "1.5 hours",
+   "cost": "~$30-40/adult",
+   "kids": false,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Dishoom Covent Garden",
+   "cuisine": "Bombay café",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Covent Garden",
+   "why": "The bacon naan roll and chai make it one of London's best breakfasts; it's busy, so go early.",
+   "diet": "Lots of vegetarian dishes",
+   "kids": true,
+   "url": "https://www.dishoom.com"
+  },
+  {
+   "name": "Where The Pancakes Are",
+   "cuisine": "Pancakes",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Southwark / Fitzrovia",
+   "why": "Dutch-baby and fluffy pancakes all day, with a kids' menu.",
+   "diet": "",
+   "kids": true,
+   "url": "https://wherethepancakesare.com"
+  },
+  {
+   "name": "The Breakfast Club",
+   "cuisine": "Café",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Soho and other locations",
+   "why": "Easygoing all-day breakfast chain with big plates and milkshakes.",
+   "diet": "",
+   "kids": true,
+   "url": "https://thebreakfastclubcafes.com"
+  },
+  {
+   "name": "Granger & Co. Notting Hill",
+   "cuisine": "Australian café",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Notting Hill",
+   "why": "Famous ricotta hotcakes and bright brunch plates near Portobello Road.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Poppies Fish & Chips",
+   "cuisine": "Fish and chips",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Spitalfields",
+   "why": "A family-favourite chippy with a retro look and generous portions.",
+   "diet": "",
+   "kids": true,
+   "url": "https://poppiesfishandchips.co.uk"
+  },
+  {
+   "name": "Padella",
+   "cuisine": "Pasta",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Borough Market",
+   "why": "Cheap, excellent fresh pasta; no bookings, so join the queue app.",
+   "diet": "Vegetarian pasta options",
+   "kids": true,
+   "url": "https://www.padella.co"
+  },
+  {
+   "name": "Bancone",
+   "cuisine": "Pasta",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Covent Garden",
+   "why": "Michelin-recommended, almost all-pasta menu at sensible prices; good for groups.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.bancone.co.uk"
+  },
+  {
+   "name": "Borough Market stalls",
+   "cuisine": "Market food",
+   "meal": "lunch",
+   "price": "$",
+   "area": "London Bridge",
+   "why": "Grazing lunch of toasties, scotch eggs and curries, where everyone picks their own.",
+   "diet": "Many veg stalls",
+   "kids": true,
+   "url": "https://boroughmarket.org.uk"
+  },
+  {
+   "name": "Pizza Pilgrims",
+   "cuisine": "Neapolitan pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Multiple (Soho, Covent Garden)",
+   "why": "Quick, crowd-pleasing pizza near the theatres.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pizzapilgrims.co.uk"
+  },
+  {
+   "name": "The Golden Hind",
+   "cuisine": "Fish and chips",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Marylebone",
+   "why": "Classic chippy dating to 1914, handy for Baker Street and Regent's Park.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Honest Burgers",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Multiple",
+   "why": "Reliable burgers and rosemary chips at many central branches.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.honestburgers.co.uk"
+  },
+  {
+   "name": "Heddon Street Kitchen",
+   "cuisine": "British brasserie",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Mayfair / Piccadilly",
+   "why": "Gordon Ramsay spot where kids build their own sundaes; kids-eat-free deals run in school holidays.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Colonel Saab",
+   "cuisine": "Indian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Holborn / Trafalgar Square",
+   "why": "A grand room with a kids' section on the menu; the halal kitchen has a baby bun for under-twos.",
+   "diet": "Halal; veg options",
+   "kids": true,
+   "url": "https://colonelsaab.co.uk"
+  },
+  {
+   "name": "Flat Iron",
+   "cuisine": "Steak",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Multiple",
+   "why": "Good-value steak; its website flags which branches have kids' menus.",
+   "diet": "",
+   "kids": true,
+   "url": "https://flatironsteak.co.uk"
+  },
+  {
+   "name": "BrewDog Waterloo",
+   "cuisine": "Pub food",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Waterloo",
+   "why": "Huge taproom with a slide and games, near the London Eye.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rules",
+   "cuisine": "Traditional British",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Covent Garden",
+   "why": "London's oldest restaurant (1798), serving pies, game and puddings; a memorable splurge.",
+   "diet": "",
+   "kids": false,
+   "url": "https://rules.co.uk"
+  },
+  {
+   "name": "Hawksmoor Seven Dials",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Covent Garden",
+   "why": "Top London steakhouse, and kids under 12 get a free steak or burger on Sunday.",
+   "diet": "",
+   "kids": true,
+   "url": "https://thehawksmoor.com"
+  },
+  {
+   "name": "Dishoom King's Cross",
+   "cuisine": "Bombay café",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "King's Cross",
+   "why": "Black daal and grills in a big warehouse space, near Platform 9 3/4.",
+   "diet": "Strong veg menu",
+   "kids": true,
+   "url": "https://www.dishoom.com"
+  },
+  {
+   "name": "Hoppers Soho",
+   "cuisine": "Sri Lankan",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Soho",
+   "why": "Fun, flavourful hoppers and kothu roti; mild options for kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.hopperslondon.com"
+  },
+  {
+   "name": "Mildreds",
+   "cuisine": "Vegetarian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Soho / King's Cross",
+   "why": "Longtime veggie favourite that even meat-eaters enjoy.",
+   "diet": "Vegetarian/vegan",
+   "kids": true,
+   "url": "https://www.mildreds.co.uk"
+  },
+  {
+   "name": "Wahaca Covent Garden",
+   "cuisine": "Mexican street food",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Covent Garden",
+   "why": "Easy, colourful tacos before a West End show.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.wahaca.co.uk"
+  },
+  {
+   "name": "Sticks'n'Sushi Covent Garden",
+   "cuisine": "Japanese",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Covent Garden",
+   "why": "Sushi and yakitori sharing plates that work for picky and adventurous eaters.",
+   "diet": "",
+   "kids": true,
+   "url": "https://sticksnsushi.com"
+  },
+  {
+   "name": "Bread Ahead Borough Market",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Borough Market",
+   "why": "Its custard and crème brûlée doughnuts have gone viral more than once.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.breadahead.com"
+  },
+  {
+   "name": "Mad Hatter's Afternoon Tea at Sanderson",
+   "cuisine": "Afternoon tea",
+   "meal": "treats",
+   "price": "$$$$",
+   "area": "Fitzrovia",
+   "why": "Alice in Wonderland themed tea, a top pick for kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Science Afternoon Tea at The Ampersand",
+   "cuisine": "Afternoon tea",
+   "meal": "treats",
+   "price": "$$$",
+   "area": "South Kensington",
+   "why": "Dino biscuits and bubbling 'experiments', ideal after the museums.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ampersandhotel.com"
+  },
+  {
+   "name": "Gelupo",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Soho",
+   "why": "Excellent Italian gelato near the theatres.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.gelupo.com"
+  },
+  {
+   "name": "The Parlour at Fortnum & Mason",
+   "cuisine": "Ice cream parlour",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Piccadilly",
+   "why": "Sundaes and floats in the famous Piccadilly store.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.fortnumandmason.com"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Zion Canyon Shuttle & Scenic Drive",
+   "category": "sights",
+   "why": "The park shuttle tours the canyon floor past the Court of the Patriarchs and Weeping Rock with stop-and-look viewpoints.",
+   "duration": "Half day",
+   "cost": "Free with $35/vehicle park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm",
+   "lux": false
+  },
+  {
+   "name": "Zion-Mount Carmel Highway & Tunnel",
+   "category": "sights",
+   "why": "Switchbacks and the 1930s tunnel with window views; a classic drive to the east side's checkerboard slickrock.",
+   "duration": "1-2 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Riverside Walk",
+   "category": "outdoors",
+   "why": "Flat, paved 2-mile river walk at the Temple of Sinawava; the one easy Zion walk to do.",
+   "duration": "1-2 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm",
+   "lux": false
+  },
+  {
+   "name": "Lower Emerald Pools Trail",
+   "category": "outdoors",
+   "why": "Short paved trail to a waterfall that drips over the path; easy alternative to Riverside Walk.",
+   "duration": "1-1.5 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm",
+   "lux": false
+  },
+  {
+   "name": "Private guided Narrows walk",
+   "category": "water",
+   "why": "A private guide plus drysuits and canyoneering boots make the famous river walk between towering walls comfortable; go only as far as you like.",
+   "duration": "3-5 hours",
+   "cost": "~$150-250/person private guide + gear",
+   "kids": true,
+   "url": "https://www.zionadventures.com/the-zion-narrows.html",
+   "lux": true
+  },
+  {
+   "name": "Zion helicopter flight",
+   "category": "adventure",
+   "why": "Scenic flights around the park's perimeter from the heliport near Springdale; the 100-mile loop can add a butte landing and picnic.",
+   "duration": "20-60 min",
+   "cost": "~$200-500/person; private charter ~$850+",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private naturalist day tour of Zion",
+   "category": "sights",
+   "why": "A private guide and vehicle handle shuttles and logistics, pick easy viewpoints and explain the geology at your pace.",
+   "duration": "Full day",
+   "cost": "~$500+/person, park fees and lunch included",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private beginner canyoneering",
+   "category": "adventure",
+   "why": "Guided slot canyon with short rappels outside the park; a thrilling, safe first canyoneering day.",
+   "duration": "Half day",
+   "cost": "~$300+/person private",
+   "kids": true,
+   "url": "https://www.zionadventures.com",
+   "lux": true
+  },
+  {
+   "name": "E-bike the Pa'rus and Scenic Drive",
+   "category": "adventure",
+   "why": "E-bikes are allowed on the car-free Scenic Drive, an effortless way to see the canyon on your own schedule.",
+   "duration": "Half day",
+   "cost": "~$90-110/bike/day",
+   "kids": true,
+   "url": "https://zionguru.com/narrows-rental-equipment",
+   "lux": false
+  },
+  {
+   "name": "Zion Human History Museum",
+   "category": "museums",
+   "why": "Short film and exhibits on the canyon's people and geology, with a view of the Towers of the Virgin.",
+   "duration": "1 hour",
+   "cost": "Free with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Bryce Rim Trail: Sunrise to Sunset Point",
+   "category": "sights",
+   "why": "Flat rim walk over the hoodoo amphitheater, the best Bryce views with almost no effort.",
+   "duration": "1 hour",
+   "cost": "Bryce pass $35/vehicle",
+   "kids": true,
+   "url": "https://www.nps.gov/brca/index.htm",
+   "lux": false
+  },
+  {
+   "name": "Private guided Bryce Canyon tour",
+   "category": "sights",
+   "why": "Private guide with pickup covers Rainbow Point, Inspiration Point and the amphitheater with gentle walks and photo stops.",
+   "duration": "Full day",
+   "cost": "~$320+/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Horseback ride into Bryce Canyon",
+   "category": "animals",
+   "why": "Wrangler-led ride down among the hoodoos; see the amphitheater floor without hiking.",
+   "duration": "2-3 hours",
+   "cost": "~$90-125/person",
+   "kids": true,
+   "url": "https://www.canyonrides.com",
+   "lux": false
+  },
+  {
+   "name": "Private night-sky telescope tour",
+   "category": "sights",
+   "why": "A private astronomer sets up large telescopes at your resort or a dark spot near Springdale or Kanab for planets and the Milky Way.",
+   "duration": "2 hours",
+   "cost": "~$300-600/group",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private Peek-A-Boo slot canyon Jeep tour",
+   "category": "adventure",
+   "why": "Jeep Rubicon ride over pink sand to a short, sculpted slot canyon near Kanab; book private for your group.",
+   "duration": "2.5-3 hours",
+   "cost": "~$105-135/person shared; private quoted",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Best Friends Animal Sanctuary",
+   "category": "animals",
+   "why": "Tour the country's largest no-kill sanctuary and meet dogs, cats, horses and parrots.",
+   "duration": "2-3 hours",
+   "cost": "Free (tours by reservation)",
+   "kids": true,
+   "url": "https://bestfriends.org",
+   "lux": false
+  },
+  {
+   "name": "Upper Antelope Canyon small-group tour",
+   "category": "sights",
+   "why": "Navajo-guided walk through the famous light-beam slot canyon near Page; book a small-group or photo tour (~2 hours from Kanab, 20 min from Amangiri).",
+   "duration": "1.5-2 hours",
+   "cost": "~$100-200/person",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Private Lake Powell boat charter",
+   "category": "water",
+   "why": "Captained private boat from Page to Antelope Canyon's water side or Rainbow Bridge, with swim stops; pairs with an Amangiri stay.",
+   "duration": "Half or full day",
+   "cost": "~$1,500-4,000/boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Tuacahn Center for the Arts Broadway musical",
+   "category": "shows",
+   "why": "Big Broadway productions in a red-rock outdoor amphitheater near St. George; book premium center seats.",
+   "duration": "3 hours",
+   "cost": "~$40-150/seat",
+   "kids": true,
+   "url": "https://www.tuacahn.org",
+   "lux": true
+  },
+  {
+   "name": "Sagestone Spa day at Red Mountain Resort",
+   "category": "relax",
+   "why": "Massages, desert-inspired treatments and pool time at the area's top destination spa (also at Black Desert Resort or the Cliffrose).",
+   "duration": "Half day",
+   "cost": "~$200-400/treatment",
+   "kids": false,
+   "url": "https://www.redmountainresort.com",
+   "lux": true
+  },
+  {
+   "name": "Private chef dinner at your villa",
+   "category": "food",
+   "why": "Hire a private chef for a multi-course dinner with wine pairings on your villa patio under the cliffs.",
+   "duration": "3 hours",
+   "cost": "~$150-250/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Sand Hollow State Park",
+   "category": "water",
+   "why": "Warm red-rock reservoir with beaches and boat, paddleboard and jet ski rentals near St. George.",
+   "duration": "Half day",
+   "cost": "~$15-20/vehicle + rentals",
+   "kids": true,
+   "url": "https://stateparks.utah.gov/parks/sand-hollow",
+   "lux": false
+  },
+  {
+   "name": "Kolob Canyons Scenic Drive",
+   "category": "sights",
+   "why": "Quiet 5-mile drive to viewpoints of red finger canyons in Zion's northwest corner.",
+   "duration": "1-2 hours",
+   "cost": "Park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/zion/index.htm",
+   "lux": false
+  }
+ ]
+}

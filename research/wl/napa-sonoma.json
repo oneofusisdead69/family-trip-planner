@@ -1,0 +1,211 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "boon fly cafe": {
+   "google": 4.6,
+   "googleN": 2207,
+   "one": 53,
+   "wl": "Boon Fly Café",
+   "addr": "4048 Sonoma Hwy, Napa, CA 94559",
+   "status": "open"
+  },
+  "grace's table": {
+   "google": 4.4,
+   "googleN": 1636,
+   "one": 58,
+   "wl": "Grace's Table",
+   "addr": "1400 2nd St, Napa, CA 94559",
+   "status": "open"
+  },
+  "nosh napa": {
+   "google": 4.7,
+   "googleN": 115,
+   "one": 4,
+   "wl": "Nosh Napa",
+   "addr": "641 Trancas St, Napa, CA 94558",
+   "status": "open"
+  },
+  "sunflower caffe": {
+   "google": 4.6,
+   "googleN": 1564,
+   "one": 0,
+   "wl": "Sunflower Caffé",
+   "addr": "421 1st St W, Sonoma, CA 95476",
+   "status": "open"
+  },
+  "the parish cafe": {
+   "google": 4.5,
+   "googleN": 861,
+   "one": 25,
+   "wl": "The Parish Café",
+   "addr": "60 Mill St, Healdsburg, CA 95448",
+   "status": "open"
+  },
+  "acorn cafe": {
+   "google": 4.6,
+   "googleN": 191,
+   "one": 1,
+   "wl": "Acorn Cafe",
+   "addr": "124 Matheson St, Healdsburg, CA 95448",
+   "status": "open"
+  },
+  "costeaux french bakery & cafe": {
+   "google": 4.4,
+   "googleN": 882,
+   "one": 29,
+   "wl": "Costeaux French Bakery",
+   "addr": "417 Healdsburg Ave, Healdsburg, CA 95448",
+   "status": "open"
+  },
+  "mothers tacos": {
+   "google": 4.4,
+   "googleN": 521,
+   "one": 36,
+   "wl": "Mothers Tacos",
+   "addr": "3150a Jefferson St, Napa, CA 94558",
+   "status": "open"
+  },
+  "tacos el muchacho alegre": {
+   "google": 4.7,
+   "googleN": 322,
+   "one": 9,
+   "wl": "Tacos el Muchacho Alegre (Happy Boy)",
+   "addr": "751 Jackson St, Napa, CA 94559",
+   "status": "open"
+  },
+  "journeyman meat company": {
+   "google": 4.7,
+   "googleN": 199,
+   "one": 8,
+   "wl": "Journeyman Meat Co.",
+   "addr": "404 Center St, Healdsburg, CA 95448",
+   "status": "open"
+  },
+  "summer's market & deli": {
+   "google": 4.8,
+   "googleN": 167,
+   "one": 3,
+   "wl": "Summer's Market & Deli",
+   "addr": "557 Powell Ave, Healdsburg, CA 95448",
+   "status": "open"
+  },
+  "farmstead at long meadow ranch": {
+   "google": 4.6,
+   "googleN": 1908,
+   "one": 46,
+   "wl": "Farmstead at Long Meadow Ranch",
+   "addr": "738 Main St, St Helena, CA 94574",
+   "status": "open"
+  },
+  "mustards grill": {
+   "google": 4.7,
+   "googleN": 2743,
+   "one": 36,
+   "wl": "Mustards Grill",
+   "addr": "7399 St Helena Hwy, Napa, CA 94558",
+   "status": "open"
+  },
+  "bistro jeanty": {
+   "google": 4.6,
+   "googleN": 2322,
+   "one": 50,
+   "wl": "Bistro Jeanty",
+   "addr": "6510 Washington St, Yountville, CA 94599",
+   "status": "open"
+  },
+  "charlie's napa valley": {
+   "google": 4.5,
+   "googleN": 267,
+   "one": 6,
+   "wl": "Charlie's Napa Valley",
+   "addr": "1327 Railroad Ave, St Helena, CA 94574",
+   "status": "open"
+  },
+  "valette": {
+   "google": 4.7,
+   "googleN": 764,
+   "one": 5,
+   "wl": "Valette",
+   "addr": "344 Center St, Healdsburg, CA 95448",
+   "status": "open"
+  },
+  "the girl & the fig": {
+   "google": 4.5,
+   "googleN": 2920,
+   "one": 91,
+   "wl": "the girl & the fig",
+   "addr": "110 W Spain St, Sonoma, CA 95476",
+   "status": "open"
+  },
+  "bouchon bakery": {
+   "google": 4.5,
+   "googleN": 895,
+   "one": 24,
+   "wl": "Bouchon Bakery",
+   "addr": "6528 Washington St, Yountville, CA 94599",
+   "status": "open"
+  },
+  "sweet scoops": {
+   "google": 4.7,
+   "googleN": 460,
+   "one": 8,
+   "wl": "Sweet Scoops Homemade Ice Cream",
+   "addr": "408 1st St E, Sonoma, CA 95476",
+   "status": "open"
+  },
+  "noble folk ice cream & pie bar": {
+   "google": 4.6,
+   "googleN": 572,
+   "one": 15,
+   "wl": "Noble Folk Ice Cream & Pie Bar",
+   "addr": "116 Matheson St, Healdsburg, CA 95448",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Dry Creek Kitchen",
+   "cuisine": "Californian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Healdsburg",
+   "why": "Dry Creek Kitchen is an elegant restaurant located in the Charlie Palmer hotel, offering refined Californian cuisine and featuring a vine-covered terrace.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 1046,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1046.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Guiso Latin Fusion",
+   "cuisine": "Latin American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Healdsburg",
+   "why": "Guiso Latin Fusion is a charming and relaxed neighborhood bistro located in Healdsburg.",
+   "diet": "",
+   "kids": false,
+   "url": "https://guisolatinfusion.com/",
+   "google": 4.8,
+   "googleN": 363,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 363.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

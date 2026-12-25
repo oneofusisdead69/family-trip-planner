@@ -1,0 +1,179 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "the folks sé": {
+   "google": 4.7,
+   "googleN": 2652,
+   "one": 66,
+   "wl": "The Folks",
+   "addr": "R de S. Bento 51, 1200-661 Lisboa, Portugal",
+   "status": "open"
+  },
+  "a cevicheria": {
+   "google": 4.6,
+   "googleN": 10622,
+   "one": 325,
+   "wl": "A Cevicheria",
+   "addr": "R. Dom Pedro V 129, 1250-096 Lisboa, Portugal",
+   "status": "open"
+  },
+  "mar do inferno": {
+   "google": 4.6,
+   "googleN": 3826,
+   "one": 134,
+   "wl": "Mar do Inferno",
+   "addr": "Boca do Inferno, Av. Rei Humberto II de Itália, 2750-800 Cas",
+   "status": "open"
+  },
+  "belcanto": {
+   "google": 4.6,
+   "googleN": 1888,
+   "one": 44,
+   "wl": "Belcanto",
+   "addr": "R. Serpa Pinto 10A, 1200-445 Lisboa, Portugal",
+   "status": "open"
+  },
+  "cura": {
+   "google": 4.8,
+   "googleN": 318,
+   "one": 8,
+   "wl": "Cura",
+   "addr": "R. Rodrigo da Fonseca 88, 1070-051 Lisboa, Portugal",
+   "status": "open"
+  },
+  "manteigaria": {
+   "google": 4.8,
+   "googleN": 10984,
+   "one": 105,
+   "wl": "Manteigaria",
+   "addr": "Rua do Loreto 2, 1200-108 Lisboa, Portugal",
+   "status": "open"
+  },
+  "pastéis de belém": {
+   "google": 4.6,
+   "googleN": 101385,
+   "one": 1837,
+   "wl": "Pastéis de Belém",
+   "addr": "R. de Belém 84 92, 1300-085 Lisboa, Portugal",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Alfama Doce",
+   "cuisine": "Pastry shop",
+   "meal": "treats",
+   "price": "$",
+   "area": "Lisbon",
+   "why": "Alfama Doce is a charming café nestled in the heart of Alfama, Lisbon's oldest district.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 2306,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 2306.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Aires Estoril",
+   "cuisine": "Argentinian",
+   "meal": "dinner",
+   "price": "",
+   "area": "Cascais",
+   "why": "Aires Estoril is a culinary gem that transports you straight to Argentina while nestled in the charming surroundings of Monte Estoril.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.airesrestaurant.com/",
+   "google": 4.9,
+   "googleN": 498,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 498.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Há Tapas no Mercado",
+   "cuisine": "Tapas",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Lisbon",
+   "why": "This tapas restaurant specializes in Mediterranean cuisine, with a wide selection of smoked meats and cheeses.",
+   "diet": "",
+   "kids": false,
+   "url": "https://hatapasnomercado.pt/",
+   "google": 4.9,
+   "googleN": 1345,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 1345.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Grau Douro Tapas & Wine Bar (Portuguese Tapas and Wine)",
+   "cuisine": "Wine bar",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Lisbon",
+   "why": "Grau Douro Tapas & Wine Bar is a great place to go if you're looking for delicious food, good wine and lively atmosphere.",
+   "diet": "",
+   "kids": false,
+   "url": "https://m.facebook.com/graudouro/",
+   "google": 4.9,
+   "googleN": 1232,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 1232.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Izakaya Cascais",
+   "cuisine": "Authentic Japanese",
+   "meal": "dinner",
+   "price": "",
+   "area": "Cascais",
+   "why": "The overall quality of Izakaya Cascais, an authentic Japanese restaurant, is satisfactory but there is room for improvement.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 1170,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 1170.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "A Nova Estrela",
+   "cuisine": "Portuguese",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Cascais",
+   "why": "A Portuguese restaurant with delicious food and great atmosphere.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.facebook.com/pages/category/Portuguese-Restaurant/A-Nova-Estrela-231951743927920/",
+   "google": 4.7,
+   "googleN": 4366,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 4366.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

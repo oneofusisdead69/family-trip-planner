@@ -1,0 +1,679 @@
+{
+ "name": "Park City",
+ "region": "Utah",
+ "theme": "snow",
+ "asof": "2026-12-24",
+ "why": "Two big resorts with strong kids' ski schools sit 40 minutes from Salt Lake's airport, plus Olympic bobsleds, tubing and sleigh rides for non-skiers. Best mid-January to March for snow and value; holiday weeks are busiest and priciest.",
+ "bestFor": "Easy-access family ski trip",
+ "travel": "Both households fly nonstop to Salt Lake City (~1h50 from LAX, ~1h50 from SEA), then drive or shuttle ~40 min to Park City; about 4h door-to-door. A car is optional thanks to free Park City buses.",
+ "stays": [
+  {
+   "name": "Grand Summit Hotel, Canyons Village",
+   "kind": "hotel",
+   "area": "Canyons Village",
+   "price": "$500-1,200/night",
+   "why": "Ski-in/ski-out steps from the Orange Bubble and Red Pine Gondola, with suites, pool and hot tubs.",
+   "goodFor": "Ski-in/ski-out suites",
+   "url": "https://www.parkcitymountain.com"
+  },
+  {
+   "name": "Marriott's MountainSide",
+   "kind": "hotel",
+   "area": "Park City Mountain base",
+   "price": "$450-1,000/night",
+   "why": "Ski-in/ski-out villas with kitchens and a heated pool, walkable to Main Street.",
+   "goodFor": "Villas at the lifts",
+   "url": "https://www.marriott.com/slcms"
+  },
+  {
+   "name": "Montage Deer Valley",
+   "kind": "hotel",
+   "area": "Empire Pass, Deer Valley",
+   "price": "$1,500-3,000/night",
+   "why": "Luxury ski-in/ski-out with multi-bedroom suites, connecting rooms, alpine pools and a kids' club.",
+   "goodFor": "Luxury family splurge",
+   "url": "https://www.montage.com/deervalley/"
+  },
+  {
+   "name": "Stein Eriksen Lodge",
+   "kind": "hotel",
+   "area": "Silver Lake, Deer Valley",
+   "price": "$1,200-3,000/night",
+   "why": "Iconic ski-in lodge with big multi-bedroom suites, family pool and kitchenettes.",
+   "goodFor": "Big suites for two families",
+   "url": ""
+  },
+  {
+   "name": "Grand Hyatt Deer Valley",
+   "kind": "hotel",
+   "area": "Deer Valley East Village",
+   "price": "$700-1,500/night",
+   "why": "New hotel at Deer Valley's expanded East Village with lots of family activities on-site.",
+   "goodFor": "New Deer Valley base",
+   "url": ""
+  },
+  {
+   "name": "The St. Regis Deer Valley",
+   "kind": "hotel",
+   "area": "Deer Valley",
+   "price": "$1,500-3,000/night",
+   "why": "Funicular-access luxury with ski valet and large signature suites.",
+   "goodFor": "Top-end ski stay",
+   "url": "https://www.marriott.com/en-us/hotels/slcxr-the-st-regis-deer-valley/rooms/signature-rooms/"
+  },
+  {
+   "name": "Waldorf Astoria Park City",
+   "kind": "hotel",
+   "area": "Canyons Village",
+   "price": "$700-1,500/night",
+   "why": "Fireplace in every room, near the Frostwood Gondola; suites fit families.",
+   "goodFor": "Canyons luxury",
+   "url": "https://www.hilton.com/en/hotels/slcdmwa-waldorf-astoria-park-city/"
+  },
+  {
+   "name": "Pendry Park City",
+   "kind": "hotel",
+   "area": "Canyons Village",
+   "price": "$800-1,800/night",
+   "why": "Stylish ski-in base hotel with pool and family suites at Canyons.",
+   "goodFor": "Modern Canyons base",
+   "url": ""
+  },
+  {
+   "name": "The Chateaux Deer Valley",
+   "kind": "hotel",
+   "area": "Silver Lake, Deer Valley",
+   "price": "$500-1,200/night",
+   "why": "Eleven suite layouts sleeping up to 12, ski-in access at Silver Lake.",
+   "goodFor": "Large suites",
+   "url": ""
+  },
+  {
+   "name": "Washington School House",
+   "kind": "hotel",
+   "area": "Old Town",
+   "price": "$1,000-2,000/night",
+   "why": "Boutique luxury in a historic schoolhouse near the Town Lift; popular with families.",
+   "goodFor": "Old Town boutique",
+   "url": ""
+  },
+  {
+   "name": "Best Western Plus Landmark Inn",
+   "kind": "hotel",
+   "area": "Kimball Junction",
+   "price": "$150-300/night",
+   "why": "Budget pick with pool and sauna by the outlets and free bus lines.",
+   "goodFor": "Budget base",
+   "url": ""
+  },
+  {
+   "name": "Chateau Apres Lodge",
+   "kind": "hotel",
+   "area": "Near Park City Mountain base",
+   "price": "$150-300/night",
+   "why": "Simple, affordable lodge a short walk from the lifts; budget-conscious families.",
+   "goodFor": "Cheapest walk-to-lift",
+   "url": ""
+  },
+  {
+   "name": "Silverado Lodge",
+   "kind": "rental",
+   "area": "Canyons Village",
+   "price": "$300-800/night",
+   "why": "1-3 bedroom condos (2BR sleeps 8) with kitchens, pool and hot tub at the Canyons base.",
+   "goodFor": "Condo near the lifts",
+   "url": ""
+  },
+  {
+   "name": "The Lodges at Deer Valley",
+   "kind": "rental",
+   "area": "Snow Park, Deer Valley",
+   "price": "$400-1,000/night",
+   "why": "Condo-style units with kitchens near Snow Park lifts and ski school.",
+   "goodFor": "Deer Valley condo",
+   "url": ""
+  },
+  {
+   "name": "Canyons Village ski condos",
+   "kind": "rental",
+   "area": "Canyons Village",
+   "price": "$400-1,200/night",
+   "why": "Many multi-bedroom condos within a 5-minute walk of lifts, some with free ski rentals and shuttle.",
+   "goodFor": "Two-family condos",
+   "url": ""
+  },
+  {
+   "name": "Old Town / Main Street condos",
+   "kind": "rental",
+   "area": "Old Town",
+   "price": "$400-1,500/night",
+   "why": "Condos and townhomes near the Town Lift via rental firms like All Seasons Resort Lodging.",
+   "goodFor": "Walk to Main Street",
+   "url": ""
+  },
+  {
+   "name": "Westgate Park City Resort & Spa",
+   "kind": "rental",
+   "area": "Canyons Village",
+   "price": "$250-600/night",
+   "why": "Villa-style resort with kitchens, pools and a spa at the Canyons base.",
+   "goodFor": "Villas with amenities",
+   "url": "https://www.westgateresorts.com"
+  }
+ ],
+ "acts": [
+  {
+   "name": "Ski Park City Mountain",
+   "category": "sports",
+   "why": "America's largest ski resort with two bases (Park City and Canyons); on the Epic Pass. Book tickets early.",
+   "duration": "full day",
+   "cost": "Up to ~$369/adult peak day",
+   "kids": true,
+   "url": "https://www.parkcitymountain.com"
+  },
+  {
+   "name": "Ski Deer Valley",
+   "category": "sports",
+   "why": "Skiers-only resort known for grooming and service; 2026 expansion added ~100 runs and East Village.",
+   "duration": "full day",
+   "cost": "~$259-349/adult; juniors ~$161-192",
+   "kids": true,
+   "url": "https://www.deervalley.com"
+  },
+  {
+   "name": "Park City Mountain Ski & Ride School",
+   "category": "sports",
+   "why": "Kids' group lessons from age 3 at both bases with all-day options including lunch.",
+   "duration": "full day",
+   "cost": "~$250-350/child/day",
+   "kids": true,
+   "url": "https://www.parkcitymountain.com"
+  },
+  {
+   "name": "Deer Valley Ski School",
+   "category": "sports",
+   "why": "Highly rated children's ski school at Snow Park with tot programs; Family Value Package adds kids' perks.",
+   "duration": "full day",
+   "cost": "~$250-350/child/day",
+   "kids": true,
+   "url": "https://www.deervalley.com/plan-your-trip/ski-school"
+  },
+  {
+   "name": "Utah Olympic Park bobsled ride",
+   "category": "adventure",
+   "why": "Ride the 2002 Olympic track with a pro pilot; also zip lines and freestyle shows. Age limits apply.",
+   "duration": "2 hours",
+   "cost": "~$200+/person",
+   "kids": false,
+   "url": "https://utaholympiclegacy.org"
+  },
+  {
+   "name": "Alf Engen Ski Museum",
+   "category": "museums",
+   "why": "Free interactive ski and Olympic history museum at Utah Olympic Park.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://utaholympiclegacy.org"
+  },
+  {
+   "name": "Woodward Park City tubing",
+   "category": "outdoors",
+   "why": "Utah's longest tubing hill (1,200 ft) with magic carpet lifts and night tubing.",
+   "duration": "2 hours",
+   "cost": "~$40-50/person",
+   "kids": true,
+   "url": "https://www.woodwardparkcity.com"
+  },
+  {
+   "name": "Woodward mini snowmobiles & indoor hub",
+   "category": "adventure",
+   "why": "Mini snowmobile rides for ages 6-12, plus indoor trampolines and skate park.",
+   "duration": "2 hours",
+   "cost": "~$30-60/person",
+   "kids": true,
+   "url": "https://www.woodwardparkcity.com"
+  },
+  {
+   "name": "Viking Yurt sleigh dinner",
+   "category": "food",
+   "why": "Snowcat-pulled sleigh up Park City Mountain to a multi-course dinner with live piano.",
+   "duration": "4 hours",
+   "cost": "~$200+/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Snowed Inn horse-drawn sleigh ride",
+   "category": "outdoors",
+   "why": "Horse-drawn sleigh rides with or without dinner; works well with young kids.",
+   "duration": "1-3 hours",
+   "cost": "~$60-150/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rancho Luna Lobos dog sledding",
+   "category": "animals",
+   "why": "Family-run rescue-dog kennel; ride tandem sleds and help steer.",
+   "duration": "2-3 hours",
+   "cost": "~$150-250/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Park City Ice Arena",
+   "category": "sports",
+   "why": "Olympic-size indoor rink with daily public skate sessions and rentals.",
+   "duration": "1-2 hours",
+   "cost": "~$10-15/person",
+   "kids": true,
+   "url": "https://www.parkcity.gov"
+  },
+  {
+   "name": "Park City Museum",
+   "category": "museums",
+   "why": "Mining-town history on Main Street with an old jail kids love.",
+   "duration": "1-2 hours",
+   "cost": "~$15/adult, kids less",
+   "kids": true,
+   "url": "https://parkcityhistory.org"
+  },
+  {
+   "name": "Historic Main Street stroll",
+   "category": "shopping",
+   "why": "Galleries, candy, outdoor gear and twinkle lights; free trolley and buses.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.visitparkcity.com"
+  },
+  {
+   "name": "Tanger Outlets Park City",
+   "category": "shopping",
+   "why": "Outlet shopping at Kimball Junction for gear deals and rainy-day breaks.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Swaner Preserve & EcoCenter",
+   "category": "parks",
+   "why": "Nature center and wetland preserve with trails at Kimball Junction.",
+   "duration": "1-2 hours",
+   "cost": "Free-$",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ice Castles (Midway)",
+   "category": "sights",
+   "why": "Seasonal ice palace with slides and tunnels 30 min away; usually Jan-Feb, weather permitting.",
+   "duration": "2 hours",
+   "cost": "~$25/adult",
+   "kids": true,
+   "url": "https://www.visitutah.com/things-to-do/ice-castles"
+  },
+  {
+   "name": "Park City Mountain Alpine Coaster",
+   "category": "adventure",
+   "why": "Mountain coaster at the Park City base area runs in winter too.",
+   "duration": "1 hour",
+   "cost": "~$30/ride",
+   "kids": true,
+   "url": "https://www.parkcitymountain.com"
+  },
+  {
+   "name": "Snowshoeing at Round Valley",
+   "category": "outdoors",
+   "why": "Free groomed trail network in town; easy snowshoe outing for non-skiers.",
+   "duration": "2 hours",
+   "cost": "Free (rentals extra)",
+   "kids": true,
+   "url": "https://www.visitparkcity.com"
+  },
+  {
+   "name": "White Pine Nordic Center",
+   "category": "outdoors",
+   "why": "Cross-country ski and snowshoe rentals and lessons on flat golf-course trails.",
+   "duration": "half day",
+   "cost": "~$25 trail pass",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Snowmobile tour",
+   "category": "adventure",
+   "why": "Guided snowmobile tours in the Wasatch backcountry around Park City.",
+   "duration": "2-3 hours",
+   "cost": "~$200+/machine",
+   "kids": false,
+   "url": "https://www.visitparkcity.com/things-to-do/winter-activities/"
+  },
+  {
+   "name": "Homestead Crater soak",
+   "category": "relax",
+   "why": "Swim in a warm geothermal spring inside a limestone dome in Midway; reserve ahead.",
+   "duration": "1 hour",
+   "cost": "~$20-30/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Egyptian Theatre",
+   "category": "shows",
+   "why": "Historic 1926 Main Street theater with concerts, comedy and family shows.",
+   "duration": "2 hours",
+   "cost": "Varies",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kimball Art Center",
+   "category": "museums",
+   "why": "Free rotating art exhibits and kids' workshops near Main Street.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kids' free ski programs",
+   "category": "sports",
+   "why": "Utah 4th-6th grade Passport and Epic SchoolKids offer discounted or free kids skiing; check eligibility.",
+   "duration": "n/a",
+   "cost": "Free-discounted",
+   "kids": true,
+   "url": "https://www.epicpass.com/info/epic-schoolkids/utah.aspx"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Five5eeds",
+   "cuisine": "Australian-style cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Prospector",
+   "why": "Best brunch pick with hotcakes and pulled pork Benedict.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Harvest",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Park Avenue",
+   "why": "Australian-style cafe a block off Main for healthy mornings.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bridge Cafe & Grill",
+   "cuisine": "American-Brazilian",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Main Street (Town Lift)",
+   "why": "Build-your-own omelets by the Town Lift before first chair.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hill's Kitchen",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Park City",
+   "why": "Breakfast and lunch from the family behind Hearth and Hill.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Royal Street Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$$",
+   "area": "Silver Lake, Deer Valley",
+   "why": "Slopeside deck lunch mid-mountain; walk-in, daily 11:30-3:30.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Davanza's",
+   "cuisine": "Pizza & burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Park Avenue",
+   "why": "Family-owned since 1979 with big cheesy slices; kids' favorite.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Silver Star Cafe",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Three Kings Drive",
+   "why": "Diners, Drive-ins and Dives favorite next to the Three Kings lift.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Chubasco",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Off Main Street",
+   "why": "Authentic, inexpensive Mexican for 30+ years.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Squatters Roadhouse Grill & Pub",
+   "cuisine": "Brewpub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Park Avenue",
+   "why": "Park City institution with a kids' menu and big patio.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "No Name Saloon",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Main Street",
+   "why": "Famous buffalo burgers; has a family-friendly side.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Riverhorse on Main",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Main Street",
+   "why": "Often called Utah's best restaurant; special night, Tue-Sat.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "High West Saloon",
+   "cuisine": "Mountain American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Old Town",
+   "why": "Ski-in distillery saloon with hearty food near the Town Lift.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Red Banjo Pizza",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Main Street",
+   "why": "Park City's oldest restaurant; easy family pizza night.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wasatch Brew Pub",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Main Street",
+   "why": "Top family pick on upper Main with comfort food.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Red Rock Brewing",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kimball Junction",
+   "why": "Relaxed family bites, pizzas and burgers.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tekila Mexican Grill & Cantina",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Main Street",
+   "why": "Good for groups and families on lower Main.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hearth and Hill",
+   "cuisine": "Modern American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kimball Junction",
+   "why": "Family-run spot with globally inspired comfort food.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fireside Dining",
+   "cuisine": "Alpine raclette",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Empire Lodge, Deer Valley",
+   "why": "Winter fireside raclette and fondue stations; a memorable treat.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Loco Lizard Cantina",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kimball Junction",
+   "why": "Fun, family-friendly Mexican restaurant.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ghidotti's",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Redstone, Kimball Junction",
+   "why": "Big Italian family dinners.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Yuki Yama Sushi",
+   "cuisine": "Japanese",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Main Street",
+   "why": "Sushi for a change from apres-ski comfort food.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Java Cow Coffee & Ice Cream",
+   "cuisine": "Cafe & ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Main Street",
+   "why": "Homemade ice cream, crepes and waffles; a must with kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "I Love Moo",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kimball Junction",
+   "why": "Java Cow's sister shop near the outlets.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "CHOMP Donuts & Coffee",
+   "cuisine": "Donuts",
+   "meal": "treats",
+   "price": "$",
+   "area": "Kimball Junction",
+   "why": "Opened fall 2025: fritters, maple bars and hot chocolate.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lucky Ones Coffee",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Main Street",
+   "why": "Hot chocolate and pastries on Main Street.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Park City Coffee Roaster",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Park City",
+   "why": "Local roaster with pastries and all-day breakfast.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

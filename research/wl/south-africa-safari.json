@@ -1,0 +1,158 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "kleinsky's delicatessen": {
+   "google": 4.6,
+   "googleN": 1574,
+   "one": 33,
+   "wl": "Kleinsky's Delicatessen",
+   "addr": "92 Regent Rd, Sea Point, Cape Town, 8060, South Africa",
+   "status": "open"
+  },
+  "jason bakery": {
+   "google": 4.5,
+   "googleN": 2404,
+   "one": 79,
+   "wl": "Jason Bakery",
+   "addr": "83 Main Rd, Green Point, Cape Town, 8005, South Africa",
+   "status": "open"
+  },
+  "basic bistro": {
+   "google": 4.5,
+   "googleN": 1479,
+   "one": 34,
+   "wl": "Basic Bistro",
+   "addr": "31 Church St, Stellenbosch Central, Stellenbosch, 7600, Sout",
+   "status": "open"
+  },
+  "codfather seafood & sushi": {
+   "google": 4.5,
+   "googleN": 3947,
+   "one": 113,
+   "wl": "Codfather Seafood & Sushi",
+   "addr": "37 The Dr, Camps Bay, Cape Town, 8040, South Africa",
+   "status": "open"
+  },
+  "chefs warehouse at beau constantia": {
+   "google": 4.6,
+   "googleN": 542,
+   "one": 30,
+   "wl": "Chefs Warehouse Beau Constantia",
+   "addr": "Beau Constantia Wine Farm, 1043 Constantia Main Road, Consta",
+   "status": "open"
+  },
+  "reuben's restaurant & bar": {
+   "google": 4.6,
+   "googleN": 1205,
+   "one": 31,
+   "wl": "Reuben's Restaurant & Bar Franschhoek",
+   "addr": "2 Daniel Hugo St, Franschhoek, 7690, South Africa",
+   "status": "open"
+  },
+  "le coin francais": {
+   "google": 4.6,
+   "googleN": 294,
+   "one": 6,
+   "wl": "Le coin Francais Restaurant",
+   "addr": "17 Huguenot St, Franschhoek, Cape Town, 7690, South Africa",
+   "status": "open"
+  },
+  "babel at babylonstoren": {
+   "google": 4.5,
+   "googleN": 712,
+   "one": 25,
+   "wl": "Babel at Babylonstoren",
+   "addr": "Klapmuts - Simondium Rd, Simondium, South Africa",
+   "status": "open"
+  },
+  "fyn": {
+   "google": 4.7,
+   "googleN": 1309,
+   "one": 31,
+   "wl": "Fyn Restaurant",
+   "addr": "5th Floor, Speakers Corner, 37 Parliament St, Cape Town City",
+   "status": "open"
+  },
+  "la colombe": {
+   "google": 4.8,
+   "googleN": 2713,
+   "one": 48,
+   "wl": "La Colombe Restaurant",
+   "addr": "Silvermist Wine Estate, Main Road, Constantia Nek, Cape Town",
+   "status": "open"
+  },
+  "salsify at the roundhouse": {
+   "google": 4.6,
+   "googleN": 583,
+   "one": 35,
+   "wl": "Salsify at the Roundhouse",
+   "addr": "Roundhouse, Round House Rd, Camps Bay, Cape Town, 8040, Sout",
+   "status": "open"
+  },
+  "the pot luck club": {
+   "google": 4.6,
+   "googleN": 2338,
+   "one": 59,
+   "wl": "The Pot Luck Club",
+   "addr": "The Silo, The Old Biscuit Mill, 373-375 Albert Rd, Woodstock",
+   "status": "open"
+  },
+  "la petite colombe": {
+   "google": 4.8,
+   "googleN": 2713,
+   "one": 48,
+   "wl": "La Colombe Restaurant",
+   "addr": "Silvermist Wine Estate, Main Road, Constantia Nek, Cape Town",
+   "status": "open"
+  },
+  "protege": {
+   "google": 4.7,
+   "googleN": 575,
+   "one": 12,
+   "wl": "Protege",
+   "addr": "18 Huguenot St, Franschhoek, 7690, South Africa",
+   "status": "open"
+  },
+  "rust en vrede restaurant": {
+   "google": 4.7,
+   "googleN": 1206,
+   "one": 35,
+   "wl": "Rust en Vrede Wine Estate",
+   "addr": "Annandale Rd, Stellenbosch, 7600, South Africa",
+   "status": "open"
+  },
+  "the belgian waffle house and coffee shop": {
+   "google": 4.6,
+   "googleN": 2771,
+   "one": 43,
+   "wl": "The Belgian Waffle House and Coffee Shop",
+   "addr": "On Strand, 97 Beach Rd, Strand, Cape Town, 7139, South Afric",
+   "status": "open"
+  },
+  "truth coffee roasting": {
+   "google": 4.5,
+   "googleN": 6027,
+   "one": 230,
+   "wl": "Truth Coffee Roasting",
+   "addr": "36 Buitenkant St, Cape Town City Centre, Cape Town, 8000, So",
+   "status": "open"
+  },
+  "origin coffee roasting": {
+   "google": 4.5,
+   "googleN": 1140,
+   "one": 52,
+   "wl": "Origin Coffee Roasting",
+   "addr": "28 Hudson St, De Waterkant, Cape Town, 8001, South Africa",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

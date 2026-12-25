@@ -1,0 +1,158 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "ala grande caffè (caffè rosanò)": {
+   "google": 4.9,
+   "googleN": 6084,
+   "one": 69,
+   "wl": "Ala Grande Caffè(caffè Rosanò)",
+   "addr": "Via S. Gallo, 29R, 50129 Firenze FI, Italy",
+   "status": "open"
+  },
+  "melaleuca bakery + bistrot": {
+   "google": 4.7,
+   "googleN": 2552,
+   "one": 63,
+   "wl": "Melaleuca Florence Bakery + Bistrot | Brunch & Specialty Coffee",
+   "addr": "Lungarno delle Grazie, 18, 50122 Firenze FI, Italy",
+   "status": "open"
+  },
+  "le vespe café": {
+   "google": 4.7,
+   "googleN": 1202,
+   "one": 36,
+   "wl": "Le Vespe Cafè",
+   "addr": "Via Ghibellina, 76r, 50122 Firenze FI, Italy",
+   "status": "open"
+  },
+  "rooster cafe firenze": {
+   "google": 4.8,
+   "googleN": 10321,
+   "one": 111,
+   "wl": "Rooster Cafe Firenze",
+   "addr": "Via Porta Rossa, 63R, 50123 Firenze FI, Italy",
+   "status": "open"
+  },
+  "pasticceria nencioni": {
+   "google": 4.6,
+   "googleN": 955,
+   "one": 31,
+   "wl": "Pasticceria Nencioni",
+   "addr": "Via Pietrapiana, 24/r, 50121 Firenze FI, Italy",
+   "status": "open"
+  },
+  "trattoria mario": {
+   "google": 4.6,
+   "googleN": 4671,
+   "one": 142,
+   "wl": "Trattoria Mario",
+   "addr": "Via Rosina, 2r, 50123 Firenze FI, Italy",
+   "status": "open"
+  },
+  "trattoria sergio gozzi": {
+   "google": 4.7,
+   "googleN": 2133,
+   "one": 33,
+   "wl": "Trattoria Sergio Gozzi",
+   "addr": "Piazza di San Lorenzo, 8R, 50123 Firenze FI, Italy",
+   "status": "open"
+  },
+  "osteria dell'enoteca": {
+   "google": 4.7,
+   "googleN": 1044,
+   "one": 21,
+   "wl": "Osteria dell'Enoteca",
+   "addr": "Via Romana, 70/R, 50125 Firenze FI, Italy",
+   "status": "open"
+  },
+  "atto di vito mollica": {
+   "google": 4.8,
+   "googleN": 471,
+   "one": 0,
+   "wl": "Atto di Vito Mollica",
+   "addr": "Salotto Portinari Bistrot di Vito Mollica, Via del Corso, 6,",
+   "status": "open"
+  },
+  "saporium firenze": {
+   "google": 4.5,
+   "googleN": 553,
+   "one": 37,
+   "wl": "Saporium Firenze",
+   "addr": "Lungarno Benvenuto Cellini, 63/R, 50125 Firenze FI, Italy",
+   "status": "open"
+  },
+  "ora d'aria": {
+   "google": 4.5,
+   "googleN": 522,
+   "one": 17,
+   "wl": "Ora d'Aria",
+   "addr": "Via dei Georgofili, 11R, 50100 Firenze FI, Italy",
+   "status": "open"
+  },
+  "la leggenda dei frati": {
+   "google": 4.5,
+   "googleN": 454,
+   "one": 34,
+   "wl": "La Leggenda dei Frati",
+   "addr": "Costa S. Giorgio, 6/a, 50125 Firenze FI, Italy",
+   "status": "open"
+  },
+  "santa elisabetta": {
+   "google": 4.5,
+   "googleN": 518,
+   "one": 11,
+   "wl": "Ristorante Santa Elisabetta",
+   "addr": "Piazza Sant'Elisabetta, 3, 50122 Firenze FI, Italy",
+   "status": "temp"
+  },
+  "trattoria sostanza": {
+   "google": 4.5,
+   "googleN": 1199,
+   "one": 67,
+   "wl": "Trattoria Sostanza",
+   "addr": "Via del Porcellana, 25/R, 50123 Firenze FI, Italy",
+   "status": "open"
+  },
+  "buca lapi": {
+   "google": 4.5,
+   "googleN": 1096,
+   "one": 34,
+   "wl": "Buca Lapi",
+   "addr": "Via del Trebbio, 1r, 50123 Firenze FI, Italy",
+   "status": "open"
+  },
+  "solociccia (dario cecchini)": {
+   "google": 4.5,
+   "googleN": 147,
+   "one": 7,
+   "wl": "Solociccia",
+   "addr": "SR 222 Chiantigiana, 1, 50022 Panzano In Chianti FI, Italy",
+   "status": "open"
+  },
+  "gelateria dei neri": {
+   "google": 4.7,
+   "googleN": 7030,
+   "one": 101,
+   "wl": "Gelateria dei Neri",
+   "addr": "Via dei Neri, 9/11R, 50122 Firenze FI, Italy",
+   "status": "open"
+  },
+  "sbrino": {
+   "google": 4.7,
+   "googleN": 2580,
+   "one": 49,
+   "wl": "Sbrino - Gelatificio Contadino",
+   "addr": "Via dei Serragli, 32r, 50124 Firenze FI, Italy",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [],
+ "have": {
+  "breakfast": 5,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

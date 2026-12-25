@@ -1,0 +1,697 @@
+{
+ "name": "Napa & Sonoma",
+ "region": "California",
+ "theme": "food",
+ "asof": "2026-12-24",
+ "why": "Wine country works for families when you mix kid-welcoming wineries with a castle, a geyser, an African-animal safari, balloon rides, and casual food halls and pizza. Best in spring (April-May) or fall harvest (September-October); summer is hot but adds pools and river days.",
+ "bestFor": "food-loving parents with kids in tow",
+ "travel": "LA household: fly LAX to Santa Rosa (STS, ~1h30 nonstop) or Oakland/SFO (~1h20) then drive ~1-1.5h; driving is ~7h. Seattle household: nonstop SEA to Santa Rosa (STS) ~2h, or to SFO/OAK ~2h then ~1-1.5h drive. Napa and Sonoma towns are 20-40 min apart.",
+ "stays": [
+  {
+   "name": "The Meritage Resort and Spa",
+   "kind": "hotel",
+   "area": "Napa (south)",
+   "price": "$350-600/night",
+   "why": "Family pool with cabanas, a bowling alley, bocce, and a big lawn with giant Jenga; adults-only pool for parents.",
+   "goodFor": "on-site family fun",
+   "url": "https://meritagecollection.com/meritage-resort"
+  },
+  {
+   "name": "Carneros Resort and Spa",
+   "kind": "hotel",
+   "area": "Carneros (Napa)",
+   "price": "$700-1,400/night",
+   "why": "Cottages and homes with a family pool, kid-sized loungers, a free kids' program for ages 5-12, and Boon Fly Cafe on site.",
+   "goodFor": "luxury with kids' club",
+   "url": "https://www.carnerosresort.com"
+  },
+  {
+   "name": "Embassy Suites by Hilton Napa Valley",
+   "kind": "hotel",
+   "area": "Napa",
+   "price": "$250-400/night",
+   "why": "All-suite hotel with a sofa bed living room, indoor and outdoor pools, and free cooked breakfast.",
+   "goodFor": "budget-friendly suites",
+   "url": ""
+  },
+  {
+   "name": "Silverado Resort",
+   "kind": "hotel",
+   "area": "Napa (east)",
+   "price": "$300-550/night",
+   "why": "Golf resort with cottage suites, multiple pools, and room to roam; easy drive to downtown Napa.",
+   "goodFor": "spacious suites",
+   "url": ""
+  },
+  {
+   "name": "Indian Springs Calistoga",
+   "kind": "hotel",
+   "area": "Calistoga",
+   "price": "$400-800/night",
+   "why": "Warm, Olympic-size mineral pool dating to 1910 plus bocce and lawns; bungalows suit families.",
+   "goodFor": "warm pool for kids",
+   "url": "https://www.indianspringscalistoga.com"
+  },
+  {
+   "name": "Calistoga Motor Lodge and Spa",
+   "kind": "hotel",
+   "area": "Calistoga",
+   "price": "$250-450/night",
+   "why": "Retro, family- and pet-friendly lodge with three spring-fed mineral pools; walk to town.",
+   "goodFor": "fun mid-range",
+   "url": "https://www.calistogamotorlodgeandspa.com"
+  },
+  {
+   "name": "Dr. Wilkinson's Backyard Resort & Mineral Springs",
+   "kind": "hotel",
+   "area": "Calistoga",
+   "price": "$300-500/night",
+   "why": "Social midcentury motel with mineral pools and cottages in downtown Calistoga.",
+   "goodFor": "walkable Calistoga",
+   "url": ""
+  },
+  {
+   "name": "River Terrace Inn",
+   "kind": "hotel",
+   "area": "Downtown Napa",
+   "price": "$200-350/night",
+   "why": "Good-value riverside hotel walkable to Oxbow Public Market.",
+   "goodFor": "value near food hall",
+   "url": ""
+  },
+  {
+   "name": "Fairmont Sonoma Mission Inn & Spa",
+   "kind": "hotel",
+   "area": "Boyes Hot Springs (Sonoma)",
+   "price": "$400-700/night",
+   "why": "Mission-style resort with mineral pools, near Sonoma Plaza and Cornerstone gardens.",
+   "goodFor": "Sonoma Valley base",
+   "url": ""
+  },
+  {
+   "name": "Flamingo Resort",
+   "kind": "hotel",
+   "area": "Santa Rosa",
+   "price": "$200-350/night",
+   "why": "Freshly renovated retro resort with a big pool; central for Safari West and the Schulz Museum.",
+   "goodFor": "Sonoma County budget pick",
+   "url": "https://www.flamingoresort.com"
+  },
+  {
+   "name": "Safari West tent camp",
+   "kind": "hotel",
+   "area": "Santa Rosa",
+   "price": "$350-600/night",
+   "why": "Sleep in safari tents with private decks overlooking roaming animals; a one-night family highlight.",
+   "goodFor": "overnight with giraffes",
+   "url": "https://safariwest.com/plan-your-experience/spend-the-night"
+  },
+  {
+   "name": "Napa Valley estate homes (4-6 bedroom)",
+   "kind": "rental",
+   "area": "Napa Valley",
+   "price": "$1,200-3,000/night",
+   "why": "Large estates sleeping 8-14 with pools, tennis, or bocce; ideal for two families sharing.",
+   "goodFor": "two families, one pool",
+   "url": ""
+  },
+  {
+   "name": "Glen Ellen family homes",
+   "kind": "rental",
+   "area": "Glen Ellen (Sonoma Valley)",
+   "price": "$500-1,000/night",
+   "why": "Quiet valley homes with pools or hot tubs near Jack London park; e.g. Villa Nel Bosco sleeps 8.",
+   "goodFor": "quiet Sonoma Valley",
+   "url": ""
+  },
+  {
+   "name": "Calistoga family homes",
+   "kind": "rental",
+   "area": "Calistoga",
+   "price": "$400-900/night",
+   "why": "Upvalley houses near the geyser, castle, and Safari West; Airbnb lists dozens of family-friendly options.",
+   "goodFor": "northern Napa base",
+   "url": ""
+  },
+  {
+   "name": "Healdsburg and Dry Creek houses",
+   "kind": "rental",
+   "area": "Healdsburg",
+   "price": "$500-1,200/night",
+   "why": "Vineyard and in-town homes walkable to Healdsburg Plaza's bakeries and pizza.",
+   "goodFor": "foodie town stay",
+   "url": ""
+  },
+  {
+   "name": "Russian River cabins",
+   "kind": "rental",
+   "area": "Guerneville / Forestville",
+   "price": "$250-600/night",
+   "why": "Redwood cabins near Armstrong Redwoods and summer river beaches; cheaper than the valleys.",
+   "goodFor": "budget redwoods",
+   "url": ""
+  },
+  {
+   "name": "Marriott Homes & Villas Napa",
+   "kind": "rental",
+   "area": "Napa",
+   "price": "$600-1,500/night",
+   "why": "Vetted large-group homes bookable with Marriott points and support.",
+   "goodFor": "points-friendly rental",
+   "url": "https://homes-and-villas.marriott.com"
+  }
+ ],
+ "acts": [
+  {
+   "name": "Safari West",
+   "category": "animals",
+   "why": "Open-vehicle safari through a 400-acre preserve with giraffes, zebras, and rhinos.",
+   "duration": "3 hours",
+   "cost": "~$100/adult, ~$50/child",
+   "kids": true,
+   "url": "https://safariwest.com"
+  },
+  {
+   "name": "Hot air balloon ride",
+   "category": "adventure",
+   "why": "Sunrise flight over vineyards; Balloons Above the Valley takes kids 48 inches and taller.",
+   "duration": "half day (early)",
+   "cost": "~$200-320/person",
+   "kids": false,
+   "url": "https://balloonrides.com"
+  },
+  {
+   "name": "Napa Valley Wine Train",
+   "category": "sights",
+   "why": "Vintage rail cars roll up valley while you eat; kids enjoy the ride and some departures are family-friendly.",
+   "duration": "3 hours",
+   "cost": "~$200+/adult",
+   "kids": true,
+   "url": "https://www.winetrain.com"
+  },
+  {
+   "name": "Old Faithful Geyser of California",
+   "category": "sights",
+   "why": "Geyser erupts every 20-40 minutes, often with a rainbow; goats and sheep to pet.",
+   "duration": "1 hour",
+   "cost": "~$20/adult, ~$10/child",
+   "kids": true,
+   "url": "https://www.oldfaithfulgeyser.com"
+  },
+  {
+   "name": "Castello di Amorosa",
+   "category": "sights",
+   "why": "Medieval-style castle winery with towers and dungeon; outdoor toy box for kids and juice for minors.",
+   "duration": "2 hours",
+   "cost": "~$45+/adult tour, kids less",
+   "kids": true,
+   "url": "https://www.castellodiamorosa.com"
+  },
+  {
+   "name": "Francis Ford Coppola Winery pool",
+   "category": "water",
+   "why": "Resort-style pool with cabins, bocce, and movie props; food and wine delivered poolside (summer).",
+   "duration": "half day",
+   "cost": "Pool passes ~$50+/person",
+   "kids": true,
+   "url": "https://www.francisfordcoppolawinery.com"
+  },
+  {
+   "name": "V. Sattui Winery picnic",
+   "category": "food",
+   "why": "Big Italian deli and picnic lawns in St. Helena where kids can run while parents taste.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "https://www.vsattui.com"
+  },
+  {
+   "name": "Oxbow Public Market",
+   "category": "food",
+   "why": "Downtown Napa food hall with oysters, tacos, pie, and Gott's; everyone picks their own.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "https://oxbowpublicmarket.com"
+  },
+  {
+   "name": "Sonoma TrainTown Railroad",
+   "category": "parks",
+   "why": "Quarter-scale steam train, petting zoo, and rides, a short walk from Sonoma Plaza.",
+   "duration": "2 hours",
+   "cost": "~$15-20 per ride bundle",
+   "kids": true,
+   "url": "https://www.traintown.com"
+  },
+  {
+   "name": "Charles M. Schulz Museum",
+   "category": "museums",
+   "why": "Peanuts comics and hands-on art for kids in Santa Rosa; closed Tuesdays most of the year.",
+   "duration": "1-2 hours",
+   "cost": "~$12/adult, ~$5/child",
+   "kids": true,
+   "url": "https://schulzmuseum.org"
+  },
+  {
+   "name": "Petrified Forest",
+   "category": "outdoors",
+   "why": "Short trails past redwoods turned to stone by an ancient eruption, near Calistoga.",
+   "duration": "1 hour",
+   "cost": "~$12/adult, kids less",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bale Grist Mill State Historic Park",
+   "category": "sights",
+   "why": "Working 1846 water-powered mill; the 36-foot wheel turns and grinds flour on weekends.",
+   "duration": "1-2 hours",
+   "cost": "~$5/adult, kids less",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bothe-Napa Valley State Park",
+   "category": "outdoors",
+   "why": "Shady redwood hikes from the grist mill; about two miles round trip.",
+   "duration": "half day",
+   "cost": "~$10/vehicle",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Jack London State Historic Park",
+   "category": "outdoors",
+   "why": "Author's ranch ruins, cottage, and trails in Glen Ellen; guided horseback rides available.",
+   "duration": "half day",
+   "cost": "~$10/vehicle",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cornerstone Sonoma",
+   "category": "parks",
+   "why": "Free walk-through art gardens with a children's garden, shops, and cafes.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.cornerstonesonoma.com"
+  },
+  {
+   "name": "Armstrong Redwoods State Natural Reserve",
+   "category": "outdoors",
+   "why": "Flat trails among giant coast redwoods, less crowded than Muir Woods.",
+   "duration": "2 hours",
+   "cost": "~$10/vehicle",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Robert Louis Stevenson State Park",
+   "category": "outdoors",
+   "why": "Steep Mount St. Helena hike with views to the Bay on clear days; best for older kids.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Sharpsteen Museum",
+   "category": "museums",
+   "why": "Small Calistoga history museum with dioramas; good rainy-day stop.",
+   "duration": "1 hour",
+   "cost": "Donation",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sonoma Plaza and Mission San Francisco Solano",
+   "category": "sights",
+   "why": "California's largest town plaza with a playground, duck pond, and the last of the California missions.",
+   "duration": "2 hours",
+   "cost": "Free plaza; ~$3 mission",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Russian River canoe or kayak",
+   "category": "water",
+   "why": "Summer paddles to gravel beaches near Forestville and Healdsburg.",
+   "duration": "half day",
+   "cost": "~$80-120/canoe",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Napa Valley Vine Trail bike ride",
+   "category": "sports",
+   "why": "Flat, paved path through vineyards from Napa to Yountville; rentals in town.",
+   "duration": "2-3 hours",
+   "cost": "~$40-60/bike",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sonoma Coast and Bodega Bay",
+   "category": "outdoors",
+   "why": "Tide pools, seals, and whale spotting (Dec-Apr) about 45 minutes from Santa Rosa.",
+   "duration": "full day",
+   "cost": "Free; some $8 day use",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Calistoga mud bath and mineral soak",
+   "category": "relax",
+   "why": "Classic Calistoga spa treatment for parents while kids swim; ages limited at spas.",
+   "duration": "2 hours",
+   "cost": "~$100-150/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Healdsburg Plaza",
+   "category": "shopping",
+   "why": "Shady square ringed with bakeries, toy and book shops, and tasting rooms.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Napa Premium Outlets",
+   "category": "shopping",
+   "why": "Easy outlet stop with familiar brands on a hot afternoon.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sonoma Raceway",
+   "category": "sports",
+   "why": "NASCAR and drag racing weekends; some events have kid zones (seasonal).",
+   "duration": "half day",
+   "cost": "Varies by event",
+   "kids": true,
+   "url": "https://www.sonomaraceway.com"
+  },
+  {
+   "name": "Lagunitas Brewing patio",
+   "category": "relax",
+   "why": "Big outdoor patio in Petaluma with music; kids welcome with food.",
+   "duration": "2 hours",
+   "cost": "Pay as you go",
+   "kids": true,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Boon Fly Cafe",
+   "cuisine": "American comfort",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Carneros (Napa)",
+   "why": "Silver-dollar pancakes, donuts, and a lawn where kids run around.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.boonflycafe.com"
+  },
+  {
+   "name": "Grace's Table",
+   "cuisine": "Global comfort food",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Napa",
+   "why": "Family-owned, cheerful spot serving breakfast daily.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sunflower Caffe",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Sonoma Plaza",
+   "why": "Family-owned with brunch all day and a garden patio.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Molino Central",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Boyes Hot Springs (Sonoma)",
+   "why": "House-ground corn tortillas; chilaquiles only before 11am.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sam's for Play Cafe",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Santa Rosa",
+   "why": "Kid-oriented cafe serving breakfast all day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gott's Roadside",
+   "cuisine": "Burgers and shakes",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "St. Helena and Oxbow Public Market",
+   "why": "Wine country drive-in with ahi burgers, shakes, kids' menu, and lots of outdoor seating.",
+   "diet": "Veggie burger",
+   "kids": true,
+   "url": "https://www.gotts.com"
+  },
+  {
+   "name": "Kitchen Door",
+   "cuisine": "Global comfort",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Oxbow Public Market, Napa",
+   "why": "Open kitchen so kids can watch; great brunch and rotisserie chicken.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.kitchendoor.com"
+  },
+  {
+   "name": "La Cheve Bakery and Brews",
+   "cuisine": "Mexican bakery and taproom",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Downtown Napa",
+   "why": "Family-owned in one of Napa's oldest adobes; pan dulce for the kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Acme Burger",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Sonoma County",
+   "why": "Kid burgers with shoestring fries plus shakes and soft serve.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Little Saint",
+   "cuisine": "Plant-based cafe",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Healdsburg",
+   "why": "Downtown plant-based bakery and cafe off the plaza.",
+   "diet": "Fully vegetarian",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Basque Boulangerie Cafe",
+   "cuisine": "Bakery cafe",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Sonoma Plaza",
+   "why": "Family recipes since 1956; sandwiches and pastries for a plaza picnic.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pizzeria Tra Vigne",
+   "cuisine": "Neapolitan pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "St. Helena",
+   "why": "Family-friendly pizza offshoot of the late Tra Vigne; easy for kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ad Hoc",
+   "cuisine": "Family-style American",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Yountville",
+   "why": "Thomas Keller's daily prix fixe served family style; a kid-welcoming splurge.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thomaskeller.com/adhoc"
+  },
+  {
+   "name": "the girl & the fig",
+   "cuisine": "French bistro",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Sonoma Plaza",
+   "why": "Lively bistro with an enclosed garden patio that suits family gatherings.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thegirlandthefig.com"
+  },
+  {
+   "name": "Swiss Hotel",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Sonoma Plaza",
+   "why": "One of Sonoma's oldest bars with casual Italian food.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mary's Pizza Shack",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Sonoma, Santa Rosa, Petaluma",
+   "why": "Local family pizza chain since 1959; reliable with little kids.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rosso Pizzeria & Mozzarella Bar",
+   "cuisine": "Wood-fired pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Santa Rosa",
+   "why": "Neapolitan pizzas that draw kids, near Safari West and the Schulz Museum.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kin",
+   "cuisine": "American and pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Windsor",
+   "why": "One of Sonoma County's best family-friendly restaurants for all ages.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Burrow",
+   "cuisine": "Casual American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Healdsburg",
+   "why": "Kid-tested menu and an outdoor play area by the door.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Campo Fina",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Healdsburg",
+   "why": "Pizza and meatballs plus a bocce patio to keep kids busy.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Eight North",
+   "cuisine": "Wood-fired steak and seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Calistoga",
+   "why": "Kid-friendly but upscale wood-fire dinner in Calistoga.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sam's Social Club",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Calistoga",
+   "why": "Patio dining at Indian Springs, a relaxed Calistoga dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bouchon Bakery",
+   "cuisine": "French bakery",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Yountville",
+   "why": "Thomas Keller's bakery; the line moves and the TKOs are worth it.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.thomaskeller.com/bouchonbakery"
+  },
+  {
+   "name": "Model Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "St. Helena and Napa",
+   "why": "Famous English muffins and pastries.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.themodelbakery.com"
+  },
+  {
+   "name": "Sweet Scoops",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Sonoma Plaza",
+   "why": "Homemade waffle cones you can smell from the plaza.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Criminal Baking Company",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Santa Rosa",
+   "why": "Local bakery stop for pastries and pies.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

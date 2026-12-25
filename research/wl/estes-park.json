@@ -1,0 +1,145 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "cinnamon's bakery": {
+   "google": 4.9,
+   "googleN": 799,
+   "one": 6,
+   "wl": "Cinnamon's Bakery Estes Park",
+   "addr": "920 W Elkhorn Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "kind coffee": {
+   "google": 4.7,
+   "googleN": 2212,
+   "one": 51,
+   "wl": "Kind Coffee",
+   "addr": "470 E Elkhorn Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "inkwell & brew": {
+   "google": 4.7,
+   "googleN": 1000,
+   "one": 22,
+   "wl": "Inkwell & Brew",
+   "addr": "150 E Elkhorn Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "notchtop bakery & cafe": {
+   "google": 4.6,
+   "googleN": 2957,
+   "one": 63,
+   "wl": "Notchtop Bakery & Cafe",
+   "addr": "459 E Wonderview Ave #5, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "the egg of estes": {
+   "google": 4.6,
+   "googleN": 3348,
+   "one": 79,
+   "wl": "The egg of estes",
+   "addr": "393 E Elkhorn Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "mountain home cafe": {
+   "google": 4.4,
+   "googleN": 2380,
+   "one": 102,
+   "wl": "Mountain Home Cafe",
+   "addr": "457 E Wonderview Ave Ste C-1, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "coffee on the rocks": {
+   "google": 4.5,
+   "googleN": 2002,
+   "one": 67,
+   "wl": "Coffee on the Rocks",
+   "addr": "510 Moraine Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "fresh burger stop": {
+   "google": 4.7,
+   "googleN": 787,
+   "one": 14,
+   "wl": "Fresh Burger Stop",
+   "addr": "860 Moraine Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "boss burgers and gyros": {
+   "google": 4.7,
+   "googleN": 2119,
+   "one": 29,
+   "wl": "Boss Burgers and Gyros",
+   "addr": "861 Moraine Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "sagebrush bbq & grill": {
+   "google": 4.5,
+   "googleN": 3645,
+   "one": 115,
+   "wl": "Sagebrush BBQ & Grill",
+   "addr": "1101 Grand Ave, Grand Lake, CO 80447",
+   "status": "open"
+  },
+  "bird & jim": {
+   "google": 4.5,
+   "googleN": 3557,
+   "one": 152,
+   "wl": "Bird & Jim",
+   "addr": "915 Moraine Ave, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "the rock inn": {
+   "google": 4.6,
+   "googleN": 2335,
+   "one": 55,
+   "wl": "The Rock Inn Mountain Tavern",
+   "addr": "1675 CO-66, Estes Park, CO 80517",
+   "status": "open"
+  },
+  "colorado cherry company": {
+   "google": 4.5,
+   "googleN": 138,
+   "one": 5,
+   "wl": "Colorado Cherry Company at the Stanley Hotel",
+   "addr": "333 E Wonderview Ave, Estes Park, CO 80517",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "Scratch Deli and Bakery"
+ ],
+ "dropinfo": [
+  [
+   "Scratch Deli and Bakery",
+   "Scratch Deli & Bakery",
+   "911 Moraine Ave, Estes Park, CO 80517"
+  ]
+ ],
+ "add": [
+  {
+   "name": "Danish Cone Factory",
+   "cuisine": "Ice cream shop",
+   "meal": "treats",
+   "price": "",
+   "area": "Estes Park",
+   "why": "The Danish Cone Factory is a great place to go for ice cream.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.danishconefactory.com/",
+   "google": 4.5,
+   "googleN": 272,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 272.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 6,
+  "dinner": 6,
+  "treats": 3
+ }
+}

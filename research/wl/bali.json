@@ -1,0 +1,121 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "kynd community": {
+   "google": 4.6,
+   "googleN": 6150,
+   "one": 175,
+   "wl": "KYND COMMUNITY SEMINYAK",
+   "addr": "Seminyak, Jl. Petitenget No.12, Kerobokan Kelod, Kuta Utara,",
+   "status": "open"
+  },
+  "crumb & coaster": {
+   "google": 4.7,
+   "googleN": 7600,
+   "one": 104,
+   "wl": "Crumb & Coaster",
+   "addr": "Jl. Benesari No.2E, Kuta, Badung Regency, Bali 80361, Indone",
+   "status": "open"
+  },
+  "milk & madu ubud": {
+   "google": 4.6,
+   "googleN": 6241,
+   "one": 200,
+   "wl": "Milk & Madu Ubud",
+   "addr": "Jl. Suweta No.3, Ubud, Gianyar Regency, Bali 80571, Indonesi",
+   "status": "open"
+  },
+  "potato head beach club": {
+   "google": 4.6,
+   "googleN": 24899,
+   "one": 625,
+   "wl": "Potato Head Beach Club",
+   "addr": "Petitenget St No.51B, Seminyak, Kuta Utara, Badung Regency, ",
+   "status": "open"
+  },
+  "sayuri healing food": {
+   "google": 4.5,
+   "googleN": 3057,
+   "one": 143,
+   "wl": "Sayuri Healing Food Cafe & Academy",
+   "addr": "Jl. Sukma Kesuma No.2, Peliatan, Ubud, Gianyar Regency, Bali",
+   "status": "open"
+  },
+  "watercress ubud": {
+   "google": 4.8,
+   "googleN": 5036,
+   "one": 74,
+   "wl": "Watercress Ubud",
+   "addr": "Jl. Monkey Forest, Ubud, Bali, Gianyar Regency, Bali 80571, ",
+   "status": "open"
+  },
+  "mozaic": {
+   "google": 4.6,
+   "googleN": 1449,
+   "one": 65,
+   "wl": "Mozaic",
+   "addr": "Jl. Raya Sanggingan, Kedewatan, Kecamatan Ubud, Kabupaten Gi",
+   "status": "open"
+  },
+  "nusantara by locavore": {
+   "google": 4.6,
+   "googleN": 1036,
+   "one": 27,
+   "wl": "Nusantara by Locavore Group",
+   "addr": "Jl. Dewisita No.09C, Ubud, Gianyar Regency, Bali 80571, Indo",
+   "status": "open"
+  },
+  "room4dessert": {
+   "google": 4.6,
+   "googleN": 1826,
+   "one": 80,
+   "wl": "Room4Dessert",
+   "addr": "Jl. Raya Sanggingan, Kedewatan, Kecamatan Ubud, Kabupaten Gi",
+   "status": "open"
+  },
+  "merah putih": {
+   "google": 4.5,
+   "googleN": 3084,
+   "one": 117,
+   "wl": "Merah Putih | Indonesian Restaurant",
+   "addr": "Jalan Petitenget. 100X Kerobokan Kelod, Jl. Petitenget, Semi",
+   "status": "open"
+  },
+  "seniman coffee studio": {
+   "google": 4.6,
+   "googleN": 5213,
+   "one": 84,
+   "wl": "Seniman Coffee",
+   "addr": "Jl. Sri Wedari No.5, Ubud, Gianyar Regency, Bali 80571, Indo",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Livingstone",
+   "cuisine": "Cafe",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Seminyak",
+   "why": "Livingstone in Bali, located on Petitenget Street, is a popular spot known for its delectable food and especially its freshly made pastries.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.instagram.com/livingstonebakery/",
+   "google": 4.8,
+   "googleN": 14763,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 14763.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

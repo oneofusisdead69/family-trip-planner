@@ -1,0 +1,694 @@
+{
+ "name": "Mexican Riviera cruise",
+ "region": "from Los Angeles / Long Beach",
+ "theme": "cruise",
+ "asof": "2026-12-24",
+ "why": "The LA household can drive to the pier and Seattle flies ~2.5h, then a week of warm beaches, sea lions and tacos with no packing between ports. Best October to April, when Pacific Mexico is dry and sunny (whale season Dec-Mar).",
+ "bestFor": "Winter sun with easy logistics",
+ "travel": "LA household: drive to Long Beach Cruise Terminal or San Pedro World Cruise Center (~30-60 min). Seattle household: nonstop SEA-LAX or SEA-LGB ~2h45, then ~30 min to the pier; arrive the day before. 7-night loops call at Cabo San Lucas, Mazatl\u00e1n or La Paz, and Puerto Vallarta; short 3-5 night trips visit Ensenada (passports recommended).",
+ "stays": [
+  {
+   "name": "Carnival Panorama (Carnival Cruise Line)",
+   "kind": "hotel",
+   "area": "Long Beach; 6-8 nights year-round",
+   "price": "~$200-350/night per family cabin",
+   "why": "Only West Coast ship with SkyRide and a trampoline park, plus water slides and Camp Ocean kids club; best price.",
+   "goodFor": "Budget, active kids",
+   "url": "https://www.carnival.com/cruise-ships/carnival-panorama"
+  },
+  {
+   "name": "Carnival Radiance (Carnival Cruise Line)",
+   "kind": "hotel",
+   "area": "Long Beach; 3-5 nights Baja/Ensenada",
+   "price": "~$150-300/night per family cabin",
+   "why": "Short, cheap test-run cruise with a water park, racing slides and Camp Ocean kids club.",
+   "goodFor": "First-time cruisers",
+   "url": "https://www.carnival.com/cruise-ships/carnival-radiance"
+  },
+  {
+   "name": "Discovery Princess (Princess Cruises)",
+   "kind": "hotel",
+   "area": "Los Angeles (San Pedro); 7-night Oct 2026-Apr 2027",
+   "price": "~$250-450/night per family cabin",
+   "why": "Calls Cabo, Mazatl\u00e1n and Puerto Vallarta; Camp Discovery kids club and movies under the stars.",
+   "goodFor": "Classic 3-port loop",
+   "url": "https://www.princess.com/ships-and-experience/ships/discovery-princess/"
+  },
+  {
+   "name": "Star Princess (Princess Cruises)",
+   "kind": "hotel",
+   "area": "Los Angeles; one 7-night sailing April 2027",
+   "price": "~$300-550/night per family cabin",
+   "why": "Newest Princess ship; a single spring Mexican Riviera departure if dates work.",
+   "goodFor": "Newest ship",
+   "url": "https://www.princess.com/ships-and-experience/ships/star-princess/"
+  },
+  {
+   "name": "Norwegian Encore (Norwegian Cruise Line)",
+   "kind": "hotel",
+   "area": "Los Angeles; 7-night Oct 2026-Apr 2027",
+   "price": "~$300-550/night per family cabin",
+   "why": "Two-level go-kart track, laser tag, Aqua Park slides and freestyle dining; first full Mexican Riviera season.",
+   "goodFor": "Teens, flexible dining",
+   "url": "https://www.ncl.com/cruise-ship/encore"
+  },
+  {
+   "name": "Voyager of the Seas (Royal Caribbean)",
+   "kind": "hotel",
+   "area": "Los Angeles; 6-8 nights winter 2026-27",
+   "price": "~$220-400/night per family cabin",
+   "why": "Replaces Navigator in LA: ice rink, rock wall, mini-golf; itineraries reach Mazatl\u00e1n and Puerto Vallarta.",
+   "goodFor": "Kids clubs, value",
+   "url": "https://www.royalcaribbean.com/cruise-ships/voyager-of-the-seas"
+  },
+  {
+   "name": "Ovation of the Seas (Royal Caribbean)",
+   "kind": "hotel",
+   "area": "Los Angeles; 3-7 nights winter 2026-27",
+   "price": "~$250-450/night per family cabin",
+   "why": "LA's largest ship: North Star capsule, FlowRider surf, bumper cars; mostly Catalina and Ensenada.",
+   "goodFor": "Short trip with big ship fun",
+   "url": "https://www.royalcaribbean.com/cruise-ships/ovation-of-the-seas"
+  },
+  {
+   "name": "Carnival Firenze (Carnival Cruise Line)",
+   "kind": "hotel",
+   "area": "Long Beach; 3-4 nights until it leaves in Jan 2027",
+   "price": "~$150-300/night per family cabin",
+   "why": "Italian-themed Carnival ship on Baja runs; repositions to Miami in 2027, so only early-2027 sailings.",
+   "goodFor": "Short getaway",
+   "url": "https://www.carnival.com/cruise-ships/carnival-firenze"
+  },
+  {
+   "name": "The Queen Mary",
+   "kind": "hotel",
+   "area": "Long Beach, next to the Long Beach Cruise Terminal",
+   "price": "$180-300/night",
+   "why": "Sleep on the historic 1936 ocean liner steps from the Carnival terminal; kids love ship tours.",
+   "goodFor": "Carnival sailings, history buffs",
+   "url": "https://www.queenmary.com/"
+  },
+  {
+   "name": "Hyatt Regency Long Beach",
+   "kind": "hotel",
+   "area": "Downtown Long Beach waterfront",
+   "price": "$200-320/night",
+   "why": "Pool and harbor views, short ride to both Long Beach and San Pedro terminals; near Aquarium of the Pacific.",
+   "goodFor": "Pre-cruise aquarium day",
+   "url": "https://www.hyatt.com/hyatt-regency/en-US/lgbrl-hyatt-regency-long-beach"
+  },
+  {
+   "name": "Hotel Maya, a DoubleTree by Hilton",
+   "kind": "hotel",
+   "area": "Long Beach, beside the Queen Mary",
+   "price": "$190-300/night",
+   "why": "Waterfront pool and skyline views a few minutes from the cruise terminal.",
+   "goodFor": "Easy Long Beach boarding",
+   "url": "https://www.hilton.com/en/hotels/lgbmrdt-hotel-maya-a-doubletree-by-hilton/"
+  },
+  {
+   "name": "Hilton Long Beach",
+   "kind": "hotel",
+   "area": "Downtown Long Beach",
+   "price": "$190-300/night",
+   "why": "Well-reviewed high-rise near Pine Ave restaurants; close to the cruise terminal.",
+   "goodFor": "Points users",
+   "url": "https://www.hilton.com/en/hotels/lgbhhhf-hilton-long-beach/"
+  },
+  {
+   "name": "DoubleTree by Hilton San Pedro - Port of Los Angeles",
+   "kind": "hotel",
+   "area": "San Pedro marina",
+   "price": "$170-260/night",
+   "why": "Marina-side hotel with shuttle, close to World Cruise Center for Princess, NCL and Royal sailings.",
+   "goodFor": "Port of LA sailings",
+   "url": "https://www.hilton.com/en/hotels/sanpedt-doubletree-san-pedro-port-of-los-angeles/"
+  },
+  {
+   "name": "Belmont Shore / Naples Island beach rentals",
+   "kind": "rental",
+   "area": "Long Beach",
+   "price": "$250-450/night (2-3BR)",
+   "why": "Vrbo/Airbnb homes by the bay beach so both families gather before boarding; 15 min to terminal.",
+   "goodFor": "Two households together",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Glass-bottom boat to El Arco and Lover's Beach",
+   "category": "water",
+   "why": "Cabo San Lucas: 45-60 min loop past the arch, sea lion colony and Pelican Rock.",
+   "duration": "1 hour",
+   "cost": "$20-30/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "M\u00e9dano Beach day",
+   "category": "relax",
+   "why": "Cabo San Lucas: calm, swimmable beach walkable from the tender pier, with chairs and food.",
+   "duration": "half day",
+   "cost": "Free (chair rental extra)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Chileno Bay snorkeling",
+   "category": "water",
+   "why": "Cabo San Lucas: protected reef cove with fish right off the sand; tours or taxi.",
+   "duration": "half day",
+   "cost": "Tours ~$60-90/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Whale-watching cruise",
+   "category": "animals",
+   "why": "Cabo San Lucas: humpbacks Dec-Mar right off Land's End; near-guaranteed sightings in season.",
+   "duration": "2-3 hours",
+   "cost": "~$60-100/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cabo Dolphins",
+   "category": "animals",
+   "why": "Cabo San Lucas: dolphin encounter at the marina, short walk from the tender dock.",
+   "duration": "1-2 hours",
+   "cost": "~$100-200/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Camel ride and ATV on the beach",
+   "category": "adventure",
+   "why": "Cabo San Lucas area: desert and beach rides with outfitters like Cabo Adventures; age limits apply.",
+   "duration": "half day",
+   "cost": "~$100-150/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Mazatl\u00e1n Malec\u00f3n and pulmon\u00eda ride",
+   "category": "sights",
+   "why": "Mazatl\u00e1n: ride the open-air pulmon\u00eda taxis along one of the longest seaside boardwalks in Mexico.",
+   "duration": "1-2 hours",
+   "cost": "~$15-25/ride",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Faro lighthouse hike",
+   "category": "outdoors",
+   "why": "Mazatl\u00e1n: 336 steps up one of the world's tallest natural lighthouses, near the port; go early.",
+   "duration": "2 hours",
+   "cost": "Free (glass bridge small fee)",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Gran Acuario Mazatl\u00e1n (MAZ)",
+   "category": "animals",
+   "why": "Mazatl\u00e1n: brand-new Pacific aquarium with sharks, jellies and a huge ocean tank.",
+   "duration": "2 hours",
+   "cost": "~$20-30/adult",
+   "kids": true,
+   "url": "https://granacuariomazatlan.mx/"
+  },
+  {
+   "name": "Old Mazatl\u00e1n: Plaza Machado and cathedral",
+   "category": "sights",
+   "why": "Mazatl\u00e1n: colorful historic center a mile from the port with plaza cafes and the Angela Peralta Theater.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Stone Island (Isla de la Piedra) beach",
+   "category": "relax",
+   "why": "Mazatl\u00e1n: water-taxi to a coconut-palm beach with banana boats and seafood shacks.",
+   "duration": "half day",
+   "cost": "~$5 water taxi",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Deer Island (Isla de Venados) kayak and snorkel",
+   "category": "water",
+   "why": "Mazatl\u00e1n: protected island reserve for kayaking and snorkeling.",
+   "duration": "half day",
+   "cost": "~$60-80/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Los Arcos Marine Park snorkel cruise",
+   "category": "water",
+   "why": "Puerto Vallarta: boat trip to rock arches with bird caves and reef fish.",
+   "duration": "half day",
+   "cost": "~$80-120/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Puerto Vallarta Malec\u00f3n sculpture walk",
+   "category": "sights",
+   "why": "Puerto Vallarta: seafront boardwalk with whimsical sculptures, sand art and the cathedral.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Vallarta Zoo",
+   "category": "animals",
+   "why": "Puerto Vallarta: shady zoo where kids hand-feed giraffes and see big cats.",
+   "duration": "half day",
+   "cost": "~$15-25/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Vallarta Adventures Las Caletas or canopy tour",
+   "category": "adventure",
+   "why": "Puerto Vallarta: big outfitter for private-beach days, ziplines and whale tours.",
+   "duration": "full day",
+   "cost": "~$100-170/person",
+   "kids": true,
+   "url": "https://www.vallarta-adventures.com/"
+  },
+  {
+   "name": "Puerto Vallarta Botanical Garden",
+   "category": "parks",
+   "why": "Puerto Vallarta: jungle gardens with a river swimming hole and orchids.",
+   "duration": "half day",
+   "cost": "~$10/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tequila tasting and Mexican cooking class",
+   "category": "food",
+   "why": "Puerto Vallarta: hands-on cooking classes (El Array\u00e1n offers them) good with older kids.",
+   "duration": "3 hours",
+   "cost": "~$80-120/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "La Bufadora sea geyser",
+   "category": "sights",
+   "why": "Ensenada: marine blowhole shooting spray up to 100 ft, 45 min from port; vendor street with churros.",
+   "duration": "half day",
+   "cost": "Tours ~$40-70/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ensenada Malec\u00f3n and Mercado Negro fish market",
+   "category": "shopping",
+   "why": "Ensenada: walk the waterfront, see the fish market and the giant Mexican flag.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Riviera del Pac\u00edfico Cultural Center",
+   "category": "museums",
+   "why": "Ensenada: 1930s casino-hotel with gardens and a small history museum.",
+   "duration": "1 hour",
+   "cost": "Free / small fee",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Catalina Island (Avalon)",
+   "category": "outdoors",
+   "why": "Catalina (short cruises): glass-bottom boats, ziplines and the Avalon waterfront.",
+   "duration": "half day",
+   "cost": "$0-120 depending on activity",
+   "kids": true,
+   "url": "https://www.lovecatalina.com/"
+  },
+  {
+   "name": "Balandra Beach and Esp\u00edritu Santo sea lions",
+   "category": "water",
+   "why": "La Paz (some Carnival itineraries): shallow turquoise beach and snorkeling with playful sea lions.",
+   "duration": "full day",
+   "cost": "~$100-150/person tours",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Aquarium of the Pacific",
+   "category": "animals",
+   "why": "Long Beach: pre-cruise visit next to the hotels; shark lagoon and lorikeet aviary.",
+   "duration": "half day",
+   "cost": "~$45/adult, ~$35/child",
+   "kids": true,
+   "url": "https://www.aquariumofpacific.org/"
+  },
+  {
+   "name": "Battleship USS Iowa Museum",
+   "category": "museums",
+   "why": "San Pedro: walk the decks of a WWII battleship beside the World Cruise Center.",
+   "duration": "2 hours",
+   "cost": "~$30/adult, ~$20/child",
+   "kids": true,
+   "url": "https://www.pacificbattleship.com/"
+  },
+  {
+   "name": "Queen Mary tours",
+   "category": "sights",
+   "why": "Long Beach: guided tours of the historic liner next to the Carnival terminal.",
+   "duration": "1-2 hours",
+   "cost": "~$40/adult",
+   "kids": true,
+   "url": "https://www.queenmary.com/"
+  }
+ ],
+ "eats": [
+  {
+   "name": "The Office on the Beach",
+   "cuisine": "Mexican",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Cabo San Lucas, M\u00e9dano Beach",
+   "why": "Family-run beach classic with toes-in-sand tables; great for breakfast after tendering.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.theofficeonthebeach.com/"
+  },
+  {
+   "name": "Tacos Gardenias",
+   "cuisine": "Tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Cabo San Lucas",
+   "why": "Legendary local taco spot for fish and shrimp tacos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Guss Tacos",
+   "cuisine": "Tacos",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Cabo San Lucas, near marina",
+   "why": "Casual shrimp and meat tacos a short walk from the marina.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mi Casa",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Cabo San Lucas, across from marina",
+   "why": "Hacienda patio with regional Mexican dishes from around the country.",
+   "diet": "",
+   "kids": true,
+   "url": "https://micasarestaurant.com.mx/"
+  },
+  {
+   "name": "Los Tres Gallos",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Cabo San Lucas",
+   "why": "Courtyard restaurant with mariachis and traditional dishes; family-friendly.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lorenzillo's",
+   "cuisine": "Seafood / lobster",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Cabo San Lucas marina",
+   "why": "Splurge lobster with marina views.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Pedro y Lola",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Mazatl\u00e1n, Plaza Machado",
+   "why": "Plaza-side tables in the old town with live music and Sinaloa seafood.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Topolo",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Mazatl\u00e1n, Old Mazatl\u00e1n",
+   "why": "Popular courtyard restaurant famed for its Topolo shrimp and salsas.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Las Changueras shrimp vendors",
+   "cuisine": "Fresh shrimp",
+   "meal": "treats",
+   "price": "$",
+   "area": "Mazatl\u00e1n, Aquiles Serd\u00e1n St",
+   "why": "Buy shrimp by the kilo from street vendors and have a nearby spot cook it; a classic Mazatl\u00e1n snack.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Panchos Takos",
+   "cuisine": "Tacos",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Puerto Vallarta, Zona Rom\u00e1ntica",
+   "why": "Among PV's best tacos al pastor; evening only, expect a line.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Joe Jack's Fish Shack",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Puerto Vallarta, Zona Rom\u00e1ntica",
+   "why": "Lively spot for Baja fish tacos with a rooftop terrace.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "La Palapa",
+   "cuisine": "Mexican / seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Puerto Vallarta, Los Muertos Beach",
+   "why": "Oldest beachfront restaurant in PV; sunset tables in the sand.",
+   "diet": "",
+   "kids": true,
+   "url": "https://lapalapapv.com/"
+  },
+  {
+   "name": "Pipi's Guacamole",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Puerto Vallarta, old town",
+   "why": "Casual family stop with tableside guacamole and big margaritas.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Array\u00e1n",
+   "cuisine": "Traditional Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Puerto Vallarta, Centro",
+   "why": "Home-style regional cooking; also runs cooking classes.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Blake's Restaurant & Bar",
+   "cuisine": "American / Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Puerto Vallarta, Puerto M\u00e1gico by the port",
+   "why": "Right by the cruise terminal for a quick lunch.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Caf\u00e9 des Artistes",
+   "cuisine": "French-Mexican",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Puerto Vallarta, Centro",
+   "why": "PV's celebrated fine-dining garden restaurant for a parents' splurge.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Hussong's Cantina",
+   "cuisine": "Cantina",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Ensenada",
+   "why": "Open since the 1890s; reputed birthplace of the margarita; quick visit with kids by day.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "La Guerrerense",
+   "cuisine": "Seafood tostadas",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Ensenada",
+   "why": "Famous street cart for ceviche tostadas, a Bourdain favorite.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Tacos Lily / Mercado Negro fish taco stands",
+   "cuisine": "Fish tacos",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Ensenada",
+   "why": "Baja fish tacos were born here; morning stands near the fish market.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mariscos Bah\u00eda",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Mazatl\u00e1n, Old Mazatl\u00e1n",
+   "why": "Described as the city's oldest seafood restaurant; shrimp every way.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "El Presidio",
+   "cuisine": "Mexican",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Mazatl\u00e1n, Old Mazatl\u00e1n",
+   "why": "Beautiful courtyard in a restored mansion; one of the best in town.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Starling Diner",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Long Beach, Belmont Shore",
+   "why": "Big pancake breakfasts before boarding.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Potholder Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Long Beach, Broadway",
+   "why": "Beloved local breakfast mini-chain with huge omelettes.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Pie in the Sky",
+   "cuisine": "Ice cream / bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Puerto Vallarta, Aquiles Serd\u00e1n",
+   "why": "Famous for the smothered espresso: vanilla ice cream with a coffee shot; pies and floats too.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bravo Italia Gelato",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Cabo San Lucas",
+   "why": "Top-rated gelato and ice cream sandwiches after the beach.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Caf\u00e9 La Churrer\u00eda",
+   "cuisine": "Churros / coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Ensenada",
+   "why": "Fresh churros with cajeta and flavored coffees.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Parkers' Lighthouse",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Long Beach, Shoreline Village",
+   "why": "Waterfront seafood with Queen Mary views the night before sailing.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.parkerslighthouse.com/"
+  },
+  {
+   "name": "San Pedro Fish Market & Restaurant",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "San Pedro, Ports O' Call",
+   "why": "Huge shrimp trays for groups next to the cruise terminal.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.sanpedrofish.com/"
+  },
+  {
+   "name": "Tito's Bakery and Restaurant",
+   "cuisine": "Mexican bakery",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Long Beach, E. 4th St",
+   "why": "Pan dulce and Mexican omelettes before boarding.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

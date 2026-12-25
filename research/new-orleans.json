@@ -1,0 +1,710 @@
+{
+ "name": "New Orleans",
+ "region": "Louisiana",
+ "theme": "food",
+ "asof": "2026-12-24",
+ "why": "Beignets, po'boys and gumbo make every meal an outing, and the zoo, aquarium, streetcars, swamp tours and City Park keep kids busy away from Bourbon Street. Best Feb-May (Mardi Gras parades, mild weather) or Nov-Dec (Celebration in the Oaks); summers are hot and humid.",
+ "bestFor": "Eating your way through a one-of-a-kind city",
+ "travel": "Fly into New Orleans (MSY): nonstop ~3h30 from LAX and ~4h15 from SEA (Alaska). The airport is ~25 min by car or the Airport Express bus to the Warehouse District or Garden District.",
+ "stays": [
+  {
+   "name": "Loews New Orleans Hotel",
+   "kind": "hotel",
+   "area": "Warehouse District / CBD",
+   "price": "$200-400/night",
+   "why": "Recommended family base downtown with an indoor pool, a walk to the aquarium and the streetcar.",
+   "goodFor": "Downtown with a pool",
+   "url": "https://www.loewshotels.com/new-orleans"
+  },
+  {
+   "name": "Windsor Court Hotel",
+   "kind": "hotel",
+   "area": "CBD",
+   "price": "$350-650/night",
+   "why": "Elegant hotel with large suites and a pool, near the river, the aquarium and Magazine Street.",
+   "goodFor": "Luxury suites downtown",
+   "url": "https://www.windsorcourthotel.com"
+  },
+  {
+   "name": "The Ritz-Carlton, New Orleans",
+   "kind": "hotel",
+   "area": "Canal St / CBD edge",
+   "price": "$350-700/night",
+   "why": "One- and two-bedroom suites and a big spa, on Canal Street at the edge of the Quarter.",
+   "goodFor": "Two-bedroom suites",
+   "url": ""
+  },
+  {
+   "name": "JW Marriott New Orleans",
+   "kind": "hotel",
+   "area": "Canal Street",
+   "price": "$220-400/night",
+   "why": "Large rooms and a pool on Canal, right by the streetcar lines.",
+   "goodFor": "Streetcar access",
+   "url": ""
+  },
+  {
+   "name": "The Roosevelt New Orleans, A Waldorf Astoria Hotel",
+   "kind": "hotel",
+   "area": "CBD",
+   "price": "$250-450/night",
+   "why": "Historic grand hotel that still caters to families, famous for its holiday lobby; rooftop pool.",
+   "goodFor": "Historic grandeur",
+   "url": "https://www.therooseveltneworleans.com"
+  },
+  {
+   "name": "The Higgins Hotel New Orleans",
+   "kind": "hotel",
+   "area": "Warehouse District",
+   "price": "$200-400/night",
+   "why": "Owned by the National WWII Museum next door, with a rooftop pool in the quiet Warehouse District.",
+   "goodFor": "Next to the WWII Museum",
+   "url": "https://www.higginshotelnola.com"
+  },
+  {
+   "name": "Hotel Saint Vincent",
+   "kind": "hotel",
+   "area": "Lower Garden District",
+   "price": "$250-450/night",
+   "why": "Restored orphanage turned stylish hotel with a big pool, close to Magazine Street.",
+   "goodFor": "Pool in a residential area",
+   "url": "https://www.hotelsaintvincent.com"
+  },
+  {
+   "name": "The Pontchartrain Hotel",
+   "kind": "hotel",
+   "area": "Garden District",
+   "price": "$200-400/night",
+   "why": "1927 landmark right on the St. Charles streetcar line, with suites and a rooftop bar with views.",
+   "goodFor": "Garden District streetcar base",
+   "url": "https://www.thepontchartrainhotel.com"
+  },
+  {
+   "name": "SpringHill Suites New Orleans Warehouse Arts District",
+   "kind": "hotel",
+   "area": "Warehouse District",
+   "price": "$120-250/night",
+   "why": "Suite-style rooms with breakfast and a pool, at a budget price near the museums.",
+   "goodFor": "Budget suites with breakfast",
+   "url": ""
+  },
+  {
+   "name": "Hampton Inn & Suites New Orleans Convention Center",
+   "kind": "hotel",
+   "area": "Warehouse District",
+   "price": "$130-260/night",
+   "why": "Free breakfast and an outdoor pool, near the riverfront and the WWII Museum.",
+   "goodFor": "Value with pool",
+   "url": ""
+  },
+  {
+   "name": "Sonesta ES Suites New Orleans Convention Center",
+   "kind": "hotel",
+   "area": "Lower Garden District / Warehouse",
+   "price": "$150-280/night",
+   "why": "All-suite hotel with kitchens; two-bedroom suites can house two families.",
+   "goodFor": "Kitchen suites",
+   "url": ""
+  },
+  {
+   "name": "Garden District family homes (Airbnb/Vrbo)",
+   "kind": "rental",
+   "area": "Garden District",
+   "price": "$300-700/night",
+   "why": "About 160 family-tagged rentals, including homes with pools and hot tubs on oak-lined streets.",
+   "goodFor": "Whole house near St. Charles",
+   "url": ""
+  },
+  {
+   "name": "Lower Garden District rentals (Airbnb/Vrbo)",
+   "kind": "rental",
+   "area": "Lower Garden District",
+   "price": "$200-500/night",
+   "why": "Hundreds of family-friendly flats and houses near Magazine Street shops and Coliseum Square.",
+   "goodFor": "Walkable, mid-price homes",
+   "url": ""
+  },
+  {
+   "name": "Uptown shotgun doubles (Vrbo/Airbnb)",
+   "kind": "rental",
+   "area": "Uptown near Audubon Park",
+   "price": "$250-550/night",
+   "why": "Side-by-side halves of classic shotgun houses suit two households, near the zoo and the streetcar.",
+   "goodFor": "Two families, side by side",
+   "url": ""
+  },
+  {
+   "name": "Marigny houses and pool homes (Airbnb)",
+   "kind": "rental",
+   "area": "Faubourg Marigny",
+   "price": "$250-600/night",
+   "why": "Colourful Creole cottages, some with pools, near Frenchmen Street music and Crescent Park.",
+   "goodFor": "Character homes with pools",
+   "url": ""
+  },
+  {
+   "name": "Mid-City homes near City Park (Airbnb/Vrbo)",
+   "kind": "rental",
+   "area": "Mid-City",
+   "price": "$200-450/night",
+   "why": "Quieter residential area by City Park, the Children's Museum and Parkway Bakery.",
+   "goodFor": "Near City Park",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Audubon Zoo",
+   "category": "animals",
+   "why": "Excellent zoo in Audubon Park with a Louisiana swamp exhibit and white alligators; take the St. Charles streetcar.",
+   "duration": "half day",
+   "cost": "~$30-32/adult, kids less",
+   "kids": true,
+   "url": "https://audubonnatureinstitute.org/zoo"
+  },
+  {
+   "name": "Audubon Aquarium",
+   "category": "animals",
+   "why": "Riverfront aquarium with a walk-through Gulf tunnel, sea otters and penguins; a top pick for young kids.",
+   "duration": "2-3 hours",
+   "cost": "~$35/adult, kids less; combo with Insectarium",
+   "kids": true,
+   "url": "https://audubonnatureinstitute.org/aquarium"
+  },
+  {
+   "name": "Audubon Insectarium",
+   "category": "animals",
+   "why": "Now inside the aquarium building on Canal St, with a butterfly garden and bug-tasting café.",
+   "duration": "1-2 hours",
+   "cost": "Included with aquarium combo",
+   "kids": true,
+   "url": "https://audubonnatureinstitute.org/insectarium"
+  },
+  {
+   "name": "Louisiana Children's Museum",
+   "category": "museums",
+   "why": "Hands-on museum on a lagoon in City Park, built for kids up to about age 8.",
+   "duration": "half day",
+   "cost": "~$18/person (ages 1+)",
+   "kids": true,
+   "url": "https://lcm.org"
+  },
+  {
+   "name": "City Park: Storyland & Carousel Gardens",
+   "category": "parks",
+   "why": "Fairy-tale playground and a park with 16 rides and the antique 'flying horses' carousel.",
+   "duration": "half day",
+   "cost": "~$5-10 entry; rides extra",
+   "kids": true,
+   "url": "https://neworleanscitypark.org"
+  },
+  {
+   "name": "Celebration in the Oaks",
+   "category": "parks",
+   "why": "City Park's holiday lights drive-through and walk, late Nov to early Jan.",
+   "duration": "2 hours",
+   "cost": "~$15-25/person",
+   "kids": true,
+   "url": "https://neworleanscitypark.org"
+  },
+  {
+   "name": "The National WWII Museum",
+   "category": "museums",
+   "why": "World-class museum with the 4D 'Beyond All Boundaries' film; best for ages 10+.",
+   "duration": "full day",
+   "cost": "from ~$27/adult, kids less",
+   "kids": false,
+   "url": "https://www.nationalww2museum.org"
+  },
+  {
+   "name": "Mardi Gras World",
+   "category": "sights",
+   "why": "Tour the warehouse where giant parade floats are built, with king cake included.",
+   "duration": "1.5 hours",
+   "cost": "~$25/adult, ~$15/child",
+   "kids": true,
+   "url": "https://www.mardigrasworld.com"
+  },
+  {
+   "name": "Steamboat Natchez Jazz Cruise",
+   "category": "water",
+   "why": "Two-hour Mississippi cruise on an authentic paddlewheeler with live jazz; optional lunch or dinner.",
+   "duration": "2 hours",
+   "cost": "~$45/adult, ~$20/child",
+   "kids": true,
+   "url": "https://www.neworleanssteamboatcompany.com"
+  },
+  {
+   "name": "Airboat Adventures swamp tour (Lafitte)",
+   "category": "adventure",
+   "why": "Fast airboat rides through bayous to spot alligators; large boats are cheapest.",
+   "duration": "half day",
+   "cost": "~$59/adult; +$30 hotel pickup",
+   "kids": true,
+   "url": "https://airboatadventures.com"
+  },
+  {
+   "name": "Honey Island Swamp boat tour",
+   "category": "animals",
+   "why": "A slower, quieter boat tour through 70,000 protected acres, 45 min from the city; gators come out in warm months.",
+   "duration": "half day",
+   "cost": "~$35-65/adult with transport options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "St. Charles Streetcar",
+   "category": "sights",
+   "why": "Ride the world's oldest operating streetcar line past Garden District mansions to Audubon Park.",
+   "duration": "2 hours",
+   "cost": "$1.25/ride; Jazzy Pass $3/day",
+   "kids": true,
+   "url": "https://www.norta.com"
+  },
+  {
+   "name": "Jackson Square & French Market",
+   "category": "sights",
+   "why": "Street performers, artists, St. Louis Cathedral and the market stalls, all by day away from Bourbon St.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.frenchmarket.org"
+  },
+  {
+   "name": "Garden District walking tour",
+   "category": "sights",
+   "why": "Self-guided or guided stroll past antebellum mansions and literary homes on oak-shaded streets.",
+   "duration": "2 hours",
+   "cost": "Free self-guided; ~$25-30 guided",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Louisiana State Museum: Cabildo & Presbytère",
+   "category": "museums",
+   "why": "Jackson Square museums on Louisiana history and Mardi Gras costumes and traditions.",
+   "duration": "2 hours",
+   "cost": "~$10-15/adult, kids under 12 free",
+   "kids": true,
+   "url": "https://louisianastatemuseum.org"
+  },
+  {
+   "name": "New Orleans Museum of Art & Besthoff Sculpture Garden",
+   "category": "museums",
+   "why": "Art museum in City Park; the free sculpture garden is great for wandering with kids.",
+   "duration": "2-3 hours",
+   "cost": "Garden free; museum ~$15-20/adult",
+   "kids": true,
+   "url": "https://noma.org"
+  },
+  {
+   "name": "New Orleans School of Cooking demo class",
+   "category": "food",
+   "why": "A French Quarter chef cooks gumbo, jambalaya and pralines while you watch, then you eat lunch.",
+   "duration": "2.5 hours",
+   "cost": "~$42-47/person",
+   "kids": true,
+   "url": "https://www.neworleansschoolofcooking.com"
+  },
+  {
+   "name": "Doctor Gumbo French Quarter food tour",
+   "category": "food",
+   "why": "Walking tasting tour of gumbo, po'boys, pralines and beignets with local history.",
+   "duration": "3 hours",
+   "cost": "~$60-75/person",
+   "kids": true,
+   "url": "https://www.doctorgumbo.com"
+  },
+  {
+   "name": "Southern Food & Beverage Museum",
+   "category": "food",
+   "why": "Quirky museum about Southern food culture, with cooking demos; on Oretha Castle Haley Blvd.",
+   "duration": "1.5 hours",
+   "cost": "~$15-20/adult",
+   "kids": true,
+   "url": "https://natfab.org"
+  },
+  {
+   "name": "Algiers Point Ferry",
+   "category": "water",
+   "why": "Cheap ferry across the Mississippi for skyline views and a stroll in the quiet Algiers Point area.",
+   "duration": "1-2 hours",
+   "cost": "$2 each way",
+   "kids": true,
+   "url": "https://www.norta.com"
+  },
+  {
+   "name": "Barataria Preserve, Jean Lafitte National Historical Park",
+   "category": "outdoors",
+   "why": "Free swamp boardwalks 30 min from town where you can often spot alligators.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/jela"
+  },
+  {
+   "name": "Preservation Hall",
+   "category": "shows",
+   "why": "Intimate traditional jazz sets for all ages, about 45 minutes long, which is perfect for kids.",
+   "duration": "1 hour",
+   "cost": "~$25-50/person",
+   "kids": true,
+   "url": "https://www.preservationhall.com"
+  },
+  {
+   "name": "Mardi Gras parades on St. Charles Ave",
+   "category": "shows",
+   "why": "Uptown family parade route with ladder seats and bead throws; Jan 6 through Fat Tuesday (Feb 9, 2027).",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.mardigrasneworleans.com"
+  },
+  {
+   "name": "Crescent Park",
+   "category": "parks",
+   "why": "Riverside park from the Marigny to the Bywater with river and skyline views.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Magazine Street shopping",
+   "category": "shopping",
+   "why": "Six miles of boutiques, toy stores, sweet shops and cafés through the Garden District and Uptown.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "New Orleans Pelicans game",
+   "category": "sports",
+   "why": "NBA game at the Smoothie King Center, season runs Oct to April.",
+   "duration": "evening",
+   "cost": "~$25-150/seat",
+   "kids": true,
+   "url": "https://www.nba.com/pelicans"
+  },
+  {
+   "name": "Blue Bayou Waterpark",
+   "category": "water",
+   "why": "Water park in Baton Rouge (~80 min drive), open about mid-May to early Sept.",
+   "duration": "full day",
+   "cost": "~$40-50/person",
+   "kids": true,
+   "url": "https://bluebayou.com"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Café du Monde",
+   "cuisine": "Beignets and café au lait",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "French Market",
+   "why": "Powdered-sugar beignets since 1862, open early to late; go off-peak to skip the line.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cafedumonde.com"
+  },
+  {
+   "name": "Ruby Slipper Café",
+   "cuisine": "Southern brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Multiple (Warehouse, Marigny)",
+   "why": "Local brunch chain with bananas Foster pain perdi and shrimp and grits.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.therubyslippercafe.net"
+  },
+  {
+   "name": "Willa Jean",
+   "cuisine": "Southern bakery",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "CBD / Warehouse",
+   "why": "Biscuits, fried chicken and cookies with milk from a Besh-alum pastry chef.",
+   "diet": "",
+   "kids": true,
+   "url": "https://willajean.com"
+  },
+  {
+   "name": "Elizabeth's",
+   "cuisine": "Southern breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Bywater",
+   "why": "Famous praline bacon and big Creole brunch plates.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.elizabethsrestaurantnola.com"
+  },
+  {
+   "name": "Brennan's",
+   "cuisine": "Creole",
+   "meal": "breakfast",
+   "price": "$$$",
+   "area": "French Quarter (Royal St)",
+   "why": "Breakfast at Brennan's is a tradition; bananas Foster flambéed tableside thrills kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.brennansneworleans.com"
+  },
+  {
+   "name": "Parkway Bakery & Tavern",
+   "cuisine": "Po'boys",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Mid-City",
+   "why": "Po'boy shop since 1911 with patio seats; the roast-beef debris is legendary.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.parkwaypoorboys.com"
+  },
+  {
+   "name": "Central Grocery & Deli",
+   "cuisine": "Italian deli / muffuletta",
+   "meal": "lunch",
+   "price": "$",
+   "area": "French Quarter (Decatur St)",
+   "why": "Home of the original muffuletta, reopened after Hurricane Ida.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.centralgrocery.com"
+  },
+  {
+   "name": "Mother's Restaurant",
+   "cuisine": "Po'boys / Creole",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "CBD (Poydras St)",
+   "why": "Cafeteria-style classic for debris po'boys, gumbo and jambalaya.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.mothersrestaurant.net"
+  },
+  {
+   "name": "Willie Mae's (Baronne St)",
+   "cuisine": "Fried chicken",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "CBD",
+   "why": "James Beard-honoured fried chicken; the Tremé original is still closed, so go downtown.",
+   "diet": "",
+   "kids": true,
+   "url": "https://williemaesnola.com"
+  },
+  {
+   "name": "Cochon Butcher",
+   "cuisine": "Sandwiches / deli",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Warehouse District",
+   "why": "Muffulettas, pork belly sandwiches and boudin near the WWII Museum.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cochonbutcher.com"
+  },
+  {
+   "name": "Turkey and the Wolf",
+   "cuisine": "Creative sandwiches",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Lower Garden District",
+   "why": "Playful, award-winning sandwich shop, with fried bologna and collard melts.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.turkeyandthewolf.com"
+  },
+  {
+   "name": "Dooky Chase's Restaurant",
+   "cuisine": "Creole soul",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Tremé",
+   "why": "Leah Chase's legendary Creole restaurant; the lunch buffet has gumbo and fried chicken.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.dookychaserestaurants.com"
+  },
+  {
+   "name": "Dat Dog",
+   "cuisine": "Hot dogs",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Magazine St / Frenchmen St",
+   "why": "Customizable hot dogs (even alligator sausage) with outdoor seating, so kids love it.",
+   "diet": "Veggie dogs",
+   "kids": true,
+   "url": "https://www.datdognola.com"
+  },
+  {
+   "name": "Commander's Palace",
+   "cuisine": "Haute Creole",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Garden District",
+   "why": "Iconic Garden District landmark; the weekend jazz brunch is festive and welcomes families.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.commanderspalace.com"
+  },
+  {
+   "name": "Cochon",
+   "cuisine": "Cajun",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Warehouse District",
+   "why": "Donald Link's wood-fired Cajun cooking, with share plates for the table.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cochonrestaurant.com"
+  },
+  {
+   "name": "Mandina's",
+   "cuisine": "Creole Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Mid-City",
+   "why": "Neighbourhood institution with turtle soup, fried seafood and red gravy; very relaxed.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.mandinasrestaurant.com"
+  },
+  {
+   "name": "Pêche Seafood Grill",
+   "cuisine": "Gulf seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Warehouse District",
+   "why": "Whole grilled fish and Gulf seafood; Beard award winner.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pecherestaurant.com"
+  },
+  {
+   "name": "Emeril's",
+   "cuisine": "Modern Creole",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Warehouse District",
+   "why": "Michelin-starred under E.J. Lagasse; a special-occasion splurge.",
+   "diet": "",
+   "kids": false,
+   "url": "https://emerilsrestaurant.com"
+  },
+  {
+   "name": "Antoine's",
+   "cuisine": "French Creole",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "French Quarter (St. Louis St)",
+   "why": "America's oldest family-run restaurant (1840), birthplace of oysters Rockefeller.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.antoines.com"
+  },
+  {
+   "name": "Lil' Dizzy's Café",
+   "cuisine": "Creole soul",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Tremé / Esplanade",
+   "why": "Gumbo, fried chicken and trout Baquet in a family-run spot.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Superior Seafood",
+   "cuisine": "Seafood / oyster bar",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Uptown (St. Charles Ave)",
+   "why": "Big, family-friendly seafood house on the streetcar line.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.superiorseafoodnola.com"
+  },
+  {
+   "name": "Drago's Seafood Restaurant",
+   "cuisine": "Charbroiled oysters",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "CBD (Hilton Riverside)",
+   "why": "Home of charbroiled oysters; a kid-friendly menu besides.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.dragosrestaurant.com"
+  },
+  {
+   "name": "Domenica",
+   "cuisine": "Italian / pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "CBD (Roosevelt Hotel)",
+   "why": "Wood-fired pizzas in a grand room, an easy crowd-pleaser.",
+   "diet": "Veg pizzas",
+   "kids": true,
+   "url": "https://www.domenicarestaurant.com"
+  },
+  {
+   "name": "Camellia Grill",
+   "cuisine": "Diner",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Carrollton",
+   "why": "Counter-seat diner with omelettes, burgers and freezes at the end of the streetcar line.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Angelo Brocato",
+   "cuisine": "Italian gelato and pastry",
+   "meal": "treats",
+   "price": "$",
+   "area": "Mid-City",
+   "why": "Sicilian gelato, spumoni and cannoli since 1905.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.angelobrocatoicecream.com"
+  },
+  {
+   "name": "Hansen's Sno-Bliz",
+   "cuisine": "Sno-balls",
+   "meal": "treats",
+   "price": "$",
+   "area": "Uptown (Tchoupitoulas St)",
+   "why": "The original fluffy sno-ball; seasonal Mar-Oct and cash only.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.snobliz.com"
+  },
+  {
+   "name": "Creole Creamery",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Uptown (Prytania St)",
+   "why": "Inventive local ice cream flavours in an old-fashioned parlour.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.creolecreamery.com"
+  },
+  {
+   "name": "Café Beignet",
+   "cuisine": "Beignets",
+   "meal": "treats",
+   "price": "$",
+   "area": "French Quarter (Royal St)",
+   "why": "A shorter-line alternative to Café du Monde, with beignets and coffee.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cafebeignet.com"
+  }
+ ]
+}

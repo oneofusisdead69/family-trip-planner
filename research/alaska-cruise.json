@@ -1,0 +1,690 @@
+{
+ "name": "Alaska Inside Passage cruise",
+ "region": "from Seattle",
+ "theme": "cruise",
+ "asof": "2026-12-24",
+ "why": "Round-trip from Seattle means the Seattle household drives to the pier and LA flies 2.5h; a week brings glaciers, whales, totems and gold-rush towns with zero repacking. Best mid-May to mid-September; June-August is warmest and busiest.",
+ "bestFor": "Glaciers, wildlife and easy logistics",
+ "travel": "Seattle household: drive or light rail to Pier 66 / Pier 91 (~30-45 min). LA household: nonstop LAX-SEA ~2h45, then ~40 min to the pier; fly in the day before. Typical 7-night loop: Juneau, Skagway, Ketchikan or Sitka, Victoria BC (passports recommended).",
+ "stays": [
+  {
+   "name": "Norwegian Bliss (Norwegian Cruise Line)",
+   "kind": "hotel",
+   "area": "Seattle Pier 66; 7-night round-trip",
+   "price": "~$350-600/night per family cabin",
+   "why": "Go-kart track, laser tag and water slides plus a 180-degree Observation Lounge for glacier viewing.",
+   "goodFor": "Active kids, teens",
+   "url": "https://www.ncl.com/cruise-ship/bliss"
+  },
+  {
+   "name": "Norwegian Encore (Norwegian Cruise Line)",
+   "kind": "hotel",
+   "area": "Seattle Pier 66; 7-night round-trip",
+   "price": "~$350-600/night per family cabin",
+   "why": "Sister to Bliss with race track, Galaxy Pavilion VR and family studio-to-suite cabins; check summer Alaska dates.",
+   "goodFor": "Teens, multi-cabin groups",
+   "url": "https://www.ncl.com/cruise-ship/encore"
+  },
+  {
+   "name": "Star Princess (Princess Cruises)",
+   "kind": "hotel",
+   "area": "Seattle Pier 91; 7-night Inside Passage",
+   "price": "~$300-550/night per family cabin",
+   "why": "Newest Princess ship, first Alaska season 2026; Camp Discovery kids clubs and Princess's North to Alaska naturalist programs.",
+   "goodFor": "Families wanting a newer ship",
+   "url": "https://www.princess.com/ships-and-experience/ships/star-princess/"
+  },
+  {
+   "name": "Royal Princess (Princess Cruises)",
+   "kind": "hotel",
+   "area": "Seattle Pier 91; 7-night Inside Passage",
+   "price": "~$250-450/night per family cabin",
+   "why": "Princess runs the biggest Alaska program with rangers, local experts and good balcony value.",
+   "goodFor": "Mixed ages, value",
+   "url": "https://www.princess.com/ships-and-experience/ships/royal-princess/"
+  },
+  {
+   "name": "Celebrity Edge (Celebrity Cruises)",
+   "kind": "hotel",
+   "area": "Seattle Pier 91; 7-night round-trip",
+   "price": "~$400-700/night per family cabin",
+   "why": "Modern, design-forward ship with Camp at Sea kids program and Infinite Veranda cabins for glacier days.",
+   "goodFor": "Parents wanting upscale",
+   "url": "https://www.celebritycruises.com/cruise-ships/celebrity-edge"
+  },
+  {
+   "name": "Eurodam / Noordam (Holland America Line)",
+   "kind": "hotel",
+   "area": "Seattle Pier 91; 7-night Alaskan Explorer",
+   "price": "~$250-450/night per family cabin",
+   "why": "The Alaska specialist line: calls at Victoria, Ketchikan, Juneau and Sitka, Glacier Bay on some sailings, calmer vibe.",
+   "goodFor": "Grandparents, nature lovers",
+   "url": "https://www.hollandamerica.com/en/us/cruise-destinations/alaska-cruises"
+  },
+  {
+   "name": "Quantum of the Seas (Royal Caribbean)",
+   "kind": "hotel",
+   "area": "Seattle Pier 91; 7-night (2027)",
+   "price": "~$300-550/night per family cabin",
+   "why": "FlowRider surf, North Star observation capsule, bumper cars and Adventure Ocean kids club; sails Seattle in 2027.",
+   "goodFor": "Thrill-seekers, kids clubs",
+   "url": "https://www.royalcaribbean.com/cruise-ships/quantum-of-the-seas"
+  },
+  {
+   "name": "Voyager of the Seas (Royal Caribbean)",
+   "kind": "hotel",
+   "area": "Seattle Pier 91; 7-night (2026-2027)",
+   "price": "~$250-450/night per family cabin",
+   "why": "Rock wall, mini-golf, ice rink and Royal Caribbean kids programming at a lower price than Quantum.",
+   "goodFor": "Budget-minded families",
+   "url": "https://www.royalcaribbean.com/cruise-ships/voyager-of-the-seas"
+  },
+  {
+   "name": "Carnival Spirit (Carnival Cruise Line)",
+   "kind": "hotel",
+   "area": "Seattle Pier 91; 7-night (from late April 2027)",
+   "price": "~$200-350/night per family cabin",
+   "why": "Least expensive mainstream option with Camp Ocean kids club, water slide and casual food.",
+   "goodFor": "Lowest fare",
+   "url": "https://www.carnival.com/cruise-ships/carnival-spirit"
+  },
+  {
+   "name": "Disney Wonder / Disney Magic (Disney Cruise Line)",
+   "kind": "hotel",
+   "area": "Vancouver BC (Canada Place); 5-7 nights",
+   "price": "~$600-1,000/night per family cabin",
+   "why": "Best for young kids: Oceaneer Club, characters in parkas, rotational dining. Departs Vancouver (~3h drive from Seattle).",
+   "goodFor": "Young kids, Disney fans",
+   "url": "https://disneycruise.disney.go.com/cruises-destinations/alaska/"
+  },
+  {
+   "name": "Seattle Marriott Waterfront",
+   "kind": "hotel",
+   "area": "Seattle waterfront, across from Pier 66",
+   "price": "$300-500/night",
+   "why": "Walk to Bell Street cruise terminal; indoor-outdoor heated pool keeps kids busy the night before.",
+   "goodFor": "Pier 66 sailings",
+   "url": "https://www.marriott.com/en-us/hotels/seawf-seattle-marriott-waterfront/overview/"
+  },
+  {
+   "name": "The Edgewater Hotel",
+   "kind": "hotel",
+   "area": "Pier 67, Seattle waterfront",
+   "price": "$350-600/night",
+   "why": "Hotel built on a pier with water views, steps from Pier 66; popular pre-cruise splurge for families.",
+   "goodFor": "Pre-cruise treat",
+   "url": "https://www.edgewaterhotel.com/"
+  },
+  {
+   "name": "Homewood Suites by Hilton Seattle Downtown",
+   "kind": "hotel",
+   "area": "Lower Queen Anne, ~1.3 mi from Pier 91",
+   "price": "$220-350/night",
+   "why": "All-suite with kitchens and free breakfast, close to Seattle Center and Pier 91.",
+   "goodFor": "Two families, budget",
+   "url": "https://www.hilton.com/en/hotels/seawshw-homewood-suites-seattle-downtown/"
+  },
+  {
+   "name": "Hampton Inn & Suites Seattle-Downtown",
+   "kind": "hotel",
+   "area": "Lower Queen Anne, ~1.7 mi from Pier 91",
+   "price": "$200-320/night",
+   "why": "Suites and free breakfast near the Space Needle; short cab to Smith Cove terminal.",
+   "goodFor": "Value near Pier 91",
+   "url": "https://www.hilton.com/en/hotels/seadthx-hampton-suites-seattle-downtown/"
+  },
+  {
+   "name": "Inn at the Market",
+   "kind": "hotel",
+   "area": "Pike Place Market",
+   "price": "$350-600/night",
+   "why": "Boutique hotel inside the market with Elliott Bay views; walk to the waterfront and aquarium.",
+   "goodFor": "Foodie families",
+   "url": "https://www.innatthemarket.com/"
+  },
+  {
+   "name": "Belltown / Lower Queen Anne condo rentals",
+   "kind": "rental",
+   "area": "Between Pike Place and Pier 91",
+   "price": "$250-450/night (2-3BR)",
+   "why": "Multi-bedroom condos on Vrbo/Airbnb let both households meet up the night before boarding.",
+   "goodFor": "Both households together",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Mendenhall Glacier Visitor Center & Nugget Falls Trail",
+   "category": "outdoors",
+   "why": "Juneau: easy 2-mile round-trip walk to a waterfall beside the glacier; bears often seen fishing in summer.",
+   "duration": "half day",
+   "cost": "$5/adult (shuttle extra ~$45)",
+   "kids": true,
+   "url": "https://www.fs.usda.gov/visit/destination/mendenhall-glacier"
+  },
+  {
+   "name": "Whale watching from Auke Bay",
+   "category": "animals",
+   "why": "Juneau: humpbacks are very common May-September; many tours guarantee sightings.",
+   "duration": "3-4 hours",
+   "cost": "$150-200/adult, ~$100/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Helicopter glacier landing and dog sledding",
+   "category": "adventure",
+   "why": "Juneau: fly to the Juneau Icefield and ride with a mushing team; pricey but the trip highlight for many families.",
+   "duration": "3 hours",
+   "cost": "$700-900/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Goldbelt Mount Roberts Tramway",
+   "category": "sights",
+   "why": "Juneau: 5-minute ride from the pier to 1,800 ft with trails, raptor exhibit and views.",
+   "duration": "2 hours",
+   "cost": "~$65/adult, ~$35/child",
+   "kids": true,
+   "url": "https://goldbelttram.com/"
+  },
+  {
+   "name": "Alaska State Museum (Andrew P. Kashevaroff Building)",
+   "category": "museums",
+   "why": "Juneau: compact museum with an eagle tree, Native art and gold rush history; good rain plan.",
+   "duration": "1-2 hours",
+   "cost": "~$14/adult, kids free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "White Pass & Yukon Route Railroad",
+   "category": "sights",
+   "why": "Skagway: vintage rail climb to the summit past waterfalls and gold-rush trail; wheelchair-friendly cars.",
+   "duration": "3-4 hours",
+   "cost": "~$150/adult, ~$75/child",
+   "kids": true,
+   "url": "https://wpyr.com/"
+  },
+  {
+   "name": "Klondike Gold Rush National Historical Park",
+   "category": "museums",
+   "why": "Skagway: free ranger walks and Junior Ranger badges in the restored 1898 boomtown.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/klgo/index.htm"
+  },
+  {
+   "name": "Musher's camp and sled dog puppy visit",
+   "category": "animals",
+   "why": "Skagway: summer cart ride with Iditarod dogs and puppy cuddling; no minimum age on many tours.",
+   "duration": "2-3 hours",
+   "cost": "~$100-150/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Gold panning at a Skagway camp",
+   "category": "adventure",
+   "why": "Skagway: pan for real gold flakes and keep them; easy win for younger kids.",
+   "duration": "2 hours",
+   "cost": "~$70/adult, ~$50/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Great Alaskan Lumberjack Show",
+   "category": "shows",
+   "why": "Ketchikan: log rolling, axe throwing and pole climbing a short walk from the docks.",
+   "duration": "1 hour",
+   "cost": "~$45/adult, ~$25/child",
+   "kids": true,
+   "url": "https://www.alaskanlumberjackshow.com/"
+  },
+  {
+   "name": "Saxman Native Village / Totem Bight State Historical Park",
+   "category": "sights",
+   "why": "Ketchikan: big collections of totem poles, carving demos and Tlingit dance.",
+   "duration": "2-3 hours",
+   "cost": "~$5 park entry; tours ~$90",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Creek Street boardwalk & salmon ladder",
+   "category": "sights",
+   "why": "Ketchikan: historic stilted street; watch salmon jump the ladder in August.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bering Sea Crab Fishermen's Tour",
+   "category": "water",
+   "why": "Ketchikan: ride the boat from Deadliest Catch, see crab pots hauled and touch sea creatures.",
+   "duration": "3 hours",
+   "cost": "~$200/adult, ~$120/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Misty Fjords flightseeing",
+   "category": "adventure",
+   "why": "Ketchikan: floatplane over granite cliffs and waterfalls with a lake landing.",
+   "duration": "2 hours",
+   "cost": "~$350-450/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Ketchikan zipline / Rainforest Sanctuary",
+   "category": "adventure",
+   "why": "Ketchikan: rainforest ziplines with eagle and bear spotting; age/weight limits apply.",
+   "duration": "3 hours",
+   "cost": "~$200/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Icy Strait Point ZipRider",
+   "category": "adventure",
+   "why": "Icy Strait Point (Hoonah): one of the world's longest ziplines, 5,300+ ft at up to 60 mph.",
+   "duration": "2 hours",
+   "cost": "~$170/person",
+   "kids": false,
+   "url": "https://icystraitpoint.com/"
+  },
+  {
+   "name": "Fortress of the Bear",
+   "category": "animals",
+   "why": "Sitka: rescued brown and black bears in large habitats; reliable bear viewing for kids.",
+   "duration": "1-2 hours",
+   "cost": "~$20/adult, ~$5/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Alaska Raptor Center",
+   "category": "animals",
+   "why": "Sitka: up-close bald eagles and owls in rehab; good with young kids.",
+   "duration": "1-2 hours",
+   "cost": "~$20/adult, ~$10/child",
+   "kids": true,
+   "url": "https://alaskaraptor.org/"
+  },
+  {
+   "name": "Sitka National Historical Park totem trail",
+   "category": "parks",
+   "why": "Sitka: free forest trail lined with totems by the water.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/sitk/index.htm"
+  },
+  {
+   "name": "Glacier cruising: Glacier Bay or Endicott Arm / Dawes Glacier",
+   "category": "sights",
+   "why": "At sea: ships idle near calving tidewater glaciers; bring binoculars and layers. Tracy Arm is swapped for Endicott Arm on many 2026 itineraries.",
+   "duration": "half day",
+   "cost": "Included",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Butchart Gardens",
+   "category": "parks",
+   "why": "Victoria BC: famous 55-acre gardens; evening calls often allow a shuttle visit.",
+   "duration": "3 hours",
+   "cost": "~CA$40/adult, kids less",
+   "kids": true,
+   "url": "https://www.butchartgardens.com/"
+  },
+  {
+   "name": "Royal BC Museum",
+   "category": "museums",
+   "why": "Victoria BC: woolly mammoth, old-town recreation and First Nations galleries, walkable from the terminal.",
+   "duration": "2 hours",
+   "cost": "~CA$30/adult, kids less",
+   "kids": true,
+   "url": "https://royalbcmuseum.bc.ca/"
+  },
+  {
+   "name": "Miniature World",
+   "category": "museums",
+   "why": "Victoria BC: tiny dioramas and model trains in the Empress hotel; kids love it.",
+   "duration": "1 hour",
+   "cost": "~CA$20/adult",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Seattle Aquarium & Ocean Pavilion",
+   "category": "animals",
+   "why": "Seattle: sea otters and a new shark-reef Ocean Pavilion on the rebuilt waterfront; great pre-cruise day.",
+   "duration": "2-3 hours",
+   "cost": "~$40-50/adult, ~$30/child",
+   "kids": true,
+   "url": "https://www.seattleaquarium.org/"
+  },
+  {
+   "name": "Space Needle & Chihuly Garden and Glass",
+   "category": "sights",
+   "why": "Seattle: rotating glass floor and glass art near the Pier 91 hotels.",
+   "duration": "half day",
+   "cost": "~$40-60/adult combo",
+   "kids": true,
+   "url": "https://www.spaceneedle.com/"
+  },
+  {
+   "name": "Pike Place Market & fish toss",
+   "category": "shopping",
+   "why": "Seattle: flying fish, gum wall and snacks; go early before cruise crowds.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.pikeplacemarket.org/"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Tracy's King Crab Shack",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$$",
+   "area": "Juneau, by the cruise docks",
+   "why": "Juneau's famous king crab legs and crab bisque; expect a line, worth it.",
+   "diet": "",
+   "kids": true,
+   "url": "https://kingcrabshack.com/"
+  },
+  {
+   "name": "Deckhand Dave's",
+   "cuisine": "Fish tacos",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Juneau, S. Franklin St",
+   "why": "Food-truck court run by a commercial fisherman; rockfish and halibut tacos.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Hangar on the Wharf",
+   "cuisine": "American / seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Juneau waterfront",
+   "why": "Cozy floatplane-hangar spot with halibut, burgers and harbor views.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Rookery Cafe",
+   "cuisine": "New American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown Juneau",
+   "why": "Local-ingredient breakfast and lunch; good coffee and pastries.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Heritage Coffee Roasting Co.",
+   "cuisine": "Coffee / gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown Juneau",
+   "why": "Local roaster since 1974 with gelato, pastries and sandwiches.",
+   "diet": "",
+   "kids": true,
+   "url": "https://heritagecoffee.com/"
+  },
+  {
+   "name": "In Bocca Al Lupo",
+   "cuisine": "Italian / pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Skagway",
+   "why": "Wood-fired pizza named to NYT's best restaurants list; seasonal May-Sept.",
+   "diet": "Vegetarian options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Skagway Brewing Company",
+   "cuisine": "Brewpub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Skagway, 4th Ave",
+   "why": "Burgers, fish and chips and housemade root beer for kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://skagwaybrewing.com/"
+  },
+  {
+   "name": "Glacial Coffeehouse",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Skagway, 3rd Ave",
+   "why": "Breakfast burritos, smoothies and coffee before the train.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Red Onion Saloon",
+   "cuisine": "American",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Skagway, Broadway",
+   "why": "1898 brothel-turned-saloon with pizza and costumed guides; family-OK by day.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Alaska Fish House",
+   "cuisine": "Seafood",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Ketchikan, Salmon Landing",
+   "why": "Fish and chips and chowder steps from the ship; usually a line.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Annabelle's Famous Keg and Chowder House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Ketchikan, Gilmore Hotel",
+   "why": "Seafood chowder and halibut in a historic hotel on Front St.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Burger Queen",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Ketchikan",
+   "why": "Local favorite for burgers and shakes; easy kid pick.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "55 North Bakery & Coffee",
+   "cuisine": "Bakery / coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Ketchikan",
+   "why": "Some of the best espresso and pastries in Southeast Alaska.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ludvig's Bistro",
+   "cuisine": "Mediterranean",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Sitka",
+   "why": "Sitka's top restaurant for local seafood paella; book ahead.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Mean Queen",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Sitka",
+   "why": "Harbor-view pizza and salads; casual and kid-friendly.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Red Fish Blue Fish",
+   "cuisine": "Seafood shack",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Victoria BC, Inner Harbour",
+   "why": "Sustainable fish and chips and tacones from a shipping container on the pier.",
+   "diet": "",
+   "kids": true,
+   "url": "https://redfish-bluefish.com/"
+  },
+  {
+   "name": "Fisherman's Wharf food stalls (Barb's Fish & Chips)",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Victoria BC",
+   "why": "Colorful floating homes, seals and fish-and-chips near the cruise terminal.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Murchie's Tea & Coffee",
+   "cuisine": "Tea room / bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Victoria BC, Government St",
+   "why": "Classic Victoria tea shop with scones and treats.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Piroshky Piroshky",
+   "cuisine": "Russian bakery",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Seattle, Pike Place",
+   "why": "Sweet and savory filled pastries; a pre-cruise must.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.piroshkybakery.com/"
+  },
+  {
+   "name": "Beecher's Handmade Cheese",
+   "cuisine": "Mac and cheese",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Seattle, Pike Place",
+   "why": "Watch cheese being made, then eat the famous mac and cheese.",
+   "diet": "Vegetarian",
+   "kids": true,
+   "url": "https://beechershandmadecheese.com/"
+  },
+  {
+   "name": "Pike Place Chowder",
+   "cuisine": "Chowder",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Seattle, Post Alley",
+   "why": "Award-winning chowders; easy for groups.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.pikeplacechowder.com/"
+  },
+  {
+   "name": "Lowell's Restaurant",
+   "cuisine": "Seafood / diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Seattle, Pike Place",
+   "why": "Water-view breakfast and chowder in the market since 1957.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Ivar's Acres of Clams",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Seattle waterfront, Pier 54",
+   "why": "Seattle classic for clams and chips; feed the gulls on the new waterfront.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ivars.com/"
+  },
+  {
+   "name": "Toulouse Petit Kitchen & Lounge",
+   "cuisine": "Cajun / Creole",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Seattle, Lower Queen Anne",
+   "why": "Huge brunch menu near the Pier 91 hotels.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Daily Dozen Doughnut Co.",
+   "cuisine": "Doughnuts",
+   "meal": "treats",
+   "price": "$",
+   "area": "Seattle, Pike Place",
+   "why": "Hot mini doughnuts made to order.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Elliott's Oyster House",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Seattle waterfront, Pier 56",
+   "why": "Splurge farewell-to-land dinner with kids menu.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.elliottsoysterhouse.com/"
+  },
+  {
+   "name": "Ivar's Salmon House",
+   "cuisine": "Northwest seafood",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Seattle, Lake Union",
+   "why": "Alder-smoked salmon in a longhouse-style dining room on Lake Union; kids menu.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ivars.com/"
+  }
+ ]
+}

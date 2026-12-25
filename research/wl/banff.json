@@ -1,0 +1,239 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "communitea cafe": {
+   "google": 4.6,
+   "googleN": 1931,
+   "one": 48,
+   "wl": "Communitea Cafe",
+   "addr": "1001 6 Ave #117, Canmore, AB T1W 3L8, Canada",
+   "status": "open"
+  },
+  "farm & fire": {
+   "google": 4.5,
+   "googleN": 2727,
+   "one": 107,
+   "wl": "Farm & Fire",
+   "addr": "333 Banff Ave, Banff, AB T1L 1J3, Canada",
+   "status": "open"
+  },
+  "whitebark cafe": {
+   "google": 4.5,
+   "googleN": 1520,
+   "one": 54,
+   "wl": "Whitebark Cafe",
+   "addr": "401 Banff Ave, Banff, AB T1L 1A9, Canada",
+   "status": "open"
+  },
+  "wild flour bakery cafe": {
+   "google": 4.4,
+   "googleN": 2253,
+   "one": 86,
+   "wl": "Wild Flour Bakery",
+   "addr": "211 Bear St #101, Banff, AB T1L 1B8, Canada",
+   "status": "open"
+  },
+  "the summit cafe": {
+   "google": 4.7,
+   "googleN": 1041,
+   "one": 10,
+   "wl": "The Summit Cafe",
+   "addr": "1001 Cougar Creek Dr #102, Canmore, AB T1W 1E1, Canada",
+   "status": "open"
+  },
+  "rocky mountain bagel company": {
+   "google": 4.6,
+   "googleN": 2966,
+   "one": 53,
+   "wl": "Rocky Mountain Bagel Company",
+   "addr": "830 8 St #102, Canmore, AB T1W 2B7, Canada",
+   "status": "open"
+  },
+  "three bears brewery & restaurant": {
+   "google": 4.6,
+   "googleN": 2587,
+   "one": 94,
+   "wl": "Three Bears Brewery & Restaurant",
+   "addr": "205 Bear St, Banff, AB T1L 1A1, Canada",
+   "status": "open"
+  },
+  "tank310": {
+   "google": 4.4,
+   "googleN": 683,
+   "one": 34,
+   "wl": "Tank310 | by The Grizzly Paw Brewing Co.",
+   "addr": "310 Old Canmore Rd, Canmore, AB T1W 0J7, Canada",
+   "status": "open"
+  },
+  "park distillery": {
+   "google": 4.5,
+   "googleN": 4480,
+   "one": 139,
+   "wl": "PARK Distillery Restaurant + Bar",
+   "addr": "219 Banff Ave, Banff, AB T1L 1A7, Canada",
+   "status": "open"
+  },
+  "ramen arashi": {
+   "google": 4.5,
+   "googleN": 2106,
+   "one": 110,
+   "wl": "Ramen Arashi Banff",
+   "addr": "213 Sundance Mall, 215 Banff Ave 2nd floor, Banff, AB T1L 1E",
+   "status": "open"
+  },
+  "bear street tavern": {
+   "google": 4.5,
+   "googleN": 3048,
+   "one": 98,
+   "wl": "Bear Street Tavern",
+   "addr": "211 Bear St, Banff, AB T1L 1A1, Canada",
+   "status": "open"
+  },
+  "blake brewhouse & distillery": {
+   "google": 4.3,
+   "googleN": 1997,
+   "one": 141,
+   "wl": "BLAKE Restaurant Brewhouse and Distillery",
+   "addr": "810 Bow Valley Trl, Canmore, AB T1W 1N6, Canada",
+   "status": "open"
+  },
+  "block kitchen + bar": {
+   "google": 4.6,
+   "googleN": 1790,
+   "one": 69,
+   "wl": "Block Kitchen + Bar",
+   "addr": "5 Banff Ave #201, Banff, AB T1L 1C6, Canada",
+   "status": "open"
+  },
+  "brazen": {
+   "google": 4.6,
+   "googleN": 1160,
+   "one": 43,
+   "wl": "Brazen",
+   "addr": "138 Banff Ave, Banff, AB T1L 1A7, Canada",
+   "status": "open"
+  },
+  "the bison restaurant": {
+   "google": 4.6,
+   "googleN": 1801,
+   "one": 0,
+   "wl": "The Bison Restaurant & Terrace",
+   "addr": "211 Bear St #213, Banff, AB T1L 1E4, Canada",
+   "status": "open"
+  },
+  "sky bistro": {
+   "google": 4.4,
+   "googleN": 4009,
+   "one": 189,
+   "wl": "Sky Bistro",
+   "addr": "100 Mountain Ave, Banff, AB T1L 1J3, Canada",
+   "status": "open"
+  },
+  "crazyweed kitchen": {
+   "google": 4.4,
+   "googleN": 1457,
+   "one": 78,
+   "wl": "Crazyweed Kitchen",
+   "addr": "1600 Railway Ave, Canmore, AB T1W 1P6, Canada",
+   "status": "open"
+  },
+  "eclipse coffee roasters": {
+   "google": 4.6,
+   "googleN": 1066,
+   "one": 43,
+   "wl": "Eclipse Coffee Roasters",
+   "addr": "1516 Railway Ave, Canmore, AB T1W 1P6, Canada",
+   "status": "open"
+  },
+  "beavertails": {
+   "google": 4.5,
+   "googleN": 858,
+   "one": 34,
+   "wl": "BeaverTails- Queues de Castor (Banff East)",
+   "addr": "120 Banff Ave, Banff, AB T1L 1E7, Canada",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Hankki",
+   "cuisine": "Dessert",
+   "meal": "treats",
+   "price": "$",
+   "area": "Banff",
+   "why": "Hankki in Banff is a Calgary-based Korean restaurant located on Buffalo Street, offering affordable and delicious Korean food.",
+   "diet": "",
+   "kids": false,
+   "url": "https://hankki.ca/location/banff/",
+   "google": 4.8,
+   "googleN": 2775,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 2775.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "ankor restaurants",
+   "cuisine": "Canadian",
+   "meal": "lunch",
+   "price": "",
+   "area": "Canmore",
+   "why": "Located in Canmore, ankor restaurant offers an intimate dining experience with a relaxed atmosphere.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.8,
+   "googleN": 557,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 557.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Gaucho Brazilian Barbecue",
+   "cuisine": "Brazilian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Canmore",
+   "why": "Gaucho Brazilian Barbecue offers a dining experience that aims to immerse you in the flavors and ambiance of Brazil.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.6,
+   "googleN": 1421,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 4% of 1421.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Rundle Bar at Fairmont Banff Springs",
+   "cuisine": "Lounge bar",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Banff",
+   "why": "Rundle Bar at Fairmont Banff Springs is a stylish hotel bar offering handcrafted cocktails, beer, and wine with scenic views and live music.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.banff-springs-hotel.com/dine/rundle-bar/",
+   "google": 4.6,
+   "googleN": 898,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 898.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 6,
+  "lunch": 6,
+  "dinner": 6,
+  "treats": 3
+ }
+}

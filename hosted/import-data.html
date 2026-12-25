@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Import planner data</title>
+<style>
+body{margin:0;background:#e6d7bb;color:#2d2a26;font:16px/1.5 system-ui,sans-serif}
+main{max-width:760px;margin:24px auto;padding:22px;background:#fffdf7;box-shadow:0 6px 18px rgba(0,0,0,.18);border-radius:4px}
+h1{font-family:Caveat,cursive,serif;font-size:40px;margin:0 0 8px}
+.meta{color:#5f5547;font-size:14px}.err{color:#b3261e;font-weight:600}.ok{color:#1b6e3a;font-weight:600}
+table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border-bottom:1px dashed #b9a684;padding:6px 4px;text-align:left;vertical-align:top}
+input[type=email]{width:100%;box-sizing:border-box;font:inherit;padding:8px;border:1.5px solid #b9a684;border-radius:8px}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;min-height:44px;padding:10px 18px;cursor:pointer;background:#ffe066;color:#2d2a26}
+button:disabled{opacity:.5;cursor:default}
+</style>
+</head>
+<body>
+<main>
+  <h1>Import planner data</h1>
+  <p class="meta">Organizer only. Loads a JSON backup of the planner (<code>{"collection": {"docId": {...}}}</code>) into this site's database.
+    The destination library (<code>lib</code>, <code>libx</code>) is skipped: it ships with the site. Photos are not in the backup and need to be added again.</p>
+  <div id="status" role="status">Loading…</div>
+  <section id="pick" hidden>
+    <p><label>Backup file: <input type="file" id="file" accept="application/json,.json"></label></p>
+  </section>
+  <section id="review" hidden>
+    <h2>What will be imported</h2>
+    <table id="counts"></table>
+    <h2>Who is who</h2>
+    <p class="meta">These are the people in the backup. Type the email each person will sign in with, so their votes, dates and profile stay theirs.
+      They are also added to the family list. Leave blank to keep someone's old entries without linking them to a sign-in.</p>
+    <table id="people"></table>
+    <p><button id="go">Import</button></p>
+  </section>
+  <p><a href="./">Back to the planner</a></p>
+</main>
+<script src="config.js"></script>
+<script src="fvp-codec.js"></script>
+<script type="module">
+const CFG = window.FVP_CONFIG || {};
+const V = '13.5.1', CDN = `https://www.gstatic.com/firebasejs/${V}/`;
+const SKIP = new Set(['lib', 'libx', 'meta', 'usage']);
+const PER_USER = ['avail', 'themes', 'pv', 'sv', 'act', 'av', 'profiles', 'ev', 'ok', 'who'];
+const lc = s => String(s || '').trim().toLowerCase();
+const $ = s => document.querySelector(s);
+const status = (t, cls) => { const el = $('#status'); el.textContent = t; el.className = cls || ''; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const [A, AU, FS] = await Promise.all(['app', 'auth', 'firestore'].map(m => import(CDN + 'firebase-' + m + '.js')));
+const app = A.initializeApp(CFG.firebase);
+const auth = AU.getAuth(app);
+const db = FS.getFirestore(app);
+const user = await new Promise(r => { const off = AU.onAuthStateChanged(auth, u => { off(); r(u); }); });
+if (!user) { status('Sign in on the planner first, then come back to this page.', 'err'); throw new Error('signed out'); }
+const email = lc(user.email);
+const cfgRef = FS.doc(db, 'meta', 'config');
+let cfg = {};
+try { const s = await FS.getDoc(cfgRef); cfg = s.exists() ? s.data() : {}; } catch (e) { /* not allowed to read */ }
+if (email !== lc(CFG.ownerEmail) && email !== lc(cfg.ownerEmail)) { status(`Only the organizer can import data. You are signed in as ${email}.`, 'err'); throw new Error('not owner'); }
+if (!cfg.ownerEmail) { status('Open the planner once first so it can set itself up, then come back.', 'err'); throw new Error('no config'); }
+status(`Signed in as ${email}. Choose the backup file.`);
+$('#pick').hidden = false;
+
+let data = null;
+$('#file').addEventListener('change', async e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  try { data = JSON.parse(await f.text()); } catch (er) { status('That file is not valid JSON.', 'err'); return; }
+  if (!data || typeof data !== 'object' || Array.isArray(data)) { status('Expected {"collection": {"docId": {...}}}.', 'err'); return; }
+  const cols = Object.entries(data).filter(([c, v]) => v && typeof v === 'object' && !Array.isArray(v));
+  $('#counts').innerHTML = '<tr><th>Collection</th><th>Documents</th></tr>' + cols.map(([c, v]) =>
+    `<tr><td>${esc(c)}</td><td>${SKIP.has(c) ? 'skipped' : Object.keys(v).length}</td></tr>`).join('');
+  const ids = new Set();
+  PER_USER.forEach(c => Object.keys(data[c] || {}).forEach(id => ids.add(id)));
+  const known = Object.fromEntries(Object.entries(cfg.ids || {}).map(([em, id]) => [id, em]));
+  $('#people').innerHTML = '<tr><th>Name in the planner</th><th>Their sign-in email</th></tr>' + [...ids].map(id => {
+    const p = (data.profiles || {})[id] || {};
+    const label = p.nick || (p.owner ? 'Organizer' : 'No name set') + ` (${id.slice(0, 8)}…)`;
+    return `<tr><td>${esc(label)}</td><td><input type="email" data-id="${esc(id)}" value="${esc(known[id] || (p.owner ? email : ''))}" aria-label="Email for ${esc(label)}"></td></tr>`;
+  }).join('');
+  $('#review').hidden = false;
+  status('Check the list, then press Import.');
+});
+
+$('#go').addEventListener('click', async () => {
+  if (!data) return;
+  const btn = $('#go');
+  const map = {};
+  for (const inp of document.querySelectorAll('#people input')) {
+    const em = lc(inp.value);
+    if (!em) continue;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { status(`"${inp.value}" is not an email address.`, 'err'); inp.focus(); return; }
+    if (map[em]) { status(`${em} is used twice.`, 'err'); inp.focus(); return; }
+    map[em] = inp.dataset.id;
+  }
+  if (!confirm('Import now? Documents with the same id are replaced.')) return;
+  btn.disabled = true;
+  try {
+    const ids = { ...(cfg.ids || {}), ...map };
+    const members = [...new Set([...(cfg.members || []).map(lc), ...Object.keys(map).filter(em => em !== lc(cfg.ownerEmail))])].sort();
+    await FS.updateDoc(cfgRef, { ids, members });
+    const writes = [];
+    for (const [c, docs] of Object.entries(data)) {
+      if (SKIP.has(c) || !docs || typeof docs !== 'object' || Array.isArray(docs)) continue;
+      for (const [id, d] of Object.entries(docs)) if (d && typeof d === 'object' && !id.includes('/')) writes.push([c, id, d]);
+    }
+    for (const [em, id] of Object.entries(map)) writes.push(['who', id, { email: em, name: em.split('@')[0], at: Date.now() }]);
+    let done = 0;
+    for (let i = 0; i < writes.length; i += 400) {
+      const b = FS.writeBatch(db);
+      for (const [c, id, d] of writes.slice(i, i + 400)) b.set(FS.doc(db, c, id), FVPCodec.enc(d));
+      await b.commit();
+      done += Math.min(400, writes.length - i);
+      status(`Imported ${done} of ${writes.length}…`);
+    }
+    // The organizer may have opened the planner before importing, which saved entries under their new uid.
+    // Now that they are linked to their old id, remove those stray entries.
+    if (map[email] && map[email] !== user.uid) {
+      const b = FS.writeBatch(db);
+      PER_USER.forEach(c => b.delete(FS.doc(db, c, user.uid)));
+      await b.commit();
+    }
+    status(`Done: ${writes.length} documents imported. People linked: ${Object.keys(map).length}. Reload the planner to see it.`, 'ok');
+  } catch (e) {
+    status('Import stopped: ' + (e && e.message || e), 'err');
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

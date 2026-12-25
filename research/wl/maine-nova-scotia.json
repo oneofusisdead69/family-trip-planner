@@ -1,0 +1,163 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "earth at hidden pond": {
+   "google": 4.6,
+   "googleN": 749,
+   "one": 32,
+   "wl": "Earth at Hidden Pond",
+   "addr": "354 Goose Rocks Rd, Kennebunkport, ME 04046",
+   "status": "open"
+  },
+  "alisson's restaurant": {
+   "google": 4.5,
+   "googleN": 3170,
+   "one": 63,
+   "wl": "Alisson's Restaurant",
+   "addr": "11 Dock Square, Kennebunkport, ME 04046",
+   "status": "open"
+  },
+  "mike's all day breakfast": {
+   "google": 4.3,
+   "googleN": 782,
+   "one": 52,
+   "wl": "Mike's All Day Breakfast",
+   "addr": "55 Western Ave, Kennebunk, ME 04043",
+   "status": "open"
+  },
+  "the ocean roll": {
+   "google": 4.7,
+   "googleN": 401,
+   "one": 12,
+   "wl": "Ocean Roll",
+   "addr": "1272 Portland Rd, Arundel, ME 04046",
+   "status": "open"
+  },
+  "port lobster": {
+   "google": 4.5,
+   "googleN": 162,
+   "one": 8,
+   "wl": "Port Lobster",
+   "addr": "122 Ocean Ave, Kennebunkport, ME 04046",
+   "status": "open"
+  },
+  "boulangerie - a proper bakery": {
+   "google": 4.8,
+   "googleN": 453,
+   "one": 7,
+   "wl": "Boulangerie - A Proper Bakery",
+   "addr": "5 Nasons Ct Suite 12, Kennebunk, ME 04043",
+   "status": "open"
+  },
+  "havana": {
+   "google": 4.6,
+   "googleN": 1564,
+   "one": 39,
+   "wl": "Havana",
+   "addr": "318 Main St, Bar Harbor, ME 04609",
+   "status": "open"
+  },
+  "galyn's": {
+   "google": 4.5,
+   "googleN": 2239,
+   "one": 90,
+   "wl": "Galyn's",
+   "addr": "17 Main St, Bar Harbor, ME 04609",
+   "status": "open"
+  },
+  "side street cafe": {
+   "google": 4.4,
+   "googleN": 5082,
+   "one": 157,
+   "wl": "Side Street Cafe",
+   "addr": "49 Rodick St, Bar Harbor, ME 04609",
+   "status": "open"
+  },
+  "cafe this way": {
+   "google": 4.7,
+   "googleN": 2362,
+   "one": 36,
+   "wl": "Cafe This Way",
+   "addr": "14 Mt Desert St, Bar Harbor, ME 04609",
+   "status": "temp"
+  },
+  "2 cats": {
+   "google": 4.4,
+   "googleN": 1648,
+   "one": 77,
+   "wl": "2 Cats Bar Harbor",
+   "addr": "130 Cottage St, Bar Harbor, ME 04609",
+   "status": "temp"
+  },
+  "bar kismet": {
+   "google": 4.6,
+   "googleN": 979,
+   "one": 40,
+   "wl": "Bar Kismet",
+   "addr": "2733 Agricola St, Halifax, NS B3K 4E2, Canada",
+   "status": "open"
+  },
+  "the bicycle thief": {
+   "google": 4.7,
+   "googleN": 9266,
+   "one": 166,
+   "wl": "The Bicycle Thief",
+   "addr": "1475 Lower Water St, Halifax, NS B3J 3Z2, Canada",
+   "status": "open"
+  },
+  "ardmore tea room": {
+   "google": 4.6,
+   "googleN": 1665,
+   "one": 18,
+   "wl": "Ardmore Tea Room",
+   "addr": "6499 Quinpool Rd, Halifax, NS B3L 1B1, Canada",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Pür & Simple",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Halifax",
+   "why": "If you're on the hunt for a delightful breakfast experience, look no further than Pür & Simple!",
+   "diet": "",
+   "kids": false,
+   "url": "https://pursimple.com/",
+   "google": 4.9,
+   "googleN": 3550,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 3550.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Verano Food Purveyors",
+   "cuisine": "Latin American",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Halifax",
+   "why": "Verano Food Purveyors is a delightful culinary haven that brings the vibrant flavors of Latin cuisine to life.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 400,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 0% of 400.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "pasticceria tonolo": {
+   "google": 4.6,
+   "googleN": 3055,
+   "one": 113,
+   "wl": "Pasticceria Tonolo",
+   "addr": "Calle S. Pantalon, 3764, 30123 Venezia VE, Italy",
+   "status": "open"
+  },
+  "pasticceria rizzardini": {
+   "google": 4.7,
+   "googleN": 764,
+   "one": 0,
+   "wl": "Pasticceria Rizzardini",
+   "addr": "Campiello dei Meloni, 1415, 30125 Venezia VE, Italy",
+   "status": "open"
+  },
+  "brunch cafe": {
+   "google": 4.6,
+   "googleN": 4134,
+   "one": 145,
+   "wl": "Brunch Cafe",
+   "addr": "Calle de la Madoneta, 1457, 30125 Venezia VE, Italy",
+   "status": "open"
+  },
+  "fluffy brunch": {
+   "google": 4.6,
+   "googleN": 4134,
+   "one": 145,
+   "wl": "Brunch Cafe",
+   "addr": "Calle de la Madoneta, 1457, 30125 Venezia VE, Italy",
+   "status": "open"
+  },
+  "all'arco": {
+   "google": 4.7,
+   "googleN": 1698,
+   "one": 24,
+   "wl": "Bar All'Arco",
+   "addr": "S. Polo, 436, 30125 Venezia VE, Italy",
+   "status": "open"
+  },
+  "dal moro's fresh pasta to go": {
+   "google": 4.6,
+   "googleN": 20716,
+   "one": 617,
+   "wl": "Dal Moro's",
+   "addr": "Calle de la Casseleria, 30122 Venezia VE, Italy",
+   "status": "open"
+  },
+  "ristorante riviera": {
+   "google": 4.6,
+   "googleN": 1322,
+   "one": 53,
+   "wl": "Ristorante Riviera",
+   "addr": "Fondamenta Zattere Al Ponte Lungo, 1473, 30123 Venezia VE, I",
+   "status": "open"
+  },
+  "la palanca": {
+   "google": 4.6,
+   "googleN": 1778,
+   "one": 36,
+   "wl": "La Palanca",
+   "addr": "Fondamenta Sant'Eufemia, 448, 30133 Venezia VE, Italy",
+   "status": "open"
+  },
+  "locanda cipriani": {
+   "google": 4.7,
+   "googleN": 602,
+   "one": 10,
+   "wl": "Locanda Cipriani",
+   "addr": "Piazza Santa Fosca, 29, 30142 Venezia VE, Italy",
+   "status": "open"
+  },
+  "hostaria castello": {
+   "google": 4.8,
+   "googleN": 1293,
+   "one": 19,
+   "wl": "Hostaria Castello",
+   "addr": "Salizada S. Antonin, 3476, 30122 Venezia VE, Italy",
+   "status": "open"
+  },
+  "la bitta": {
+   "google": 4.7,
+   "googleN": 738,
+   "one": 10,
+   "wl": "La Bitta Venezia",
+   "addr": "C. Lunga S. Barnaba, 2753/A, 30123 Venezia VE, Italy",
+   "status": "open"
+  },
+  "ai mercanti": {
+   "google": 4.6,
+   "googleN": 1421,
+   "one": 48,
+   "wl": "Ai Mercanti",
+   "addr": "Corte Coppo, 4346/a, 30124 Venezia VE, Italy",
+   "status": "open"
+  },
+  "al covo": {
+   "google": 4.5,
+   "googleN": 1067,
+   "one": 40,
+   "wl": "Al Covo",
+   "addr": "Campiello de la Pescaria, 3968, 30122 Venezia VE, Italy",
+   "status": "open"
+  },
+  "bistrot de venise": {
+   "google": 4.6,
+   "googleN": 2819,
+   "one": 82,
+   "wl": "Bistrot de Venise",
+   "addr": "Calle dei Fabbri, 4685, 30124 Venezia VE, Italy",
+   "status": "open"
+  },
+  "la zucca": {
+   "google": 4.5,
+   "googleN": 3293,
+   "one": 173,
+   "wl": "La Zucca",
+   "addr": "C. del Tentor, 1762, 30135 Venezia VE, Italy",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

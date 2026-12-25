@@ -1,0 +1,98 @@
+{
+  "alaska-cruise": [
+    {"town": "Seattle", "url": "https://wanderlog.com/list/geoCategory/74996/where-to-eat-best-restaurants-in-seattle"},
+    {"town": "Juneau", "url": "https://wanderlog.com/list/geoCategory/75088/where-to-eat-best-restaurants-in-juneau"},
+    {"town": "Ketchikan", "url": "https://wanderlog.com/list/geoCategory/75094/where-to-eat-best-restaurants-in-ketchikan"},
+    {"town": "Skagway", "url": "https://wanderlog.com/list/geoCategory/75190/where-to-eat-best-restaurants-in-skagway"}
+  ],
+  "amsterdam": [
+    {"town": "Amsterdam", "url": "https://wanderlog.com/list/geoCategory/74225/where-to-eat-best-restaurants-in-amsterdam"},
+    {"town": "Amsterdam", "url": "https://wanderlog.com/list/geoCategory/29601/best-restaurants-to-have-dinner-in-amsterdam"}
+  ],
+  "anaheim": [
+    {"town": "Anaheim", "url": "https://wanderlog.com/list/geoCategory/75078/where-to-eat-best-restaurants-in-anaheim"},
+    {"town": "Anaheim", "url": "https://wanderlog.com/list/geoCategory/41165/nice-restaurants-and-fine-dining-in-anaheim"}
+  ],
+  "athens": [
+    {"town": "Athens", "url": "https://wanderlog.com/list/geoCategory/74234/where-to-eat-best-restaurants-in-athens"},
+    {"town": "Athens", "url": "https://wanderlog.com/list/geoCategory/29610/best-restaurants-to-have-dinner-in-athens"}
+  ],
+  "bali": [
+    {"town": "Ubud", "url": "https://wanderlog.com/list/geoCategory/73979/where-to-eat-best-restaurants-in-ubud"},
+    {"town": "Seminyak", "url": "https://wanderlog.com/list/geoCategory/74032/where-to-eat-best-restaurants-in-seminyak"}
+  ],
+  "banff": [
+    {"town": "Banff", "url": "https://wanderlog.com/list/geoCategory/74982/where-to-eat-best-restaurants-in-banff"},
+    {"town": "Banff National Park", "url": "https://wanderlog.com/list/geoCategory/74977/where-to-eat-best-restaurants-in-banff-national-park"},
+    {"town": "Canmore", "url": "https://wanderlog.com/list/geoCategory/203185/where-to-eat-best-restaurants-in-canmore"}
+  ],
+  "barcelona": [
+    {"town": "Barcelona", "url": "https://wanderlog.com/list/geoCategory/74218/where-to-eat-best-restaurants-in-barcelona"},
+    {"town": "Barcelona", "url": "https://wanderlog.com/list/geoCategory/29594/best-restaurants-to-have-dinner-in-barcelona"}
+  ],
+  "bend": [
+    {"town": "Bend", "url": "https://wanderlog.com/list/geoCategory/75092/where-to-eat-the-best-restaurants-in-bend"},
+    {"town": "Bend", "url": "https://wanderlog.com/list/geoCategory/30468/best-restaurants-to-have-dinner-in-bend"}
+  ],
+  "berlin": [
+    {"town": "Berlin", "url": "https://wanderlog.com/list/geoCategory/74223/where-to-eat-best-restaurants-in-berlin"},
+    {"town": "Berlin", "url": "https://wanderlog.com/list/geoCategory/29599/best-restaurants-to-have-dinner-in-berlin"}
+  ],
+  "big-island": [
+    {"town": "Kailua-Kona", "url": "https://wanderlog.com/list/geoCategory/75029/where-to-eat-best-restaurants-in-kailua-kona"},
+    {"town": "Hilo", "url": "https://wanderlog.com/list/geoCategory/75132/where-to-eat-the-best-restaurants-in-hilo"}
+  ],
+  "caribbean-cruise": [
+    {"town": "Cozumel", "url": "https://wanderlog.com/list/geoCategory/205901/where-to-eat-best-restaurants-in-cozumel"},
+    {"town": "Grand Cayman", "url": "https://wanderlog.com/list/geoCategory/205686/where-to-eat-best-restaurants-in-grand-cayman"}
+  ],
+  "chicago": [
+    {"town": "Chicago", "url": "https://wanderlog.com/list/geoCategory/74990/where-to-eat-best-restaurants-in-chicago"},
+    {"town": "Chicago", "url": "https://wanderlog.com/list/geoCategory/41077/nice-restaurants-and-fine-dining-in-chicago"}
+  ],
+  "coeur-d-alene": [
+    {"town": "Coeur d'Alene", "url": "https://wanderlog.com/list/geoCategory/203331/where-to-eat-best-restaurants-in-coeur-dalene"},
+    {"town": "Coeur d'Alene", "url": "https://wanderlog.com/list/geoCategory/372363/best-restaurants-to-have-dinner-in-coeur-dalene"}
+  ],
+  "costa-rica": [
+    {"town": "La Fortuna", "url": "https://wanderlog.com/list/geoCategory/75322/where-to-eat-best-restaurants-in-la-fortuna-de-san-carlos"},
+    {"town": "Tamarindo", "url": "https://wanderlog.com/list/geoCategory/75319/where-to-eat-best-restaurants-in-tamarindo"}
+  ],
+  "east-africa-safari": [
+    {"town": "Nairobi", "url": "https://wanderlog.com/list/geoCategory/75330/where-to-eat-best-restaurants-in-nairobi"},
+    {"town": "Arusha", "url": "https://wanderlog.com/list/geoCategory/205422/where-to-eat-best-restaurants-in-arusha"}
+  ],
+  "estes-park": [
+    {"town": "Estes Park", "url": "https://wanderlog.com/list/geoCategory/75133/where-to-eat-best-restaurants-in-estes-park"},
+    {"town": "Rocky Mountain National Park", "url": "https://wanderlog.com/list/geoCategory/75196/where-to-eat-best-restaurants-in-rocky-mountain-national-park"}
+  ],
+  "flathead-glacier": [
+    {"town": "Whitefish", "url": "https://wanderlog.com/list/geoCategory/203370/where-to-eat-best-restaurants-in-whitefish"},
+    {"town": "Kalispell", "url": "https://wanderlog.com/list/geoCategory/203616/where-to-eat-best-restaurants-in-kalispell"}
+  ],
+  "florence": [
+    {"town": "Florence", "url": "https://wanderlog.com/list/geoCategory/74228/where-to-eat-the-best-restaurants-in-florence"},
+    {"town": "Florence", "url": "https://wanderlog.com/list/geoCategory/29604/best-restaurants-to-have-dinner-in-florence"},
+    {"town": "Greve in Chianti", "url": "https://wanderlog.com/list/geoCategory/199049/where-to-eat-best-restaurants-in-greve-in-chianti"}
+  ],
+  "galapagos": [
+    {"town": "Puerto Ayora", "url": "https://wanderlog.com/list/geoCategory/75620/where-to-eat-best-restaurants-in-puerto-ayora"},
+    {"town": "Galapagos Islands", "url": "https://wanderlog.com/list/geoCategory/378482/best-restaurants-to-have-dinner-in-galapagos-islands"},
+    {"town": "Quito", "url": "https://wanderlog.com/list/geoCategory/75533/where-to-eat-the-best-restaurants-in-quito"},
+    {"town": "Guayaquil", "url": "https://wanderlog.com/list/geoCategory/75557/where-to-eat-best-restaurants-in-guayaquil"}
+  ],
+  "grand-canyon-sedona": [
+    {"town": "Sedona", "url": "https://wanderlog.com/list/geoCategory/75027/where-to-eat-best-restaurants-in-sedona"},
+    {"town": "Flagstaff", "url": "https://wanderlog.com/list/geoCategory/75124/where-to-eat-best-restaurants-in-flagstaff"}
+  ],
+  "great-barrier-reef": [
+    {"town": "Cairns", "url": "https://wanderlog.com/list/geoCategory/75448/where-to-eat-best-restaurants-in-cairns"},
+    {"town": "Port Douglas", "url": "https://wanderlog.com/list/geoCategory/75456/where-to-eat-best-restaurants-in-port-douglas"},
+    {"town": "Airlie Beach", "url": "https://wanderlog.com/list/geoCategory/205999/where-to-eat-best-restaurants-in-airlie-beach"}
+  ],
+  "ireland": [
+    {"town": "Dublin", "url": "https://wanderlog.com/list/geoCategory/74230/where-to-eat-best-restaurants-in-dublin"},
+    {"town": "Dublin", "url": "https://wanderlog.com/list/geoCategory/29606/best-restaurants-to-have-dinner-in-dublin"},
+    {"town": "Galway", "url": "https://wanderlog.com/list/geoCategory/74318/where-to-eat-best-restaurants-in-galway"}
+  ]
+}

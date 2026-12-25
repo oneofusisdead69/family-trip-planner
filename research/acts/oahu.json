@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Private doors-off helicopter tour",
+   "category": "sights",
+   "why": "Private flight over Pearl Harbor, the Windward cliffs and North Shore; Magnum includes a champagne landing.",
+   "duration": "1-1.5 hours",
+   "cost": "~$670+ for two; private charters ~$2,000-3,000",
+   "kids": true,
+   "url": "https://www.magnumhelicopters.com",
+   "lux": true
+  },
+  {
+   "name": "Helicopter and private yacht combo",
+   "category": "water",
+   "why": "Circle-island helicopter flight followed by a private yacht charter with champagne.",
+   "duration": "half day",
+   "cost": "~$1,000+/person",
+   "kids": true,
+   "url": "https://www.bluehawaiian.com/en/oahu",
+   "lux": true
+  },
+  {
+   "name": "Pearl Harbor National Memorial (USS Arizona)",
+   "category": "sights",
+   "why": "Moving WWII memorial; book a private guided tour for the Arizona, Missouri and aviation museum with skip-the-line passes.",
+   "duration": "half day",
+   "cost": "Free ($1 reservation); private guide ~$800-1,200/group",
+   "kids": true,
+   "url": "https://www.nps.gov/valr/",
+   "lux": true
+  },
+  {
+   "name": "Battleship Missouri Memorial",
+   "category": "museums",
+   "why": "Walk the deck where WWII ended; Heart of the Missouri tour goes below decks.",
+   "duration": "2 hours",
+   "cost": "~$40/adult",
+   "kids": true,
+   "url": "https://ussmissouri.org",
+   "lux": false
+  },
+  {
+   "name": "Polynesian Cultural Center Super Ambassador package",
+   "category": "shows",
+   "why": "Private guided village tour, Ali'i Luau and platinum seating for the H\u0100 evening show.",
+   "duration": "8 hours",
+   "cost": "~$290-320/adult",
+   "kids": true,
+   "url": "https://polynesia.com/packages/all/super-ambassador-package",
+   "lux": true
+  },
+  {
+   "name": "Kualoa Ranch",
+   "category": "adventure",
+   "why": "Jurassic Park filming sites by UTV, horseback or private tour on a dramatic windward ranch.",
+   "duration": "2-4 hours",
+   "cost": "~$60-170 per tour; private ~$1,000+",
+   "kids": true,
+   "url": "https://www.kualoa.com",
+   "lux": false
+  },
+  {
+   "name": "Private catamaran sunset sail off Waikiki",
+   "category": "water",
+   "why": "Private sail with Diamond Head views and champagne; whales in winter.",
+   "duration": "2 hours",
+   "cost": "~$1,500-3,000/boat",
+   "kids": true,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Hanauma Bay snorkel",
+   "category": "water",
+   "why": "Protected crater bay with the island's best easy snorkeling (reservations required).",
+   "duration": "3 hours",
+   "cost": "$25/adult nonresident",
+   "kids": true,
+   "url": "https://hanaumabaystatepark.com",
+   "lux": false
+  },
+  {
+   "name": "Diamond Head summit hike",
+   "category": "outdoors",
+   "why": "Short, iconic hike to crater-rim views over Waikiki; the one easy hike (reservations required).",
+   "duration": "2 hours",
+   "cost": "$5/person + $10 parking",
+   "kids": true,
+   "url": "https://gostateparks.hawaii.gov/diamondhead",
+   "lux": false
+  },
+  {
+   "name": "SpaHalekulani signature treatment",
+   "category": "relax",
+   "why": "Polynesian-inspired treatments at Waikiki's most refined spa.",
+   "duration": "half day",
+   "cost": "~$250-450/treatment",
+   "kids": false,
+   "url": "https://www.halekulani.com",
+   "lux": true
+  },
+  {
+   "name": "Four Seasons Ko Olina Naupaka Spa",
+   "category": "relax",
+   "why": "Oceanfront spa often rated Oahu's best, with outdoor hales.",
+   "duration": "half day",
+   "cost": "~$250-500/treatment",
+   "kids": false,
+   "url": "https://www.fourseasons.com/oahu/spa/",
+   "lux": true
+  },
+  {
+   "name": "Sunset at House Without a Key",
+   "category": "shows",
+   "why": "Classic Halekulani sunset with mai tais, live Hawaiian music and hula under the kiawe tree.",
+   "duration": "2 hours",
+   "cost": "~$50-100/person",
+   "kids": false,
+   "url": "https://www.halekulani.com",
+   "lux": false
+  },
+  {
+   "name": "Bishop Museum",
+   "category": "museums",
+   "why": "Hawaii's premier museum of Hawaiian and Pacific culture; private curator tours available.",
+   "duration": "2-3 hours",
+   "cost": "~$34/adult",
+   "kids": true,
+   "url": "https://www.bishopmuseum.org",
+   "lux": false
+  },
+  {
+   "name": "Iolani Palace",
+   "category": "sights",
+   "why": "America's only royal palace, with guided tours of the restored rooms.",
+   "duration": "1.5 hours",
+   "cost": "~$30/adult",
+   "kids": true,
+   "url": "https://www.iolanipalace.org",
+   "lux": false
+  },
+  {
+   "name": "Atlantis Submarines Waikiki",
+   "category": "adventure",
+   "why": "Real submarine dive to 100 feet past reefs and wrecks.",
+   "duration": "2 hours",
+   "cost": "~$130/adult",
+   "kids": true,
+   "url": "https://www.atlantisadventures.com",
+   "lux": false
+  },
+  {
+   "name": "Surf lesson on Waikiki Beach",
+   "category": "sports",
+   "why": "Private lesson on Waikiki's gentle rollers, where surfing began.",
+   "duration": "2 hours",
+   "cost": "~$150-250 private",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Whale-watching cruise",
+   "category": "animals",
+   "why": "Humpback season cruise (Dec-Apr) from Waikiki or Ko Olina; private options available.",
+   "duration": "2 hours",
+   "cost": "~$89-129/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Kahala dolphin lagoon encounter",
+   "category": "animals",
+   "why": "Dolphin Quest encounter in the Kahala Hotel's private lagoon.",
+   "duration": "1 hour",
+   "cost": "~$250-400/person",
+   "kids": true,
+   "url": "https://www.dolphinquest.com/oahu",
+   "lux": true
+  },
+  {
+   "name": "North Shore day: Haleiwa and Laniakea turtles",
+   "category": "sights",
+   "why": "Surf town shaved ice and boutiques, plus basking sea turtles at Laniakea.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Waimea Valley",
+   "category": "outdoors",
+   "why": "Easy paved botanical-garden walk to a waterfall on the North Shore.",
+   "duration": "2 hours",
+   "cost": "~$25/adult",
+   "kids": true,
+   "url": "https://www.waimeavalley.net",
+   "lux": false
+  },
+  {
+   "name": "Byodo-In Temple",
+   "category": "sights",
+   "why": "Serene replica of a Japanese temple beneath the Ko'olau cliffs.",
+   "duration": "1 hour",
+   "cost": "~$5/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Luxury Row and Ala Moana Center",
+   "category": "shopping",
+   "why": "Chanel, Herm\u00e8s and more on Kalakaua Avenue plus the open-air Ala Moana Center.",
+   "duration": "2-3 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "https://www.alamoanacenter.com",
+   "lux": false
+  },
+  {
+   "name": "Hilton Hawaiian Village Friday fireworks",
+   "category": "shows",
+   "why": "Weekly Friday fireworks over Waikiki; best from a beachfront bar or private boat.",
+   "duration": "30 minutes",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

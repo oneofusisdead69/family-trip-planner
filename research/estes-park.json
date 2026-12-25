@@ -1,0 +1,701 @@
+{
+ "name": "Estes Park & Rocky Mountain NP",
+ "region": "Colorado",
+ "theme": "mountains",
+ "asof": "2026-12-24",
+ "why": "Elk wandering through town, easy alpine lake hikes and the 12,000-ft Trail Ridge Road make this a wildlife-rich mountain trip for all ages. Best mid-June to mid-September; note RMNP's timed-entry reservations (late May to mid-Oct).",
+ "bestFor": "Wildlife, alpine lakes and classic Rockies",
+ "travel": "Fly to Denver (DEN), then drive ~1h45. Nonstop ~2h30 from LAX, ~2h45 from SEA; door to door ~6h from either. RMNP timed entry (2026: May 22-Oct 18) via Recreation.gov: Bear Lake Road needs a 5am-6pm permit; rest of park 9am-2pm. Book at 8am MT on the 1st of the prior month or 7pm the day before; plus entrance pass.",
+ "stays": [
+  {
+   "name": "YMCA of the Rockies - Estes Park Center",
+   "kind": "hotel",
+   "area": "Edge of RMNP",
+   "price": "$150-450/night",
+   "why": "Lodge rooms to multi-bedroom cabins with pool, horses, crafts and mini golf; the top family pick.",
+   "goodFor": "Two families in cabins",
+   "url": "https://ymcarockies.org/"
+  },
+  {
+   "name": "The Stanley Hotel",
+   "kind": "hotel",
+   "area": "Above downtown",
+   "price": "$300-650/night",
+   "why": "Historic 1909 hotel with suites, ghost tours and big views; fun for older kids.",
+   "goodFor": "Historic splurge",
+   "url": "https://www.stanleyhotel.com/"
+  },
+  {
+   "name": "Della Terra Mountain Chateau",
+   "kind": "hotel",
+   "area": "Fall River Road",
+   "price": "$350-700/night",
+   "why": "Upscale suites near the Fall River entrance; recommended for reunions and groups.",
+   "goodFor": "Upscale groups",
+   "url": "https://www.dellaterramountainchateau.com/"
+  },
+  {
+   "name": "Murphy's River Lodge",
+   "kind": "hotel",
+   "area": "Near downtown",
+   "price": "$150-300/night",
+   "why": "Riverside, indoor pool and free breakfast two blocks from town.",
+   "goodFor": "Pool + breakfast",
+   "url": ""
+  },
+  {
+   "name": "Coyote Mountain Lodge",
+   "kind": "hotel",
+   "area": "Moraine Ave",
+   "price": "$120-220/night",
+   "why": "No-frills value with free breakfast and parking.",
+   "goodFor": "Budget base",
+   "url": ""
+  },
+  {
+   "name": "The Estes Park Resort",
+   "kind": "hotel",
+   "area": "Lake Estes",
+   "price": "$200-400/night",
+   "why": "Lakeside resort with condos and rooms by the Lake Estes trail and marina.",
+   "goodFor": "Lakeside",
+   "url": "https://www.theestesparkresort.com/"
+  },
+  {
+   "name": "Taharaa Mountain Lodge",
+   "kind": "hotel",
+   "area": "Highway 7 above town",
+   "price": "$250-450/night",
+   "why": "Lodge with suites and mountain views, quieter than downtown.",
+   "goodFor": "Quiet views",
+   "url": "https://www.taharaa.com/"
+  },
+  {
+   "name": "Wildwood Inn",
+   "kind": "hotel",
+   "area": "Fall River Road",
+   "price": "$180-500/night",
+   "why": "Suites, cabins and homes under a mile from RMNP, many with hot tubs and kitchens.",
+   "goodFor": "Suites near park",
+   "url": "https://www.thewildwoodinn.com/"
+  },
+  {
+   "name": "Streamside on Fall River",
+   "kind": "hotel",
+   "area": "Fall River Road",
+   "price": "$200-450/night",
+   "why": "Family-friendly village of riverside cabin suites on landscaped acres.",
+   "goodFor": "Riverside cabins",
+   "url": "https://www.streamsidecabins.com/"
+  },
+  {
+   "name": "Murphy's Resort",
+   "kind": "hotel",
+   "area": "Downtown",
+   "price": "$150-300/night",
+   "why": "Large family-oriented property with pool and multi-room units near town.",
+   "goodFor": "Walkable value",
+   "url": ""
+  },
+  {
+   "name": "Rams Horn Village Resort",
+   "kind": "rental",
+   "area": "Near Beaver Meadows entrance",
+   "price": "$250-500/night",
+   "why": "Upscale cabins with full kitchens, hot tubs and a summer pool.",
+   "goodFor": "Cabin with kitchen",
+   "url": "https://www.ramshornvillage.com/"
+  },
+  {
+   "name": "Black Canyon Inn condos",
+   "kind": "rental",
+   "area": "Off MacGregor Ave",
+   "price": "$200-450/night",
+   "why": "One- to three-bedroom condos and a log cabin on 14 secluded acres.",
+   "goodFor": "Secluded condos",
+   "url": ""
+  },
+  {
+   "name": "Fall River Cabins",
+   "kind": "rental",
+   "area": "Fall River Road",
+   "price": "$200-450/night",
+   "why": "Riverside cabins with kitchens and fireplaces close to the park entrance.",
+   "goodFor": "Cabins by the river",
+   "url": ""
+  },
+  {
+   "name": "Fall River Vacation Rentals",
+   "kind": "rental",
+   "area": "Fall River corridor",
+   "price": "$250-600/night",
+   "why": "Homes and cabins near the park, including multi-bedroom options.",
+   "goodFor": "Large homes",
+   "url": ""
+  },
+  {
+   "name": "YMCA family reunion cabins",
+   "kind": "rental",
+   "area": "YMCA of the Rockies",
+   "price": "$400-800/night",
+   "why": "Four- and five-bedroom cabins book up early; ideal for two households.",
+   "goodFor": "Two-family cabin",
+   "url": "https://ymcarockies.org/"
+  },
+  {
+   "name": "Big Thompson Canyon / Glen Haven cabins",
+   "kind": "rental",
+   "area": "East and north of town",
+   "price": "$200-500/night",
+   "why": "Rustic cabins commonly listed on Vrbo, quieter than downtown.",
+   "goodFor": "Quiet cabin",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "Bear Lake and Nymph/Dream Lakes",
+   "category": "outdoors",
+   "why": "Flat Bear Lake loop or 2-mile climb to Dream Lake; needs the Bear Lake Road timed entry or shuttle.",
+   "duration": "half day",
+   "cost": "Park pass $35/car + $2 permit",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Trail Ridge Road drive",
+   "category": "sights",
+   "why": "Highest paved through-road in the US with tundra and elk; usually open late May to mid-Oct.",
+   "duration": "full day",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/planyourvisit/trail-ridge-road.htm"
+  },
+  {
+   "name": "Alpine Visitor Center",
+   "category": "sights",
+   "why": "Exhibits and tundra walk at 11,796 ft on Trail Ridge; watch for altitude.",
+   "duration": "1 hour",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Old Fall River Road",
+   "category": "adventure",
+   "why": "One-way gravel road past waterfalls to the alpine; summer only.",
+   "duration": "2-3 hours",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Sprague Lake loop",
+   "category": "outdoors",
+   "why": "Flat, stroller-friendly lake loop with reflection views.",
+   "duration": "1 hour",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Alberta Falls hike",
+   "category": "outdoors",
+   "why": "1.6-mile round trip to a rushing waterfall; great first hike.",
+   "duration": "2 hours",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Alluvial Fan",
+   "category": "parks",
+   "why": "Boulders and cascades for scrambling near Horseshoe Park.",
+   "duration": "1 hour",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Moraine Park elk viewing",
+   "category": "animals",
+   "why": "Elk and wildlife in the meadows, best at dawn and dusk.",
+   "duration": "1-2 hours",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "RMNP Junior Ranger program",
+   "category": "parks",
+   "why": "Free activity books and ranger talks all summer for ages 12 and under.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/learn/kidsyouth/index.htm"
+  },
+  {
+   "name": "Moraine Park Discovery Center",
+   "category": "museums",
+   "why": "Small nature museum and short trail in a historic lodge (summer).",
+   "duration": "1 hour",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Estes Park Aerial Tramway",
+   "category": "sights",
+   "why": "70-year-old tram to Prospect Mountain views; seasonal May to early Nov.",
+   "duration": "1-2 hours",
+   "cost": "~$20-30/adult",
+   "kids": true,
+   "url": "https://estestram.com/"
+  },
+  {
+   "name": "Mustang Mountain Coaster",
+   "category": "adventure",
+   "why": "2,000-ft gravity coaster on Dry Gulch Road; a kid favorite.",
+   "duration": "1 hour",
+   "cost": "~$25-30/ride",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lake Estes Marina",
+   "category": "water",
+   "why": "Rent paddleboats, kayaks and pontoons on Lake Estes.",
+   "duration": "2 hours",
+   "cost": "~$30-100/hour",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lake Estes Trail bike or walk",
+   "category": "outdoors",
+   "why": "Flat paved loop with elk and mountain views.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sombrero Stables horseback ride",
+   "category": "adventure",
+   "why": "Guided trail rides of 1-2 hours, plus breakfast rides.",
+   "duration": "2 hours",
+   "cost": "~$70-100/person",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "YMCA of the Rockies horseback and activities",
+   "category": "animals",
+   "why": "Pony rides, trail rides and crafts open to day guests.",
+   "duration": "half day",
+   "cost": "Varies",
+   "kids": true,
+   "url": "https://ymcarockies.org/"
+  },
+  {
+   "name": "Stanley Hotel tour",
+   "category": "sights",
+   "why": "Guided history and ghost tours of the Shining hotel.",
+   "duration": "1.5 hours",
+   "cost": "~$30-40/adult",
+   "kids": false,
+   "url": "https://www.stanleyhotel.com/"
+  },
+  {
+   "name": "Estes Park Riverwalk and Elkhorn Avenue",
+   "category": "shopping",
+   "why": "Walk the river through downtown for shops, taffy and fudge.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Estes Park Museum",
+   "category": "museums",
+   "why": "Local history and a historic NPS headquarters building.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rooftop Rodeo",
+   "category": "shows",
+   "why": "Historic high-altitude rodeo with parade; early July (2027: July 5-10).",
+   "duration": "evening",
+   "cost": "~$20-40/person",
+   "kids": true,
+   "url": "https://www.rooftoprodeo.com/"
+  },
+  {
+   "name": "Performance Park summer concerts",
+   "category": "shows",
+   "why": "Free outdoor music evenings in town during summer.",
+   "duration": "evening",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Lily Lake",
+   "category": "outdoors",
+   "why": "Flat loop around a small lake south of town; no timed entry needed.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Gem Lake hike",
+   "category": "outdoors",
+   "why": "3.4-mile round trip to a rock-ringed pool from Lumpy Ridge.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": false,
+   "url": "https://www.nps.gov/romo/"
+  },
+  {
+   "name": "Grand Lake day trip",
+   "category": "sights",
+   "why": "Cross Trail Ridge to a lakeside west-side town with boat rentals.",
+   "duration": "full day",
+   "cost": "Included with park pass",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Fishing the Big Thompson",
+   "category": "sports",
+   "why": "Easy family fishing in town; Colorado licenses needed for 16+.",
+   "duration": "2 hours",
+   "cost": "License ~$15/day",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Snowy Peaks Winery tasting",
+   "category": "relax",
+   "why": "Parents' wine flights and deli; live music some nights.",
+   "duration": "1 hour",
+   "cost": "~$15-20/flight",
+   "kids": false,
+   "url": ""
+  }
+ ],
+ "eats": [
+  {
+   "name": "Notchtop Bakery & Cafe",
+   "cuisine": "American breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Upper Stanley Village",
+   "why": "Often called the best breakfast in town; biscuits and gravy.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Egg of Estes",
+   "cuisine": "Breakfast",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Legendary breakfast burritos and big plates.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Big Horn Restaurant",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Family-run since 1972; where locals go, expect summer waits.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Claire's Restaurant & Bar",
+   "cuisine": "American",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Park Lane",
+   "why": "Cozy patio for breakfast through dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Penelope's World Famous Burgers & Fries",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Downtown",
+   "why": "Toppings-loaded burgers since 1984.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Smokin' Dave's BBQ & Brew",
+   "cuisine": "BBQ",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Brisket, ribs and classic sides; casual and kid-friendly.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.smokindavesbbq.com/"
+  },
+  {
+   "name": "Ed's Cantina & Grill",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Enchilada platters and margaritas on the river.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Bob & Tony's Pizza",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Elkhorn Ave",
+   "why": "Long-running downtown pizza joint.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Snowy Peaks Winery deli",
+   "cuisine": "Deli",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Gourmet deli boards for a mellow lunch.",
+   "diet": "",
+   "kids": false,
+   "url": ""
+  },
+  {
+   "name": "Estes Park Brewery",
+   "cuisine": "Brewpub",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Moraine Ave",
+   "why": "Brewing since 1993; pizza and burgers with a downstairs tasting room.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.epbrewery.com/"
+  },
+  {
+   "name": "Bird & Jim",
+   "cuisine": "Mountain American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Moraine Ave",
+   "why": "Popular farm-to-table spot with hearty regional cooking.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.birdandjim.com/"
+  },
+  {
+   "name": "Twin Owls Steakhouse",
+   "cuisine": "Steakhouse",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Black Canyon Inn",
+   "why": "Steaks and seafood in a historic log lodge.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.twinowls.net/"
+  },
+  {
+   "name": "Dunraven Inn",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Highway 66",
+   "why": "Italian comfort food and its famous Manhattan.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.dunraveninn.com/"
+  },
+  {
+   "name": "Mama Rose's",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Riverwalk",
+   "why": "Estes institution since 1989; lasagna is the specialty.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Poppy's Pizza & Grill",
+   "cuisine": "Pizza / American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Riverwalk",
+   "why": "Riverwalk patio and variety menu for a friendly family dinner.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Sweet Basilico Cafe",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Prospect Village",
+   "why": "True Italian cooking with homemade rolls; generous portions.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cascades Restaurant at The Stanley",
+   "cuisine": "American",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "The Stanley Hotel",
+   "why": "Dinner at the historic hotel; pair with a tour.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.stanleyhotel.com/"
+  },
+  {
+   "name": "The Rock Inn Mountain Tavern",
+   "cuisine": "Mountain comfort food",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Highway 66",
+   "why": "1937 dance hall with bison, steaks, patio views and live music; no reservations.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Wapiti Pub & Steakhouse",
+   "cuisine": "Pub",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Fall River Road",
+   "why": "Nachos, steaks and a kids menu near the park entrance.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Nepal's Cafe",
+   "cuisine": "Nepalese / Indian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Elkhorn Ave",
+   "why": "Himalayan curries and naan; lunch buffet too.",
+   "diet": "Vegetarian/vegan options",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "YMCA of the Rockies dining hall",
+   "cuisine": "Buffet",
+   "meal": "dinner",
+   "price": "$",
+   "area": "YMCA Estes Park Center",
+   "why": "Pay-as-you-go buffet; easy with picky kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://ymcarockies.org/"
+  },
+  {
+   "name": "Antonio's Real New York Pizza",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Downtown",
+   "why": "Acclaimed hand-tossed NY and Sicilian pies; family friendly.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Munchin' House",
+   "cuisine": "Ice cream / candy",
+   "meal": "treats",
+   "price": "$",
+   "area": "Elkhorn Ave",
+   "why": "40 homemade ice cream flavors, fudge and caramel corn.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Laura's Fine Candies",
+   "cuisine": "Fudge / candy",
+   "meal": "treats",
+   "price": "$",
+   "area": "Elkhorn Ave",
+   "why": "Gourmet candy-making for 50 years; classic fudge stop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Taffy Shop",
+   "cuisine": "Saltwater taffy",
+   "meal": "treats",
+   "price": "$",
+   "area": "Elkhorn Ave",
+   "why": "Estes Park's first taffy shop, same recipe since 1935.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Kind Coffee",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Elkhorn Ave",
+   "why": "Local roaster with baked goods on the river.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.kindcoffee.com/"
+  },
+  {
+   "name": "The Sundae Saloon",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown",
+   "why": "Specialty shakes and sundaes, with vegan ice cream.",
+   "diet": "Vegan option",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Danish Cone Factory",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Downtown",
+   "why": "Fresh waffle cones and sweets.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}

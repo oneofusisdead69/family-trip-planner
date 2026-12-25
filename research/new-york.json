@@ -1,0 +1,715 @@
+{
+ "name": "New York City",
+ "region": "New York",
+ "theme": "city",
+ "asof": "2026-12-24",
+ "why": "Museums, parks, Broadway and ferries give every age something huge to do, and the subway makes it easy without a car. Best in late spring (May-June) or fall (Sept-Oct); December is magical but crowded and pricey.",
+ "bestFor": "Museums, Broadway and big-city wow",
+ "travel": "Both households fly into JFK, LGA or Newark (EWR). Nonstop ~5h15-5h45 from LAX, ~5h-5h30 from SEA; add ~45-75 min by taxi/AirTrain into Manhattan.",
+ "stays": [
+  {
+   "name": "Hotel Beacon",
+   "kind": "hotel",
+   "area": "Upper West Side",
+   "price": "$350-550/night",
+   "why": "Large suites with kitchenettes, a walk from Central Park and the Natural History Museum.",
+   "goodFor": "Suites with kitchenette",
+   "url": "https://www.beaconhotel.com"
+  },
+  {
+   "name": "San Carlos Hotel",
+   "kind": "hotel",
+   "area": "Midtown East",
+   "price": "$300-500/night",
+   "why": "One-bedroom family suites around 600 sq ft, big by Manhattan standards.",
+   "goodFor": "Roomy one-bedroom suites",
+   "url": "https://www.sancarloshotel.com"
+  },
+  {
+   "name": "Best Western Plus Hospitality House",
+   "kind": "hotel",
+   "area": "Midtown East",
+   "price": "$300-500/night",
+   "why": "All-suite hotel with suites up to ~1,100 sq ft and kitchens; rare space for two families.",
+   "goodFor": "Very large suites",
+   "url": ""
+  },
+  {
+   "name": "The Peninsula New York",
+   "kind": "hotel",
+   "area": "Midtown / Fifth Ave",
+   "price": "$1,000+/night",
+   "why": "Luxury splurge with a great indoor pool, kids' check-in and welcome toys.",
+   "goodFor": "Luxury with pool",
+   "url": "https://www.peninsula.com/en/new-york"
+  },
+  {
+   "name": "Four Seasons Hotel New York Downtown",
+   "kind": "hotel",
+   "area": "Lower Manhattan",
+   "price": "$900+/night",
+   "why": "Pool, two-bedroom suites with kitchenettes, near the 9/11 Memorial and ferries.",
+   "goodFor": "Luxury two-bedroom suites",
+   "url": "https://www.fourseasons.com/newyorkdowntown/"
+  },
+  {
+   "name": "TRYP by Wyndham Times Square South",
+   "kind": "hotel",
+   "area": "Midtown West",
+   "price": "$200-350/night",
+   "why": "Mid-range pick with two-bedroom suites that sleep up to five.",
+   "goodFor": "Budget two-bedroom suites",
+   "url": ""
+  },
+  {
+   "name": "Lotte New York Palace",
+   "kind": "hotel",
+   "area": "Midtown East",
+   "price": "$450-700/night",
+   "why": "Spacious two-room suites across from St. Patrick's, near Rockefeller Center.",
+   "goodFor": "Upscale two-room suites",
+   "url": "https://www.lottenypalace.com"
+  },
+  {
+   "name": "The New Yorker, A Wyndham Hotel",
+   "kind": "hotel",
+   "area": "Midtown / Penn Station",
+   "price": "$200-350/night",
+   "why": "Family rooms with sofa beds and a 24-hour diner downstairs; good value near Penn Station.",
+   "goodFor": "Value family rooms",
+   "url": "https://www.newyorkerhotel.com"
+  },
+  {
+   "name": "Kimpton Hotel Theta",
+   "kind": "hotel",
+   "area": "Times Square",
+   "price": "$300-450/night",
+   "why": "Time Out family pick steps from Broadway theaters; Kimpton welcomes kids.",
+   "goodFor": "Broadway nights",
+   "url": ""
+  },
+  {
+   "name": "1 Hotel Brooklyn Bridge",
+   "kind": "hotel",
+   "area": "Brooklyn Bridge Park, Brooklyn",
+   "price": "$500-900/night",
+   "why": "One- and two-bedroom suites and connecting rooms beside Brooklyn Bridge Park and Jane's Carousel.",
+   "goodFor": "Brooklyn luxury suites",
+   "url": "https://www.1hotels.com/brooklyn-bridge"
+  },
+  {
+   "name": "New York Marriott at the Brooklyn Bridge",
+   "kind": "hotel",
+   "area": "Downtown Brooklyn",
+   "price": "$250-450/night",
+   "why": "Two-bedroom suites ideal for family groups, a subway hop to Manhattan.",
+   "goodFor": "Brooklyn two-bedroom suites",
+   "url": "https://www.marriott.com/en-us/hotels/nycbk-new-york-marriott-at-the-brooklyn-bridge/"
+  },
+  {
+   "name": "Hyatt House Jersey City",
+   "kind": "hotel",
+   "area": "Newport, Jersey City",
+   "price": "$200-350/night",
+   "why": "Riverfront suites with kitchens, indoor pool and free cribs; PATH train to Manhattan in minutes.",
+   "goodFor": "Value suites with pool",
+   "url": ""
+  },
+  {
+   "name": "AKA Central Park",
+   "kind": "rental",
+   "area": "Midtown near Central Park",
+   "price": "$800-1,400/night",
+   "why": "Furnished two-bedroom residences (850-1,200 sq ft) with kitchens, marketed for family holiday stays.",
+   "goodFor": "Two-family apartment",
+   "url": "https://www.stayaka.com"
+  },
+  {
+   "name": "AKA Times Square",
+   "kind": "rental",
+   "area": "Times Square",
+   "price": "$700-1,200/night",
+   "why": "Two-bedroom serviced apartments with kitchen and living room near the theaters.",
+   "goodFor": "Two-bedroom apartment",
+   "url": "https://www.stayaka.com"
+  },
+  {
+   "name": "The Gardens Sonesta ES Suites",
+   "kind": "rental",
+   "area": "Upper East Side",
+   "price": "$500-800/night",
+   "why": "Two-bedroom apartments with full kitchen fit families of four to six.",
+   "goodFor": "Family of 6 apartment",
+   "url": "https://nyc.sonesta.com/the-gardens/"
+  },
+  {
+   "name": "The Shelburne Sonesta",
+   "kind": "rental",
+   "area": "Murray Hill",
+   "price": "$400-700/night",
+   "why": "One- and two-bedroom apartments with kitchens sleeping up to six.",
+   "goodFor": "Apartment-style value",
+   "url": "https://nyc.sonesta.com/the-shelburne/"
+  },
+  {
+   "name": "The Fifty Sonesta",
+   "kind": "rental",
+   "area": "Midtown East",
+   "price": "$350-600/night",
+   "why": "One-bedroom apartments with full kitchens; book two for two families.",
+   "goodFor": "Side-by-side apartments",
+   "url": "https://nyc.sonesta.com/the-fifty/"
+  },
+  {
+   "name": "Permitted rentals in Downtown Jersey City",
+   "kind": "rental",
+   "area": "Downtown Jersey City / Paulus Hook",
+   "price": "$300-600/night",
+   "why": "NYC all but bans whole-home Airbnbs; Jersey City allows permitted ones near the PATH. Confirm the listing has a city permit.",
+   "goodFor": "Whole-home option",
+   "url": ""
+  }
+ ],
+ "acts": [
+  {
+   "name": "American Museum of Natural History",
+   "category": "museums",
+   "why": "Dinosaur halls, the blue whale and planetarium shows; the top kid museum in town.",
+   "duration": "half day",
+   "cost": "~$28/adult, ~$16/child (suggested for NY residents)",
+   "kids": true,
+   "url": "https://www.amnh.org"
+  },
+  {
+   "name": "The Metropolitan Museum of Art",
+   "category": "museums",
+   "why": "Egyptian temple, armor and the rooftop make a giant museum fun in small doses.",
+   "duration": "half day",
+   "cost": "~$30/adult, under 12 free",
+   "kids": true,
+   "url": "https://www.metmuseum.org"
+  },
+  {
+   "name": "Intrepid Museum",
+   "category": "museums",
+   "why": "Walk an aircraft carrier deck with fighter jets, a space shuttle and a submarine.",
+   "duration": "half day",
+   "cost": "~$36/adult, ~$26/child",
+   "kids": true,
+   "url": "https://www.intrepidmuseum.org"
+  },
+  {
+   "name": "Guggenheim Museum",
+   "category": "museums",
+   "why": "Kids like spiraling up the famous ramp; best for older kids.",
+   "duration": "2 hours",
+   "cost": "~$30/adult, under 12 free",
+   "kids": false,
+   "url": "https://www.guggenheim.org"
+  },
+  {
+   "name": "Museum of Modern Art (MoMA)",
+   "category": "museums",
+   "why": "Starry Night and bold art; family programs on weekends.",
+   "duration": "2-3 hours",
+   "cost": "~$30/adult, under 16 free",
+   "kids": false,
+   "url": "https://www.moma.org"
+  },
+  {
+   "name": "Central Park",
+   "category": "parks",
+   "why": "Playgrounds, rowboats, carousel and Belvedere Castle; skating in winter.",
+   "duration": "half day",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.centralparknyc.org"
+  },
+  {
+   "name": "Central Park Zoo",
+   "category": "animals",
+   "why": "Small, walkable zoo with sea lions, penguins and a children's zoo.",
+   "duration": "2 hours",
+   "cost": "~$20/adult, ~$15/child",
+   "kids": true,
+   "url": "https://centralparkzoo.com"
+  },
+  {
+   "name": "Bronx Zoo",
+   "category": "animals",
+   "why": "One of the biggest city zoos in the US; some exhibits close in winter.",
+   "duration": "full day",
+   "cost": "~$44/person (resellers)",
+   "kids": true,
+   "url": "https://bronxzoo.com"
+  },
+  {
+   "name": "Statue of Liberty & Ellis Island",
+   "category": "sights",
+   "why": "Ferry to Lady Liberty and the immigration museum; book crown/pedestal ahead.",
+   "duration": "half day",
+   "cost": "~$26/adult ferry; islands free",
+   "kids": true,
+   "url": "https://www.nps.gov/stli/"
+  },
+  {
+   "name": "Staten Island Ferry",
+   "category": "sights",
+   "why": "Free 25-minute ride past the Statue of Liberty and skyline.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.siferry.com"
+  },
+  {
+   "name": "Top of the Rock",
+   "category": "sights",
+   "why": "70th-floor views of Central Park and the Empire State Building.",
+   "duration": "1-2 hours",
+   "cost": "~$40-45/adult",
+   "kids": true,
+   "url": "https://www.rockefellercenter.com"
+  },
+  {
+   "name": "SUMMIT One Vanderbilt",
+   "category": "sights",
+   "why": "Mirrored rooms and glass ledges high above Grand Central.",
+   "duration": "1-2 hours",
+   "cost": "~$45-50/person",
+   "kids": true,
+   "url": "https://summitov.com"
+  },
+  {
+   "name": "Edge at Hudson Yards",
+   "category": "sights",
+   "why": "Outdoor sky deck with a glass floor 100 stories up.",
+   "duration": "1 hour",
+   "cost": "~$45-85/person",
+   "kids": true,
+   "url": "https://www.edgenyc.com"
+  },
+  {
+   "name": "The High Line",
+   "category": "outdoors",
+   "why": "Elevated park walk from Hudson Yards to the Meatpacking District.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.thehighline.org"
+  },
+  {
+   "name": "Little Island",
+   "category": "parks",
+   "why": "Whimsical park on piers over the Hudson with free programming, open year-round.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://littleisland.org"
+  },
+  {
+   "name": "Brooklyn Bridge Park & Jane's Carousel",
+   "category": "parks",
+   "why": "Walk the Brooklyn Bridge, then ride a 1922 carousel and play at waterfront playgrounds.",
+   "duration": "half day",
+   "cost": "Free; carousel ~$3/ride",
+   "kids": true,
+   "url": "https://www.brooklynbridgepark.org"
+  },
+  {
+   "name": "Governors Island",
+   "category": "outdoors",
+   "why": "Car-free island with Slide Hill, bikes and hammocks; now open year-round.",
+   "duration": "half day",
+   "cost": "Ferry ~$5/adult, kids free",
+   "kids": true,
+   "url": "https://www.govisland.org"
+  },
+  {
+   "name": "Roosevelt Island Tram",
+   "category": "adventure",
+   "why": "Aerial tram over the East River for the price of a subway ride.",
+   "duration": "1 hour",
+   "cost": "Subway fare (~$3)",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "The Lion King on Broadway",
+   "category": "shows",
+   "why": "Spectacular puppetry; recommended for ages 6+, about 2.5 hours.",
+   "duration": "evening",
+   "cost": "~$100-250/seat",
+   "kids": true,
+   "url": "https://www.lionking.com"
+  },
+  {
+   "name": "Aladdin on Broadway",
+   "category": "shows",
+   "why": "Often called the best first Broadway show; ages 6+.",
+   "duration": "evening",
+   "cost": "~$80-200/seat",
+   "kids": true,
+   "url": "https://aladdinthemusical.com"
+  },
+  {
+   "name": "Wicked on Broadway",
+   "category": "shows",
+   "why": "Long-running favorite best for older kids.",
+   "duration": "evening",
+   "cost": "~$100-250/seat",
+   "kids": false,
+   "url": "https://wickedthemusical.com"
+  },
+  {
+   "name": "New Victory Theater",
+   "category": "shows",
+   "why": "Broadway-area theater making shows just for kids and families.",
+   "duration": "2 hours",
+   "cost": "~$20-50/seat",
+   "kids": true,
+   "url": "https://newvictory.org"
+  },
+  {
+   "name": "Luna Park at Coney Island",
+   "category": "adventure",
+   "why": "Classic boardwalk rides and the beach; open roughly April to October.",
+   "duration": "half day",
+   "cost": "Pay per ride or ~$50-80 wristband",
+   "kids": true,
+   "url": "https://lunaparknyc.com"
+  },
+  {
+   "name": "New York Hall of Science",
+   "category": "museums",
+   "why": "Hands-on science museum in Queens with big bubble experiments.",
+   "duration": "half day",
+   "cost": "~$25/adult, ~$20/child",
+   "kids": true,
+   "url": "https://nysci.org"
+  },
+  {
+   "name": "Museum of Mathematics (MoMath)",
+   "category": "museums",
+   "why": "Playful math exhibits like a square-wheeled tricycle.",
+   "duration": "2 hours",
+   "cost": "~$25/adult, ~$18/child",
+   "kids": true,
+   "url": "https://momath.org"
+  },
+  {
+   "name": "Mercer Labs",
+   "category": "museums",
+   "why": "Immersive digital art museum near the World Trade Center; book timed entry.",
+   "duration": "1-2 hours",
+   "cost": "~$50/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "FAO Schwarz",
+   "category": "shopping",
+   "why": "Iconic toy store at Rockefeller Center with the giant dance-on piano.",
+   "duration": "1 hour",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "https://faoschwarz.com"
+  },
+  {
+   "name": "Chelsea Market",
+   "category": "food",
+   "why": "Indoor food hall for grazing before or after the High Line.",
+   "duration": "1-2 hours",
+   "cost": "Pay as you go",
+   "kids": true,
+   "url": "https://www.chelseamarket.com"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Bubby's",
+   "cuisine": "American diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Tribeca",
+   "why": "Kid-welcoming spot famous for its shareable pancake flight.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Barney Greengrass",
+   "cuisine": "Jewish deli",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Upper West Side",
+   "why": "Century-old smoked-fish and bagel institution; crowded on weekends.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.barneygreengrass.com"
+  },
+  {
+   "name": "Sarabeth's",
+   "cuisine": "American brunch",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Several Manhattan locations",
+   "why": "Lemon-ricotta pancakes and a sweet-and-savory brunch menu.",
+   "diet": "",
+   "kids": true,
+   "url": "https://sarabethsrestaurants.com"
+  },
+  {
+   "name": "Alice's Tea Cup",
+   "cuisine": "Tea room",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Upper West Side",
+   "why": "Storybook tea house with scones and James Beard pancakes; a kid favorite.",
+   "diet": "Vegetarian-friendly",
+   "kids": true,
+   "url": "https://www.alicesteacup.com"
+  },
+  {
+   "name": "New York City Bagel & Coffee House",
+   "cuisine": "Bagels",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Astoria, Queens",
+   "why": "Big space with outdoor seating so kids can spread out over bagels.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Katz's Delicatessen",
+   "cuisine": "Jewish deli",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Lower East Side",
+   "why": "Legendary pastrami sandwiches; good enough to win over picky kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://katzsdelicatessen.com"
+  },
+  {
+   "name": "Joe's Pizza",
+   "cuisine": "Pizza",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Greenwich Village & Times Square",
+   "why": "Classic thin NY slice since 1975; fast and cheap.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.joespizzanyc.com"
+  },
+  {
+   "name": "Los Tacos No. 1",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Chelsea Market & Times Square",
+   "why": "Counter-service tacos under $5 with agua fresca.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.lostacos1.com"
+  },
+  {
+   "name": "Shake Shack",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Madison Square Park (original)",
+   "why": "Burgers and shakes at the original park kiosk; the easy hungry-kid fix.",
+   "diet": "",
+   "kids": true,
+   "url": "https://shakeshack.com"
+  },
+  {
+   "name": "Xi'an Famous Foods",
+   "cuisine": "Northwestern Chinese",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Multiple locations",
+   "why": "Hand-ripped noodles and lamb skewers; quick and cheap.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.xianfoods.com"
+  },
+  {
+   "name": "Eataly Flatiron",
+   "cuisine": "Italian market",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Flatiron",
+   "why": "Italian food hall; the pizza and pasta counter suits families best.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.eataly.com/us_en/"
+  },
+  {
+   "name": "Kaiten Zushi",
+   "cuisine": "Conveyor sushi",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "NoMad",
+   "why": "Kids grab sushi plates off a zippy conveyor belt.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Carmine's",
+   "cuisine": "Family-style Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Upper West Side & Theater District",
+   "why": "Huge platters made for sharing among big groups; reserve ahead.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.carminesnyc.com"
+  },
+  {
+   "name": "Juliana's",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "DUMBO, Brooklyn",
+   "why": "Coal-oven pizza by Patsy Grimaldi; pair with Brooklyn Bridge Park.",
+   "diet": "",
+   "kids": true,
+   "url": "https://julianaspizza.com"
+  },
+  {
+   "name": "Lombardi's",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Nolita",
+   "why": "America's first licensed pizzeria; casual family pies.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.firstpizza.com"
+  },
+  {
+   "name": "Ellen's Stardust Diner",
+   "cuisine": "American diner",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Times Square",
+   "why": "Singing servers belt Broadway tunes at your table.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.ellensstardustdiner.com"
+  },
+  {
+   "name": "Playa Betty's",
+   "cuisine": "California-Mexican",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Upper West Side",
+   "why": "Casual, beachy tacos and burritos near the museum.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Dizzy's on 5th",
+   "cuisine": "New American",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Park Slope, Brooklyn",
+   "why": "Neighborhood spot with kid staples like mac and cheese.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "5 Napkin Burger",
+   "cuisine": "Burgers",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Upper West Side & Hell's Kitchen",
+   "why": "Big burgers plus root-beer floats for kids.",
+   "diet": "",
+   "kids": true,
+   "url": "https://5napkinburger.com"
+  },
+  {
+   "name": "Barking Dog",
+   "cuisine": "American diner",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Midtown East",
+   "why": "Retro '50s diner with comfort food everyone agrees on.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Cowgirl",
+   "cuisine": "Tex-Mex",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "West Village",
+   "why": "Playful decor, a kids' menu with pancakes and a funky gift shop.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Great N.Y. Noodletown",
+   "cuisine": "Cantonese",
+   "meal": "dinner",
+   "price": "$",
+   "area": "Chinatown",
+   "why": "Kid-friendly roast meats and noodle soups at bargain prices.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Levain Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Upper West Side & more",
+   "why": "Giant chocolate chip walnut cookies.",
+   "diet": "",
+   "kids": true,
+   "url": "https://levainbakery.com"
+  },
+  {
+   "name": "Magnolia Bakery",
+   "cuisine": "Bakery",
+   "meal": "treats",
+   "price": "$",
+   "area": "Multiple locations",
+   "why": "Famous cupcakes and banana pudding.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.magnoliabakery.com"
+  },
+  {
+   "name": "Serendipity 3",
+   "cuisine": "Dessert cafe",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Upper East Side",
+   "why": "Whimsical dessert spot known for frozen hot chocolate.",
+   "diet": "",
+   "kids": true,
+   "url": "https://serendipity3.com"
+  },
+  {
+   "name": "Junior's",
+   "cuisine": "Diner & cheesecake",
+   "meal": "treats",
+   "price": "$$",
+   "area": "Times Square & Downtown Brooklyn",
+   "why": "Since 1929; NY cheesecake and diner classics.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.juniorscheesecake.com"
+  }
+ ]
+}

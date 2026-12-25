@@ -1,0 +1,244 @@
+{
+ "acts": [
+  {
+   "name": "Hot air balloon ride",
+   "category": "adventure",
+   "why": "Sunrise flight over vineyards with a champagne brunch; book a private basket for your group.",
+   "duration": "half day (early)",
+   "cost": "~$250-320/person shared; private baskets by quote",
+   "kids": false,
+   "url": "https://balloonrides.com",
+   "lux": true
+  },
+  {
+   "name": "Napa Valley Wine Train",
+   "category": "sights",
+   "why": "Book the Legacy Experience: six-hour rail tour with a four-course onboard meal and winery stops at Charles Krug and V. Sattui.",
+   "duration": "3 hours",
+   "cost": "~$615-675/person Legacy",
+   "kids": true,
+   "url": "https://www.winetrain.com",
+   "lux": true
+  },
+  {
+   "name": "Safari West",
+   "category": "animals",
+   "why": "Open-vehicle safari through a 400-acre Sonoma preserve with giraffes, zebras and rhinos; ask about private-vehicle tours.",
+   "duration": "3 hours",
+   "cost": "~$100+/person; private tours extra",
+   "kids": true,
+   "url": "https://safariwest.com",
+   "lux": false
+  },
+  {
+   "name": "Castello di Amorosa",
+   "category": "sights",
+   "why": "Medieval-style castle winery with towers and dungeon; book the guided tour and reserve tasting.",
+   "duration": "2 hours",
+   "cost": "~$45+/adult tour, kids less",
+   "kids": true,
+   "url": "https://www.castellodiamorosa.com",
+   "lux": false
+  },
+  {
+   "name": "Old Faithful Geyser of California",
+   "category": "sights",
+   "why": "Geyser erupts every 20-40 minutes, often with a rainbow; goats and sheep to pet.",
+   "duration": "1 hour",
+   "cost": "~$20/adult, ~$10/child",
+   "kids": true,
+   "url": "https://www.oldfaithfulgeyser.com",
+   "lux": false
+  },
+  {
+   "name": "Oxbow Public Market",
+   "category": "food",
+   "why": "Downtown Napa food hall with oysters, tacos, pie, and Gott's; everyone picks their own.",
+   "duration": "1-2 hours",
+   "cost": "Free entry",
+   "kids": true,
+   "url": "https://oxbowpublicmarket.com",
+   "lux": false
+  },
+  {
+   "name": "Cornerstone Sonoma",
+   "category": "parks",
+   "why": "Free walk-through art gardens with a children's garden, shops, and cafes.",
+   "duration": "1-2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.cornerstonesonoma.com",
+   "lux": false
+  },
+  {
+   "name": "Armstrong Redwoods State Natural Reserve",
+   "category": "outdoors",
+   "why": "The one easy outing: flat trails among giant coast redwoods, less crowded than Muir Woods.",
+   "duration": "2 hours",
+   "cost": "~$10/vehicle",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Sonoma Plaza and Mission San Francisco Solano",
+   "category": "sights",
+   "why": "California's largest town plaza with a playground, duck pond, and the last of the California missions.",
+   "duration": "2 hours",
+   "cost": "Free plaza; ~$3 mission",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Napa Valley Vine Trail bike ride",
+   "category": "sports",
+   "why": "Flat, paved path through vineyards from Napa to Yountville; rentals in town.",
+   "duration": "2-3 hours",
+   "cost": "~$40-60/bike",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Sonoma Coast and Bodega Bay",
+   "category": "outdoors",
+   "why": "Scenic drive to seals and whale spotting (Dec-Apr) about 45 minutes from Santa Rosa.",
+   "duration": "full day",
+   "cost": "Free; some $8 day use",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Calistoga mud bath and mineral soak",
+   "category": "relax",
+   "why": "Calistoga's classic treatment, best at Spa Solage's mud-bath ritual or Indian Springs' mineral pool.",
+   "duration": "2 hours",
+   "cost": "~$100-250/person",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Healdsburg Plaza",
+   "category": "shopping",
+   "why": "Shady square ringed with tasting rooms, boutiques and some of Sonoma's best restaurants.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Francis Ford Coppola Winery pool",
+   "category": "water",
+   "why": "Resort-style pool with cabins, bocce, and movie props; food and wine delivered poolside (summer).",
+   "duration": "half day",
+   "cost": "Pool passes ~$50+/person",
+   "kids": true,
+   "url": "https://www.francisfordcoppolawinery.com",
+   "lux": false
+  },
+  {
+   "name": "Lagunitas Brewing patio",
+   "category": "relax",
+   "why": "Big outdoor patio in Petaluma with music; kids welcome with food.",
+   "duration": "2 hours",
+   "cost": "Pay as you go",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private chauffeured wine tour",
+   "category": "food",
+   "why": "Custom day with a driver-guide in a luxury SUV, mixing cult-cab estates and seated tastings.",
+   "duration": "6 hours",
+   "cost": "~$600-1,200 per vehicle plus tastings",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Opus One tasting",
+   "category": "food",
+   "why": "Seated tastings of the famous Bordeaux-style blend at the Oakville estate; reservations open the first of each month, two months out.",
+   "duration": "1-1.5 hours",
+   "cost": "~$100-250/person",
+   "kids": false,
+   "url": "https://www.opusonewinery.com/plan-your-visit/",
+   "lux": true
+  },
+  {
+   "name": "Far Niente cave tasting",
+   "category": "food",
+   "why": "Tour of the 1885 Oakville estate and caves with a seated tasting; the Cave Collection adds library wines and food pairings.",
+   "duration": "1.5 hours",
+   "cost": "~$150-295/person",
+   "kids": false,
+   "url": "https://www.exploretock.com/farnientewinery/",
+   "lux": true
+  },
+  {
+   "name": "Schramsberg sparkling wine cave tour",
+   "category": "food",
+   "why": "Candlelit tour of hand-dug caves and a tasting of the sparkling wine served at White House state dinners.",
+   "duration": "1.5 hours",
+   "cost": "~$90-125/person",
+   "kids": false,
+   "url": "https://www.schramsberg.com/",
+   "lux": true
+  },
+  {
+   "name": "Hands-on cooking class at the CIA at Copia",
+   "category": "food",
+   "why": "Culinary Institute of America classes and private group classes in downtown Napa, with wine.",
+   "duration": "2-5 hours",
+   "cost": "~$150-250/person; private by quote",
+   "kids": false,
+   "url": "https://www.ciafoodies.com/cia-california-copia-classes/",
+   "lux": true
+  },
+  {
+   "name": "Helicopter flight to Napa with tasting and lunch",
+   "category": "adventure",
+   "why": "VIP helicopter trip from the Bay Area over the Golden Gate to a vineyard tasting and lunch, max six guests.",
+   "duration": "3 hours",
+   "cost": "~$1,000+/person (check current price)",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Resort spa day",
+   "category": "relax",
+   "why": "Treatments and pools at the Auberge du Soleil spa, Four Seasons, Stanly Ranch's Halehouse or the Fairmont Sonoma's mineral baths.",
+   "duration": "half day",
+   "cost": "~$250-450 per treatment",
+   "kids": false,
+   "url": "",
+   "lux": true
+  },
+  {
+   "name": "Michelin tasting dinner in Yountville",
+   "category": "food",
+   "why": "Thomas Keller's three-star French Laundry, or Bouchon and Auberge du Soleil's restaurant if a table can't be had.",
+   "duration": "3-4 hours",
+   "cost": "~$400+/person at French Laundry",
+   "kids": false,
+   "url": "https://www.thomaskeller.com/tfl",
+   "lux": true
+  },
+  {
+   "name": "Yountville village stroll",
+   "category": "shopping",
+   "why": "Walkable village of tasting rooms, galleries and Bouchon Bakery between Michelin restaurants.",
+   "duration": "2 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "",
+   "lux": false
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "soul de cuba cafe": {
+   "google": 4.7,
+   "googleN": 672,
+   "one": 9,
+   "wl": "Soul de Cuba Cafe",
+   "addr": "1169 Sunset Dr, Kelowna, BC V1Y 9W7, Canada",
+   "status": "open"
+  },
+  "pur & simple": {
+   "google": 4.7,
+   "googleN": 2313,
+   "one": 66,
+   "wl": "Pür & Simple",
+   "addr": "1575 Banks Rd Unit 100, Kelowna, BC V1X 8B7, Canada",
+   "status": "open"
+  },
+  "the bench market": {
+   "google": 4.5,
+   "googleN": 1001,
+   "one": 29,
+   "wl": "The Bench Market",
+   "addr": "368 Vancouver Ave, Penticton, BC V2A 1A5, Canada",
+   "status": "temp"
+  },
+  "little hobo soup & sandwich shop": {
+   "google": 4.9,
+   "googleN": 1711,
+   "one": 6,
+   "wl": "Little Hobo Soup & Sandwich Shop",
+   "addr": "596 Leon Ave, Kelowna, BC V1Y 6J6, Canada",
+   "status": "open"
+  },
+  "da silva vineyards and winery": {
+   "google": 4.5,
+   "googleN": 260,
+   "one": 16,
+   "wl": "Da Silva Vineyards and Winery",
+   "addr": "375 Upper Bench Rd N, Penticton, BC V2A 8T2, Canada",
+   "status": "open"
+  },
+  "bouchons bistro": {
+   "google": 4.5,
+   "googleN": 603,
+   "one": 27,
+   "wl": "Bouchons Bistro",
+   "addr": "1180 Sunset Dr, Kelowna, BC V1Y 9W6, Canada",
+   "status": "open"
+  },
+  "la casa ouzeria": {
+   "google": 4.6,
+   "googleN": 980,
+   "one": 30,
+   "wl": "La Casa Ouzeria Restaurant",
+   "addr": "1090 Main St, Penticton, BC V2A 5E5, Canada",
+   "status": "open"
+  },
+  "dawett fine indian cuisine": {
+   "google": 4.6,
+   "googleN": 4231,
+   "one": 254,
+   "wl": "Dawett Fine Indian Cuisine",
+   "addr": "1435 Ellis St, Kelowna, BC V1Y 2A3, Canada",
+   "status": "open"
+  }
+ },
+ "drop": [
+  "The Dream Cafe"
+ ],
+ "dropinfo": [
+  [
+   "The Dream Cafe",
+   "The Dream Cafe",
+   "67 Colourful, Front St, Penticton, BC V2A 1H2, Canada"
+  ]
+ ],
+ "add": [
+  {
+   "name": "JOEY Kelowna",
+   "cuisine": "Canadian",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Kelowna",
+   "why": "JOEY Kelowna is a contemporary dining spot offering a diverse menu of international and regional dishes.",
+   "diet": "",
+   "kids": false,
+   "url": "https://joeyrestaurants.com/location/joey-kelowna",
+   "google": 4.8,
+   "googleN": 8432,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 8432.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Gratify",
+   "cuisine": "Lunch",
+   "meal": "treats",
+   "price": "",
+   "area": "Penticton",
+   "why": "If you're on the lookout for a delightful and health-conscious dining experience, look no further than Gratify Foods.",
+   "diet": "",
+   "kids": false,
+   "url": "https://gratifyhealth.ca/",
+   "google": 4.9,
+   "googleN": 240,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 240.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Anarchy Coffee Roasters",
+   "cuisine": "Coffee shop",
+   "meal": "breakfast",
+   "price": "",
+   "area": "Kelowna",
+   "why": "Anarchy Coffee Roasters is a cozy and welcoming coffee shop that offers exceptional medium and dark roast coffee varieties like Alpenglow, Backroads, Dawn Patrol, and The Traveller.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 336,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 336.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Komorebi Cafe and Healing Art Studio",
+   "cuisine": "Cafe",
+   "meal": "treats",
+   "price": "",
+   "area": "Kelowna",
+   "why": "Nestled in the heart of downtown Kelowna, BC, Komorebi Cafe & Healing Art Studio is a delightful pet-friendly haven that beautifully blends nature-inspired aesthetics with Japanese culinary traditions.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.9,
+   "googleN": 252,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 252.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "The Restaurant at Poplar Grove",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "",
+   "area": "Penticton",
+   "why": "The Restaurant at Poplar Grove, perched on the scenic slopes of Munson Mountain, offers an unforgettable dining experience that perfectly complements its stunning surroundings.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.poplargrove.ca/Restaurant",
+   "google": 4.8,
+   "googleN": 215,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 215.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Pizzeria Tratto Napoletana",
+   "cuisine": "Pizza",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Penticton",
+   "why": "Pizzeria Tratto Napoletana is a must-visit in Penticton, offering a delightful Neapolitan dining experience.",
+   "diet": "",
+   "kids": false,
+   "url": "",
+   "google": 4.7,
+   "googleN": 942,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 942.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 4,
+  "lunch": 6,
+  "dinner": 9,
+  "treats": 3
+ }
+}

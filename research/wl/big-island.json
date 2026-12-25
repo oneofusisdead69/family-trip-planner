@@ -1,0 +1,151 @@
+{
+ "asof": "2026-12",
+ "upd": {
+  "kona wave cafe": {
+   "google": 4.6,
+   "googleN": 636,
+   "one": 19,
+   "wl": "Kona Wave Cafe",
+   "addr": "75-5669 Ali‘i Dr #1109, Kailua-Kona, HI 96740",
+   "status": "open"
+  },
+  "hawaiian style cafe": {
+   "google": 4.5,
+   "googleN": 4371,
+   "one": 150,
+   "wl": "Hawaiian Style Cafe Hilo",
+   "addr": "681 Manono St, Hilo, HI 96720",
+   "status": "open"
+  },
+  "paul's place": {
+   "google": 4.7,
+   "googleN": 471,
+   "one": 22,
+   "wl": "Paul's Place",
+   "addr": "132 Punahoa St, Hilo, HI 96720",
+   "status": "open"
+  },
+  "pau hana poke": {
+   "google": 4.8,
+   "googleN": 961,
+   "one": 12,
+   "wl": "Pau Hana Poke",
+   "addr": "73-5617 Maiau St Bay 10, Kailua-Kona, HI 96740",
+   "status": "open"
+  },
+  "da poke shack": {
+   "google": 4.6,
+   "googleN": 2692,
+   "one": 69,
+   "wl": "Da Poke Shack",
+   "addr": "76-6246 Ali‘i Dr, Kailua-Kona, HI 96740",
+   "status": "open"
+  },
+  "island ono loa grill": {
+   "google": 4.6,
+   "googleN": 1754,
+   "one": 33,
+   "wl": "Island Ono Loa Grill",
+   "addr": "75-5799 Ali‘i Dr Ste A4a, Kailua-Kona, HI 96740",
+   "status": "open"
+  },
+  "moon & turtle": {
+   "google": 4.7,
+   "googleN": 730,
+   "one": 21,
+   "wl": "Moon and Turtle",
+   "addr": "51 Kalakaua St, Hilo, HI 96720",
+   "status": "open"
+  },
+  "original big island shave ice": {
+   "google": 4.5,
+   "googleN": 2372,
+   "one": 34,
+   "wl": "Big Island Grill",
+   "addr": "75-5702 Kuakini Hwy, Kailua-Kona, HI 96740",
+   "status": "open"
+  }
+ },
+ "drop": [],
+ "dropinfo": [],
+ "add": [
+  {
+   "name": "Kohanaiki Beach Park",
+   "cuisine": "Public beach",
+   "meal": "dinner",
+   "price": "",
+   "area": "Kailua-Kona",
+   "why": "Kohanaiki Beach Park, also known as Pine Trees Beach, is a serene beachfront park and popular camping area located north of Pine Trees Surfing Beach in Kailua-Kona.",
+   "diet": "",
+   "kids": false,
+   "url": "https://hawaiicounty.ehawaii.gov/camping/all,details,57824.html",
+   "google": 4.7,
+   "googleN": 891,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 891.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "La'aloa Beach Park (aka Magic Sands)",
+   "cuisine": "Public beach",
+   "meal": "dinner",
+   "price": "",
+   "area": "Kailua-Kona",
+   "why": "Magic Sands Beach Park, also known as White Sands or Laaloa Beach, is a small yet stunning beach located about 4 miles south of central Kailua-Kona.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.parks.hawaiicounty.gov/Home/Components/FacilityDirectory/FacilityDirectory/579/",
+   "google": 4.6,
+   "googleN": 5392,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 1% of 5392.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Kona Brewing Co.",
+   "cuisine": "Brewery",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Kailua-Kona",
+   "why": "Kona Brewing Co. is a delightful microbrewery located in Kailua-Kona, Hawaii, that offers an inviting atmosphere perfect for families and friends alike.",
+   "diet": "",
+   "kids": false,
+   "url": "https://konabrewinghawaii.com/",
+   "google": 4.5,
+   "googleN": 4531,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 3% of 4531.",
+   "src": "wanderlog"
+  },
+  {
+   "name": "Beach Tree Restaurant & Bar",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Kailua-Kona",
+   "why": "Nestled within the Four Seasons Resort, Beach Tree Restaurant offers a sophisticated beachside dining experience.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.fourseasons.com/hualalai/dining/restaurants/beach_tree/",
+   "google": 4.6,
+   "googleN": 539,
+   "yelp": null,
+   "yelpN": null,
+   "rvv": "ok",
+   "rvw": "1-star Google reviews: 2% of 539.",
+   "src": "wanderlog"
+  }
+ ],
+ "have": {
+  "breakfast": 5,
+  "lunch": 9,
+  "dinner": 7,
+  "treats": 3
+ }
+}

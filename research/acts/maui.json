@@ -1,0 +1,234 @@
+{
+ "acts": [
+  {
+   "name": "Blue Hawaiian private helicopter charter",
+   "category": "sights",
+   "why": "Private helicopter for up to 6 over West Maui waterfalls, Molokai sea cliffs or Haleakala, routed to your wishes.",
+   "duration": "1-2 hours",
+   "cost": "~$3,000-6,000/charter",
+   "kids": true,
+   "url": "https://www.bluehawaiian.com/en/maui",
+   "lux": true
+  },
+  {
+   "name": "Helicopter tour with exclusive landing",
+   "category": "sights",
+   "why": "First-class Maui and Molokai flight with a landing at a private site.",
+   "duration": "1.5 hours",
+   "cost": "~$500-700/person",
+   "kids": true,
+   "url": "https://www.fourseasons.com/maui/experiences/airborne-adventures/",
+   "lux": true
+  },
+  {
+   "name": "Private catamaran whale watch",
+   "category": "animals",
+   "why": "Private sailing catamaran with hydrophone to hear and see humpbacks (Dec-Apr).",
+   "duration": "3 hours",
+   "cost": "~$1,500-3,000/boat",
+   "kids": true,
+   "url": "https://www.pacificwhale.org/content/private-charter",
+   "lux": true
+  },
+  {
+   "name": "Private sunset sail off Kaanapali or Wailea",
+   "category": "water",
+   "why": "Your own catamaran with champagne and pupus at sunset; Four Seasons runs one from Wailea.",
+   "duration": "2 hours",
+   "cost": "~$2,000-4,000/boat",
+   "kids": true,
+   "url": "https://www.fourseasons.com/maui/experiences/aquatic-escapades/private-catamaran-sunset-sail/",
+   "lux": true
+  },
+  {
+   "name": "Molokini and Turtle Town snorkel",
+   "category": "water",
+   "why": "Snorkel the crystal-clear Molokini crater and swim with turtles; book Trilogy or a private charter.",
+   "duration": "5 hours",
+   "cost": "~$200/adult shared; private ~$3,000",
+   "kids": true,
+   "url": "https://www.sailtrilogy.com",
+   "lux": true
+  },
+  {
+   "name": "Lanai day trip by ferry or private catamaran",
+   "category": "sights",
+   "why": "Dolphins at Hulopoe Bay, lunch at Four Seasons Lanai and Sweetheart Rock.",
+   "duration": "full day",
+   "cost": "~$60 ferry; private charter ~$4,000+",
+   "kids": true,
+   "url": "https://www.fourseasons.com/lanai/",
+   "lux": true
+  },
+  {
+   "name": "Private Haleakala sunrise tour",
+   "category": "outdoors",
+   "why": "Watch sunrise above the clouds at 10,000 feet with a private guide handling the reservation and driving; the one nature outing.",
+   "duration": "5 hours",
+   "cost": "~$1,000-1,500/vehicle (or $30 park fee self-drive)",
+   "kids": true,
+   "url": "https://www.nps.gov/hale/",
+   "lux": true
+  },
+  {
+   "name": "Road to Hana private guided tour",
+   "category": "sights",
+   "why": "Private driver-guide for the waterfalls, black-sand Waianapanapa and banana bread stops; mostly scenic driving.",
+   "duration": "full day",
+   "cost": "~$1,200-2,000/vehicle",
+   "kids": true,
+   "url": "https://www.hawaii-guide.com/maui/road-to-hana",
+   "lux": true
+  },
+  {
+   "name": "Four Seasons private wine class and Fire & Wine dinner",
+   "category": "food",
+   "why": "Sommelier-led tastings and blind-pairing dinner at Four Seasons Maui.",
+   "duration": "2-3 hours",
+   "cost": "~$150-400/person",
+   "kids": false,
+   "url": "https://www.fourseasons.com/maui/dining/",
+   "lux": true
+  },
+  {
+   "name": "Maui Wine tasting at Ulupalakua",
+   "category": "food",
+   "why": "Seated wine and food pairing at the historic upcountry ranch winery.",
+   "duration": "1.5 hours",
+   "cost": "~$30-60/person",
+   "kids": false,
+   "url": "https://www.mauiwine.com",
+   "lux": false
+  },
+  {
+   "name": "Spa Grande at Grand Wailea",
+   "category": "relax",
+   "why": "Hawaii's largest spa, newly rebuilt in 2026, with terme baths and lomi lomi massage.",
+   "duration": "half day",
+   "cost": "~$250-500/treatment",
+   "kids": false,
+   "url": "https://www.grandwailea.com",
+   "lux": true
+  },
+  {
+   "name": "Kapalua Plantation Course golf",
+   "category": "sports",
+   "why": "Home of the PGA Tour's season opener with sweeping ocean views.",
+   "duration": "5 hours",
+   "cost": "~$400-500/round",
+   "kids": false,
+   "url": "https://www.golfatkapalua.com",
+   "lux": true
+  },
+  {
+   "name": "Old Lahaina Luau",
+   "category": "shows",
+   "why": "Maui's most authentic luau with premium seating options; check reopening status after the Lahaina fire.",
+   "duration": "3 hours",
+   "cost": "~$230+/adult",
+   "kids": true,
+   "url": "https://www.oldlahainaluau.com",
+   "lux": false
+  },
+  {
+   "name": "Te Au Moana Luau",
+   "category": "shows",
+   "why": "Oceanfront Wailea luau at the Wailea Beach Resort with Polynesian dance and fire knife.",
+   "duration": "3 hours",
+   "cost": "~$265/adult",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Maui Ocean Center",
+   "category": "animals",
+   "why": "Top aquarium with a walk-through shark tunnel and humpback dome theater.",
+   "duration": "2-3 hours",
+   "cost": "~$50/adult",
+   "kids": true,
+   "url": "https://mauioceancenter.com",
+   "lux": false
+  },
+  {
+   "name": "Turtle Town kayak and snorkel",
+   "category": "water",
+   "why": "Guided kayak and snorkel with green sea turtles off Makena.",
+   "duration": "3 hours",
+   "cost": "~$99-125/person",
+   "kids": true,
+   "url": "https://www.hawaiianpaddlesports.com",
+   "lux": false
+  },
+  {
+   "name": "Black Rock snorkel at Kaanapali",
+   "category": "water",
+   "why": "Easy reef and turtle snorkel off Kaanapali Beach plus the sunset cliff-dive ceremony.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Private surf lesson",
+   "category": "sports",
+   "why": "One-on-one lesson on gentle waves in Kihei or Lahaina.",
+   "duration": "2 hours",
+   "cost": "~$150-250/person",
+   "kids": true,
+   "url": "",
+   "lux": false
+  },
+  {
+   "name": "Kapalua Ziplines",
+   "category": "adventure",
+   "why": "Dual ziplines over West Maui's mountain valleys.",
+   "duration": "3 hours",
+   "cost": "$180-250/person",
+   "kids": true,
+   "url": "https://www.kapaluaziplines.com",
+   "lux": false
+  },
+  {
+   "name": "Surfing Goat Dairy",
+   "category": "animals",
+   "why": "Upcountry goat farm with cheese tastings.",
+   "duration": "1 hour",
+   "cost": "$33/adult",
+   "kids": true,
+   "url": "https://surfinggoatdairy.com",
+   "lux": false
+  },
+  {
+   "name": "Ali'i Kula Lavender Farm",
+   "category": "parks",
+   "why": "Lavender fields and tea on the slopes of Haleakala with panoramic views.",
+   "duration": "1 hour",
+   "cost": "$3/person",
+   "kids": true,
+   "url": "https://www.aliikulalavender.com",
+   "lux": false
+  },
+  {
+   "name": "The Shops at Wailea",
+   "category": "shopping",
+   "why": "Luxury boutiques like Louis Vuitton and Tiffany steps from the Wailea resorts.",
+   "duration": "2 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "https://theshopsatwailea.com",
+   "lux": false
+  },
+  {
+   "name": "Whalers Village",
+   "category": "shopping",
+   "why": "Oceanfront shopping and dining on Kaanapali Beach with free hula shows.",
+   "duration": "2 hours",
+   "cost": "Free to browse",
+   "kids": true,
+   "url": "https://www.whalersvillage.com",
+   "lux": false
+  }
+ ]
+}

@@ -1,0 +1,688 @@
+{
+ "name": "Whistler",
+ "region": "British Columbia, Canada",
+ "theme": "snow",
+ "asof": "2026-12-24",
+ "why": "North America's biggest ski resort has top-rated kids' ski school, a car-free village, and tons of off-slope fun like tubing, skating, and light walks. Best mid-December to March for snow; avoid holiday weeks for lower prices and open lesson spots.",
+ "bestFor": "Big-mountain family ski week",
+ "travel": "LA household: nonstop LAX-YVR ~2h50, then 2h Sea-to-Sky drive or shuttle (~6h door to door). Seattle household: drive ~5h with border crossing (winter tires required on Sea-to-Sky Oct-Mar), or fly SEA-YVR ~1h then shuttle (~4.5h).",
+ "stays": [
+  {
+   "name": "Fairmont Chateau Whistler",
+   "kind": "hotel",
+   "area": "Upper Village (Blackcomb)",
+   "price": "$450-900/night",
+   "why": "True ski-in/ski-out at the Blackcomb base with pools; kids 5 and under eat free.",
+   "goodFor": "Ski-in/out luxury",
+   "url": "https://www.fairmont.com/whistler/"
+  },
+  {
+   "name": "Four Seasons Resort Whistler",
+   "kind": "hotel",
+   "area": "Upper Village",
+   "price": "$550-1,100/night",
+   "why": "Most luxurious resort in town with ski concierge and shuttle; roomy suites and residences.",
+   "goodFor": "Splurge with service",
+   "url": "https://www.fourseasons.com/whistler/"
+  },
+  {
+   "name": "Pan Pacific Whistler Mountainside",
+   "kind": "hotel",
+   "area": "Whistler Village base",
+   "price": "$400-800/night",
+   "why": "Self-catering suites steps from both Whistler and Blackcomb gondolas; heated pool.",
+   "goodFor": "Ski-in/out suites",
+   "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-whistler-mountainside.html"
+  },
+  {
+   "name": "Pan Pacific Whistler Village Centre",
+   "kind": "hotel",
+   "area": "Whistler Village",
+   "price": "$300-600/night",
+   "why": "Suites with kitchens in the heart of the village, short walk to the gondolas.",
+   "goodFor": "Central kitchen suites",
+   "url": "https://www.panpacific.com/en/hotels-and-resorts/pp-whistler-village-centre.html"
+  },
+  {
+   "name": "The Westin Resort & Spa, Whistler",
+   "kind": "hotel",
+   "area": "Whistler Village base",
+   "price": "$350-750/night",
+   "why": "All-suite resort at the base of Whistler Mountain with pools; often named best for families.",
+   "goodFor": "Ski-in suites + pool",
+   "url": "https://www.marriott.com/en-us/hotels/yvrwh-the-westin-resort-and-spa-whistler/overview/"
+  },
+  {
+   "name": "Hilton Whistler Resort & Spa",
+   "kind": "hotel",
+   "area": "Whistler Village",
+   "price": "$280-550/night",
+   "why": "Steps from the Whistler gondola with a large outdoor pool and family rooms.",
+   "goodFor": "Pool near gondola",
+   "url": "https://www.hilton.com/"
+  },
+  {
+   "name": "Delta Hotels Whistler Village Suites",
+   "kind": "hotel",
+   "area": "Village North",
+   "price": "$200-400/night",
+   "why": "Suites with kitchens and a pool, close to Olympic Plaza skating.",
+   "goodFor": "Value kitchen suites",
+   "url": "https://www.marriott.com/en-us/hotels/yvrdw-delta-hotels-whistler-village-suites/overview/"
+  },
+  {
+   "name": "Crystal Lodge & Suites",
+   "kind": "hotel",
+   "area": "Whistler Village",
+   "price": "$150-350/night",
+   "why": "Home-style 1- to 3-bedroom suites in the village, good for two families.",
+   "goodFor": "Multi-bedroom suites",
+   "url": "https://www.crystal-lodge.com/"
+  },
+  {
+   "name": "Evolution Whistler",
+   "kind": "hotel",
+   "area": "Creekside",
+   "price": "$170-350/night",
+   "why": "Condo-style suites with kitchens right at the quieter Creekside gondola base.",
+   "goodFor": "Creekside ski access",
+   "url": "https://www.evolutionwhistler.com/"
+  },
+  {
+   "name": "Nita Lake Lodge",
+   "kind": "hotel",
+   "area": "Creekside",
+   "price": "$250-500/night",
+   "why": "Lakeside boutique lodge with heated pool and hot tubs; shuttle to Creekside lifts.",
+   "goodFor": "Quiet lakeside",
+   "url": "https://www.nitalakelodge.com/"
+  },
+  {
+   "name": "Summit Lodge Boutique Hotel",
+   "kind": "hotel",
+   "area": "Village North",
+   "price": "$180-350/night",
+   "why": "Top guest scores, kitchenettes, and outdoor pool a short walk from lifts.",
+   "goodFor": "Boutique value",
+   "url": "https://www.summitlodge.com/"
+  },
+  {
+   "name": "Aava Whistler Hotel",
+   "kind": "hotel",
+   "area": "Whistler Village",
+   "price": "$120-250/night",
+   "why": "Budget-friendly village hotel with outdoor pool; standard rooms are smaller.",
+   "goodFor": "Budget base",
+   "url": "https://www.aavawhistlerhotel.com/"
+  },
+  {
+   "name": "Aspens on Blackcomb",
+   "kind": "rental",
+   "area": "Blackcomb Benchlands",
+   "price": "$350-700/night",
+   "why": "Ski-in/ski-out condo complex with heated pool, three hot tubs, and ski valet.",
+   "goodFor": "Ski-in/out condos",
+   "url": ""
+  },
+  {
+   "name": "Woodrun Lodge",
+   "kind": "rental",
+   "area": "Upper Village",
+   "price": "$300-600/night",
+   "why": "2-bedroom condos sleeping 6 near Blackcomb lifts with pool and hot tub.",
+   "goodFor": "Two families, one condo",
+   "url": ""
+  },
+  {
+   "name": "Glacier's Reach",
+   "kind": "rental",
+   "area": "Village North",
+   "price": "$250-500/night",
+   "why": "Condos walking distance to lifts, restaurants, and shops; pool, hot tub, gym.",
+   "goodFor": "Walkable condo",
+   "url": ""
+  },
+  {
+   "name": "Marketplace Lodge",
+   "kind": "rental",
+   "area": "Village North",
+   "price": "$200-400/night",
+   "why": "Superb-value condos with a grocery store on the doorstep.",
+   "goodFor": "Budget condo + groceries",
+   "url": ""
+  },
+  {
+   "name": "Whistler private homes and townhomes",
+   "kind": "rental",
+   "area": "Benchlands, Creekside, Alta Vista",
+   "price": "$600-1,500/night",
+   "why": "Multi-bedroom chalets and townhomes with hot tubs that fit two households.",
+   "goodFor": "Two-family chalet",
+   "url": "https://www.whistlerblackcomb.com/plan-your-trip/stay/deals-and-packages/vacation-rentals.aspx"
+  }
+ ],
+ "acts": [
+  {
+   "name": "Whistler Blackcomb lift tickets",
+   "category": "sports",
+   "why": "8,000+ acres across two mountains; buy early, as day passes sell out at peak.",
+   "duration": "full day",
+   "cost": "~$140/adult, $73/child (ages 7-12) per day",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/"
+  },
+  {
+   "name": "Whistler Kids Snow School",
+   "category": "sports",
+   "why": "Full-day group lessons for ages 3-12 at Whistler, Blackcomb, and Creekside; books out on holidays.",
+   "duration": "full day",
+   "cost": "From ~$290/child per day (lift not included)",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/plan-your-trip/ski-and-ride-lessons"
+  },
+  {
+   "name": "Teen ski and snowboard camps",
+   "category": "sports",
+   "why": "Multi-day camps for ages 13-18 to ride with peers at their level.",
+   "duration": "2 days",
+   "cost": "~$500/teen for 2 days",
+   "kids": false,
+   "url": "https://www.whistler.com/skiing/ski-school/teen-lessons/"
+  },
+  {
+   "name": "Private family ski lesson",
+   "category": "sports",
+   "why": "One instructor for the whole family, with lift-line priority; great for mixed abilities.",
+   "duration": "half day",
+   "cost": "~$700+ per lesson",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/plan-your-trip/ski-and-ride-lessons"
+  },
+  {
+   "name": "PEAK 2 PEAK Gondola",
+   "category": "sights",
+   "why": "Record-breaking gondola between the two peaks; non-skiers ride with a sightseeing pass.",
+   "duration": "2 hours",
+   "cost": "~$75/adult, $40/child sightseeing",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/"
+  },
+  {
+   "name": "bubly Tube Park",
+   "category": "adventure",
+   "why": "Lift-served snow tubing lanes on Blackcomb; no ski skills needed.",
+   "duration": "2 hours",
+   "cost": "~$40/adult, $30/child",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/"
+  },
+  {
+   "name": "Ancient Cedars snowshoe tour",
+   "category": "outdoors",
+   "why": "Guided snowshoe through old-growth cedars with a campfire cookout.",
+   "duration": "half day",
+   "cost": "~$130/adult, $100/child",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Scandinave Spa Whistler",
+   "category": "relax",
+   "why": "Outdoor hot pools, cold plunges, and saunas by Lost Lake; quiet, adults only (19+).",
+   "duration": "half day",
+   "cost": "~$110/adult",
+   "kids": false,
+   "url": "https://www.scandinave.com/whistler/"
+  },
+  {
+   "name": "Ziptrek Ecotours",
+   "category": "adventure",
+   "why": "Winter zipline tours of 3-5 lines over Fitzsimmons Creek.",
+   "duration": "3 hours",
+   "cost": "~$140/adult, $110/child",
+   "kids": false,
+   "url": "https://www.ziptrek.com/"
+  },
+  {
+   "name": "Audain Art Museum",
+   "category": "museums",
+   "why": "BC art including Emily Carr and First Nations masks; kids under 19 free.",
+   "duration": "1-2 hours",
+   "cost": "~$25/adult, kids free",
+   "kids": true,
+   "url": "https://audainartmuseum.com/"
+  },
+  {
+   "name": "Squamish Lil'wat Cultural Centre",
+   "category": "museums",
+   "why": "Indigenous art, longhouse, and guided tours; Cultural Pass saves with Audain.",
+   "duration": "1-2 hours",
+   "cost": "~$25/adult, $10/child",
+   "kids": true,
+   "url": "https://slcc.ca/"
+  },
+  {
+   "name": "Whistler Olympic Plaza skating",
+   "category": "sports",
+   "why": "Free outdoor rink in the village with ~$5 skate rentals; winter only.",
+   "duration": "1-2 hours",
+   "cost": "Free, ~$5 rentals",
+   "kids": true,
+   "url": "https://www.whistler.ca/"
+  },
+  {
+   "name": "Olympic Plaza Snow Zone",
+   "category": "parks",
+   "why": "Free sledding hill for little kids next to the rink.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.whistler.ca/"
+  },
+  {
+   "name": "Vallea Lumina",
+   "category": "shows",
+   "why": "Magical 1km night light walk in the forest at Cougar Mountain; about 45 minutes.",
+   "duration": "2 hours",
+   "cost": "~$35/adult, $20/child",
+   "kids": true,
+   "url": "https://www.vallealumina.com/"
+  },
+  {
+   "name": "Whistler Olympic Park",
+   "category": "outdoors",
+   "why": "2010 Olympic venue in Callaghan Valley for cross-country, snowshoeing, and tobogganing.",
+   "duration": "half day",
+   "cost": "~$30/adult day pass, kids discounted",
+   "kids": true,
+   "url": "https://www.whistlersportlegacies.com/"
+  },
+  {
+   "name": "Lost Lake Park Nordic trails",
+   "category": "outdoors",
+   "why": "Groomed cross-country and snowshoe trails steps from the village with rentals.",
+   "duration": "2 hours",
+   "cost": "~$25/adult trail pass",
+   "kids": true,
+   "url": "https://www.whistler.ca/"
+  },
+  {
+   "name": "Fire & Ice Show",
+   "category": "shows",
+   "why": "Free Sunday-evening show of skiers jumping a flaming ring at Skiers Plaza; winter.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.whistler.com/"
+  },
+  {
+   "name": "Snowmobile tour",
+   "category": "adventure",
+   "why": "Guided sled rides up Blackcomb's backcountry roads; family tours for older kids.",
+   "duration": "3 hours",
+   "cost": "~$200+/driver",
+   "kids": false,
+   "url": "https://www.canadianwilderness.com/"
+  },
+  {
+   "name": "Dog sledding",
+   "category": "animals",
+   "why": "Mush with a team of huskies through the Soo Valley; a top family splurge.",
+   "duration": "half day",
+   "cost": "~$250/adult, $150/child",
+   "kids": true,
+   "url": "https://www.canadianwilderness.com/"
+  },
+  {
+   "name": "Meadow Park Sports Centre",
+   "category": "water",
+   "why": "Municipal pool with lazy river, kids' area, and ice rink for a rest day.",
+   "duration": "2 hours",
+   "cost": "~$10/adult, $5/child",
+   "kids": true,
+   "url": "https://www.whistler.ca/"
+  },
+  {
+   "name": "Ice fishing on Green Lake",
+   "category": "outdoors",
+   "why": "Guided ice fishing with gear provided; conditions-dependent midwinter.",
+   "duration": "half day",
+   "cost": "~$200/person",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Escape! Whistler",
+   "category": "adventure",
+   "why": "Themed escape rooms for families on a stormy afternoon.",
+   "duration": "1 hour",
+   "cost": "~$35/person",
+   "kids": false,
+   "url": "https://www.escapewhistler.com/"
+  },
+  {
+   "name": "Whistler Museum",
+   "category": "museums",
+   "why": "Small museum on Whistler's ski and Olympic history.",
+   "duration": "1 hour",
+   "cost": "~$10/adult, kids small fee",
+   "kids": true,
+   "url": "https://www.whistlermuseum.org/"
+  },
+  {
+   "name": "Sea to Sky Gondola",
+   "category": "sights",
+   "why": "Squamish gondola with suspension bridge and snowshoe trails on the drive up.",
+   "duration": "half day",
+   "cost": "~$70/adult, $30/child",
+   "kids": true,
+   "url": "https://www.seatoskygondola.com/"
+  },
+  {
+   "name": "Brandywine Falls",
+   "category": "outdoors",
+   "why": "Short walk to a 70m waterfall just south of Whistler; snowshoes may be needed in winter.",
+   "duration": "1 hour",
+   "cost": "Free",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Whistler Village stroll and shopping",
+   "category": "shopping",
+   "why": "Car-free pedestrian village of shops, candy stores, and holiday lights.",
+   "duration": "2 hours",
+   "cost": "Free",
+   "kids": true,
+   "url": "https://www.whistler.com/"
+  }
+ ],
+ "eats": [
+  {
+   "name": "Purebread",
+   "cuisine": "Bakery cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Local bakery famous for loaded buns, scones, and coffee before the lifts.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.purebread.ca/"
+  },
+  {
+   "name": "Portobello Market & Fresh Eatery",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Upper Village",
+   "why": "Quick breakfast skillet bowls and sandwiches at the Fairmont, by Blackcomb base.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.fairmont.com/whistler/dining/"
+  },
+  {
+   "name": "Gone Village Eatery",
+   "cuisine": "Cafe",
+   "meal": "breakfast",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Cheap, hearty breakfasts tucked behind the village shops.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Southside Diner",
+   "cuisine": "Diner",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Creekside",
+   "why": "All-day breakfast diner near Creekside gondola.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Crepe Montagne",
+   "cuisine": "French crepes",
+   "meal": "breakfast",
+   "price": "$$",
+   "area": "Whistler Village",
+   "why": "Sweet and savory crepes kids love.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Peaked Pies",
+   "cuisine": "Australian meat pies",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Fast, easy hand pies for breakfast, lunch, or dinner.",
+   "diet": "Veggie pies",
+   "kids": true,
+   "url": "https://www.peakedpies.com/"
+  },
+  {
+   "name": "El Furry",
+   "cuisine": "Mexican",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Good-value burritos and tacos with kid favorites in a fun setting.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Splitz Grill",
+   "cuisine": "Burgers",
+   "meal": "lunch",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Build-your-own burgers and fries; quick refuel.",
+   "diet": "Veggie burgers",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Mongolie Grill",
+   "cuisine": "Stir-fry",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Whistler Village",
+   "why": "Pick-your-own stir-fry bowls cooked on a big grill.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Roundhouse Lodge",
+   "cuisine": "Cafeteria",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Top of Whistler Gondola",
+   "why": "On-mountain lunch with big views; easy for skiers.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/"
+  },
+  {
+   "name": "Whistler Brewhouse",
+   "cuisine": "Pub fare",
+   "meal": "lunch",
+   "price": "$$",
+   "area": "Village North",
+   "why": "Japanese-style booth seats kids enjoy; burgers and pizza.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Araxi",
+   "cuisine": "West Coast",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Village Square",
+   "why": "One of Whistler's best and oldest restaurants; a parents' splurge.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.araxi.com/"
+  },
+  {
+   "name": "Bearfoot Bistro",
+   "cuisine": "Fine dining",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Whistler Village",
+   "why": "Canada's 100 Best regular with an ice vodka room; special-occasion pick.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.bearfootbistro.com/"
+  },
+  {
+   "name": "Sushi Village",
+   "cuisine": "Japanese",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Whistler Village",
+   "why": "Lively local favorite; no reservations under 6, so arrive early.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.sushivillage.com/"
+  },
+  {
+   "name": "Rimrock Cafe",
+   "cuisine": "Seafood",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Creekside",
+   "why": "Cozy, seasonal seafood spot known for consistent service.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.rimrockwhistler.com/"
+  },
+  {
+   "name": "Bar Oso",
+   "cuisine": "Spanish tapas",
+   "meal": "dinner",
+   "price": "$$$",
+   "area": "Whistler Village",
+   "why": "Shareable Spanish small plates from the Il Caminetto group.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.baroso.ca/"
+  },
+  {
+   "name": "Il Caminetto",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$$$",
+   "area": "Whistler Village",
+   "why": "Refined Italian, a classic Whistler fine-dining room.",
+   "diet": "",
+   "kids": false,
+   "url": "https://www.ilcaminetto.ca/"
+  },
+  {
+   "name": "The Old Spaghetti Factory",
+   "cuisine": "Italian",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Whistler Village",
+   "why": "Popular, kid- and wallet-friendly pasta spot.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.oldspaghettifactory.ca/"
+  },
+  {
+   "name": "Caramba!",
+   "cuisine": "Mediterranean",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Whistler Village",
+   "why": "Relaxed pizza and pasta with a kids' menu.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Hunter Gather",
+   "cuisine": "Barbecue",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Whistler Village",
+   "why": "Smoked meats and local beer in a casual room.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Earls Kitchen + Bar Whistler",
+   "cuisine": "Casual",
+   "meal": "dinner",
+   "price": "$$",
+   "area": "Upper Village",
+   "why": "Reliable menu for everyone with a kids' menu, by Blackcomb base.",
+   "diet": "",
+   "kids": true,
+   "url": "https://earls.ca/"
+  },
+  {
+   "name": "Christine's on Blackcomb",
+   "cuisine": "West Coast",
+   "meal": "lunch",
+   "price": "$$$",
+   "area": "Rendezvous Lodge, Blackcomb",
+   "why": "On-mountain sit-down lunch with big views; book ahead.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.whistlerblackcomb.com/"
+  },
+  {
+   "name": "COWS Whistler",
+   "cuisine": "Ice cream",
+   "meal": "treats",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Handmade ice cream in waffle cones and a fun gift shop.",
+   "diet": "",
+   "kids": true,
+   "url": "https://www.cows.ca/"
+  },
+  {
+   "name": "Lucia Gelato",
+   "cuisine": "Gelato",
+   "meal": "treats",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Rich gelato and hot chocolate after skiing.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Moguls Coffee Beans",
+   "cuisine": "Coffee",
+   "meal": "treats",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Local coffee and baked goods in the village square.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  },
+  {
+   "name": "Rocky Mountain Chocolate Factory",
+   "cuisine": "Chocolate",
+   "meal": "treats",
+   "price": "$",
+   "area": "Whistler Village",
+   "why": "Candy apples and fudge made in-store.",
+   "diet": "",
+   "kids": true,
+   "url": ""
+  }
+ ]
+}
