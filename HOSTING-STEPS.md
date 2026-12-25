@@ -1,44 +1,43 @@
-# Getting the planner hosted: your steps
+# Moving the planner to Google (Firebase): your steps
 
-Claude builds the code. These steps need your own accounts, so only you can do them.
-About 20 minutes in total.
+GitHub is done: the repository is public and Pages is on. These steps need your Google login and card, so only you can do them.
+About 20 minutes. Do them on a computer, not a phone.
 
-## 1. GitHub repository (2 min)
-- Use the "New repository" form Claude opened, named `family-trip`.
-- **Public** is easiest: GitHub Pages is free for public repositories. No passwords or keys go in the code; the family's data lives in Firebase.
-- **Private** works too, but GitHub Pages on a private repository needs a paid GitHub plan (Pro, about $4 a month).
-
-## 2. Firebase project (10 min), at https://console.firebase.google.com
-1. **Add project**, name it `family-trip` (Google Analytics: off).
-2. **Upgrade to the Blaze plan** (bottom-left, "Upgrade").
+## 1. Create the Firebase project (10 min), at https://console.firebase.google.com
+1. **Create a project**, name it `family-trip-planner`. Turn Google Analytics **off**.
+2. **Upgrade to the Blaze plan** (bottom-left of the sidebar, "Upgrade").
    - It's pay-as-you-go and needs a card. A family's use should fit the free allowance.
-   - Set a budget alert of $5 when it asks.
+   - When it offers a budget alert, set it to $5.
    - Blaze is required for the server function that calls Claude, and for photo storage.
-3. **Build → Authentication → Get started → Sign-in method → Email/Password**:
-   - Turn on **Email link (passwordless sign-in)**.
-   - Under **Settings → Authorized domains**, add `<your-github-username>.github.io`.
-4. **Build → Firestore Database → Create database**: production mode, location `us-west1` (or nearest).
+3. **Build → Authentication → Get started**:
+   - On **Sign-in method**, choose **Email/Password**, turn on **Email link (passwordless sign-in)**, then **Save**.
+   - On **Settings → Authorized domains**, click **Add domain** and enter `oneofusisdead69.github.io`.
+4. **Build → Firestore Database → Create database**: production mode, location `us-west1`.
 5. **Build → Storage → Get started**: production mode, same location.
-6. **Project settings (gear) → General → Your apps → Web (</>)**:
-   - Register the app as `family-trip`.
-   - Copy the `firebaseConfig` block and paste it to Claude. It isn't secret.
+6. **Project settings (gear icon, top left) → General → Your apps**:
+   - Click the **Web** icon (`</>`) and register the app as `family-trip-planner`. Skip Hosting.
+   - Copy the `firebaseConfig = { ... }` block and paste it to Claude. It isn't secret.
 
-## 3. Keys for automatic deploys (5 min). Never paste these into chat
-1. **Firebase key:** in Firebase, go to **Project settings → Service accounts → Generate new private key**. That downloads a JSON file.
-   - That key's account needs a few more permissions: at https://console.cloud.google.com/iam-admin/iam (your Firebase project), edit the `firebase-adminsdk` account and add **Cloud Functions Admin**, **Service Account User**, **Secret Manager Admin** and **Firebase Rules Admin**.
-2. **Save it in GitHub:** in the repository, go to **Settings → Secrets and variables → Actions → New repository secret**.
-   - Name: `FIREBASE_SERVICE_ACCOUNT`
-   - Value: the whole JSON file's contents.
-3. **Anthropic key:** create an API key at https://console.anthropic.com, then add another repository secret.
-   - Name: `ANTHROPIC_API_KEY`
-   - Value: the key.
-   - Set a monthly spend limit in the Anthropic console.
-4. **Turn on Pages:** in the repository, go to **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+## 2. Add 3 secrets in GitHub (8 min). Never paste these into chat
+They all go here: https://github.com/oneofusisdead69/family-trip-planner/settings/secrets/actions → **New repository secret**.
 
-## 4. Tell Claude
-- Your GitHub username.
-- The `firebaseConfig` block.
-- The family email addresses that should be allowed in. You can change these later in Planner settings.
+1. **`OWNER_EMAIL`**: the email you'll sign in with. It stays private; the public site only has a scrambled fingerprint of it.
+2. **`FIREBASE_SERVICE_ACCOUNT`**: lets GitHub deploy the database rules and server function.
+   - In Firebase, go to **Project settings → Service accounts → Generate new private key**. That downloads a JSON file.
+   - That account needs four more permissions. Open https://console.cloud.google.com/iam-admin/iam (pick the project at the top) and click the pencil next to `firebase-adminsdk-…`. Add these roles, then **Save**:
+     - **Cloud Functions Admin**
+     - **Service Account User**
+     - **Secret Manager Admin**
+     - **Firebase Rules Admin**
+   - Paste the whole JSON file's contents as the secret's value, then delete the downloaded file.
+3. **`ANTHROPIC_API_KEY`**: for Claude searches.
+   - Create a key at https://console.anthropic.com/settings/keys and paste it as the value.
+   - Set a monthly spend limit under Billing ($20 is plenty).
 
-Claude then pushes the code. GitHub deploys it automatically, and the planner is live at
-`https://<your-github-username>.github.io/family-trip/`.
+## 3. Tell Claude "done" and paste the firebaseConfig block
+Claude fills in the settings and pushes. GitHub then deploys everything, and the flyer's QR code starts opening the Firebase version.
+
+## 4. Then, on the planner
+1. Open the planner from the flyer link and sign in with your `OWNER_EMAIL` address.
+2. Open **Planner settings → Family list** and add the other five people's email addresses. They live only in the database, never in the code.
+3. Claude will give you a backup file of the current planner; import it at `…/family-trip-planner/import-data.html`.

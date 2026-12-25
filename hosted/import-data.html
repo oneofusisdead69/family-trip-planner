@@ -58,7 +58,9 @@ const email = lc(user.email);
 const cfgRef = FS.doc(db, 'meta', 'config');
 let cfg = {};
 try { const s = await FS.getDoc(cfgRef); cfg = s.exists() ? s.data() : {}; } catch (e) { /* not allowed to read */ }
-if (email !== lc(CFG.ownerEmail) && email !== lc(cfg.ownerEmail)) { status(`Only the organizer can import data. You are signed in as ${email}.`, 'err'); throw new Error('not owner'); }
+const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
+const isOrganizer = (CFG.ownerEmail && email === lc(CFG.ownerEmail)) || (CFG.ownerHash && (await sha(email)) === CFG.ownerHash) || email === lc(cfg.ownerEmail);
+if (!isOrganizer) { status(`Only the organizer can import data. You are signed in as ${email}.`, 'err'); throw new Error('not owner'); }
 if (!cfg.ownerEmail) { status('Open the planner once first so it can set itself up, then come back.', 'err'); throw new Error('no config'); }
 status(`Signed in as ${email}. Choose the backup file.`);
 $('#pick').hidden = false;

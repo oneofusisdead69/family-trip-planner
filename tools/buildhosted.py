@@ -112,17 +112,28 @@ def html_escape(v):
 
 def main():
     cfg = load_config()
-    owner = cfg['ownerEmail'].strip().lower()
+    # The organizer's email comes from the OWNER_EMAIL environment variable (a GitHub secret), so it never
+    # appears in the public repository or site; config.js may hold one for local builds only.
+    owner = (os.environ.get('OWNER_EMAIL') or cfg.get('ownerEmail') or '').strip().lower()
     project = cfg['firebase'].get('projectId', '')
-    placeholder = 'fill_me' in owner or 'FILL_ME' in json.dumps(cfg['firebase'])
+    placeholder = not owner or 'fill_me' in owner or 'FILL_ME' in json.dumps(cfg['firebase'])
+    if not owner:
+        owner = 'fill_me_owner@example.com'
 
     for d in (DIST, BUILD):
         shutil.rmtree(d, ignore_errors=True)
         os.makedirs(d)
 
     n_blob = build_index(cfg)
-    for f in ('config.js', 'fvp-codec.js', 'firebase-shim.js', 'import-data.html'):
+    for f in ('fvp-codec.js', 'firebase-shim.js', 'import-data.html'):
         shutil.copyfile(os.path.join(HOSTED, f), os.path.join(DIST, f))
+    # Public config: the organizer's email is replaced by its SHA-256.
+    import hashlib
+    pub = {k: v for k, v in cfg.items() if k != 'ownerEmail'}
+    pub['ownerHash'] = hashlib.sha256(owner.encode()).hexdigest()
+    if os.environ.get('FVP_TEST_KEEP_EMAIL'):
+        pub['ownerEmail'] = owner
+    write(os.path.join(DIST, 'config.js'), '// Built by tools/buildhosted.py from hosted/config.js\nwindow.FVP_CONFIG = ' + json.dumps(pub, indent=2) + ';\n')
     shutil.copytree(os.path.join(ROOT, 'pc'), os.path.join(DIST, 'pc'))
     n_libx, n_lib = build_libdocs()
     write(os.path.join(DIST, '404.html'), NOT_FOUND)

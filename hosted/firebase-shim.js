@@ -27,6 +27,8 @@
   const codec = window.FVPCodec;
   const lc = s => String(s || '').trim().toLowerCase();
   const ownerConst = lc(CFG.ownerEmail);
+  // The public config carries only a SHA-256 of the organizer's email (ownerHash), never the email itself.
+  const sha256 = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, '0')).join('');
 
   // ---------- errors in the shapes the app understands ----------
   const err = (code, message) => Object.assign(new Error(message || code), { code });
@@ -111,7 +113,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
   }
 
   // ---------- Firebase loading ----------
-  const configured = !!(CFG.firebase && CFG.firebase.apiKey && !/FILL_ME/.test(CFG.firebase.apiKey + CFG.firebase.projectId) && ownerConst && !/fill_me/.test(ownerConst));
+  const configured = !!(CFG.firebase && CFG.firebase.apiKey && !/FILL_ME/.test(CFG.firebase.apiKey + CFG.firebase.projectId) && ((!!ownerConst && !/fill_me/.test(ownerConst)) || /^[0-9a-f]{64}$/.test(CFG.ownerHash || '')));
   let sdkP = null;
   function sdk() {
     return sdkP || (sdkP = Promise.all(['app', 'auth', 'firestore', 'storage', 'functions'].map(m => import(CDN + 'firebase-' + m + '.js')))
@@ -208,7 +210,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
       showMessage("Can't reach the family plan", 'Check your internet connection, then reload the page.');
       throw e;
     }
-    const isOwner = email === ownerConst || (!!cfg && lc(cfg.ownerEmail) === email);
+    const isOwner = (!!ownerConst && email === ownerConst) || (!!CFG.ownerHash && (await sha256(email)) === CFG.ownerHash) || (!!cfg && lc(cfg.ownerEmail) === email);
     if (!cfg) {
       if (!isOwner) return notAllowed(A, auth, email, 'setup');
       cfg = { ownerEmail: email, members: [], ids: {} };

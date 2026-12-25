@@ -28,6 +28,8 @@ jobs:
         with:
           python-version: '3.12'
       - name: Build hosted/dist
+        env:
+          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
         run: python3 tools/buildhosted.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
@@ -67,6 +69,8 @@ jobs:
       - name: Build rules and function settings
         if: env.HAS_SA == 'true'
         id: cfg
+        env:
+          OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
         run: |
           python3 tools/buildhosted.py
           echo "project=$(python3 -c "import json;s=open('hosted/config.js').read();print(json.loads(s[s.index('{'):s.rindex('}')+1])['firebase']['projectId'])")" >> "$GITHUB_OUTPUT"

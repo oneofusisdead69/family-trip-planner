@@ -14,7 +14,7 @@ const DIST = path.resolve('hosted/dist');
 const RULES = fs.readFileSync('hosted/build/firestore.rules', 'utf8');
 const OWNER = 'mom@example.com';
 const CDN = 'https://www.gstatic.com/firebasejs/13.5.1/';
-const TEST_CONFIG = `window.FVP_CONFIG=${JSON.stringify({ ownerEmail: OWNER, functionsRegion: 'us-central1', dailyClaudeCap: 40, firebase: { apiKey: 'fake-key', authDomain: 'demo-fvp.firebaseapp.com', projectId: 'demo-fvp', storageBucket: 'demo-fvp.firebasestorage.app', appId: 'fake' } })};`;
+const TEST_CONFIG = `window.FVP_CONFIG=${JSON.stringify({ ownerHash: require('crypto').createHash('sha256').update(OWNER).digest('hex'), functionsRegion: 'us-central1', dailyClaudeCap: 40, firebase: { apiKey: 'fake-key', authDomain: 'demo-fvp.firebaseapp.com', projectId: 'demo-fvp', storageBucket: 'demo-fvp.firebasestorage.app', appId: 'fake' } })};`;
 const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
 
 // ---------- rules port ----------
