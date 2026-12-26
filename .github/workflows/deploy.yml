@@ -73,22 +73,22 @@ jobs:
         working-directory: hosted
         run: npx --yes firebase-tools@16 deploy --only firestore:rules --project "$PROJECT" --non-interactive --force
       - name: Deploy storage rules (photos)
-        if: env.HAS_SA == 'true' && env.HAS_OWNER == 'true'
+        if: env.HAS_SA == 'true' && env.HAS_OWNER == 'true' && env.BILLING == '1'
         continue-on-error: true
         working-directory: hosted
         run: npx --yes firebase-tools@16 deploy --only storage --project "$PROJECT" --non-interactive --force
       - name: Install function dependencies
-        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true'
+        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true' && env.BILLING == '1'
         working-directory: hosted/functions
         run: npm ci
       - name: Store ANTHROPIC_API_KEY as a function secret
-        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true'
+        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true' && env.BILLING == '1'
         working-directory: hosted
         env:
           KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: printf '%s' "$KEY" | npx --yes firebase-tools@16 functions:secrets:set ANTHROPIC_API_KEY --data-file=- --project "$PROJECT" --non-interactive --force
       - name: Deploy the Claude function
-        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true'
+        if: env.HAS_SA == 'true' && env.HAS_KEY == 'true' && env.HAS_OWNER == 'true' && env.BILLING == '1'
         working-directory: hosted
         run: npx --yes firebase-tools@16 deploy --only functions --project "$PROJECT" --non-interactive --force
       - name: Remove credentials

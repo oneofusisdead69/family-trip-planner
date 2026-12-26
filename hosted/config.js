@@ -5,6 +5,7 @@ window.FVP_CONFIG = {
   "ownerEmail": "",
   "functionsRegion": "us-central1",
   "dailyClaudeCap": 15,
+  "live": false,
   "untilReadyUrl": "https://claude.ai/artifact/7cd2GvvEnd8KNMgHD3NpRL",
   "firebase": {
     "apiKey": "FILL_ME",

@@ -17,14 +17,17 @@ api() { curl -sS -H "Authorization: Bearer $TOKEN" -H "x-goog-user-project: $P" 
 echo "::group::Enable APIs"
 gcloud services enable --project "$P" \
   firebase.googleapis.com firestore.googleapis.com firebaserules.googleapis.com identitytoolkit.googleapis.com \
-  firebasestorage.googleapis.com storage.googleapis.com cloudfunctions.googleapis.com cloudbuild.googleapis.com \
-  run.googleapis.com artifactregistry.googleapis.com secretmanager.googleapis.com eventarc.googleapis.com \
-  pubsub.googleapis.com cloudbilling.googleapis.com iam.googleapis.com || echo "WARN: some APIs could not be enabled"
+  iam.googleapis.com cloudbilling.googleapis.com || { echo "::error::Could not enable the basic Firebase services"; exit 1; }
+if gcloud services enable --project "$P" firebasestorage.googleapis.com storage.googleapis.com cloudfunctions.googleapis.com \
+  cloudbuild.googleapis.com run.googleapis.com artifactregistry.googleapis.com secretmanager.googleapis.com \
+  eventarc.googleapis.com pubsub.googleapis.com; then BILLING=1; else BILLING=0
+  echo "::warning::Billing (Blaze plan) is not on yet, so photos and Claude searches are not set up. Upgrade the project in the Firebase console."; fi
+echo "BILLING=$BILLING" >> "${GITHUB_ENV:-/dev/null}"
 echo "::endgroup::"
 
 echo "::group::Firestore"
 if gcloud firestore databases describe --database='(default)' --project "$P" >/dev/null 2>&1; then echo "Firestore exists"
-else gcloud firestore databases create --location="$REGION" --project "$P" --quiet || echo "WARN: Firestore create failed"; fi
+else gcloud firestore databases create --location="$REGION" --project "$P" --quiet || { echo "::error::Firestore could not be created"; exit 1; }; fi
 echo "::endgroup::"
 
 echo "::group::Sign-in: email link"

@@ -156,11 +156,11 @@ def main():
     print(f'built {os.path.relpath(DIST, ROOT)}: index.html ({n_blob} photo refs rewritten), '
           f'{n_lib} lib docs, {n_libx} libx docs, {len(os.listdir(os.path.join(DIST, "pc")))} postcards')
     print(f'rules for owner {owner}; firebase project {project or "(none)"}')
-    if placeholder and cfg.get('untilReadyUrl') and not os.environ.get('FVP_NO_REDIRECT'):
+    if (placeholder or not cfg.get('live')) and cfg.get('untilReadyUrl') and not os.environ.get('FVP_NO_REDIRECT'):
         # Not set up yet: send visitors (and the printed QR code) to the current planner instead.
         shutil.copyfile(os.path.join(DIST, 'index.html'), os.path.join(DIST, 'app-preview.html'))
         write(os.path.join(DIST, 'index.html'), REDIRECT.replace('__URL__', html_escape(cfg['untilReadyUrl'])))
-        print(f'note: config has placeholders, so index.html forwards to {cfg["untilReadyUrl"]} (full build at app-preview.html)')
+        print(f'note: not live yet, so index.html forwards to {cfg["untilReadyUrl"]} (full build at app-preview.html)')
     elif placeholder:
         print('note: hosted/config.js still has FILL_ME placeholders; the site will show "Almost there" until they are filled in')
 
