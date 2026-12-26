@@ -1,0 +1,23 @@
+// Profile emoji: pick, save, show next to names. node tests/emoji.js
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
+const src=fs.readFileSync('tests/stress.js','utf8');const m=src.match(/const mock=\(role\)=>`([\s\S]*?)`;\n/);
+const mock=new Function('role','OWNC','OWNERC','return `'+m[1]+'`');
+const seed=JSON.parse(fs.readFileSync('tests/seed.json','utf8'));
+seed.profiles={mom:{nick:'Alex',hh:'h1',owner:true},kid:{nick:'Sam',hh:'h3',emoji:'🐢'},bad:{nick:'Eve',hh:'h1',emoji:'<img src=x onerror=alert(1)>'}};
+seed.trip={main:{name:'T',dates:{start:'2027-06-12',end:'2027-06-18'},dest:{id:'p1',name:'Maui',region:'Hawaii'}}};
+seed.costs={c1:{label:'Flights',amount:300,cat:'flights',split:'all',who:[],paidBy:'kid'}};
+(async()=>{const b=await chromium.launch();const errs=[];const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2});
+await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s;localStorage.setItem('fvp-welcome','1')},JSON.stringify(seed));
+const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>{errs.push('ALERT '+d.message());d.dismiss()});
+await p.addInitScript(mock({id:'mom',level:'owner',names:{mom:'Alex',kid:'Sam',bad:'Eve'}},['avail','themes','pv','sv','act','av','profiles','ev','ok'],['libx','lib','cfg']));
+await p.goto('file://'+path.resolve('index.html'));await p.waitForTimeout(1500);
+await p.click('#profBtn');await p.waitForTimeout(300);
+console.log('emoji choices:',await p.$$eval('#pEmo .emo',l=>l.length));
+await p.click('[data-pemo="🌴"]');await p.click('#profForm button[value=save]');await p.waitForTimeout(500);
+console.log('saved:',await p.evaluate(()=>JSON.parse(localStorage.mockdb).profiles.mom.emoji));
+await p.evaluate(()=>location.hash='#review');await p.waitForTimeout(700);
+console.log('settle-up text:',(await p.$eval('#v-review',e=>e.innerText)).match(/.*owes.*/)?.[0]);
+console.log('avatars:',await p.$$eval('.av',l=>[...new Set(l.map(x=>x.textContent))].join(' ')));
+await p.screenshot({path:'tests/out/emoji-review.png'});
+await p.click('#profBtn');await p.waitForTimeout(300);await p.screenshot({path:'tests/out/emoji-profile.png'});
+console.log('errs',errs);await b.close()})();

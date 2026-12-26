@@ -27,6 +27,8 @@ header h1{font-family:Shrikhand,Outfit,serif;font-weight:400;font-size:clamp(34p
 header .lead{color:#cfe2ee;max-width:56ch;margin:10px 0 18px;position:relative}
 .who{display:flex;align-items:center;gap:6px;flex-wrap:wrap;position:relative;margin-bottom:20px;color:#cfe2ee;font-size:14px}
 .av{--h:200;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:hsl(var(--h) 65% 45%);color:#fff;font-weight:600;font-size:13px;flex:none;border:2px solid var(--sea)}
+.av.em{background:hsl(var(--h) 70% 90%);font-size:17px;line-height:1}.avs .av.em{font-size:13px}
+.emopick{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:6px}.emo{font-size:24px;line-height:1;min-height:44px;border-radius:10px;border:2px solid transparent;background:rgba(0,0,0,.04);cursor:pointer;padding:0}.emo[aria-checked=true]{border-color:var(--sea,#2f6fdb);background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}
 .avs{display:inline-flex}.avs .av{margin-inline-start:-6px;width:24px;height:24px;font-size:11px;border-color:var(--card)}.avs .av:first-child{margin:0}
 nav.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;position:relative}
 .step{display:block;text-decoration:none;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;min-height:96px}
@@ -565,6 +567,7 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
   <h2 id="pTitle">Your profile</h2>
   <p class="meta">The family sees this. The days you mark on the calendar count for every trip. Airline and food preferences help with flights and restaurant picks.</p>
   <div id="pWhoW" hidden><p class="meta" style="margin:0 0 6px">Tap your name</p><div class="chips" id="pWho"></div></div>
+  <div class="f"><span>Your emoji</span><div class="emopick" id="pEmo" role="radiogroup" aria-label="Your emoji"></div></div>
   <label class="f">Name to show<input type="text" id="pNick" maxlength="40" autocomplete="nickname" placeholder="e.g. Mom, Grandpa Joe"></label>
   <label class="f">Household<select id="pHh"></select></label>
   <label class="f">Home city<input type="text" id="pHome" maxlength="80" placeholder="e.g. Boston, MA"></label>
@@ -686,7 +689,10 @@ const myAvail=()=>S.avail[S.me]||{ideal:[],blocked:[]};
 function members(){const s=new Set();['avail','pv','sv','av','ev','profiles'].forEach(c=>Object.keys(S[c]).forEach(k=>s.add(k)));['themes','act','ok'].forEach(c=>Object.keys(S.raw[c]).forEach(k=>s.add(k)));Object.values(S.raw.req||{}).forEach(q=>q.by&&s.add(q.by));s.add(S.me);return[...s]}
 const hue=id=>{let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))%360;return h};
 const nm=id=>id===S.me?'You':(S.profiles[id]?.nick||NM[id]||'Family member');
-const av=id=>{const n=id===S.me?(S.profiles[id]?.nick||NM[id]||'You'):nm(id);return`<span class="av" style="--h:${hue(id)}" title="${esc(nm(id))}">${esc((n||'?')[0].toUpperCase())}</span>`};
+const EMOJI=["😎", "🌴", "🏖️", "🍹", "🌺", "🐢", "🐬", "🦩", "⛷️", "🏔️", "🗺️", "✈️", "🧳", "📸", "🍷", "🍝", "🍣", "🌮", "☕", "🧁", "🎭", "🎶", "📚", "⛳", "🎾", "🧘", "🐶", "🐱", "🦁", "🌞", "🌙", "⭐"];
+const emo=id=>{const e=S.profiles[id]?.emoji;return EMOJI.includes(e)?e:''};
+const nme=id=>{const e=emo(id);return(e?e+' ':'')+nm(id)};
+const av=id=>{const n=id===S.me?(S.profiles[id]?.nick||NM[id]||'You'):nm(id),e=emo(id);return`<span class="av${e?' em':''}" style="--h:${hue(id)}" title="${esc(nm(id))}">${e||esc((n||'?')[0].toUpperCase())}</span>`};
 const avs=ids=>ids.length?`<span class="avs">${ids.map(av).join('')}</span>`:'';
 async function resolveNames(){if(!user)return;const miss=members().filter(i=>!(i in NM));if(!miss.length)return;miss.forEach(i=>NM[i]='');try{const ps=await user.profiles(miss);let ch=false;miss.forEach(i=>{const n=ps?.[i]?.name||'';if(n){NM[i]=n;ch=true}});if(ch)render()}catch{}}
 
@@ -794,17 +800,19 @@ try{if(!localStorage.getItem("fvp-welcome"))setTimeout(openW,300)}catch{}
 function renderTrips(){
   $('#trips').innerHTML=tripList().map(id=>{const t=S.trip[id]||{},wq=Object.values(S.raw.req).filter(q=>(q.trip||'main')===id&&q.status==='waiting').length,sub=[wq&&id!==S.tid?`${wq} request${wq>1?'s':''} waiting`:'',t.dest?.name,t.dates?`${fmt(t.dates.start)} – ${fmt(t.dates.end)}`:''].filter(Boolean).join(' · ')||'Planning';return`<button class="tripb" data-trip="${esc(id)}" aria-pressed="${id===S.tid}"><b>${esc(tripName(id))}</b><span>${esc(sub)}</span></button>`}).join('')+`<button class="tripb add edit" id="newTrip"><b>+ New trip</b><span>Start planning another</span></button>`}
 const PD=$('#profDlg'),TD=$('#tripDlg');
-function openProfile(first){const p=S.profiles[S.me]||{};$('#pTitle').textContent=first?'Welcome! Who are you?':'Your profile';$('#pHh').innerHTML='<option value="">Choose your household</option>'+CFG().hh.map(h=>`<option value="${esc(h.id)}">${esc(h.name)}${h.air?' ('+esc(h.air)+')':''}</option>`).join('');$('#pHh').value=p.hh||'';$('#pNick').value=p.nick||'';$('#pHome').value=p.home||'';$('#pAir').value=p.airport||'';$('#pSeat').value=p.seat||'';$('#pCabin').value=p.cabin||'';$('#pFood').value=p.food||'';S.pd=new Set(p.diet||[]);S.pa=new Set(p.airlines||[]);drawProfChips();
+function openProfile(first){const p=S.profiles[S.me]||{};$('#pTitle').textContent=first?'Welcome! Who are you?':'Your profile';$('#pHh').innerHTML='<option value="">Choose your household</option>'+CFG().hh.map(h=>`<option value="${esc(h.id)}">${esc(h.name)}${h.air?' ('+esc(h.air)+')':''}</option>`).join('');$('#pHh').value=p.hh||'';$('#pNick').value=p.nick||'';$('#pHome').value=p.home||'';$('#pAir').value=p.airport||'';$('#pSeat').value=p.seat||'';$('#pCabin').value=p.cabin||'';$('#pFood').value=p.food||'';S.pd=new Set(p.diet||[]);S.pa=new Set(p.airlines||[]);S.pe=EMOJI.includes(p.emoji)?p.emoji:'';drawEmo();drawProfChips();
   const taken=new Set(Object.entries(S.profiles).filter(([u])=>u!==S.me).map(([,q])=>String(q.nick||'').trim().toLowerCase()));S.who=[];Object.entries(CFG().fam).forEach(([h,ns])=>(Array.isArray(ns)?ns:[]).forEach(n=>{n=str(n,40);if(n&&!taken.has(n.toLowerCase())&&CFG().hh.some(x=>x.id===h))S.who.push({n,h})}));
   $('#pWhoW').hidden=!S.who.length||!!p.nick;$('#pWho').innerHTML=S.who.map((w,i)=>`<button type="button" class="chip" data-pwho="${i}">${esc(w.n)}</button>`).join('');PD.showModal?.()}
+function drawEmo(){$('#pEmo').innerHTML=EMOJI.map(x=>`<button type="button" class="emo" role="radio" data-pemo="${x}" aria-checked="${S.pe===x}" aria-label="${x}">${x}</button>`).join('')}
 function drawProfChips(){$('#pDiet').innerHTML=DIETS.map(x=>`<button type="button" class="chip" data-pdiet="${esc(x)}" aria-pressed="${S.pd.has(x)}">${esc(x)}</button>`).join('');$('#pAirl').innerHTML=AIRLINES.map(x=>`<button type="button" class="chip" data-pair="${esc(x)}" aria-pressed="${S.pa.has(x)}">${esc(x)}</button>`).join('')}
 $('#pHh').addEventListener('change',e=>{const h=CFG().hh.find(x=>x.id===e.target.value);if(!h)return;if(!$('#pHome').value)$('#pHome').value=h.city||h.name;if(!$('#pAir').value&&h.air)$('#pAir').value=h.air});
-$('#profForm').addEventListener('submit',e=>{e.preventDefault();if(e.submitter?.value==='save'){put('profiles',S.me,{been:S.profiles[S.me]?.been||[],hh:$('#pHh').value,nick:str($('#pNick').value,40),home:str($('#pHome').value,80),airport:str($('#pAir').value,40).toUpperCase(),airlines:[...S.pa],seat:$('#pSeat').value,cabin:$('#pCabin').value,diet:[...S.pd],food:str($('#pFood').value,120),...(S.isOwner&&db?{owner:true}:{}),at:Date.now()});toast('Profile saved')}PD.close()});
+$('#profForm').addEventListener('submit',e=>{e.preventDefault();if(e.submitter?.value==='save'){put('profiles',S.me,{been:S.profiles[S.me]?.been||[],emoji:EMOJI.includes(S.pe)?S.pe:'',hh:$('#pHh').value,nick:str($('#pNick').value,40),home:str($('#pHome').value,80),airport:str($('#pAir').value,40).toUpperCase(),airlines:[...S.pa],seat:$('#pSeat').value,cabin:$('#pCabin').value,diet:[...S.pd],food:str($('#pFood').value,120),...(S.isOwner&&db?{owner:true}:{}),at:Date.now()});toast('Profile saved')}PD.close()});
 $('#tripForm').addEventListener('submit',e=>{e.preventDefault();if(e.submitter?.value==='save'){const n=str($('#tName').value,60)||'New trip',id=newId();S.tid=id;put('trip',id,{name:n,at:Date.now(),by:S.me,nights:5});pickTrip(id);location.hash='#dates';toast('Started '+n)}TD.close()});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.id==='profBtn'||'prof' in b.dataset)openProfile();
   else if(b.dataset.pdiet){const x=b.dataset.pdiet;if(S.pd.has(x))S.pd.delete(x);else{if(x==='No restrictions')S.pd.clear();else S.pd.delete('No restrictions');S.pd.add(x)}drawProfChips()}
   else if(b.dataset.pwho){const w=S.who[+b.dataset.pwho];if(w){$('#pNick').value=w.n;$('#pHh').value=w.h;$('#pHome').value='';$('#pAir').value='';$('#pHh').dispatchEvent(new Event('change'));document.querySelectorAll('#pWho .chip').forEach(c=>c.setAttribute('aria-pressed',c===b))}}
+  else if(b.dataset.pemo){S.pe=S.pe===b.dataset.pemo?'':b.dataset.pemo;drawEmo()}
   else if(b.dataset.pair){const x=b.dataset.pair;S.pa.has(x)?S.pa.delete(x):S.pa.add(x);drawProfChips()}
   else if(b.id==='newTrip'){if(!canWrite)return toast('You can view but not edit this plan.');$('#tName').value='';TD.showModal?.()}
   else if(b.dataset.trip&&b.dataset.trip!==S.tid)pickTrip(b.dataset.trip);
@@ -841,7 +849,7 @@ function renderCal(){
 }
 function renderDayDetail(){const el=$('#dayDetail');if(S.calView!=='group'||!S.dayPick){el.textContent=S.calView==='group'?'Tap a day to see who it works for.':'';return}
   const{idl,blk}=groupDay(),s=S.dayPick,a=idl[s]||[],b=blk[s]||[];
-  el.innerHTML=`<b>${esc(fmt(s,{weekday:'long',month:'long',day:'numeric'}))}</b> · Ideal for: ${a.length?a.map(i=>esc(nm(i))).join(', '):'nobody yet'} · Can't go: ${b.length?`<span class="bad">${b.map(i=>esc(nm(i))).join(', ')}</span>`:'nobody'}`}
+  el.innerHTML=`<b>${esc(fmt(s,{weekday:'long',month:'long',day:'numeric'}))}</b> · Ideal for: ${a.length?a.map(i=>esc(nme(i))).join(', '):'nobody yet'} · Can't go: ${b.length?`<span class="bad">${b.map(i=>esc(nme(i))).join(', ')}</span>`:'nobody'}`}
 function windows(){
   const N=nights(),OT=otherTripDays(),{idl,blk}=groupDay(),keys=[...Object.keys(idl),...Object.keys(blk)].filter(d=>d>=today).sort();
   if(!Object.keys(idl).some(d=>d>=today))return[];
@@ -861,7 +869,7 @@ function renderWins(){
     return`<div class="win"><div class="d">${esc(fmt(w.s,{weekday:'short',month:'short',day:'numeric'}))} – ${esc(fmt(w.e,{weekday:'short',month:'short',day:'numeric'}))}</div>
     <div class="bar" title="${pct}% of person-days ideal"><i style="width:${pct}%"></i></div>
     <div class="score"><span>${pct}% of everyone's days are ideal</span></div>
-    <p>${w.bl.length?`<span class="bad">Conflicts: ${w.bl.map(i=>esc(nm(i))).join(', ')}</span>`:'<span class="ok">Nobody is blocked</span>'}</p>
+    <p>${w.bl.length?`<span class="bad">Conflicts: ${w.bl.map(i=>esc(nme(i))).join(', ')}</span>`:'<span class="ok">Nobody is blocked</span>'}</p>
     ${locked?'':`<button class="btn edit" data-lock="${w.s}|${w.e}">Lock in these dates</button>`}</div>`}).join('');
   $('#wins').innerHTML=h}
 let paint=null,painted=false;
@@ -916,7 +924,7 @@ function renderDest(){
     <p class="grow">${esc(d.why||'')}</p>${d.bestFor?`<p class="meta">Best for: ${esc(d.bestFor)}</p>`:''}${d.lib&&seasonNote(d.lib)?`<p class="meta">${seasonNote(d.lib)}</p>`:''}
     ${voteHTML('pv',id)}
     <div class="row edit"><button class="btn${ch?' ghost':''}" data-choose="dest|${esc(id)}">${ch?'Our destination ✓':'Make this our destination'}</button><button class="link" data-del="places|${esc(id)}">Remove</button></div>
-    <p class="meta">Added by ${esc(nm(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join(''):`<p class="empty" style="grid-column:1/-1">No destination ideas yet. Pick some themes, then tap Suggest destinations or add your own.</p>`}
+    <p class="meta">Added by ${esc(nme(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join(''):`<p class="empty" style="grid-column:1/-1">No destination ideas yet. Pick some themes, then tap Suggest destinations or add your own.</p>`}
 ['tripName','home','adults','kids','budget','reach'].forEach(k=>$('#'+k).addEventListener('change',e=>{let v=e.target.value;if(k==='adults'||k==='kids')v=Math.max(k==='adults'?1:0,Math.min(20,Math.round(+v)||0));if(k==='tripName'){v=str(v,60);if(v&&v!==trip().name)setTrip({name:v});return}if(String(trip()[k]??'')!==String(v))setTrip({[k]:v})}));
 $('#placeForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('#placeName').value,80);if(!n)return;put('places',newId(),{name:n,why:str($('#placeWhy').value,300),by:S.me,at:Date.now()});e.target.reset()});
 
@@ -939,7 +947,7 @@ function renderStay(){
     <p class="lnk"><a href="${esc(mapsUrl(d.name,d.area))}" target="_blank" rel="noopener">Google Maps ↗</a></p>
     ${voteHTML('sv',id)}
     <div class="row edit"><button class="btn${ch?' ghost':''}" data-choose="stay|${esc(id)}">${ch?'Our stay ✓':"This is the one"}</button><button class="link" data-del="stays|${esc(id)}">Remove</button></div>
-    <p class="meta">Added by ${esc(nm(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join(''):`<p class="empty" style="grid-column:1/-1">No places to stay yet. Ask Claude for suggestions or add one you found.</p>`}
+    <p class="meta">Added by ${esc(nme(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join(''):`<p class="empty" style="grid-column:1/-1">No places to stay yet. Ask Claude for suggestions or add one you found.</p>`}
 $('#stayForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('#stayName').value,100);if(!n)return;const u=safeUrl($('#stayUrl').value.trim());if($('#stayUrl').value.trim()&&!u)return toast('Links need to start with https://');put('stays',newId(),{name:n,url:u,kind:$('#stayKind').value,by:S.me,at:Date.now()});e.target.reset()});
 
 // ---------- activities ----------
@@ -959,7 +967,7 @@ function renderActs(){
   if(!S.dragRank)$('#rank').innerHTML=r.map((c,i)=>`<li data-c="${esc(c)}"><span class="grip" aria-hidden="true" title="Drag to reorder">⠿</span><span class="rk">${i+1}</span><span class="nm">${esc(catName(c))}</span><button class="edit" data-move="${i}|-1" aria-label="Move ${esc(catName(c))} up"${i?'':' disabled'}>↑</button><button class="edit" data-move="${i}|1" aria-label="Move ${esc(catName(c))} down"${i<r.length-1?'':' disabled'}>↓</button></li>`).join('');
   const ps=Object.entries(S.act).filter(([,a])=>Number.isFinite(a.pace)),t=trip(),days=t.dates?Math.round((parse(t.dates.end)-parse(t.dates.start))/864e5)+1:nights()+1;
   if(ps.length){const avg=ps.reduce((s,[,a])=>s+pv(a.pace),0)/ps.length,est=Math.max(1,Math.round(avg*days));
-    $('#paceSum').innerHTML=`<h3>Family pace</h3><div class="big">${est}</div><p>planned activities over ${days} days, not counting meals (${esc(paceLabel(avg)[2].toLowerCase())})</p><p class="meta">${ps.map(([u,a])=>`${esc(nm(u))}: ${esc(paceLabel(pv(a.pace))[1])}`).join(' · ')}</p>`}
+    $('#paceSum').innerHTML=`<h3>Family pace</h3><div class="big">${est}</div><p>planned activities over ${days} days, not counting meals (${esc(paceLabel(avg)[2].toLowerCase())})</p><p class="meta">${ps.map(([u,a])=>`${esc(nme(u))}: ${esc(paceLabel(pv(a.pace))[1])}`).join(' · ')}</p>`}
   else $('#paceSum').innerHTML=`<h3>Family pace</h3><p class="empty">Nobody has picked a pace yet.</p>`;
   const g=groupRank();
   $('#groupRank').innerHTML=g.n?g.list.map(([c,p])=>`<div class="gr"><span>${esc(catName(c))}</span><div class="bar"><i style="width:${g.max?Math.round(p/g.max*100):0}%"></i></div><span class="meta">${g.max?Math.round(p/g.max*100):0}%</span></div>`).join('')+`<p class="meta" style="margin-top:8px">From ${g.n} ${g.n===1?'ranking':'rankings'}. Top three in yellow.</p>`:`<p class="empty">Rankings appear once someone moves their list.</p>`;
@@ -1090,21 +1098,21 @@ function settleUp(b){const net=[];const ids=new Set([...Object.keys(b.pshare),..
 function renderBudget(){
   const b=budget(),ms=members(),t=trip(),gs=new Set(b.going),per=b.total/Math.max(1,b.going.length);
   $('#moneySum').innerHTML=`<h3>Trip total</h3><div class="big">${money(b.total)}</div><p>about <b>${money(per)}</b> per person across ${b.going.length} ${b.going.length===1?'person':'people'}</p>
-    ${tripLocked()?`<p class="meta" style="margin:12px 0 0">Going: ${esc(b.going.map(nm).join(', '))}</p>`:`<p class="meta" style="margin:12px 0 6px">Who's going (tap to change)</p>`}<div class="chips">${ms.map(u=>`<button class="chip edit" data-going="${esc(u)}" aria-pressed="${gs.has(u)}">${esc(nm(u))}</button>`).join('')}</div>`;
+    ${tripLocked()?`<p class="meta" style="margin:12px 0 0">Going: ${esc(b.going.map(nme).join(', '))}</p>`:`<p class="meta" style="margin:12px 0 6px">Who's going (tap to change)</p>`}<div class="chips">${ms.map(u=>`<button class="chip edit" data-going="${esc(u)}" aria-pressed="${gs.has(u)}">${esc(nme(u))}</button>`).join('')}</div>`;
   const mx=Math.max(1,...Object.values(b.byCat));
   $('#catBars').innerHTML=b.total?CCATS.filter(c=>b.byCat[c[0]]).map(([id,l,col])=>`<div class="gr"><span>${l}</span><div class="bar"><i style="width:${Math.round(b.byCat[id]/mx*100)}%;background:${col}"></i></div><span class="meta">${money(b.byCat[id])}</span></div>`).join(''):'<p class="empty">Costs show up here by category.</p>';
   const pmx=Math.max(1,...Object.values(b.share));
   $('#perPerson').innerHTML=b.total?b.going.map(u=>`<div class="pp"><span class="pwho">${av(u)}<span>${esc(nm(u))}</span></span><div class="stack" style="width:${Math.round(b.share[u]/pmx*100)}%">${CCATS.filter(c=>b.pc[u][c[0]]).map(([id,l,col])=>`<i style="flex:${b.pc[u][id].toFixed(2)};background:${col}" title="${l}: ${money(b.pc[u][id])}"></i>`).join('')}</div><b>${money(b.share[u])}</b></div>`).join('')+`<p class="meta" style="margin-top:8px">${CCATS.filter(c=>b.byCat[c[0]]).map(([,l,col])=>`<span class="lg"><i style="background:${col}"></i>${l}</span>`).join(' ')}</p>`:'<p class="empty">Add costs to see each person\'s share.</p>';
   {const by={};b.going.forEach(u=>{const h=hhOf(u);const k=h?h.name:'No household set';by[k]=(by[k]||0)+(b.share[u]||0)});const ks=Object.keys(by);if(b.total&&ks.length>1||ks[0]!=='No household set'&&b.total)$('#perPerson').insertAdjacentHTML('beforeend',`<h4 class="sth">By household</h4>${ks.map(k=>`<p><b>${esc(k)}</b> ${money(by[k])}</p>`).join('')}`)}
   const st=settleUp(b);
-  $('#settle').innerHTML=st.length?`<h4 class="sth">Settle up</h4>${st.map(([f,to,a])=>`<p><b>${esc(nm(f))}</b> owes <b>${esc(nm(to))}</b> ${money(a)}</p>`).join('')}`:Object.keys(b.paid).length?'<p class="ok" style="margin-top:10px">Everyone is even.</p>':'';
+  $('#settle').innerHTML=st.length?`<h4 class="sth">Settle up</h4>${st.map(([f,to,a])=>`<p><b>${esc(nme(f))}</b> owes <b>${esc(nme(to))}</b> ${money(a)}</p>`).join('')}`:Object.keys(b.paid).length?'<p class="ok" style="margin-top:10px">Everyone is even.</p>':'';
   const cats=$('#cCat');if(!cats.options.length)cats.innerHTML=CCATS.map(([id,l])=>`<option value="${id}">${l}</option>`).join('');
-  const pd=$('#cPaid'),cur=pd.value;pd.innerHTML='<option value="">Not paid yet</option>'+ms.map(u=>`<option value="${esc(u)}">${esc(nm(u))}</option>`).join('');pd.value=cur;
-  const sw=$('#someWho');sw.hidden=$('#cSplit').value!=='some';if(!sw.hidden&&sw.dataset.ok!==b.going.join(',')){const off=new Set([...sw.querySelectorAll('input:not(:checked)')].map(i=>i.value));sw.innerHTML=b.going.map(u=>`<label class="chk"><input type="checkbox" value="${esc(u)}"${off.has(u)?'':' checked'}> ${esc(nm(u))}</label>`).join('');sw.dataset.ok=b.going.join(',')}
+  const pd=$('#cPaid'),cur=pd.value;pd.innerHTML='<option value="">Not paid yet</option>'+ms.map(u=>`<option value="${esc(u)}">${esc(nme(u))}</option>`).join('');pd.value=cur;
+  const sw=$('#someWho');sw.hidden=$('#cSplit').value!=='some';if(!sw.hidden&&sw.dataset.ok!==b.going.join(',')){const off=new Set([...sw.querySelectorAll('input:not(:checked)')].map(i=>i.value));sw.innerHTML=b.going.map(u=>`<label class="chk"><input type="checkbox" value="${esc(u)}"${off.has(u)?'':' checked'}> ${esc(nme(u))}</label>`).join('');sw.dataset.ok=b.going.join(',')}
   const list=Object.entries(S.costs).sort((a,c)=>(c[1].at||0)-(a[1].at||0));
   $('#costList').innerHTML=list.length?list.map(([id,c])=>{const[,l,col]=ccat(c.cat),sw=(c.who||[]).filter(u=>b.going.includes(u)),n=c.split==='some'&&sw.length?sw.length:b.going.length;
-    const how=c.split==='each'?`${money(c.amount)} each`:c.split==='some'&&sw.length?`split between ${sw.map(nm).join(', ')}`:`split ${n} ways`;
-    return`<div class="cost"><span class="dot" style="background:${col}"></span><div class="grow"><b>${esc(c.label)}</b>${c.est?' <span class="tag rent">Estimate</span>':''}<div class="meta">${esc(l)} · ${esc(how)}${c.paidBy?` · paid by ${esc(nm(c.paidBy))}`:''}${c.note?` · ${esc(c.note)}`:''}</div></div><b>${money(c.split==='each'?c.amount*n:c.amount)}</b><button class="link edit" data-del="costs|${esc(id)}">Remove</button></div>`}).join(''):'';
+    const how=c.split==='each'?`${money(c.amount)} each`:c.split==='some'&&sw.length?`split between ${sw.map(nme).join(', ')}`:`split ${n} ways`;
+    return`<div class="cost"><span class="dot" style="background:${col}"></span><div class="grow"><b>${esc(c.label)}</b>${c.est?' <span class="tag rent">Estimate</span>':''}<div class="meta">${esc(l)} · ${esc(how)}${c.paidBy?` · paid by ${esc(nme(c.paidBy))}`:''}${c.note?` · ${esc(c.note)}`:''}</div></div><b>${money(c.split==='each'?c.amount*n:c.amount)}</b><button class="link edit" data-del="costs|${esc(id)}">Remove</button></div>`}).join(''):'';
   $('#estCosts').disabled=!canSuggest()||!t.dest}
 $('#cSplit').addEventListener('change',()=>{delete $('#someWho').dataset.ok;renderBudget()});
 $('#costForm').addEventListener('submit',e=>{e.preventDefault();const l=str($('#cLabel').value,80),a=Math.round((+$('#cAmt').value||0)*100)/100;if(!l||!(a>0))return toast('Add what it is and an amount.');
@@ -1164,7 +1172,7 @@ function renderHH(){const D=document.getElementById('hhDlg');if(!D||!D.open)retu
     <div class="mem">${who.length?who.map(u=>`<span>${av(u)}${esc(nm(u))}</span>`).join(''):'<span class="meta">Nobody yet</span>'}</div>
     <div class="row">${mine!==h.id&&canWrite?`<button type="button" class="btn ghost" data-hhjoin="${esc(h.id)}">This is my household</button>`:''}${own?`<button type="button" class="link" data-hhedit="${esc(h.id)}">Edit</button><button type="button" class="link" data-hhdel="${esc(h.id)}"${S.hhDel===h.id?' style="color:#c62828;font-weight:700"':''}>${S.hhDel===h.id?(who.length?`Remove? ${who.length} ${who.length===1?'person':'people'} will need a new household`:'Tap again to remove'):'Remove'}</button>`:''}</div></div>`};
   const none=ppl.filter(u=>!hs.some(h=>h.id===S.profiles[u]?.hh));
-  $('#hhCards').innerHTML=(hs.length?hs.map(card).join(''):'<p class="empty">No households yet.</p>')+(own&&ppl.length?`<div class="hhc"><h3>Who's in which household</h3>${ppl.map(u=>`<div class="row" style="justify-content:space-between;align-items:center"><span>${av(u)} ${esc(nm(u))}</span>${opt(u)}</div>`).join('')}</div>`:none.length?`<p class="meta">Not in a household yet: ${none.map(nm).map(esc).join(', ')}</p>`:'');
+  $('#hhCards').innerHTML=(hs.length?hs.map(card).join(''):'<p class="empty">No households yet.</p>')+(own&&ppl.length?`<div class="hhc"><h3>Who's in which household</h3>${ppl.map(u=>`<div class="row" style="justify-content:space-between;align-items:center"><span>${av(u)} ${esc(nm(u))}</span>${opt(u)}</div>`).join('')}</div>`:none.length?`<p class="meta">Not in a household yet: ${none.map(nme).map(esc).join(', ')}</p>`:'');
   $('#hhNew').hidden=!own||!$('#hhAdd').hidden}
 function openHH(){S.hhDel=null;$('#hhAdd').hidden=true;HD.showModal();renderHH()}
 function hhForm(h){$('#hhAdd').hidden=false;$('#hhId').value=h?.id||'';$('#hhName').value=h?.name||'';$('#hhCity').value=h?.city||'';$('#hhAir').value=h?.air||'';$('#hhFormT').textContent=h?'Edit household':'Add a household';$('#hhSave').textContent=h?'Save changes':'Add household';renderHH();$('#hhName').focus()}
@@ -1203,7 +1211,7 @@ function beenKey(n){const l=lc(n||'');const e=Object.entries(S.libx).find(([id,x
 function beenMap(){const m={};beenList().forEach(b=>{const k=b.lib||beenKey(b.name);if(!m[k]||(b.year||0)>(m[k].year||0))m[k]=b});return m}
 const beenTag=b=>b?`<span class="been">Been there${b.year?' '+esc(String(b.year).slice(0,4)):''}</span>`:'';
 function renderHist(){const L=beenList();$('#hCount').textContent=L.length?`(${L.length})`:'';
-  $('#hList').innerHTML=L.length?L.map(b=>`<li><span>${esc(b.name)}${b.year?` <span class="meta">${esc(String(b.year))}</span>`:''}</span><span class="meta">${esc(nm(b.by))}</span>${b.by===S.me?`<button class="edit" data-hdel="${b.i}" aria-label="Remove ${esc(b.name)}">✕</button>`:''}</li>`).join(''):'<li class="empty">No past trips logged yet.</li>';
+  $('#hList').innerHTML=L.length?L.map(b=>`<li><span>${esc(b.name)}${b.year?` <span class="meta">${esc(String(b.year))}</span>`:''}</span><span class="meta">${esc(nme(b.by))}</span>${b.by===S.me?`<button class="edit" data-hdel="${b.i}" aria-label="Remove ${esc(b.name)}">✕</button>`:''}</li>`).join(''):'<li class="empty">No past trips logged yet.</li>';
   $('#hOpts').innerHTML=Object.values(S.libx).map(x=>`<option value="${esc(x.name)}">`).join('')}
 $('#histForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('#hPlace').value,80).trim();if(!n)return;const y=parseInt($('#hYear').value,10);const me=S.profiles[S.me]||{};const been=[...(Array.isArray(me.been)?me.been:[]),{name:n,lib:Object.keys(S.libx).includes(beenKey(n))?beenKey(n):'',year:y>=1950&&y<=2100?y:null}].slice(-60);put('profiles',S.me,{...me,been});e.target.reset();toast(`Logged ${n}. It won't be suggested again.`)});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-hdel]');if(!b)return;const me=S.profiles[S.me]||{},been=(me.been||[]).filter((_,i)=>i!==+b.dataset.hdel);put('profiles',S.me,{...me,been})});
@@ -1341,7 +1349,7 @@ function renderItin(){const el=$('#itin');if(!el)return;const t=trip(),I=buildIt
   const head=`<div class="panel ihead"><h3>${esc(t.dest?.name||tripName(S.tid))}</h3>
     <p class="meta">${t.dates?esc(`${fmt(t.dates.start,{weekday:'short',month:'long',day:'numeric'})} – ${fmt(t.dates.end,{weekday:'short',month:'long',day:'numeric',year:'numeric'})} · ${Math.max(0,itinDays().length-1)} nights`):'Dates not locked in yet'}</p>
     <ul class="ifacts"><li><b>Stay</b> ${st?`${esc(st.name||t.stay.name)}${st.area?' · '+esc(st.area):''}`:'<span class="mut">Not chosen yet</span>'}</li>
-    <li><b>Going</b> ${g.length?esc(g.map(nm).join(', ')):'<span class="mut">Everyone</span>'}</li>
+    <li><b>Going</b> ${g.length?esc(g.map(nme).join(', ')):'<span class="mut">Everyone</span>'}</li>
     <li><b>Flights</b> ${airs.length&&t.dest?airs.map(a=>`<a href="${gf(a)}" target="_blank" rel="noopener">from ${esc(a)}</a>`).join(' · '):'<span class="mut">Add home airports in profiles</span>'}</li></ul>
     <p class="meta">${t.status==='locked'?'Locked in. This is the final plan.':'Draft: it updates as the family votes.'}</p>
     ${I?`<div class="row"><button type="button" class="btn ghost" id="copyItin">Copy itinerary</button>${ed?`<button type="button" class="btn ${S.itinEdit?'sun':'ghost'} edit" id="itinEd" aria-pressed="${!!S.itinEdit}">${S.itinEdit?'Done rearranging':'Rearrange days'}</button>`:''}</div>`:''}</div>`;
@@ -1372,7 +1380,7 @@ function renderReview(){
     <div class="row"><button class="btn${mine?' ghost':' sun'}" data-rv="ok">${mine?'Signed off ✓ (tap to undo)':'Looks good to me'}</button>
     ${pl?`<button class="btn" data-rv="lock">Lock the trip</button><button class="link" data-rv="cancel">Back to planning</button>`:''}</div>
     ${pl?`<p class="meta" style="margin-top:8px">${nC} of ${parts.length} parts confirmed. Tap Confirm on each part, then lock the trip.</p>`:''}</div>`;
-  else h=`<div class="panel rvtop locked"><span class="stamp big-stamp">Locked in</span><h3>The plan is final</h3><p>${esc(plannerName())} locked this trip${t.lockedAt?' on '+new Date(t.lockedAt).toLocaleDateString(undefined,{month:'long',day:'numeric'}):''}. ${oks.length?`Signed off by ${oks.map(u=>esc(nm(u))).join(', ')}.`:''}</p>${pl?'<button class="link" data-rv="unlock">Reopen to make changes</button>':''}</div>`;
+  else h=`<div class="panel rvtop locked"><span class="stamp big-stamp">Locked in</span><h3>The plan is final</h3><p>${esc(plannerName())} locked this trip${t.lockedAt?' on '+new Date(t.lockedAt).toLocaleDateString(undefined,{month:'long',day:'numeric'}):''}. ${oks.length?`Signed off by ${oks.map(u=>esc(nme(u))).join(', ')}.`:''}</p>${pl?'<button class="link" data-rv="unlock">Reopen to make changes</button>':''}</div>`;
   $('#reviewTop').innerHTML=h;
   $('#reviewList').innerHTML=parts.map(x=>`<article class="rv${cf[x.k]?' cf':''}${x.ok?'':' miss'}"><div class="top"><h3>${esc(x.title)}</h3><span class="tag${cf[x.k]?'':' rent'}">${cf[x.k]?'Confirmed':x.ok?'Ready':'Needs attention'}</span></div>
     <ul>${x.lines.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>
