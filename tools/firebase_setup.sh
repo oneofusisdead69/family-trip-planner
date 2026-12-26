@@ -31,7 +31,7 @@ else gcloud firestore databases create --location="$REGION" --project "$P" --qui
 echo "::endgroup::"
 
 echo "::group::Sign-in: email link"
-api -X POST "https://identitytoolkit.googleapis.com/v2/projects/$P/identityPlatform:initializeAuth" -d '{}'
+echo "initializeAuth:"; api -X POST "https://identitytoolkit.googleapis.com/v2/projects/$P/identityPlatform:initializeAuth" -d '{}' | head -c 600
 CUR=$(api "https://identitytoolkit.googleapis.com/admin/v2/projects/$P/config")
 BODY=$(python3 - "$CUR" "$PAGES_DOMAIN" "$P" <<'PY'
 import json, sys

@@ -23,8 +23,6 @@ concurrency:
 jobs:
   firebase:
     runs-on: ubuntu-latest
-    outputs:
-      web: ${{ steps.setup.outputs.web }}
     env:
       HAS_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' }}
       HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
@@ -60,12 +58,19 @@ jobs:
           OUT_WEB_CONFIG: ${{ runner.temp }}/web.json
         run: |
           bash tools/firebase_setup.sh
-          echo "web=$(cat "$RUNNER_TEMP/web.json")" >> "$GITHUB_OUTPUT"
+          mkdir -p "$RUNNER_TEMP/webcfg" && cp "$RUNNER_TEMP/web.json" "$RUNNER_TEMP/webcfg/web.json"
+          echo "FIREBASE_WEB_CONFIG=$(cat "$RUNNER_TEMP/web.json")" >> "$GITHUB_ENV"
+      # The web settings are public (they ship in the page), but GitHub masks job outputs that overlap a secret,
+      # so hand them to the build job as an artifact.
+      - uses: actions/upload-artifact@v4
+        if: env.HAS_SA == 'true'
+        with:
+          name: webcfg
+          path: ${{ runner.temp }}/webcfg/web.json
       - name: Build rules and function settings
         if: env.HAS_SA == 'true' && env.HAS_OWNER == 'true'
         env:
           OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
-          FIREBASE_WEB_CONFIG: ${{ steps.setup.outputs.web }}
           FVP_NO_REDIRECT: '1'
         run: python3 tools/buildhosted.py
       - name: Deploy database rules
@@ -104,11 +109,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: webcfg
+          path: webcfg
       - name: Build hosted/dist
         env:
           OWNER_EMAIL: ${{ secrets.OWNER_EMAIL }}
-          FIREBASE_WEB_CONFIG: ${{ needs.firebase.outputs.web }}
-        run: python3 tools/buildhosted.py
+        run: |
+          if [ -f webcfg/web.json ]; then export FIREBASE_WEB_CONFIG="$(cat webcfg/web.json)"; fi
+          python3 tools/buildhosted.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
