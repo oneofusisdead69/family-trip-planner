@@ -82,7 +82,7 @@ export const browserLocalPersistence={};`,
 class FirestoreError extends Error{constructor(code,m){super(m||code);this.code=code}}
 export function initializeFirestore(app,settings){return app._fs=app._fs||{app,settings,subs:new Set()}}
 export function getFirestore(app){return app._fs||initializeFirestore(app,{})}
-export const persistentLocalCache=o=>({kind:'persistent',...o}),persistentMultipleTabManager=()=>({kind:'multi'});
+export const persistentLocalCache=o=>({kind:'persistent',...o}),persistentMultipleTabManager=()=>({kind:'multi'});export const memoryLocalCache=()=>({kind:'memory'});
 export class FieldPath{constructor(...s){this.segs=s}}
 export const collection=(db,p)=>({db,path:p});
 export function doc(db,...s){const p=s.join('/').split('/');if(p.length!==2)throw new FirestoreError('invalid-argument','bad path');return{db,col:p[0],id:p[1]}}
@@ -320,6 +320,8 @@ async function tapDay(p) {
       await a.waitForTimeout(1200);
       check('persist: new member is asked who they are', await a.$eval('#profDlg', d => d.open));
       await a.click('#pWho .chip:has-text("Aunt Bea")');
+      check('persist: first-visit profile folds extra preferences', !(await a.$eval('#pMore', d => d.open)));
+      await a.click('#pMore summary');
       await a.selectOption('#pSeat', 'Aisle');
       await a.fill('#pFood', 'Tacos');
       await a.click('#profForm button[value=save]');

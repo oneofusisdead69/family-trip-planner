@@ -27,7 +27,7 @@ await session(b,'u_reb','riley-1',async p=>{
   ok('first visit asks who you are',await p.$eval('#profDlg',d=>d.open));
   await p.click('#pWho .chip:has-text("Riley")');
   await p.click('[data-pair="Alaska"]').catch(()=>{});
-  await p.selectOption('#pSeat','Aisle');await p.fill('#pFood','Sushi');
+  await p.click('#pMore summary');await p.selectOption('#pSeat','Aisle');await p.fill('#pFood','Sushi');
   await p.click('[data-pdiet="Vegetarian"]').catch(()=>{});
   await p.click('#profForm button[value=save]');await p.waitForTimeout(600);
   // mark two dates on the calendar

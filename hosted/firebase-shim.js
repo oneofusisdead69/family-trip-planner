@@ -77,7 +77,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
   gate.setAttribute('role', 'dialog');
   gate.setAttribute('aria-modal', 'true');
   gate.setAttribute('aria-labelledby', 'fvpTitle');
-  gate.innerHTML = '<div class="fvp-card"><h1 id="fvpTitle">Family vacation planner</h1><div id="fvpBody"><p class="meta">Opening the family plan…</p></div></div>';
+  gate.innerHTML = '<div class="fvp-card"><h1 id="fvpTitle">Family vacation planner</h1><div id="fvpBody"><p class="meta">Loading…</p></div></div>';
   (document.body || document.documentElement).appendChild(gate);
   const gbody = gate.querySelector('#fvpBody');
 
@@ -120,6 +120,15 @@ img[src^="data:,_blob/"]{visibility:hidden}
       .then(([app, auth, firestore, storage, functions]) => ({ app, auth, firestore, storage, functions })));
   }
 
+  // Never wait forever: a step that takes too long shows what happened, with a way out.
+  const within = (p, ms, what) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(Object.assign(new Error(what + ' timed out'), { code: 'timeout', what })), ms))]);
+  function stuck(title, text, A, auth) {
+    showCard(h('h2', {}, title), h('p', {}, text),
+      h('div', { class: 'row' },
+        h('button', { type: 'button', onclick: () => location.reload() }, 'Try again'),
+        A && auth ? h('button', { type: 'button', class: 'ghost', onclick: async () => { try { await A.signOut(auth); } catch (e) {} location.reload(); } }, 'Use a different email') : null));
+    return new Promise(() => {});
+  }
   function firstAuthState(A, auth) {
     return new Promise(resolve => { const off = A.onAuthStateChanged(auth, u => { off(); resolve(u); }); });
   }
@@ -172,7 +181,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
   async function boot() {
     if (!configured) { showMessage('Almost there', 'This copy of the planner has not been connected to Firebase yet. Fill in hosted/config.js and rebuild.'); return new Promise(() => {}); }
     let F;
-    try { F = await sdk(); } catch (e) { showMessage("Can't load the planner", 'Check your internet connection, then reload the page.'); throw e; }
+    try { F = await within(sdk(), 25000, 'loading'); } catch (e) { return stuck("Can't load the planner", 'The page did not finish loading. Check your internet connection, then tap Try again.'); }
     const app = F.app.initializeApp(CFG.firebase);
     const auth = F.auth.getAuth(app);
     const A = F.auth;
@@ -186,7 +195,8 @@ img[src^="data:,_blob/"]{visibility:hidden}
       cleanUrl();
     }
 
-    let u = await firstAuthState(A, auth);
+    let u;
+    try { u = await within(firstAuthState(A, auth), 15000, 'sign-in check'); } catch (e) { return stuck('Still checking your sign-in', 'This is taking too long. Tap Try again. If it keeps happening, close other tabs of the planner first.', A, auth); }
     if (!u) { await signIn(A, auth, problem); u = auth.currentUser; }
     showCard(h('p', { class: 'meta' }, 'Opening the family plan…'));
     const email = lc(u.email);
@@ -194,8 +204,9 @@ img[src^="data:,_blob/"]{visibility:hidden}
 
     let fs;
     try {
+      // Memory cache only: the persistent (IndexedDB) cache can hang on iPhone Safari, especially with two tabs open.
       fs = F.firestore.initializeFirestore(app, {
-        localCache: F.firestore.persistentLocalCache({ tabManager: F.firestore.persistentMultipleTabManager() }),
+        ...(F.firestore.memoryLocalCache ? { localCache: F.firestore.memoryLocalCache() } : {}),
         ignoreUndefinedProperties: true,
       });
     } catch (e) { fs = F.firestore.getFirestore(app); }
@@ -203,10 +214,11 @@ img[src^="data:,_blob/"]{visibility:hidden}
     const cfgRef = FS.doc(fs, 'meta', 'config');
     let cfg;
     try {
-      const s = await FS.getDoc(cfgRef);
+      const s = await within(FS.getDoc(cfgRef), 20000, 'family list');
       cfg = s.exists() ? s.data() : null;
     } catch (e) {
       if (String(e && e.code).includes('permission-denied')) return notAllowed(A, auth, email);
+      if (e && e.code === 'timeout') return stuck("Can't reach the family plan", 'The family plan did not answer in time. Check your connection, close any other planner tabs, then tap Try again.', A, auth);
       showMessage("Can't reach the family plan", 'Check your internet connection, then reload the page.');
       throw e;
     }

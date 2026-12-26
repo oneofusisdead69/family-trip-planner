@@ -379,7 +379,12 @@ nav.steps{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
 .rvtop{position:relative}.rvtop p{max-width:62ch}
 .big-stamp{position:absolute;right:18px;top:14px;color:#e0457b;border:3px double #e0457b;font-size:18px;font-family:Caveat,cursive;padding:2px 12px}
 .pf{border:1.5px dashed var(--line);border-radius:4px;padding:10px 12px 12px;margin:0}.pf legend{font-weight:800;padding:0 6px}
-dialog{max-height:90vh;overflow:auto}
+dialog{max-height:90vh;max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.dlgx{position:sticky;top:-10px;float:right;margin:-12px -10px 0 8px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.07);color:var(--ink);font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.dlgx:active{background:rgba(0,0,0,.14)}
+dialog .pin{position:sticky;bottom:-24px;margin:6px -24px -24px;padding:12px 24px calc(14px + env(safe-area-inset-bottom));background:var(--paper,#fffdf6);box-shadow:0 -8px 14px -10px rgba(0,0,0,.25);z-index:2}
+details.more{border:1.5px dashed var(--line);border-radius:4px;padding:8px 12px}details.more>summary{cursor:pointer;font-weight:800;min-height:32px;display:flex;align-items:center}details.more[open]>summary{margin-bottom:10px}details.more .dform{gap:14px}
+@media(max-width:600px){dialog{padding:20px 18px 24px;width:calc(100% - 20px)}dialog h2{font-size:34px;margin:0 0 6px}dialog .pin{margin:6px -18px -24px;padding-left:18px;padding-right:18px}.wsteps{gap:9px;margin:12px 0 14px}.wsteps li{gap:10px}.wsteps .ic{width:36px;height:36px}.wsteps li span span{font-size:14px}.gift{padding:12px 14px 8px}}
 body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBox .edit,body.locked #wins .edit{display:none}
 @media(max-width:600px){.pp{grid-template-columns:minmax(0,7em) minmax(0,1fr) auto}.big-stamp{position:static;display:inline-block;margin-bottom:8px}}
 .seg button[data-mode=ideal][aria-pressed=true],.seg button[data-mode=block][aria-pressed=true]{color:#fff}
@@ -570,13 +575,15 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
   <div class="f"><span>Your emoji</span><div class="emopick" id="pEmo" role="radiogroup" aria-label="Your emoji"></div></div>
   <label class="f">Name to show<input type="text" id="pNick" maxlength="40" autocomplete="nickname" placeholder="e.g. Mom, Grandpa Joe"></label>
   <label class="f">Household<select id="pHh"></select></label>
+  <details class="more" id="pMore"><summary>More preferences: home airport, flights, food</summary><div class="dform">
   <label class="f">Home city<input type="text" id="pHome" maxlength="80" placeholder="e.g. Boston, MA"></label>
   <label class="f">Nearest airport<input type="text" id="pAir" maxlength="40" placeholder="e.g. BOS"></label>
   <fieldset class="pf"><legend>Flights</legend><p class="meta">Preferred airlines</p><div class="chips" id="pAirl"></div>
     <div class="fields" style="margin-top:10px"><label class="f">Seat<select id="pSeat"><option value="">No preference</option><option>Window</option><option>Aisle</option></select></label><label class="f">Cabin<select id="pCabin"><option value="">Economy</option><option>Premium economy</option><option>Business</option></select></label></div></fieldset>
   <fieldset class="pf"><legend>Food needs</legend><div class="chips" id="pDiet"></div>
     <label class="f" style="margin-top:10px">Favorite foods (optional)<input type="text" id="pFood" maxlength="120" placeholder="e.g. tacos, sushi, nothing spicy"></label></fieldset>
-  <div class="row"><button class="btn sun" value="save">Save profile</button><button class="btn ghost" value="cancel" formnovalidate>Cancel</button></div>
+  </div></details>
+  <div class="row pin"><button class="btn sun" value="save">Save profile</button><button class="btn ghost" value="cancel" formnovalidate>Cancel</button></div>
 </form></dialog>
 <dialog id="hhDlg" aria-labelledby="hTitle"><div class="dform">
   <h2 id="hTitle">Households</h2>
@@ -621,7 +628,7 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
   <details class="hs"><summary>Put it on your iPhone home screen</summary>
     <ol><li>Open this planner's link in <b>Safari</b> and sign in to Claude.</li><li>Tap the <b>Share</b> button (the square with an arrow).</li><li>Scroll down and tap <b>Add to Home Screen</b>, name it something like "Family trip", then tap <b>Add</b>.</li></ol>
     <p class="meta">It opens straight to the planner, like an app.</p></details>
-  <button class="btn sun" id="wGo" style="width:100%">Let's start</button>
+  <div class="pin"><button class="btn sun" id="wGo" style="width:100%">Let's start</button></div>
 </dialog>
 
 <script>
@@ -786,6 +793,8 @@ function renderBand(){const v=S.view,m=VM[v],t=trip();document.body.style.setPro
   $('#mineProg').innerHTML=`<span>Your part: ${dn} of ${all.length} done</span><div class="bar"><i style="width:${Math.round(dn/all.length*100)}%"></i></div><button class="link" id="help">How it works</button><button class="link" id="profBtn">${S.profiles[S.me]?.nick||S.profiles[S.me]?.home?'Your profile':'Set up your profile'}</button><button class="link" id="hhBtn">Households</button>${S.isOwner&&db?'<button class="link" id="cfgBtn">Planner settings</button>':''}`;renderTrips()}
 const WS=[['dates','Pick your dates',"Mark days that work and days that don't"],['destination','Choose a place','Vote on themes and destinations'],['stay','Find a stay','Rate hotels and rentals'],['activities','Plan the fun','Set your pace and rank activities'],['food','Pick restaurants','Suited to everyone\'s food needs'],['review','Review and split costs','See each share, then the planner locks it in']];
 $('#wsteps').innerHTML=WS.map(([v,b,sp])=>`<li><span class="ic" style="background:${VM[v].c};color:${VM[v].ink}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[v]}</svg></span><span><b>${b}</b><span>${sp}</span></span></li>`).join('');
+document.querySelectorAll('dialog').forEach(d=>{const x=document.createElement('button');x.type='button';x.className='dlgx';x.setAttribute('aria-label','Close');x.textContent='×';x.addEventListener('click',()=>d.close());d.prepend(x);
+  d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})});
 const W=$("#welcome");const openW=()=>{renderGift();W.showModal?.();document.activeElement?.blur?.();W.scrollTop=0;requestAnimationFrame(()=>{W.scrollTop=0})};const seen=()=>{try{localStorage.setItem('fvp-welcome','1')}catch{}};
 $('#wGo').onclick=()=>{W.close();seen()};W.addEventListener('close',()=>{seen();askName()});
 let nameAsked=false;function askName(){if(nameAsked||!db||!canWrite||!S.profLoaded||(S.profiles[S.me]?.nick&&S.profiles[S.me]?.hh)||W.open)return;nameAsked=true;setTimeout(()=>openProfile(true),250)}
@@ -800,7 +809,7 @@ try{if(!localStorage.getItem("fvp-welcome"))setTimeout(openW,300)}catch{}
 function renderTrips(){
   $('#trips').innerHTML=tripList().map(id=>{const t=S.trip[id]||{},wq=Object.values(S.raw.req).filter(q=>(q.trip||'main')===id&&q.status==='waiting').length,sub=[wq&&id!==S.tid?`${wq} request${wq>1?'s':''} waiting`:'',t.dest?.name,t.dates?`${fmt(t.dates.start)} – ${fmt(t.dates.end)}`:''].filter(Boolean).join(' · ')||'Planning';return`<button class="tripb" data-trip="${esc(id)}" aria-pressed="${id===S.tid}"><b>${esc(tripName(id))}</b><span>${esc(sub)}</span></button>`}).join('')+`<button class="tripb add edit" id="newTrip"><b>+ New trip</b><span>Start planning another</span></button>`}
 const PD=$('#profDlg'),TD=$('#tripDlg');
-function openProfile(first){const p=S.profiles[S.me]||{};$('#pTitle').textContent=first?'Welcome! Who are you?':'Your profile';$('#pHh').innerHTML='<option value="">Choose your household</option>'+CFG().hh.map(h=>`<option value="${esc(h.id)}">${esc(h.name)}${h.air?' ('+esc(h.air)+')':''}</option>`).join('');$('#pHh').value=p.hh||'';$('#pNick').value=p.nick||'';$('#pHome').value=p.home||'';$('#pAir').value=p.airport||'';$('#pSeat').value=p.seat||'';$('#pCabin').value=p.cabin||'';$('#pFood').value=p.food||'';S.pd=new Set(p.diet||[]);S.pa=new Set(p.airlines||[]);S.pe=EMOJI.includes(p.emoji)?p.emoji:'';drawEmo();drawProfChips();
+function openProfile(first){const p=S.profiles[S.me]||{};$('#pTitle').textContent=first?'Welcome! Who are you?':'Your profile';$('#pMore').open=!first;$('#pHh').innerHTML='<option value="">Choose your household</option>'+CFG().hh.map(h=>`<option value="${esc(h.id)}">${esc(h.name)}${h.air?' ('+esc(h.air)+')':''}</option>`).join('');$('#pHh').value=p.hh||'';$('#pNick').value=p.nick||'';$('#pHome').value=p.home||'';$('#pAir').value=p.airport||'';$('#pSeat').value=p.seat||'';$('#pCabin').value=p.cabin||'';$('#pFood').value=p.food||'';S.pd=new Set(p.diet||[]);S.pa=new Set(p.airlines||[]);S.pe=EMOJI.includes(p.emoji)?p.emoji:'';drawEmo();drawProfChips();
   const taken=new Set(Object.entries(S.profiles).filter(([u])=>u!==S.me).map(([,q])=>String(q.nick||'').trim().toLowerCase()));S.who=[];Object.entries(CFG().fam).forEach(([h,ns])=>(Array.isArray(ns)?ns:[]).forEach(n=>{n=str(n,40);if(n&&!taken.has(n.toLowerCase())&&CFG().hh.some(x=>x.id===h))S.who.push({n,h})}));
   $('#pWhoW').hidden=!S.who.length||!!p.nick;$('#pWho').innerHTML=S.who.map((w,i)=>`<button type="button" class="chip" data-pwho="${i}">${esc(w.n)}</button>`).join('');PD.showModal?.()}
 function drawEmo(){$('#pEmo').innerHTML=EMOJI.map(x=>`<button type="button" class="emo" role="radio" data-pemo="${x}" aria-checked="${S.pe===x}" aria-label="${x}">${x}</button>`).join('')}
