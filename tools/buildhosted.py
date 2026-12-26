@@ -146,7 +146,7 @@ def main():
 
     # Rules and function settings with the owner filled in.
     if not re.fullmatch(r"[^'\\\s]+@[^'\\\s]+", owner):
-        sys.exit(f'hosted/config.js: ownerEmail looks wrong: {owner!r}')
+        sys.exit('ownerEmail / OWNER_EMAIL is not a valid email address')
     for name in ('firestore.rules', 'storage.rules'):
         write(os.path.join(BUILD, name), read(os.path.join(HOSTED, name)).replace('__OWNER_EMAIL__', owner))
     write(os.path.join(HOSTED, 'functions', '.env'),
@@ -155,7 +155,7 @@ def main():
 
     print(f'built {os.path.relpath(DIST, ROOT)}: index.html ({n_blob} photo refs rewritten), '
           f'{n_lib} lib docs, {n_libx} libx docs, {len(os.listdir(os.path.join(DIST, "pc")))} postcards')
-    print(f'rules for owner {owner}; firebase project {project or "(none)"}')
+    print(f'rules for owner {"(not set)" if owner.startswith("fill_me") else "(set, hidden)"}; firebase project {project or "(none)"}')
     if (placeholder or not cfg.get('live')) and cfg.get('untilReadyUrl') and not os.environ.get('FVP_NO_REDIRECT'):
         # Not set up yet: send visitors (and the printed QR code) to the current planner instead.
         shutil.copyfile(os.path.join(DIST, 'index.html'), os.path.join(DIST, 'app-preview.html'))

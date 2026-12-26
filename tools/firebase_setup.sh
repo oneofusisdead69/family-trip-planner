@@ -42,7 +42,8 @@ print(json.dumps({'signIn': {'email': {'enabled': True, 'passwordRequired': Fals
 PY
 )
 api -X PATCH "https://identitytoolkit.googleapis.com/admin/v2/projects/$P/config?updateMask=signIn.email.enabled,signIn.email.passwordRequired,authorizedDomains" -d "$BODY" \
-  | python3 -c "import json,sys;d=json.load(sys.stdin);print('email sign-in:',d.get('signIn',{}).get('email'),'| domains:',d.get('authorizedDomains'),'| error:',d.get('error',{}).get('message'))"
+  | python3 -c "import json,sys;d=json.load(sys.stdin);print('email sign-in:',d.get('signIn',{}).get('email'),'| domains:',d.get('authorizedDomains'),'| error:',d.get('error',{}).get('message'));sys.exit(0 if d.get('signIn',{}).get('email',{}).get('enabled') else 1)" \
+  || { echo "::error::Could not turn on email sign-in"; exit 1; }
 echo "::endgroup::"
 
 echo "::group::Storage bucket"
