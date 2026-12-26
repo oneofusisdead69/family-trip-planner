@@ -42,13 +42,13 @@ await session(b,'u_reb','riley-2',async p=>{
   ok('return visit: welcome note not repeated? (it is per-device, so it shows once more)',true,'welcome open='+await p.$eval('#welcome',d=>d.open));
   await p.evaluate(()=>{const w=document.querySelector('#welcome');if(w.open)w.close()});await p.waitForTimeout(700);
   ok('return visit: NOT asked for name again',!(await p.$eval('#profDlg',d=>d.open)));
-  await p.click('#profBtn').catch(()=>p.evaluate(()=>document.querySelector('[data-prof]')?.click()));await p.waitForTimeout(400);
+  await p.click('#menuBtn').then(()=>p.click('#menuList #profBtn')).catch(()=>p.evaluate(()=>document.querySelector('[data-prof]')?.click()));await p.waitForTimeout(400);
   const f=await p.evaluate(()=>({nick:pNick.value,hh:pHh.value,home:pHome.value,air:pAir.value,seat:pSeat.value,food:pFood.value,airl:[...document.querySelectorAll('#pAirl [aria-pressed=true]')].map(x=>x.textContent),diet:[...document.querySelectorAll('#pDiet [aria-pressed=true]')].map(x=>x.textContent)}));
   ok('profile fields restored',f.nick==='Riley'&&f.hh==='h3'&&f.home==='Seattle'&&f.air==='SEA'&&f.seat==='Aisle'&&f.food==='Sushi',JSON.stringify(f));
   await p.keyboard.press('Escape');await p.evaluate(()=>location.hash='#dates');await p.waitForTimeout(500);
   const want=JSON.parse(server).avail.u_reb?.ideal||[];ok('dates restored on calendar',want.length===2&&(await p.$$eval('#cal button[data-d].ideal',l=>l.map(x=>x.dataset.d))).filter(d=>want.includes(d)).length===2,want.join(','));
   // edit profile: change seat
-  await p.click('#profBtn').catch(()=>{});await p.waitForTimeout(300);await p.selectOption('#pSeat','Window');await p.click('#profForm button[value=save]');await p.waitForTimeout(500)});
+  await p.click('#menuBtn').then(()=>p.click('#menuList #profBtn')).catch(()=>{});await p.waitForTimeout(300);await p.selectOption('#pSeat','Window');await p.click('#profForm button[value=save]');await p.waitForTimeout(500)});
 ok('profile edit saved',JSON.parse(server).profiles.u_reb.seat==='Window');
 // Session 3: Jesse signs in for the first time; Riley's name is taken
 await session(b,'u_jor','jesse-1',async p=>{

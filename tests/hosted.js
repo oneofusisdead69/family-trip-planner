@@ -57,6 +57,7 @@ function fake(op, a) {
   if (op === 'call') {
     if (!signedIn(a.auth)) return { error: 'unauthenticated' };
     if (!allowed(a.auth)) return { error: 'permission-denied' };
+    if (a.name === 'signinLink') { if (lc(a.auth.email) !== OWNER) return { error: 'permission-denied' }; if (!(cfg().members || []).includes(lc(a.data.email))) return { error: 'invalid-argument' }; const code = 'L' + (links.length + 1); links.push({ email: lc(a.data.email), url: a.data.url, code }); return { data: { link: `${a.data.url}?apiKey=fake-key&oobCode=${code}&mode=signIn&lang=en` } }; }
     calls.push(a.data);
     return { data: a.data.json ? { json: { items: [{ name: 'Fake idea', why: 'from the fake function' }] } } : { text: 'hello' } };
   }
@@ -207,7 +208,7 @@ async function tapDay(p) {
     await p.waitForTimeout(600);
     check('held welcome dialog shows after sign-in', await p.$eval('#welcome', d => d.open));
     if (await p.$eval('#welcome', d => d.open)) await p.click('#wGo');
-    await p.waitForSelector('#cfgBtn', { timeout: 5000 }).catch(() => {});
+    await p.waitForSelector('#cfgBtn', { state: 'attached', timeout: 5000 }).catch(() => {});
     check('planner loads as owner (Planner settings button shown)', !!(await p.$('#cfgBtn')));
     check('who/<uid> records email and name', store.who && store.who['u-mom'] && store.who['u-mom'].name === 'mom');
 
@@ -254,7 +255,7 @@ async function tapDay(p) {
     check('sample.limits() and sample.json() through the claude function', sm.lim.webSearch === true && sm.r.items[0].name === 'Fake idea' && sm.t.text === 'hello' && calls[0].webSearch === true && calls[0].json === true, JSON.stringify(sm));
 
     // 7. Owner adds a family member in Planner settings
-    await p.click('#cfgBtn');
+    await p.click('#menuBtn').then(()=>p.click('#menuList #cfgBtn'));
     await p.waitForSelector('#fvpFam', { state: 'visible', timeout: 3000 }).catch(() => {});
     check('Planner settings has the owner-only Family list', await p.isVisible('#fvpFam'));
     await p.fill('#fvpFamEmail', 'Kid@Example.com');
@@ -345,7 +346,7 @@ async function tapDay(p) {
       if (await a.$eval('#welcome', d => d.open)) await a.click('#wGo');
       await a.waitForTimeout(1000);
       check('persist: not asked for their name again', !(await a.$eval('#profDlg', d => d.open)));
-      await a.click('#profBtn');
+      await a.click('#menuBtn').then(()=>a.click('#menuList #profBtn'));
       await a.waitForTimeout(300);
       const f = await a.evaluate(() => ({ nick: pNick.value, hh: pHh.value, seat: pSeat.value, food: pFood.value }));
       check('persist: profile restored after signing in again', f.nick === 'Aunt Bea' && f.hh === 'h1' && f.seat === 'Aisle' && f.food === 'Tacos', JSON.stringify(f));
@@ -354,6 +355,29 @@ async function tapDay(p) {
       await a.waitForTimeout(500);
       check('persist: edits on the new device are saved', store.profiles['u-aunt'].seat === 'Window');
       await c2.close();
+    }
+
+
+    // 6c. Organizer makes a sign-in link (for when the email doesn't arrive); the member opens it on a new phone
+    {
+      await p.evaluate(() => location.hash = '');
+      await closeDialogs(p);
+      await p.click('#menuBtn'); await p.click('#menuList #cfgBtn');
+      await p.waitForSelector('#fvpFam [data-fvp-link="aunt@example.com"]', { timeout: 5000 });
+      await p.click('#fvpFam [data-fvp-link="aunt@example.com"]');
+      await p.waitForSelector('#fvpFam .fvp-linkbox input', { timeout: 5000 });
+      const link = await p.$eval('#fvpFam .fvp-linkbox input', i => i.value);
+      check('link: organizer gets a sign-in link for a family member', /oobCode=/.test(link), link);
+      await p.keyboard.press('Escape');
+      const c3 = await newContext(b);
+      const a = await newPage(c3, 'aunt-link');
+      await a.goto(link);
+      await a.waitForSelector('#fvpGate input[type=email]', { timeout: 5000 });
+      check('link: new phone asks to confirm the email', /Finish signing in/.test(await a.textContent('#fvpGate')));
+      await a.fill('#fvpGate input[type=email]', 'aunt@example.com');
+      await a.click('#fvpGate button[type=submit]');
+      check('link: opening the texted link signs them in', await gone(a));
+      await c3.close();
     }
 
     const strangerCtx = await newContext(b, { uid: 'u-x', email: 'stranger@example.com', emailVerified: true });

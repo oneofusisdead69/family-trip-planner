@@ -12,6 +12,7 @@ const { defineSecret } = require('firebase-functions/params');
 const logger = require('firebase-functions/logger');
 const { initializeApp } = require('firebase-admin/app');
 const { getFirestore } = require('firebase-admin/firestore');
+const { getAuth } = require('firebase-admin/auth');
 const Anthropic = require('@anthropic-ai/sdk');
 
 initializeApp();
@@ -40,6 +41,28 @@ async function checkMember(auth) {
   if (!isOwner && !members.includes(email)) throw new HttpsError('permission-denied', 'Not on the family list.');
   return email;
 }
+
+// signinLink: the organizer gets a family member's sign-in link to send by text, for when the
+// sign-in email doesn't arrive (some providers, such as Cox/Yahoo, filter it). Organizer only, family list only.
+const LINK_URL = /^https:\/\/(mf-vacation-planner\.com|www\.mf-vacation-planner\.com|[a-z0-9-]+\.github\.io)\/[^\s]*$/;
+exports.signinLink = onCall({ maxInstances: 2 }, async req => {
+  const email = await checkMember(req.auth);
+  const snap = await db.doc('meta/config').get();
+  const cfg = snap.exists ? snap.data() : {};
+  const isOwner = (OWNER_EMAIL && email === OWNER_EMAIL) || email === lc(cfg.ownerEmail);
+  if (!isOwner) throw new HttpsError('permission-denied', 'Only the organizer can make sign-in links.');
+  const target = lc(req.data && req.data.email);
+  const members = Array.isArray(cfg.members) ? cfg.members.map(lc) : [];
+  if (!members.includes(target)) throw new HttpsError('invalid-argument', 'That email is not on the family list.');
+  const url = req.data && typeof req.data.url === 'string' && LINK_URL.test(req.data.url) ? req.data.url.split('?')[0].split('#')[0] : 'https://mf-vacation-planner.com/';
+  try {
+    const link = await getAuth().generateSignInWithEmailLink(target, { url, handleCodeInApp: true });
+    return { link };
+  } catch (e) {
+    logger.error('signinLink failed', { code: e && e.code, message: e && e.message });
+    throw new HttpsError('internal', 'Could not make a sign-in link.');
+  }
+});
 
 // One counter document per person per day (UTC): usage/<uid>_<YYYY-MM-DD>. Clients cannot read or write it.
 async function countCall(uid, email) {

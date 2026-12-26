@@ -29,6 +29,15 @@ header .lead{color:#cfe2ee;max-width:56ch;margin:10px 0 18px;position:relative}
 .av{--h:200;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:hsl(var(--h) 65% 45%);color:#fff;font-weight:600;font-size:13px;flex:none;border:2px solid var(--sea)}
 .av.em{background:hsl(var(--h) 70% 90%);font-size:17px;line-height:1}.avs .av.em{font-size:13px}
 .emopick{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:6px}.emo{font-size:24px;line-height:1;min-height:44px;border-radius:10px;border:2px solid transparent;background:rgba(0,0,0,.04);cursor:pointer;padding:0}.emo[aria-checked=true]{border-color:var(--sea,#2f6fdb);background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.menu{position:fixed;top:calc(10px + env(safe-area-inset-top));right:calc(12px + env(safe-area-inset-right));z-index:60}
+.menub{display:flex;align-items:center;gap:4px;min-height:48px;padding:4px 10px 4px 6px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper,#fffdf6);box-shadow:0 3px 10px rgba(0,0,0,.14);cursor:pointer;color:var(--ink)}
+.menub .av{width:34px;height:34px;font-size:15px}.menub .av.em{font-size:20px}.mchev{font-size:13px;color:var(--mut)}
+.menul{position:absolute;right:0;top:calc(100% + 8px);min-width:220px;background:var(--paper,#fffdf6);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:6px;display:grid}
+.menul[hidden]{display:none}
+.menul button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 14px;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;color:var(--ink)}
+.menul button:hover,.menul button:focus-visible{background:rgba(0,0,0,.06)}
+.menul .mwho{margin:6px 14px 4px;font-family:Caveat,cursive;font-size:24px}.menul hr{border:0;border-top:1px solid var(--line);margin:4px 8px}.mdot{color:#e5507a}
+@media print{.menu{display:none}}
 .avs{display:inline-flex}.avs .av{margin-inline-start:-6px;width:24px;height:24px;font-size:11px;border-color:var(--card)}.avs .av:first-child{margin:0}
 nav.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;position:relative}
 .step{display:block;text-decoration:none;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;min-height:96px}
@@ -404,6 +413,7 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
 <body>
 <input type="file" id="photoIn" accept="image/*" hidden>
 <header>
+  <div class="menu" id="menu"><button type="button" class="menub" id="menuBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="menuList"></button><div class="menul" id="menuList" role="menu" hidden></div></div>
   <svg class="deco" viewBox="0 0 1200 340" preserveAspectRatio="xMaxYMin meet" aria-hidden="true">
   <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="1040" cy="92" r="44" fill="#ffe066"/>
@@ -790,11 +800,25 @@ function renderBand(){const v=S.view,m=VM[v],t=trip();document.body.style.setPro
   const nx=VIEWS[VIEWS.indexOf(v)+1];{const f=$('#fab');f.hidden=!nx;if(nx){f.href='#'+nx;$('#fabT').textContent=TL[nx];f.setAttribute('aria-label','Next step: '+(m.next||TL[nx]))}}
   $('#next').innerHTML=nx?`<a class="next" href="#${nx}"><span><small>Next step</small><b>${esc(m.next)}</b></span><span class="arr" aria-hidden="true">→</span></a>`:`<div class="next"><span><small>That's every step</small><b>Check back as the family adds picks</b></span></div>`;
   const all=VIEWS.flatMap(todos).filter(i=>!i.fam&&!i.opt&&!(i.x==='when review starts')),dn=all.filter(i=>i.d).length;
-  $('#mineProg').innerHTML=`<span>Your part: ${dn} of ${all.length} done</span><div class="bar"><i style="width:${Math.round(dn/all.length*100)}%"></i></div><button class="link" id="help">How it works</button><button class="link" id="profBtn">${S.profiles[S.me]?.nick||S.profiles[S.me]?.home?'Your profile':'Set up your profile'}</button><button class="link" id="hhBtn">Households</button>${S.isOwner&&db?'<button class="link" id="cfgBtn">Planner settings</button>':''}`;renderTrips()}
+  $('#mineProg').innerHTML=`<span>Your part: ${dn} of ${all.length} done</span><div class="bar"><i style="width:${Math.round(dn/all.length*100)}%"></i></div>`;renderMenu();renderTrips()}
+function renderMenu(){const me=S.profiles[S.me]||{},set=!!(me.nick||me.home),M=$('#menuList');
+  $('#menuBtn').innerHTML=`${av(S.me)}<span class="mchev" aria-hidden="true">▾</span>`;$('#menuBtn').setAttribute('aria-label','Menu: profile and settings');
+  if(!M.hidden&&M.dataset.k===String([set,S.isOwner,!!user?.signOut]))return;M.dataset.k=String([set,S.isOwner,!!user?.signOut]);
+  M.innerHTML=`<p class="mwho">${esc(me.nick||'Welcome!')}</p>
+    <button role="menuitem" id="profBtn">${set?'Your profile':'Set up your profile'}${set?'':' <b class="mdot">•</b>'}</button>
+    <button role="menuitem" id="hhBtn">Households</button>
+    ${S.isOwner&&db?'<button role="menuitem" id="cfgBtn">Planner settings</button>':''}
+    <button role="menuitem" id="help">How it works</button>
+    ${user?.signOut?'<hr><button role="menuitem" id="menuOut">Sign out</button>':''}`}
 const WS=[['dates','Pick your dates',"Mark days that work and days that don't"],['destination','Choose a place','Vote on themes and destinations'],['stay','Find a stay','Rate hotels and rentals'],['activities','Plan the fun','Set your pace and rank activities'],['food','Pick restaurants','Suited to everyone\'s food needs'],['review','Review and split costs','See each share, then the planner locks it in']];
 $('#wsteps').innerHTML=WS.map(([v,b,sp])=>`<li><span class="ic" style="background:${VM[v].c};color:${VM[v].ink}"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[v]}</svg></span><span><b>${b}</b><span>${sp}</span></span></li>`).join('');
 document.querySelectorAll('dialog').forEach(d=>{const x=document.createElement('button');x.type='button';x.className='dlgx';x.setAttribute('aria-label','Close');x.textContent='×';x.addEventListener('click',()=>d.close());d.prepend(x);
   d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})});
+{const mb=$('#menuBtn'),ml=$('#menuList');const shut=()=>{ml.hidden=true;mb.setAttribute('aria-expanded','false')};
+  mb.addEventListener('click',e=>{e.stopPropagation();const open=ml.hidden;ml.hidden=!open;mb.setAttribute('aria-expanded',String(open));if(open){renderMenu();ml.querySelector('button')?.focus()}});
+  document.addEventListener('click',e=>{if(ml.hidden)return;if(e.target.closest('#menuList button'))return setTimeout(shut);if(!e.target.closest('#menu'))shut()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ml.hidden){shut();mb.focus()}});
+  ml.addEventListener('click',e=>{if(e.target.closest('#menuOut'))user?.signOut?.()})}
 const W=$("#welcome");const openW=()=>{renderGift();W.showModal?.();document.activeElement?.blur?.();W.scrollTop=0;requestAnimationFrame(()=>{W.scrollTop=0})};const seen=()=>{try{localStorage.setItem('fvp-welcome','1')}catch{}};
 $('#wGo').onclick=()=>{W.close();seen()};W.addEventListener('close',()=>{seen();askName()});
 let nameAsked=false;function askName(){if(nameAsked||!db||!canWrite||!S.profLoaded||(S.profiles[S.me]?.nick&&S.profiles[S.me]?.hh)||W.open)return;nameAsked=true;setTimeout(()=>openProfile(true),250)}

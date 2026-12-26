@@ -2,7 +2,7 @@ const {chromium,devices}=require('playwright');(async()=>{const b=await chromium
 const u='file://'+require('path').resolve('index.html');
 const p=await b.newPage({viewport:{width:1280,height:900}});p.on('pageerror',e=>errs.push(e.message));
 await p.goto(u);await p.waitForTimeout(500);await p.click('#wGo');
-await p.click('#profBtn');await p.fill('#pNick','Mom');await p.fill('#pAir','BOS');await p.click('[data-pair="Delta"]');await p.click('[data-pair="JetBlue"]');await p.selectOption('#pSeat','Window');await p.click('[data-pdiet="Vegetarian"]');await p.fill('#pFood','tacos');await p.click('#profForm .btn.sun');
+await p.click('#menuBtn').then(()=>p.click('#menuList #profBtn'));await p.fill('#pNick','Mom');await p.fill('#pAir','BOS');await p.click('[data-pair="Delta"]');await p.click('[data-pair="JetBlue"]');await p.selectOption('#pSeat','Window');await p.click('[data-pdiet="Vegetarian"]');await p.fill('#pFood','tacos');await p.click('#profForm .btn.sun');
 await p.locator('.day:not([disabled])').nth(3).click();await p.locator('.day:not([disabled])').nth(6).click();
 await p.evaluate(()=>location.hash='#destination');await p.fill('#placeName','Maui');await p.click('#placeForm button');(await p.$$eval('[data-popen][aria-expanded=false]',l=>l.forEach(b=>b.click())),await p.waitForTimeout(200),await p.locator('[data-choose^=dest]').first().click());
 await p.evaluate(()=>location.hash='#food');await p.waitForTimeout(100);await p.fill('#eatName','Mama\'s Fish House');await p.click('#eatForm button');await p.locator('[data-pick]').first().click();

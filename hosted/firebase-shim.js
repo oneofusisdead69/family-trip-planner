@@ -69,7 +69,7 @@ html.fvp-gated,html.fvp-gated body{overflow:hidden}
 #fvpGate .err{color:var(--coral,#c0392b);font-weight:600}
 img[src^="data:,_blob/"]{visibility:hidden}
 #fvpFam ul{list-style:none;padding:0;margin:6px 0}#fvpFam li{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:4px 0;border-bottom:1px dashed var(--line,#b9a684)}
-#fvpFam li span{overflow-wrap:anywhere}#fvpFam .fvp-add{display:flex;gap:8px;flex-wrap:wrap}#fvpFam .fvp-add input{flex:1 1 200px;font:inherit;font-size:16px;padding:9px 10px;border-radius:10px;border:1.5px solid var(--line,#b9a684);background:var(--paper,#fffdf7);color:inherit}`;
+#fvpFam li span{overflow-wrap:anywhere}#fvpFam .fvp-linkbox{background:#fff3b8;border-radius:10px;padding:10px 12px;margin:8px 0}#fvpFam .fvp-linkbox input{width:100%;box-sizing:border-box;font:inherit;font-size:14px;padding:8px;border-radius:8px;border:1px solid #c9b98f;margin:4px 0 8px}#fvpFam .fvp-linkbox .row{display:flex;gap:8px;flex-wrap:wrap}#fvpFam .fvp-add{display:flex;gap:8px;flex-wrap:wrap}#fvpFam .fvp-add input{flex:1 1 200px;font:inherit;font-size:16px;padding:9px 10px;border-radius:10px;border:1.5px solid var(--line,#b9a684);background:var(--paper,#fffdf7);color:inherit}`;
   document.head.appendChild(css);
   document.documentElement.classList.add('fvp-gated');
   const gate = document.createElement('div');
@@ -189,7 +189,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
 
     if (A.isSignInWithEmailLink(auth, location.href)) {
       let email = localStorage.getItem(EMAIL_KEY);
-      if (!email) email = await askEmail({ title: 'Finish signing in', text: 'Which email address did the link go to?', button: 'Finish signing in' });
+      if (!email) email = await askEmail({ title: 'Finish signing in', text: 'Type your email address to finish signing in. It must be the address the link was made for.', button: 'Finish signing in' });
       try { await A.signInWithEmailLink(auth, email, location.href); localStorage.setItem(EMAIL_KEY, email); }
       catch (e) { problem = /expired|invalid-action-code/.test(e && e.code) ? 'That sign-in link has expired or was already used. Send a new one.' : /invalid-email/.test(e && e.code) ? 'That email does not match the link. Send a new link.' : 'Could not finish signing in. Send a new link.'; }
       cleanUrl();
@@ -444,7 +444,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
     const draw = () => {
       list.replaceChildren(
         h('li', {}, h('span', {}, ctx.email + ' (you, organizer)')),
-        ...(cur.members || []).map(m => h('li', {}, h('span', {}, m), h('button', { type: 'button', class: 'link', 'data-fvp-rm': m }, 'Remove'))));
+        ...(cur.members || []).map(m => h('li', {}, h('span', {}, m), h('button', { type: 'button', class: 'link', 'data-fvp-link': m }, 'Sign-in link'), h('button', { type: 'button', class: 'link', 'data-fvp-rm': m }, 'Remove'))));
     };
     const load = async () => { try { const s = await FS.getDoc(cfgRef); cur = s.exists() ? s.data() : { members: [] }; draw(); } catch (e) { msg.textContent = 'Could not load the family list.'; } };
     const saveMembers = async next => {
@@ -458,6 +458,30 @@ img[src^="data:,_blob/"]{visibility:hidden}
       if (await saveMembers([...(cur.members || []), v].sort())) { input.value = ''; msg.textContent = `Added ${v}. Send them this page's address; they sign in with that email.`; }
     };
     input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); add(); } });
+    // Sign-in link to send by text, for when the email doesn't arrive.
+    const linkBox = h('div', { class: 'fvp-linkbox', hidden: '' });
+    list.addEventListener('click', async e => {
+      const lb = e.target.closest('[data-fvp-link]');
+      if (!lb) return;
+      const m = lb.dataset.fvpLink;
+      linkBox.hidden = false;
+      linkBox.replaceChildren(h('p', { class: 'meta' }, `Making a sign-in link for ${m}…`));
+      try {
+        const fns = ctx.F.functions.getFunctions(ctx.app, CFG.functionsRegion || 'us-central1');
+        const r = await ctx.F.functions.httpsCallable(fns, 'signinLink', { timeout: 30000 })({ email: m, url: location.origin + location.pathname });
+        const link = r && r.data && r.data.link;
+        if (!link) throw new Error('no link');
+        const field = h('input', { type: 'text', readonly: '', value: link, 'aria-label': 'Sign-in link', onfocus: ev => ev.target.select() });
+        const copy = h('button', { type: 'button', class: 'btn ghost', onclick: async () => { try { await navigator.clipboard.writeText(link); copy.textContent = 'Copied'; } catch (_) { field.focus(); field.select(); copy.textContent = 'Select and copy'; } } }, 'Copy link');
+        const share = navigator.share ? h('button', { type: 'button', class: 'btn sun', onclick: () => navigator.share({ title: 'Family vacation planner', text: 'Tap to sign in to our family trip planner:', url: link }).catch(() => {}) }, 'Text it…') : null;
+        linkBox.replaceChildren(
+          h('p', {}, h('b', {}, `Sign-in link for ${m}`)),
+          h('p', { class: 'meta' }, 'Send this to them by text. They open it on their phone and confirm their email address. It works once, so make a new one if it has been used or is old.'),
+          field, h('div', { class: 'row' }, share, copy));
+      } catch (err) {
+        linkBox.replaceChildren(h('p', { class: 'meta' }, "Couldn't make a link right now. Try again in a minute."));
+      }
+    });
     list.addEventListener('click', async e => {
       const b = e.target.closest('[data-fvp-rm]');
       if (!b) return;
@@ -469,6 +493,7 @@ img[src^="data:,_blob/"]{visibility:hidden}
       h('legend', {}, 'Family list'),
       h('p', { class: 'meta' }, 'Only these email addresses can open the planner.'),
       list,
+      linkBox,
       h('div', { class: 'fvp-add' }, input, h('button', { type: 'button', class: 'btn ghost', id: 'fvpFamAdd', onclick: add }, 'Add')),
       msg,
       h('p', { class: 'meta' }, h('button', { type: 'button', class: 'link', onclick: () => makeUser(ctx).signOut() }, 'Sign out of this device')));

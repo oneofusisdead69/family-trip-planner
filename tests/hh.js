@@ -10,7 +10,7 @@ self.claude={use:async n=>n==='db'?db:n==='user'?user:n==='sample'?sample:null}}
 async function as(role,hash){const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));await p.addInitScript(mock(role));await p.addInitScript(()=>localStorage.setItem('fvp-welcome','1'));await p.goto('file://'+require('path').resolve('index.html')+hash);await p.waitForTimeout(600);return p}
 await ctx.addInitScript(()=>{if(!localStorage.mockdb)localStorage.mockdb=JSON.stringify({profiles:{mom:{owner:true,nick:'Mom',hh:'h1'},kid:{nick:'Sam',hh:'h3'}},cfg:{main:{guide:{costs:'Mine'},minY:4,hh:[{air:'LAX',id:'h1',name:'Los Angeles'},{air:'LAX',id:'h2',name:'South Bay'},{air:'SEA',id:'h3',name:'Seattle'}]}}})});
 const p=await as({id:'mom',owner:true,sample:true},'#dates');await p.waitForTimeout(900);
-await p.click('#hhBtn');await p.waitForTimeout(200);
+await p.click('#menuBtn').then(()=>p.click('#menuList #hhBtn'));await p.waitForTimeout(200);
 const cards=async()=>p.$$eval('#hhCards .hhc h3',l=>l.map(x=>x.textContent));
 console.log('cards',await cards());
 await p.click('#hhNew');await p.fill('#hhName','The Parkers');await p.fill('#hhCity','Portland, OR');await p.fill('#hhAir','pdx');await p.click('#hhSave');await p.waitForTimeout(300);
@@ -22,8 +22,8 @@ const del=await p.$$('[data-hhdel]');await del[1].click();await p.waitForTimeout
 await (await p.$$('[data-hhdel]'))[1].click();await p.waitForTimeout(300);
 console.log('after remove',await cards());
 const db=JSON.parse(await p.evaluate(()=>localStorage.mockdb));console.log('cfg hh',JSON.stringify(db.cfg.main.hh),'guide kept',JSON.stringify(db.cfg.main.guide),'kid hh',db.profiles.kid.hh);
-await p.click('#hhClose');await p.click('#cfgBtn');await p.waitForTimeout(200);console.log('settings sum',await p.$eval('#cfgHhSum',e=>e.textContent));
-const k=await as({id:'kid',owner:false,sample:false},'#dates');await k.waitForTimeout(900);await k.click('#hhBtn');await k.waitForTimeout(200);
+await p.click('#hhClose');await p.click('#menuBtn').then(()=>p.click('#menuList #cfgBtn'));await p.waitForTimeout(200);console.log('settings sum',await p.$eval('#cfgHhSum',e=>e.textContent));
+const k=await as({id:'kid',owner:false,sample:false},'#dates');await k.waitForTimeout(900);await k.click('#menuBtn').then(()=>k.click('#menuList #hhBtn'));await k.waitForTimeout(200);
 console.log('kid sees add?',await k.isVisible('#hhNew'),'edit?',await k.$$eval('[data-hhedit]',l=>l.length),'join btns',await k.$$eval('[data-hhjoin]',l=>l.length));
 await (await k.$$('[data-hhjoin]'))[0].click();await k.waitForTimeout(300);console.log('kid hh now',JSON.parse(await k.evaluate(()=>localStorage.mockdb)).profiles.kid.hh);
 console.log('errs',errs);await b.close()})();

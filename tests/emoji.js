@@ -11,7 +11,7 @@ await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s;localS
 const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>{errs.push('ALERT '+d.message());d.dismiss()});
 await p.addInitScript(mock({id:'mom',level:'owner',names:{mom:'Alex',kid:'Sam',bad:'Eve'}},['avail','themes','pv','sv','act','av','profiles','ev','ok'],['libx','lib','cfg']));
 await p.goto('file://'+path.resolve('index.html'));await p.waitForTimeout(1500);
-await p.click('#profBtn');await p.waitForTimeout(300);
+await p.click('#menuBtn').then(()=>p.click('#menuList #profBtn'));await p.waitForTimeout(300);
 console.log('emoji choices:',await p.$$eval('#pEmo .emo',l=>l.length));
 await p.click('[data-pemo="🌴"]');await p.click('#profForm button[value=save]');await p.waitForTimeout(500);
 console.log('saved:',await p.evaluate(()=>JSON.parse(localStorage.mockdb).profiles.mom.emoji));
@@ -19,5 +19,5 @@ await p.evaluate(()=>location.hash='#review');await p.waitForTimeout(700);
 console.log('settle-up text:',(await p.$eval('#v-review',e=>e.innerText)).match(/.*owes.*/)?.[0]);
 console.log('avatars:',await p.$$eval('.av',l=>[...new Set(l.map(x=>x.textContent))].join(' ')));
 await p.screenshot({path:'tests/out/emoji-review.png'});
-await p.click('#profBtn');await p.waitForTimeout(300);await p.screenshot({path:'tests/out/emoji-profile.png'});
+await p.click('#menuBtn').then(()=>p.click('#menuList #profBtn'));await p.waitForTimeout(300);await p.screenshot({path:'tests/out/emoji-profile.png'});
 console.log('errs',errs);await b.close()})();
