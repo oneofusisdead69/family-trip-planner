@@ -833,6 +833,7 @@ $('#wGo').onclick=()=>{W.close();seen()};W.addEventListener('close',()=>{seen();
 let nameAsked=false;function askName(){if(nameAsked||!db||!canWrite||!S.profLoaded||(S.profiles[S.me]?.nick&&S.profiles[S.me]?.hh)||W.open)return;nameAsked=true;setTimeout(()=>openProfile(true),250)}
 document.addEventListener('click',e=>{if(e.target.id==="help")openW();const po=e.target.closest('[data-popen]');if(po){const id=po.dataset.popen;S.pOpen.has(id)?S.pOpen.delete(id):S.pOpen.add(id);renderDest()}
   if(e.target.id==='itinEd'){S.itinEdit=!S.itinEdit;renderItin()}
+  if(e.target.closest('[data-lowt]')){S.showLow=!S.showLow;renderDest()}
   const rb=e.target.closest('[data-research]');if(rb){researchPlace(rb.dataset.research);renderDest()}
   if(e.target.id==='copyItin'){navigator.clipboard?.writeText(itinText()).then(()=>toast('Itinerary copied'),()=>toast('Copying is not available here'))}});
 try{new IntersectionObserver(es=>es.forEach(x=>$('#fab').classList.toggle('off',x.isIntersecting))).observe($('#next'))}catch{}
@@ -957,8 +958,8 @@ function renderDest(){
   $('#themes').innerHTML=THEMES.map(([id,l])=>`<button class="chip" data-theme="${id}" aria-pressed="${mine.has(id)}">${l}${tl[id]?`<span class="n">${tl[id].length}</span>`:''}</button>`).join('');
   const t=trip();
   [['tripName',tripName(S.tid)],['home',t.home||''],['adults',adultsN()],['kids',t.kids??0],['budget',t.budget||''],['reach',t.reach||'']].forEach(([k,v])=>{const el=$('#'+k);if(document.activeElement!==el)el.value=v});
-  const list=byScore('places','pv');
-  $('#pHint').hidden=!list.length;
+  const all=byScore('places','pv'),low=all.filter(({id})=>t.dest?.id!==id&&tally('pv',id).sc<=-1),lowS=new Set(low.map(x=>x.id)),list=S.showLow?all:all.filter(x=>!lowS.has(x.id));
+  $('#pHint').hidden=!all.length;
   $('#places').innerHTML=list.length?list.map(({id,d})=>{const ch=t.dest?.id===id;
     if(!S.pOpen.has(id)){const th=assetOk(d.photo)?'/_blob/'+d.photo:pcSlug(d)?`pc/${pcSlug(d)}.svg`:'';
       return`<article class="card post mini${ch?' chosen':''}" style="--tc:${TC[d.theme]||'#4f9fd1'}"><button type="button" class="mini-h" data-popen="${esc(id)}" aria-expanded="false">${th?`<img class="mth" src="${esc(th)}" alt="">`:`<span class="mth">${esc(String(d.name||'?').slice(0,1))}</span>`}<span class="mtx"><b>${esc(d.name)}</b><small>${researching(d)?`<span class="rsch"><span class="spin" aria-hidden="true"></span>Researching…</span>`:esc([d.region,d.theme&&themeName(d.theme)].filter(Boolean).join(' · '))}</small></span>${ch?'<span class="pickb">Our pick</span>':''}<span class="chev" aria-hidden="true">▾</span></button>${canResearch()&&(d.research==='failed'||(d.research==='running'&&!researching(d)))?`<p class="meta rfail">Couldn't look this one up. <button type="button" class="link" data-research="${esc(id)}">Try again</button></p>`:canResearch()&&!d.research&&!d.src&&!d.lib&&!d.travel?`<p class="meta rfail"><button type="button" class="link" data-research="${esc(id)}">Look it up with Claude</button></p>`:''}${voteHTML('pv',id)}</article>`}
@@ -968,7 +969,7 @@ function renderDest(){
     <p class="grow">${esc(d.why||'')}</p>${d.bestFor?`<p class="meta">Best for: ${esc(d.bestFor)}</p>`:''}${d.lib&&seasonNote(d.lib)?`<p class="meta">${seasonNote(d.lib)}</p>`:''}
     ${voteHTML('pv',id)}
     <div class="row edit"><button class="btn${ch?' ghost':''}" data-choose="dest|${esc(id)}">${ch?'Our destination ✓':'Make this our destination'}</button><button class="link" data-del="places|${esc(id)}">Remove</button></div>
-    <p class="meta">Added by ${esc(nme(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join(''):`<p class="empty" style="grid-column:1/-1">No destination ideas yet. Pick some themes, then tap Suggest destinations or add your own.</p>`}
+    <p class="meta">Added by ${esc(nme(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join('')+(low.length?`<p class="meta lowt" style="grid-column:1/-1">${S.showLow?`Showing ${low.length} place${low.length===1?'':'s'} the family voted down. <button type="button" class="link" data-lowt>Hide them</button>`:`${low.length} place${low.length===1?'':'s'} hidden because the family voted ${low.length===1?'it':'them'} down (score −1 or lower). <button type="button" class="link" data-lowt>Show them</button>`}</p>`:''):low.length?`<p class="meta lowt" style="grid-column:1/-1">Every idea so far was voted down. <button type="button" class="link" data-lowt>Show them</button></p>`:`<p class="empty" style="grid-column:1/-1">No destination ideas yet. Pick some themes, then tap Suggest destinations or add your own.</p>`}
 ['tripName','home','adults','kids','budget','reach'].forEach(k=>$('#'+k).addEventListener('change',e=>{let v=e.target.value;if(k==='adults'||k==='kids')v=Math.max(k==='adults'?1:0,Math.min(20,Math.round(+v)||0));if(k==='tripName'){v=str(v,60);if(v&&v!==trip().name)setTrip({name:v});return}if(String(trip()[k]??'')!==String(v))setTrip({[k]:v})}));
 $('#placeForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('#placeName').value,80);if(!n)return;const id=newId(),can=canResearch();put('places',id,{name:n,why:str($('#placeWhy').value,300),by:S.me,at:Date.now(),...(can?{research:'running',rat:Date.now()}:{})});e.target.reset();if(can)researchPlace(id)});
 // Research an idea someone added: fills in region, theme, a short description, best months, flights from home.
