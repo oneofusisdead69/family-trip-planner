@@ -54,7 +54,7 @@ jobs:
         id: setup
         env:
           SA_FILE: ${{ runner.temp }}/sa.json
-          PAGES_DOMAIN: ${{ github.repository_owner }}.github.io
+          PAGES_DOMAIN: ${{ github.repository_owner }}.github.io mf-vacation-planner.com www.mf-vacation-planner.com
           OUT_WEB_CONFIG: ${{ runner.temp }}/web.json
         run: |
           bash tools/firebase_setup.sh

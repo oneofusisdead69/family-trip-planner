@@ -37,7 +37,8 @@ BODY=$(python3 - "$CUR" "$PAGES_DOMAIN" "$P" <<'PY'
 import json, sys
 cur = json.loads(sys.argv[1] or '{}'); dom = sys.argv[2]; p = sys.argv[3]
 ds = cur.get('authorizedDomains') or ['localhost', f'{p}.firebaseapp.com', f'{p}.web.app']
-if dom not in ds: ds.append(dom)
+for dom in dom.split():
+    if dom not in ds: ds.append(dom)
 print(json.dumps({'signIn': {'email': {'enabled': True, 'passwordRequired': False}}, 'authorizedDomains': ds}))
 PY
 )

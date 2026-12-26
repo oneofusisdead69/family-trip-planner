@@ -10,8 +10,8 @@ import qrcode.image.svg
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'flyer')
-URL = 'https://oneofusisdead69.github.io/family-trip-planner/'
-SHOW_URL = 'oneofusisdead69.github.io/family-trip-planner'
+URL = 'https://mf-vacation-planner.com/'
+SHOW_URL = 'mf-vacation-planner.com'
 # Names and signature live in flyer/people.json (not committed): {"people": [...], "sign": "..."}
 _P = json.load(open(os.path.join(OUT, 'people.json'))) if os.path.exists(os.path.join(OUT, 'people.json')) else {}
 PEOPLE = _P.get('people', []) + ['']
@@ -83,7 +83,7 @@ h1{font-family:Caveat,cursive;font-size:66px;line-height:1;margin:2px 0 8px}
 .qrbox{flex:0 0 2.35in;text-align:center}
 .qr svg{width:2.35in;height:2.35in;display:block}
 .scan{font-weight:800;margin:8px 0 2px;font-size:15px}
-.url{font-size:10.5px;margin:0;color:#6b5f52;word-break:break-all}
+.url{font-size:15px;font-weight:800;margin:0;color:#6b5f52;word-break:break-all}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:13px}
 .steps li{counter-increment:s;display:grid;grid-template-columns:38px 1fr;column-gap:10px}
 .steps li::before{content:counter(s);grid-row:span 2;width:34px;height:34px;border-radius:50%;background:#e5507a;color:#fff;font-weight:800;font-size:18px;display:grid;place-items:center}
