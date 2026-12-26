@@ -54,15 +54,26 @@ def load_config():
     return cfg
 
 
+def build_version(cfg):
+    # Changes whenever the scripts or settings change, so phones never keep an old copy (Cloudflare caches scripts for hours).
+    import hashlib
+    h = hashlib.sha256(json.dumps(cfg, sort_keys=True).encode())
+    for f in ('fvp-codec.js', 'firebase-shim.js', 'import-data.html'):
+        h.update(read(os.path.join(HOSTED, f)).encode())
+    h.update(read(os.path.join(ROOT, 'index.html')).encode())
+    return h.hexdigest()[:10]
+
+
 def build_index(cfg):
     html = read(os.path.join(ROOT, 'index.html'))
     # The app script is the only bare <script> tag.
     bare = [m.start() for m in re.finditer(r'<script>', html)]
     if len(bare) != 1:
         sys.exit(f'expected exactly one bare <script> in index.html, found {len(bare)}')
-    tags = ('<script src="config.js"></script>\n'
-            '<script src="fvp-codec.js"></script>\n'
-            '<script src="firebase-shim.js"></script>\n')
+    v = build_version(cfg)
+    tags = (f'<script src="config.js?v={v}"></script>\n'
+            f'<script src="fvp-codec.js?v={v}"></script>\n'
+            f'<script src="firebase-shim.js?v={v}"></script>\n')
     html = html[:bare[0]] + tags + html[bare[0]:]
     # Photos: '/_blob/<id>' -> 'data:,_blob/<id>' (no network request); the shim swaps in the Storage URL.
     n_blob = html.count('/_blob/')
@@ -130,8 +141,10 @@ def main():
         os.makedirs(d)
 
     n_blob = build_index(cfg)
-    for f in ('fvp-codec.js', 'firebase-shim.js', 'import-data.html'):
+    for f in ('fvp-codec.js', 'firebase-shim.js'):
         shutil.copyfile(os.path.join(HOSTED, f), os.path.join(DIST, f))
+    v = build_version(cfg)
+    write(os.path.join(DIST, 'import-data.html'), re.sub(r'src="(config|fvp-codec)\.js"', lambda m: f'src="{m.group(1)}.js?v={v}"', read(os.path.join(HOSTED, 'import-data.html'))))
     # Public config: the organizer's email is replaced by its SHA-256.
     import hashlib
     pub = {k: v for k, v in cfg.items() if k != 'ownerEmail'}

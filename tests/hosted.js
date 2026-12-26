@@ -178,7 +178,7 @@ async function tapDay(p) {
     // 0. Unconfigured build (real config.js with FILL_ME) shows the setup note
     {
       const ctx = await newContext(b);
-      await ctx.route(BASE + 'config.js', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: fs.readFileSync(path.join(DIST, 'config.js')) }));
+      await ctx.route(BASE + 'config.js*', r => r.fulfill({ status: 200, contentType: 'application/javascript', body: fs.readFileSync(path.join(DIST, 'config.js')) }));
       const p = await newPage(ctx, 'unconfigured');
       await p.goto(BASE);
       await p.waitForTimeout(500);
