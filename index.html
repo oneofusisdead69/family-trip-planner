@@ -38,6 +38,9 @@ header .lead{color:#cfe2ee;max-width:56ch;margin:10px 0 18px;position:relative}
 .menul button:hover,.menul button:focus-visible{background:rgba(0,0,0,.06)}
 .menul .mwho{margin:6px 14px 4px;font-family:Caveat,cursive;font-size:24px}.menul hr{border:0;border-top:1px solid var(--line);margin:4px 8px}.mdot{color:#e5507a}
 @media print{.menu{display:none}}
+.spin{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px;border:2.5px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .8s linear infinite;opacity:.8}
+@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.spin{animation-duration:2.4s}}
+.rsch{color:#c23b6b;font-weight:800}.rfail{margin:2px 0 0}
 .avs{display:inline-flex}.avs .av{margin-inline-start:-6px;width:24px;height:24px;font-size:11px;border-color:var(--card)}.avs .av:first-child{margin:0}
 nav.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;position:relative}
 .step{display:block;text-decoration:none;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;min-height:96px}
@@ -824,10 +827,12 @@ $('#wGo').onclick=()=>{W.close();seen()};W.addEventListener('close',()=>{seen();
 let nameAsked=false;function askName(){if(nameAsked||!db||!canWrite||!S.profLoaded||(S.profiles[S.me]?.nick&&S.profiles[S.me]?.hh)||W.open)return;nameAsked=true;setTimeout(()=>openProfile(true),250)}
 document.addEventListener('click',e=>{if(e.target.id==="help")openW();const po=e.target.closest('[data-popen]');if(po){const id=po.dataset.popen;S.pOpen.has(id)?S.pOpen.delete(id):S.pOpen.add(id);renderDest()}
   if(e.target.id==='itinEd'){S.itinEdit=!S.itinEdit;renderItin()}
+  const rb=e.target.closest('[data-research]');if(rb){researchPlace(rb.dataset.research);renderDest()}
   if(e.target.id==='copyItin'){navigator.clipboard?.writeText(itinText()).then(()=>toast('Itinerary copied'),()=>toast('Copying is not available here'))}});
 try{new IntersectionObserver(es=>es.forEach(x=>$('#fab').classList.toggle('off',x.isIntersecting))).observe($('#next'))}catch{}
 document.addEventListener('change',e=>{const k=e.target.dataset?.mv;if(!k)return;const v=e.target.value;if(!v)return;if(tripLocked())return toast('This trip is locked. The planner can reopen it in Review.');const plan={...(trip().plan||{})};if(v==='auto')delete plan[k];else plan[k]=v==='x'?'x':+v;setTrip({plan});toast(v==='x'?'Taken off the schedule':v==='auto'?'Back on the schedule':'Moved')});
 try{if(!localStorage.getItem("fvp-welcome"))setTimeout(openW,300)}catch{}
+setInterval(()=>{if(Object.values(S.places||{}).some(d=>d.research==='running'))renderDest()},30e3);
 
 
 function renderTrips(){
@@ -950,7 +955,7 @@ function renderDest(){
   $('#pHint').hidden=!list.length;
   $('#places').innerHTML=list.length?list.map(({id,d})=>{const ch=t.dest?.id===id;
     if(!S.pOpen.has(id)){const th=assetOk(d.photo)?'/_blob/'+d.photo:pcSlug(d)?`pc/${pcSlug(d)}.svg`:'';
-      return`<article class="card post mini${ch?' chosen':''}" style="--tc:${TC[d.theme]||'#4f9fd1'}"><button type="button" class="mini-h" data-popen="${esc(id)}" aria-expanded="false">${th?`<img class="mth" src="${esc(th)}" alt="">`:`<span class="mth">${esc(String(d.name||'?').slice(0,1))}</span>`}<span class="mtx"><b>${esc(d.name)}</b><small>${esc([d.region,d.theme&&themeName(d.theme)].filter(Boolean).join(' · '))}</small></span>${ch?'<span class="pickb">Our pick</span>':''}<span class="chev" aria-hidden="true">▾</span></button>${voteHTML('pv',id)}</article>`}
+      return`<article class="card post mini${ch?' chosen':''}" style="--tc:${TC[d.theme]||'#4f9fd1'}"><button type="button" class="mini-h" data-popen="${esc(id)}" aria-expanded="false">${th?`<img class="mth" src="${esc(th)}" alt="">`:`<span class="mth">${esc(String(d.name||'?').slice(0,1))}</span>`}<span class="mtx"><b>${esc(d.name)}</b><small>${researching(d)?`<span class="rsch"><span class="spin" aria-hidden="true"></span>Researching…</span>`:esc([d.region,d.theme&&themeName(d.theme)].filter(Boolean).join(' · '))}</small></span>${ch?'<span class="pickb">Our pick</span>':''}<span class="chev" aria-hidden="true">▾</span></button>${canResearch()&&(d.research==='failed'||(d.research==='running'&&!researching(d)))?`<p class="meta rfail">Couldn't look this one up. <button type="button" class="link" data-research="${esc(id)}">Try again</button></p>`:canResearch()&&!d.research&&!d.src&&!d.lib&&!d.travel?`<p class="meta rfail"><button type="button" class="link" data-research="${esc(id)}">Look it up with Claude</button></p>`:''}${voteHTML('pv',id)}</article>`}
     return`<article class="card post${ch?' chosen':''}" style="--tc:${TC[d.theme]||'#4f9fd1'}"><button type="button" class="link less" data-popen="${esc(id)}" aria-expanded="true">Show less ▴</button>${picHTML('places',id,d)}
     <div class="top"><div>${d.theme?`<span class="tag">${esc(themeName(d.theme))}</span>`:''}<h3>${esc(d.name)}</h3></div>${ch?'<span class="stamp">Our pick</span>':''}</div>
     ${d.region||d.travel?`<p class="meta">${esc([d.region,d.travel].filter(Boolean).join(' · '))}</p>`:''}${d.lib?`<p class="meta">Researched${d.asof?' '+esc(fmt(d.asof,{month:'short',day:'numeric',year:'numeric'})):''}: ideas for stays, activities and food are ready</p>`:''}
@@ -959,7 +964,18 @@ function renderDest(){
     <div class="row edit"><button class="btn${ch?' ghost':''}" data-choose="dest|${esc(id)}">${ch?'Our destination ✓':'Make this our destination'}</button><button class="link" data-del="places|${esc(id)}">Remove</button></div>
     <p class="meta">Added by ${esc(nme(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join(''):`<p class="empty" style="grid-column:1/-1">No destination ideas yet. Pick some themes, then tap Suggest destinations or add your own.</p>`}
 ['tripName','home','adults','kids','budget','reach'].forEach(k=>$('#'+k).addEventListener('change',e=>{let v=e.target.value;if(k==='adults'||k==='kids')v=Math.max(k==='adults'?1:0,Math.min(20,Math.round(+v)||0));if(k==='tripName'){v=str(v,60);if(v&&v!==trip().name)setTrip({name:v});return}if(String(trip()[k]??'')!==String(v))setTrip({[k]:v})}));
-$('#placeForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('#placeName').value,80);if(!n)return;put('places',newId(),{name:n,why:str($('#placeWhy').value,300),by:S.me,at:Date.now()});e.target.reset()});
+$('#placeForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('#placeName').value,80);if(!n)return;const id=newId(),can=canResearch();put('places',id,{name:n,why:str($('#placeWhy').value,300),by:S.me,at:Date.now(),...(can?{research:'running',rat:Date.now()}:{})});e.target.reset();if(can)researchPlace(id)});
+// Research an idea someone added: fills in region, theme, a short description, best months, flights from home.
+const canResearch=()=>!!sample&&canWrite&&(S.isOwner||!db||!!sample.direct);
+const RSTALE=4*60e3,researching=d=>d.research==='running'&&Date.now()-(d.rat||0)<RSTALE;
+async function researchPlace(id){const d=S.places[id];if(!d||!canResearch())return;
+  if(d.research!=='running')patch('places',id,{research:'running',rat:Date.now()});
+  const prompt=`${guideFor('places')}\nResearch this vacation idea the family added: "${d.name}"${d.why?` (their note: ${d.why})`:''}. They are ${group()}. ${homes()}.
+Reply with one JSON object: {"name": the place's usual name, "region": state or country, "theme": one of ${THEMES.map(t=>t[0]).join(', ')}, "why": 2 sentences on why it suits this group, ending with the best months to go, "bestFor": under 8 words, "travel": flight times from each home airport (nonstop or one stop) and the nearest airport}. Facts only; if unsure, say so briefly.`;
+  let web=false;try{web=!!(await sample.limits())?.webSearch}catch{}
+  try{const r=await sample.json(prompt,{modelTier:'default',webSearch:web||undefined});const o=Array.isArray(r)?r[0]:(r?.items?.[0]||r);if(!o||typeof o!=='object')throw 0;
+    patch('places',id,{region:str(o.region,80)||d.region||'',theme:THEMES.some(t=>t[0]===o.theme)?o.theme:(d.theme||''),why:str(o.why,400)||d.why||'',bestFor:str(o.bestFor,80),travel:str(o.travel,400),src:1,asof:today,research:'done'})}
+  catch{patch('places',id,{research:'failed'})}}
 
 // ---------- stay ----------
 function renderStay(){
@@ -1035,7 +1051,7 @@ async function ask(prompt,statusEl,search){
   const st=$(statusEl);st.className='status';
   if(!sample){st.textContent='Suggestions are not available in this view.';return null}
   let web=false;if(search){try{web=!!(await sample.limits())?.webSearch}catch{}}
-  st.textContent=web?'Claude is searching the web…':'Claude is thinking…';
+  st.innerHTML=`<span class="spin" aria-hidden="true"></span>${web?'Claude is searching the web. This takes about a minute…':'Claude is thinking…'}`;
   try{const r=await sample.json(prompt,{modelTier:'default',webSearch:web||undefined});const items=Array.isArray(r)?r:(Array.isArray(r?.items)?r.items:[]);st.textContent=items.length?`Added ${items.length} ideas.`:'No ideas came back. Try again.';return items}
   catch(err){st.classList.add('err');st.textContent=err?.code==='rate_limited'?'Too many requests. Try again in a minute.':err?.code==='not_granted'?'Claude suggestions are turned off for this page.':'Something went wrong. Try again.';return null}}
 const SPEC={};
