@@ -45,6 +45,12 @@ header .lead{color:#cfe2ee;max-width:56ch;margin:10px 0 18px;position:relative}
 .pcg i{font:italic 3.6cqw Georgia,serif;color:#fff;-webkit-text-stroke:.6cqw #3d2c1e;paint-order:stroke fill}
 .pcg b{font:900 9cqw 'Arial Black',Impact,'Helvetica Neue',Arial,sans-serif;letter-spacing:.15cqw;color:#e63946;-webkit-text-stroke:1.1cqw #fff;paint-order:stroke fill;white-space:nowrap;overflow:hidden;text-overflow:clip}
 .pcg.md b{font-size:7cqw}.pcg.sm b{font-size:5.4cqw}
+.fbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+.card.final{margin:12px 0;box-shadow:var(--shadow),0 0 0 3px #e5507a}.card.final.done{box-shadow:var(--shadow),0 0 0 3px #2a8f57}.card.final h3{margin:0 0 4px}.card.final .row{flex-wrap:wrap}.card.final .btn{white-space:normal;max-width:100%;text-align:center}
+.frank{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}.frank li{display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.035);border-radius:10px;padding:6px 8px}
+.frank li{padding:0;background:none}.fopt{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:10px;min-height:54px;padding:6px 10px;border-radius:10px;border:2px solid var(--line);background:#fff;cursor:pointer}.fopt[aria-pressed=true]{border-color:#e5507a;background:#fff0f4}.fopt[aria-disabled=true]{opacity:.55}
+.frank img{width:58px;height:38px;object-fit:cover;border-radius:4px}.frank b{flex:1;min-width:0}.fchk{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:900;color:#fff}.fopt[aria-pressed=true] .fchk{background:#e5507a;border-color:#e5507a}
+.fpick{display:flex;align-items:center;gap:6px;font-weight:800}.fpick select{font:inherit;min-height:44px;padding:0 8px;border-radius:10px}
 .avs{display:inline-flex}.avs .av{margin-inline-start:-6px;width:24px;height:24px;font-size:11px;border-color:var(--card)}.avs .av:first-child{margin:0}
 nav.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;position:relative}
 .step{display:block;text-decoration:none;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16);border-radius:14px;padding:12px 14px;min-height:96px}
@@ -490,7 +496,8 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
     <button class="btn sun edit" id="suggestPlaces">Suggest destinations</button>
     <span class="status" id="pStatus" aria-live="polite"></span>
   </div>
-  <p class="meta" id="pHint" style="margin:14px 0 6px">Tap an idea to see details and choose it.</p>
+  <div id="finalBox"></div>
+<p class="meta" id="pHint" style="margin:14px 0 6px">Tap an idea to see details and choose it.</p>
   <div class="cards" id="places"></div>
   <form class="add edit" id="placeForm"><label class="f">Add your own idea<input type="text" id="placeName" placeholder="e.g. Outer Banks, NC" required></label><label class="f">Why (optional)<input type="text" id="placeWhy"></label><button class="btn ghost">Add idea</button></form>
     <details class="panel browse" id="browse" style="margin-top:16px"><summary><b>Browse all researched destinations</b> <span class="meta" id="bCount"></span></summary>
@@ -948,6 +955,41 @@ const byScore=(col,vcol)=>Object.entries(S[col]).map(([id,d])=>({id,d,sc:tally(v
 // ---------- destination ----------
 function themeTally(){const c={};for(const[u,d]of Object.entries(S.themes))(d.picks||[]).forEach(t=>(c[t]||(c[t]=[])).push(u));return Object.entries(c).sort((a,b)=>b[1].length-a[1].length)}
 function homes(){const hs=CFG().hh.map(h=>{const who=Object.keys(S.profiles).filter(u=>S.profiles[u].hh===h.id).map(nm);return`${h.name}${h.city&&h.city!==h.name?', '+h.city:''}${h.air?' ('+h.air+')':''} household${who.length?': '+who.join(', '):''}`});const extra=Object.entries(S.profiles).filter(([,p])=>p.home&&!p.hh).map(([u,p])=>`${p.home}${p.airport?' ('+p.airport+')':''} for ${nm(u)}`);return[...hs,...extra]}
+// ---------- Top X final vote: organizer picks how many finalists, everyone gets 2 votes ----------
+const VOTES=2;
+const fin=()=>{const f=trip().final;return f&&Array.isArray(f.ids)&&f.ids.length?f:null};
+const finIds=f=>f.ids.filter(id=>S.places[id]);
+const myFinal=f=>{const m=S.pv[S.me]?.final;return m&&m.k===f.at&&Array.isArray(m.picks)?m.picks:null};
+function finalResults(f){const ids=finIds(f),pts=Object.fromEntries(ids.map(i=>[i,0])),voters=[];
+  for(const[u,d]of Object.entries(S.pv)){const m=d?.final;if(!m||m.k!==f.at||!Array.isArray(m.picks))continue;const pk=[...new Set(m.picks)].filter(i=>i in pts).slice(0,VOTES);if(!pk.length)continue;voters.push(u);pk.forEach(id=>pts[id]++)}
+  const order=[...ids].sort((a,b)=>pts[b]-pts[a]||ids.indexOf(a)-ids.indexOf(b));return{ids,pts,voters,order}}
+const finPool=()=>byScore('places','pv').filter(x=>tally('pv',x.id).sc>-1);
+function renderFinal(t){const box=$('#finalBox');const f=fin();
+  if(!f){const pool=finPool().length;S.fN=Math.min(Math.max(2,S.fN||Math.min(5,pool)),Math.max(2,pool));
+    box.innerHTML=S.isOwner&&!tripLocked()&&pool>=2?`<div class="fbar"><label class="fpick">Top <select id="fN" aria-label="How many finalists">${Array.from({length:Math.min(pool,10)-1},(_,k)=>k+2).map(n=>`<option${n===S.fN?' selected':''}>${n}</option>`).join('')}</select></label><button type="button" class="btn ghost" data-fstart>🗳️ Start the final vote</button><span class="meta">The top places by score become finalists. Everyone gets ${VOTES} votes.</span></div>`:'';return}
+  const R=finalResults(f),total=Math.max(famN(),members().length,R.voters.length);
+  if(f.closed){const w=S.places[f.winner];box.innerHTML=w&&t.dest?.id===f.winner?`<article class="card final done"><h3>🏆 The family picked ${esc(w.name)}</h3><p class="meta">Final vote: ${R.voters.length} of ${total} voted. ${R.order.slice(0,3).map((id,i)=>`${['🥇','🥈','🥉'][i]} ${esc(S.places[id].name)} (${R.pts[id]} vote${R.pts[id]===1?'':'s'})`).join(' · ')}</p>${S.isOwner?'<button type="button" class="link" data-fclear>Dismiss</button>':''}</article>`:'';return}
+  const mine=myFinal(f);if(!S.fDraft||S.fDraft.k!==f.at||(!S.fDraft.t&&String(S.fDraft.p)!==String(mine||[])))S.fDraft={k:f.at,p:(mine||[]).filter(i=>R.ids.includes(i))};const dr=S.fDraft.p,left=VOTES-dr.length;
+  const pc=d=>{const sl=pcSlug(d),th=pcTheme(d);return assetOk(d.photo)?'/_blob/'+d.photo:sl?`pc/${sl}.svg`:th?`pc/t-${th}.svg`:''};
+  const same=mine&&mine.length===dr.length&&mine.every(i=>dr.includes(i));
+  box.innerHTML=`<article class="card final"><h3>🗳️ Final vote: top ${R.ids.length}</h3>
+  <p class="meta">Tap your ${VOTES} favorites, then send your votes. You can change them until ${S.isOwner?'you close':'the organizer closes'} the vote.</p>
+  <ul class="frank">${R.ids.map(id=>{const d=S.places[id],on=dr.includes(id),im=pc(d);return`<li><button type="button" class="fopt" data-fpick="${esc(id)}" aria-pressed="${on}"${!on&&!left?' aria-disabled="true"':''}>${im?`<img src="${im}" alt="">`:''}<b>${esc(d.name)}</b><span class="fchk" aria-hidden="true">${on?'✓':''}</span></button></li>`}).join('')}</ul>
+  <div class="row"><button type="button" class="btn sun" data-fsave${dr.length&&!same?'':' disabled'}>${mine?'Update my votes':`Send my ${dr.length===1?'vote':'votes'}`}</button><span class="meta">${same?'✓ Your votes are in':left?`${left} vote${left===1?'':'s'} left`:'Both votes used'}</span></div>
+  <p class="meta fprog"><b>${R.voters.length} of ${total}</b> have voted${R.voters.length?': '+R.voters.map(u=>esc(nme(u))).join(', '):''}.</p>
+  ${R.voters.length?`<p class="meta">Standings: ${R.order.map(id=>`${esc(S.places[id].name)} ${R.pts[id]}`).join(' · ')}</p>`:''}
+  ${S.isOwner?`<div class="row"><button type="button" class="btn" data-fclose${R.voters.length?'':' disabled'}>Close vote and choose ${R.voters.length?esc(S.places[R.order[0]].name):'winner'}</button><button type="button" class="link" data-fcancel>Cancel vote</button></div>`:''}</article>`}
+document.addEventListener('change',e=>{if(e.target.id==='fN')S.fN=+e.target.value});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-fstart],[data-fpick],[data-fsave],[data-fclose],[data-fcancel],[data-fclear]');if(!b)return;const ds=b.dataset;
+  if('fstart' in ds){const ids=finPool().slice(0,+($('#fN')?.value||S.fN||5)).map(x=>x.id);if(ids.length<2)return;S.fDraft=null;setTrip({final:{ids,at:Date.now(),by:S.me}});toast(`Final vote started: top ${ids.length}. Everyone sees it on the Place tab.`)}
+  else if(ds.fpick){const p=S.fDraft?.p;if(!p)return;const i=p.indexOf(ds.fpick);S.fDraft.t=1;if(i>=0)p.splice(i,1);else if(p.length<VOTES)p.push(ds.fpick);else return toast(`You have ${VOTES} votes. Tap one of your picks to free a vote.`);renderDest();requestAnimationFrame(()=>document.querySelector(`[data-fpick="${CSS.escape(ds.fpick)}"]`)?.focus())}
+  else if('fsave' in ds){const f=fin();if(!f||!S.fDraft?.p.length)return;put('pv',S.me,{...(S.pv[S.me]||{}),final:{k:f.at,picks:S.fDraft.p.slice(0,VOTES)}});S.fDraft.t=0;toast('Votes saved. Thanks!')}
+  else if('fclose' in ds){const f=fin();if(!f)return;if(!ds.armed){ds.armed='1';b.textContent='Tap again to confirm';setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;renderDest()}},3000);return}
+    const R=finalResults(f),w=R.order[0],src=S.places[w];if(!src)return;
+    setTrip({final:{...f,closed:Date.now(),winner:w},dest:{id:w,name:str(src.name,100),region:src.region||'',...(src.lib?{lib:src.lib}:{})},...(trip().dest?.id!==w&&trip().stay?{stay:null}:{})});toast(`${src.name} is our destination!`)}
+  else if('fcancel' in ds){if(!ds.armed){ds.armed='1';b.textContent='Tap again to cancel the vote';setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent='Cancel vote'}},3000);return}setTrip({final:null});S.fDraft=null}
+  else if('fclear' in ds){setTrip({final:null})}});
+
 function renderDest(){
   ['tripName','home','adults','kids','budget','reach'].forEach(k=>$('#'+k).disabled=tripLocked());
   {const h=homes();$('#homes').textContent=h.length?'Family home bases: '+h.join(' · '):'Tip: each person can add their home city in their profile.';const me=S.profiles[S.me];$('#home').placeholder=me?.airport||me?.home||'City or airport';$('#delTrip').hidden=tripList().length<2}
@@ -958,6 +1000,7 @@ function renderDest(){
   $('#themes').innerHTML=THEMES.map(([id,l])=>`<button class="chip" data-theme="${id}" aria-pressed="${mine.has(id)}">${l}${tl[id]?`<span class="n">${tl[id].length}</span>`:''}</button>`).join('');
   const t=trip();
   [['tripName',tripName(S.tid)],['home',t.home||''],['adults',adultsN()],['kids',t.kids??0],['budget',t.budget||''],['reach',t.reach||'']].forEach(([k,v])=>{const el=$('#'+k);if(document.activeElement!==el)el.value=v});
+  renderFinal(t);
   const all=byScore('places','pv'),low=all.filter(({id})=>t.dest?.id!==id&&tally('pv',id).sc<=-1),lowS=new Set(low.map(x=>x.id)),list=S.showLow?all:all.filter(x=>!lowS.has(x.id));
   $('#pHint').hidden=!all.length;
   $('#places').innerHTML=list.length?list.map(({id,d})=>{const ch=t.dest?.id===id;

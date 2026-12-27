@@ -1,0 +1,30 @@
+// Top X final vote, 2 votes each. node tests/finalvote.js
+const {chromium}=require('playwright');const fs=require('fs'),path=require('path');
+const e2e=fs.readFileSync('tests/e2e.js','utf8');const m=e2e.match(/const mock=\(role\)=>`([\s\S]*?)`;\n/);const mock=new Function('role','return `'+m[1]+'`');
+const seed=JSON.parse(fs.readFileSync('tests/seed.json','utf8'));
+seed.places={a:{trip:'main',name:'Maldives',by:'mom',at:5,theme:'island'},b:{trip:'main',name:'Thailand',by:'mom',at:4,theme:'beach'},c:{trip:'main',name:'Lake Como',by:'mom',at:3,theme:'lake'},d:{trip:'main',name:'Paris',by:'mom',at:2,lib:'paris'},e:{trip:'main',name:'Voted Down',by:'mom',at:1}};
+seed.pv={mom:{v:{a:2,b:2,c:1,d:1,e:-1}},kid:{v:{a:2,c:2}}};seed.trip={main:{name:'T'}};
+(async()=>{const b=await chromium.launch();const errs=[],out=[];const ok=(n,c,x='')=>out.push(`${c?'PASS':'FAIL'} ${n} ${x}`);
+const ctx=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2});
+await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s;localStorage.setItem('fvp-welcome','1')},JSON.stringify(seed));
+const open=async(id,owner)=>{const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));await p.addInitScript(mock({id,owner}));await p.goto('file://'+path.resolve('index.html')+'#destination');await p.waitForTimeout(1300);return p};
+const db=p=>p.evaluate(()=>JSON.parse(localStorage.mockdb));
+const mom=await open('mom',true);
+ok('organizer sees Start',await mom.locator('[data-fstart]').count()===1);
+await mom.selectOption('#fN','3');await mom.click('[data-fstart]');await mom.waitForTimeout(400);
+let t=(await db(mom)).trip.main.final;ok('top 3 finalists by score',t&&t.ids.join()==='a,c,b',JSON.stringify(t?.ids));
+// mom votes Maldives + Thailand; a third pick is refused
+await mom.click('[data-fpick="a"]');await mom.click('[data-fpick="b"]');await mom.click('[data-fpick="c"]',{force:true});
+ok('third pick refused',(await mom.getAttribute('[data-fpick="c"]','aria-pressed'))==='false');
+await mom.click('[data-fsave]');await mom.waitForTimeout(300);
+await mom.locator('#finalBox').screenshot({path:'tests/out/final-vote.png'});
+const kid=await open('kid',false);await kid.waitForSelector('[data-fpick="c"]');
+ok('member sees the vote, no Start/Close',await kid.locator('.card.final').count()===1&&!(await kid.locator('[data-fclose],[data-fstart]').count()));
+await kid.click('[data-fpick="c"]');await kid.click('[data-fpick="a"]');await kid.click('[data-fsave]');await kid.waitForTimeout(300);
+const pv=(await db(kid)).pv;ok('votes saved',pv.mom.final.picks.length===2&&pv.kid.final.picks.length===2,JSON.stringify([pv.mom.final,pv.kid.final]));
+await mom.reload();await mom.waitForTimeout(1300);
+const txt=await mom.textContent('#finalBox');ok('saved votes shown after reload',/Your votes are in/.test(txt));ok('progress and standings',/2 of/.test(txt)&&/Maldives 2/.test(txt),txt.replace(/\s+/g,' ').slice(0,200));
+await mom.click('[data-fclose]');await mom.click('[data-fclose]');await mom.waitForTimeout(400);
+t=(await db(mom)).trip.main;ok('winner becomes destination',t.dest?.id==='a'&&t.final.closed&&t.final.winner==='a',JSON.stringify(t.dest));
+ok('winner banner',/family picked Maldives/.test(await mom.textContent('#finalBox')));
+ok('no page errors',!errs.length,errs.join('|'));console.log(out.join('\n'));await b.close()})();
