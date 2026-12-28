@@ -10,7 +10,7 @@ await ctx.addInitScript(s=>{if(!localStorage.mockdb)localStorage.mockdb=s;localS
 const open=async(id,owner)=>{const p=await ctx.newPage();p.on('pageerror',e=>errs.push(e.message));await p.addInitScript(mock({id,owner}));await p.goto('file://'+path.resolve('index.html')+'#destination');await p.waitForTimeout(1300);return p};
 const db=p=>p.evaluate(()=>JSON.parse(localStorage.mockdb));
 const mom=await open('mom',true);
-ok('organizer sees Start',await mom.locator('[data-fstart]').count()===1);
+await mom.click('[data-popen="d"]');await mom.waitForTimeout(300);ok('organizer keeps Make this our destination',await mom.locator('[data-choose="dest|d"]').count()===1);await mom.click('[data-popen="d"]');ok('organizer sees Start',await mom.locator('[data-fstart]').count()===1);
 await mom.selectOption('#fN','3');await mom.click('[data-fstart]');await mom.waitForTimeout(400);
 let t=(await db(mom)).trip.main.final;ok('top 3 finalists by score',t&&t.ids.join()==='a,c,b',JSON.stringify(t?.ids));
 // mom votes Maldives + Thailand; a third pick is refused
@@ -20,7 +20,7 @@ await mom.click('[data-fsave]');await mom.waitForTimeout(300);
 await mom.locator('#finalBox').screenshot({path:'tests/out/final-vote.png'});
 const kid=await open('kid',false);await kid.waitForSelector('[data-fpick="c"]');
 ok('member sees the vote, no Start/Close',await kid.locator('.card.final').count()===1&&!(await kid.locator('[data-fclose],[data-fstart]').count()));
-await kid.click('[data-fpick="c"]');await kid.click('[data-fpick="a"]');await kid.click('[data-fsave]');await kid.waitForTimeout(300);
+await kid.click('[data-popen="d"]');await kid.waitForTimeout(300);ok('member has no Make this our destination',!(await kid.locator('[data-choose^="dest|"]').count()));await kid.click('[data-fpick="c"]');await kid.click('[data-fpick="a"]');await kid.click('[data-fsave]');await kid.waitForTimeout(300);
 const pv=(await db(kid)).pv;ok('votes saved',pv.mom.final.picks.length===2&&pv.kid.final.picks.length===2,JSON.stringify([pv.mom.final,pv.kid.final]));
 await mom.reload();await mom.waitForTimeout(1300);
 const txt=await mom.textContent('#finalBox');ok('saved votes shown after reload',/Your votes are in/.test(txt));ok('progress and standings',/2 of/.test(txt)&&/Maldives 2/.test(txt),txt.replace(/\s+/g,' ').slice(0,200));

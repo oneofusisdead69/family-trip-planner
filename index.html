@@ -497,7 +497,7 @@ body.locked main section:not(#v-dates):not(#v-review) .edit,body.locked #moneyBo
     <span class="status" id="pStatus" aria-live="polite"></span>
   </div>
   <div id="finalBox"></div>
-<p class="meta" id="pHint" style="margin:14px 0 6px">Tap an idea to see details and choose it.</p>
+<p class="meta" id="pHint" style="margin:14px 0 6px">Tap an idea to see details and vote.</p>
   <div class="cards" id="places"></div>
   <form class="add edit" id="placeForm"><label class="f">Add your own idea<input type="text" id="placeName" placeholder="e.g. Outer Banks, NC" required></label><label class="f">Why (optional)<input type="text" id="placeWhy"></label><button class="btn ghost">Add idea</button></form>
     <details class="panel browse" id="browse" style="margin-top:16px"><summary><b>Browse all researched destinations</b> <span class="meta" id="bCount"></span></summary>
@@ -1011,7 +1011,7 @@ function renderDest(){
     ${d.region||d.travel?`<p class="meta">${esc([d.region,d.travel].filter(Boolean).join(' · '))}</p>`:''}${d.lib?`<p class="meta">Researched${d.asof?' '+esc(fmt(d.asof,{month:'short',day:'numeric',year:'numeric'})):''}: ideas for stays, activities and food are ready</p>`:''}
     <p class="grow">${esc(d.why||'')}</p>${d.bestFor?`<p class="meta">Best for: ${esc(d.bestFor)}</p>`:''}${d.lib&&seasonNote(d.lib)?`<p class="meta">${seasonNote(d.lib)}</p>`:''}
     ${voteHTML('pv',id)}
-    <div class="row edit"><button class="btn${ch?' ghost':''}" data-choose="dest|${esc(id)}">${ch?'Our destination ✓':'Make this our destination'}</button><button class="link" data-del="places|${esc(id)}">Remove</button></div>
+    <div class="row edit">${S.isOwner?`<button class="btn${ch?' ghost':''}" data-choose="dest|${esc(id)}">${ch?'Our destination ✓':'Make this our destination'}</button>`:ch?'<span class="tag">Our destination ✓</span>':''}<button class="link" data-del="places|${esc(id)}">Remove</button></div>
     <p class="meta">Added by ${esc(nme(d.by||''))}${d.src===2?' from the family library':d.src?' with Claude':''}</p></article>`}).join('')+(low.length?`<p class="meta lowt" style="grid-column:1/-1">${S.showLow?`Showing ${low.length} place${low.length===1?'':'s'} the family voted down. <button type="button" class="link" data-lowt>Hide them</button>`:`${low.length} place${low.length===1?'':'s'} hidden because the family voted ${low.length===1?'it':'them'} down (score −1 or lower). <button type="button" class="link" data-lowt>Show them</button>`}</p>`:''):low.length?`<p class="meta lowt" style="grid-column:1/-1">Every idea so far was voted down. <button type="button" class="link" data-lowt>Show them</button></p>`:`<p class="empty" style="grid-column:1/-1">No destination ideas yet. Pick some themes, then tap Suggest destinations or add your own.</p>`}
 ['tripName','home','adults','kids','budget','reach'].forEach(k=>$('#'+k).addEventListener('change',e=>{let v=e.target.value;if(k==='adults'||k==='kids')v=Math.max(k==='adults'?1:0,Math.min(20,Math.round(+v)||0));if(k==='tripName'){v=str(v,60);if(v&&v!==trip().name)setTrip({name:v});return}if(String(trip()[k]??'')!==String(v))setTrip({[k]:v})}));
 $('#placeForm').addEventListener('submit',e=>{e.preventDefault();const n=str($('#placeName').value,80);if(!n)return;const id=newId(),can=canResearch();put('places',id,{name:n,why:str($('#placeWhy').value,300),by:S.me,at:Date.now(),...(can?{research:'running',rat:Date.now()}:{})});e.target.reset();if(can)researchPlace(id)});
@@ -1089,7 +1089,7 @@ document.addEventListener('click',e=>{
   else if('unlock' in ds)setTrip({dates:null})
   else if(ds.theme){const p=new Set(S.themes[S.me]?.picks||[]);p.has(ds.theme)?p.delete(ds.theme):p.add(ds.theme);put('themes',S.me,{picks:[...p]})}
   else if(ds.vote){const[c,id,v]=ds.vote.split('|'),cur={...(S[c][S.me]?.v||{})};if(cur[id]===+v)delete cur[id];else cur[id]=+v;put(c,S.me,{v:cur})}
-  else if(ds.choose){const[k,id]=ds.choose.split('|'),t=trip(),src=k==='dest'?S.places[id]:S.stays[id];if(t[k]?.id===id)setTrip({[k]:null});else{if(!src)return;const p={[k]:{id,name:str(src.name,100),region:src.region||'',...(k==='dest'&&src.lib?{lib:src.lib}:{})}};if(k==='dest'&&t.stay)p.stay=null;setTrip(p)}}
+  else if(ds.choose){const[k,id]=ds.choose.split('|'),t=trip();if(k==='dest'&&!S.isOwner)return toast('The organizer picks the destination, usually with a final vote.');const src=k==='dest'?S.places[id]:S.stays[id];if(t[k]?.id===id)setTrip({[k]:null});else{if(!src)return;const p={[k]:{id,name:str(src.name,100),region:src.region||'',...(k==='dest'&&src.lib?{lib:src.lib}:{})}};if(k==='dest'&&t.stay)p.stay=null;setTrip(p)}}
   else if(ds.del){if(!armed[ds.del]){armed[ds.del]=1;b.textContent='Tap again to remove';b.classList.add('warn');setTimeout(()=>{delete armed[ds.del];if(b.isConnected){b.textContent='Remove';b.classList.remove('warn')}},3000);return}
     delete armed[ds.del];const[c,id]=ds.del.split('|');const t=trip();if(c==='places'&&t.dest?.id===id)setTrip({dest:null});if(c==='stays'&&t.stay?.id===id)setTrip({stay:null});del(c,id)}
   else if(ds.pace){put('act',S.me,{...(S.act[S.me]||{}),pace:+ds.pace})}
